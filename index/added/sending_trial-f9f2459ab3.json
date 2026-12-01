@@ -1,0 +1,57 @@
+{
+ "entry": {
+  "id": "open:contributed/Tests/sending_trial",
+  "title": "AlgMap-1.1",
+  "kind": "open",
+  "topic": "Contributed › Tests",
+  "licence": "CC BY-SA 4.0",
+  "source": "contributed from a person's own STACKER bank, 2026-12-01",
+  "rows": "MARKING | penalty 0.1\nSOLUTION | worked solution shown after the attempt\nSOURCE | contributed from a person's own STACKER bank, 2026-12-01 (CC BY-SA 4.0)\nPARAMETER a | ev(rand(16)+1,simp)\nPARAMETER b | ev(rand(16)+1,simp)\nPART 1 BOX | algebraic\nPART 1 ANSWER | p\nPART 1 ACCEPT | exactly as written, up to order",
+  "words": false,
+  "description": "{@a@}+\\left( -{@b@} \\right)= Leave your answer as a single integer.",
+  "fingerprint": [
+   "test:AlgEquiv",
+   "test:EqualComAss"
+  ],
+  "tags": [
+   "input:algebraic",
+   "test:AlgEquiv",
+   "test:EqualComAss",
+   "rand:rand",
+   "boxes:1"
+  ],
+  "plan": "GOAL: a trial of sending from STACKER; not a real contribution.",
+  "question": "",
+  "path": "contributed/Tests/sending_trial",
+  "golden": false,
+  "golden_why": "",
+  "community": "",
+  "quality": 0
+ },
+ "example": {
+  "id": "open:contributed/Tests/sending_trial",
+  "title": "AlgMap-1.1",
+  "level": "open bank question",
+  "tags": [
+   "input:algebraic",
+   "test:AlgEquiv",
+   "test:EqualComAss",
+   "rand:rand",
+   "boxes:1"
+  ],
+  "description": "{@a@}+\\left( -{@b@} \\right)= Leave your answer as a single integer.",
+  "fields": "QUESTIONTEXT:\n<p>\\({@a@}+\\left( -{@b@} \\right)=\\) [[input:ans]] [[validation:ans]] <br /> <br /> Leave your answer as a <span style=\"text-decoration: underline;\">single</span> integer.</p>\n\nQUESTIONVARIABLES:\na:ev(rand(16)+1,simp);\nb:ev(rand(16)+1,simp);\np:ev(a-b,simp);\nta:p;\n\nGENERALFEEDBACK:\n<p>Remember that adding a negative number is the same as subtraction. So in this example: <br /> \\({@a@}+\\left( -{@b@} \\right) = {@a@}-{@b@} = {@p@}\\).</p>\n\nQUESTIONNOTE:\n\\({@a@}+\\left( -{@b@} \\right)={@ta@}\\).\n\nPENALTY:\n0.1\n\nINPUT ans:\nTYPE: algebraic\nTANS: ta\nANSWERTEST: AlgEquiv\nREQUIRELOWESTTERMS: 1\nCHECKANSWERTYPE: 1\n\nPRT prt1:\nAUTOSIMPLIFY: 0\nNODE 0:\nTEST: EqualComAss\nSANS: ans\nTANS: ta\nTRUESCORE: 1.0000000\nTRUEANSWERNOTE: 1-0-T\nFALSENEXT: 1\nFALSESCORE: 0.0000000\nFALSEANSWERNOTE: 1-0-F\nNODE 1:\nSANS: ans\nTANS: ta\nTRUESCORE: 0.0000000\nTRUEANSWERNOTE: 1-1-T\nTRUEFEEDBACK: <p>Your answer should not contain any symbols, e.g. +,-,/ or *. Your answer should be a single integer.</p>\nFALSESCORE: 0.0000000\nFALSEANSWERNOTE: 1-1-F\n\nQTEST 1:\nINPUT ans: ta\nEXPECT prt1: NODE0-T\n\nQTEST 2:\nINPUT ans: a-b\nEXPECT prt1: NODE1-T\n",
+  "topic": "Contributed › Tests",
+  "licence": "CC BY-SA 4.0",
+  "source": "contributed from a person's own STACKER bank, 2026-12-01",
+  "fingerprint": [
+   "test:AlgEquiv",
+   "test:EqualComAss"
+  ],
+  "qtests": 2,
+  "seeds": 9,
+  "golden": false,
+  "golden_why": ""
+ },
+ "quality": 1
+}
