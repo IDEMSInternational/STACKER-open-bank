@@ -1,0 +1,8 @@
+# Metadata — Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-f/CR-Int-10-basic-2-f.xml
+
+## Entry 1 — open bank seed
+
+- **Source:** STACK question library, `samplequestions/stacklibrary/Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-f.xml`, STACK commit f0a8aa51 2026-10-14.
+- **Title:** CR-Int-10-basic-2.f
+- **Licence:** CC BY-SA 4.0, by STACK's authors.
+- **Changed:** written out import-safe; plan written by code, with the plan reader's words.

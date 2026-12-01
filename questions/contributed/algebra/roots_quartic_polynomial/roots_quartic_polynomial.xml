@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="stack">
+<name>
+<text>Roots quartic polynomial</text>
+</name>
+<questiontext format="html">
+<text><![CDATA[<p>Find all real roots of the polynomial \(p(x)={@pp@}\). Enter them as a set, for example {-3, 1, 2, 5}. If a root is repeated, list it once.</p>
+<p>Real roots: [[input:ans1]] [[validation:ans1]]</p>
+[[feedback:prt_ans1]]]]></text>
+</questiontext>
+<questionvariables>
+<text>typ: rand(2);
+sub: rand(2);
+pool: [-6,-5,-4,-3,-2,-1,1,2,3,4,5,6];
+a0: rand(6)+1;
+rs: rand_selection(pool, 4);
+rp: rand_selection(delete(a0, delete(-a0, pool)), 2);
+rq: rand_selection(pool, 2);
+p0: rand(9)-4;
+q0: max(rand(9)+1, floor(p0^2/4)+1);
+r1: if typ=0 then (if sub=1 then a0 else rs[1]) else rq[1];
+r2: if typ=0 then (if sub=1 then -a0 else rs[2]) else rq[2];
+r3: if typ=0 then (if sub=1 then rp[1] else rs[3]) else 0;
+r4: if typ=0 then (if sub=1 then rp[2] else rs[4]) else 0;
+qd: x^2+p0*x+q0;
+disc: p0^2-4*q0;
+rest: if typ=0 then expand((x-r2)*(x-r3)*(x-r4)) else expand((x-r2)*qd);
+pp: if typ=0 then expand((x-r1)*(x-r2)*(x-r3)*(x-r4)) else expand((x-r1)*(x-r2)*qd);
+ta1: if typ=0 then {r1,r2,r3,r4} else {r1,r2};
+negta: map(lambda([t],-t), ta1);
+validate_realset(ex) := if not setp(ex) then "Enter your roots as a set, in curly brackets." elseif every(lambda([t], is(integerp(ev(t,simp))) or not freeof(%i,t)), listify(ex)) then "" else "Every entry of the set must be an integer.";</text>
+</questionvariables>
+<generalfeedback format="html">
+<text><![CDATA[<p>Look for an integer root by trying small divisors of the constant term. By the factor theorem, \(x={@r1@}\) is a root because \(p({@r1@})=0\), so \((x-({@r1@}))\) is a factor.</p>
+<p>Dividing it out gives \(p(x)=(x-({@r1@}))\left({@rest@}\right)\).</p>
+[[if test="typ=0"]]<p>The cubic \({@rest@}\) has the factors \((x-({@r2@}))(x-({@r3@}))(x-({@r4@}))\), found in the same way: find a root, divide it out, and solve the quadratic that remains.</p><p>The real roots are \({@ta1@}\).</p>
+[[else]]<p>The cubic \({@rest@}\) has the root \(x={@r2@}\), so it factors as \((x-({@r2@}))\left({@qd@}\right)\).</p><p>For \({@qd@}\) the discriminant is \(b^2-4ac={@disc@}\), which is negative, so this quadratic has no real roots.</p><p>The real roots are \({@ta1@}\).</p>[[/if]]]]></text>
+</generalfeedback>
+<specificfeedback format="html">
+  <text></text>
+</specificfeedback>
+<questionnote format="moodle_auto_format">
+<text>typ={@typ@}, sub={@sub@}, roots {@r1@}, {@r2@}, {@r3@}, {@r4@}, quadratic {@qd@}
+
+PENALTY: 0.1</text>
+</questionnote>
+<penalty>0</penalty>
+<input>
+<name>ans1</name>
+<type>algebraic</type>
+<tans>ta1</tans>
+<showvalidation>1</showvalidation>
+<insertstars>1</insertstars>
+<boxsize>15</boxsize>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<forbidwords></forbidwords>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<options>validator:validate_realset</options>
+</input>
+<prt>
+  <name>prt_ans1</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>f1: setp(ans1) and ans1 # {} and subsetp(ans1, ta1);
+f2: setp(ans1) and is(ans1 = negta);
+f3: setp(ans1) and typ=1 and not freeof(%i, ans1);</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>Set equals real roots</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>ta1</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-1-T</trueanswernote>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt_ans1-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>Proper subset of roots</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>f1</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0.5</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Some roots are missing. Dividing out a root you have found leaves a smaller polynomial; solve that too.</p>]]></text>
+    </truefeedback>
+    <falsenextnode>2</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt_ans1-2-F</falseanswernote>
+  </node>
+  <node>
+    <name>2</name>
+    <description>Signs flipped</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>f2</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-3-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>The factor \((x-a)\) gives the root \(x=a\). Check the signs of your roots.</p>]]></text>
+    </truefeedback>
+    <falsenextnode>3</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt_ans1-3-F</falseanswernote>
+  </node>
+  <node>
+    <name>3</name>
+    <description>Complex roots given</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>f3</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ans1-4-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>A quadratic with a negative discriminant has no real roots, so leave it out.</p>]]></text>
+    </truefeedback>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt_ans1-4-F</falseanswernote>
+    <falsefeedback format="html">
+      <text><![CDATA[<p>Not correct. Find an integer root by trying small divisors of the constant term, divide it out, and solve what remains. Substitute your roots back in to check.</p>]]></text>
+    </falsefeedback>
+  </node>
+</prt>
+<qtest>
+  <testcase>1</testcase>
+  <description>The model answers</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#ta1#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>2</testcase>
+  <description>Model answer</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#ta1#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>3</testcase>
+  <description>Same set, other order</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#setify(reverse(listify(ta1)))#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>4</testcase>
+  <description>Letter in the set is rejected</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#{a,5}#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore></expectedscore>
+    <expectedpenalty></expectedpenalty>
+    <expectedanswernote>NULL</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>5</testcase>
+  <description>Only the first root, as a set</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#{r1}#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>0.5000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-2-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>7</testcase>
+  <description>Roots with flipped signs</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#negta#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-3-T</expectedanswernote>
+  </expected>
+</qtest>
+
+
+
+
+
+
+
+<deployedseed>1</deployedseed>
+<deployedseed>2</deployedseed>
+<deployedseed>3</deployedseed>
+<deployedseed>4</deployedseed>
+<deployedseed>5</deployedseed>
+<deployedseed>6</deployedseed>
+<deployedseed>7</deployedseed>
+<deployedseed>8</deployedseed>
+<deployedseed>9</deployedseed>
+<deployedseed>10</deployedseed>
+<qtest>
+  <testcase>8</testcase>
+  <description>The model answers</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#if is((ta1) = "") then EMPTYANSWER else ta1#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ans1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ans1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+</question>
+</quiz>

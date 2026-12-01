@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="stack">
+<name>
+<text>Diagonalize 4x4 matrix</text>
+</name>
+<questiontext format="html">
+<text><![CDATA[<p>Let \(A={@A@}\).</p>
+<p>Diagonalise \(A\): enter a diagonal matrix \(D\) and an invertible matrix \(P\) such that \(A=PDP^{-1}\), that is \(AP=PD\). The columns of \(P\) must be in the same order as the diagonal entries of \(D\).</p>
+<p>\(D=\) [[input:ansD]] [[validation:ansD]]</p>
+<p>\(P=\) [[input:ansP]] [[validation:ansP]]</p>
+[[feedback:prt_ansD]]]]></text>
+</questiontext>
+<questionvariables>
+<text><![CDATA[r: 0;
+vals: random_permutation(makelist(i,i,-4,4));
+r: vals[1];
+s: vals[2];
+t: vals[3];
+dl: random_permutation([r,r,s,t]);
+Lm: apply(matrix, makelist(makelist(if j<i then rand(3)-1 else if i=j then 1 else 0,j,1,4),i,1,4));
+Um: apply(matrix, makelist(makelist(if j>i then rand(3)-1 else if i=j then 1 else 0,j,1,4),i,1,4));
+P0: Lm.Um;
+D0: apply(matrix, makelist(makelist(if i=j then dl[i] else 0,j,1,4),i,1,4));
+A: P0.D0.invert(P0);
+ta_D: D0;
+ta_P: P0;
+cp: factor(charpoly(A,x));
+validate_numeric(ex) := if listofvars(ex) = [] and freeof(%i, ev(ex, simp)) then "" else "Enter real numbers only: no letters and no i.";]]></text>
+</questionvariables>
+<generalfeedback format="html">
+<text><![CDATA[<p>The characteristic polynomial is \(\det(A-xI)={@cp@}\) (up to sign). So the eigenvalue \({@r@}\) has multiplicity 2, and \({@s@}\) and \({@t@}\) have multiplicity 1.</p>
+<p>For each eigenvalue \(\lambda\), solve \((A-\lambda I)v=0\) by row reduction. For \(\lambda={@r@}\) the null space has dimension 2, so it gives two independent eigenvectors. For \({@s@}\) and \({@t@}\) it gives one each.</p>
+<p>One valid choice puts these eigenvectors as the columns of \(P={@P0@}\), with \(D={@D0@}\). Then \(AP=PD\), and \(P\) is invertible because its columns are independent.</p>]]></text>
+</generalfeedback>
+<specificfeedback format="html">
+  <text></text>
+</specificfeedback>
+<questionnote format="moodle_auto_format">
+<text>\(D={@D0@}, P={@P0@}\)</text>
+</questionnote>
+<penalty>0</penalty>
+<input>
+<name>ansD</name>
+<type>matrix</type>
+<tans>ta_D</tans>
+<forbidwords>eigenvalues,eigenvectors,charpoly,jordan_form,eigens_by_jordan,inf,minf,infinity,und,ind</forbidwords>
+<options>validator:validate_numeric</options>
+<insertstars>1</insertstars>
+<boxsize>15</boxsize>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+</input>
+<input>
+<name>ansP</name>
+<type>matrix</type>
+<tans>ta_P</tans>
+<forbidwords>eigenvalues,eigenvectors,charpoly,jordan_form,eigens_by_jordan,inf,minf,infinity,und,ind</forbidwords>
+<options>validator:validate_numeric</options>
+<insertstars>1</insertstars>
+<boxsize>15</boxsize>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+</input>
+<prt>
+  <name>prt_ansD</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>diagD: is(sum(sum(abs(ansD[i,j]),j,1,4),i,1,4)=sum(abs(ansD[i,i]),i,1,4));
+invP: is(expand(determinant(ansP))#0);
+good: if diagD and invP then is(expand(A.ansP-ansP.ansD)=zeromatrix(4,4)) else false;
+dsd: if diagD then is(sort(makelist(ansD[i,i],i,1,4))=sort(makelist(D0[i,i],i,1,4))) else false;
+Mq: if invP then ratsimp(invert(ansP).A.ansP) else zeromatrix(4,4);
+perm: if invP then is(sum(sum(abs(Mq[i,j]),j,1,4),i,1,4)=sum(abs(Mq[i,i]),i,1,4)) else false;</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>D diagonal, P invertible and AP=PD</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>good</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ansD-1-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Correct: \(D\) is diagonal, \(P\) is invertible and \(AP=PD\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt_ansD-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>P invertible?</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>invP</sans>
+    <tans>true</tans>
+    <truenextnode>2</truenextnode>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <trueanswernote>prt_ansD-2-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt_ansD-2-F</falseanswernote>
+    <falsefeedback format="html">
+      <text><![CDATA[<p>\(P\) is not invertible. Its columns must be independent: the repeated eigenvalue needs two independent eigenvectors, not one eigenvector repeated.</p>]]></text>
+    </falsefeedback>
+  </node>
+  <node>
+    <name>2</name>
+    <description>D diagonal with the right eigenvalues</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>dsd</sans>
+    <tans>true</tans>
+    <truenextnode>3</truenextnode>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <trueanswernote>prt_ansD-3-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt_ansD-3-F</falseanswernote>
+    <falsefeedback format="html">
+      <text><![CDATA[<p>\(D\) must be diagonal (all other entries 0), and its diagonal entries must be the eigenvalues of \(A\), the roots of \(\det(A-\lambda I)\). The repeated eigenvalue must appear as many times as its multiplicity.</p>]]></text>
+    </falsefeedback>
+  </node>
+  <node>
+    <name>3</name>
+    <description>P columns are eigenvectors but order mismatch</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>perm</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0.5</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt_ansD-4-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Your eigenvalues and eigenvectors are valid, but the order of the columns of \(P\) does not match the order of the diagonal of \(D\). Column \(j\) of \(P\) must be an eigenvector for the \(j\)-th diagonal entry of \(D\).</p>]]></text>
+    </truefeedback>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt_ansD-4-F</falseanswernote>
+    <falsefeedback format="html">
+      <text><![CDATA[<p>Some columns of \(P\) are not eigenvectors of \(A\). Solve \((A-\lambda I)v=0\) for each eigenvalue \(\lambda\).</p>]]></text>
+    </falsefeedback>
+  </node>
+</prt>
+<qtest>
+  <testcase>1</testcase>
+  <description>The model answers</description>
+  <testinput>
+    <name>ansD</name>
+    <value>CT:{#ta_D#}</value>
+  </testinput>
+  <testinput>
+    <name>ansP</name>
+    <value>CT:{#ta_P#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ansD</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ansD-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>2</testcase>
+  <description>Model answer</description>
+  <testinput>
+    <name>ansD</name>
+    <value>CT:{#ta_D#}</value>
+  </testinput>
+  <testinput>
+    <name>ansP</name>
+    <value>CT:{#ta_P#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ansD</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ansD-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>3</testcase>
+  <description>A column of P scaled</description>
+  <testinput>
+    <name>ansD</name>
+    <value>CT:{#ta_D#}</value>
+  </testinput>
+  <testinput>
+    <name>ansP</name>
+    <value>CT:{#ev(ta_P.apply(matrix, makelist(makelist(if i=j then (if i=2 then 3 else 1) else 0,j,1,4),i,1,4)), simp)#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ansD</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ansD-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>4</testcase>
+  <description>ansD: its model answer with one entry off (tried by the build)</description>
+  <testinput>
+    <name>ansD</name>
+    <value>CT:{#ev(ta_D + ematrix(length(ta_D), length(transpose(ta_D)), 1, 1, 1), simp)#}</value>
+  </testinput>
+  <testinput>
+    <name>ansP</name>
+    <value>CT:{#ta_P#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ansD</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt_ansD-3-F</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>5</testcase>
+  <description>ansD: a letter in every cell (tried by the build)</description>
+  <testinput>
+    <name>ansD</name>
+    <value>CT:{#ev(ta_D + w*(ta_D-ta_D+1), simp)#}</value>
+  </testinput>
+  <testinput>
+    <name>ansP</name>
+    <value>CT:{#ta_P#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ansD</name>
+    <expectedscore></expectedscore>
+    <expectedpenalty></expectedpenalty>
+    <expectedanswernote>NULL</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>6</testcase>
+  <description>ansP: a letter in every cell (tried by the build)</description>
+  <testinput>
+    <name>ansP</name>
+    <value>CT:{#ev(ta_P + w*(ta_P-ta_P+1), simp)#}</value>
+  </testinput>
+  <testinput>
+    <name>ansD</name>
+    <value>CT:{#ta_D#}</value>
+  </testinput>
+  <expected>
+    <name>prt_ansD</name>
+    <expectedscore></expectedscore>
+    <expectedpenalty></expectedpenalty>
+    <expectedanswernote>NULL</expectedanswernote>
+  </expected>
+</qtest>
+
+<deployedseed>1</deployedseed>
+<deployedseed>2</deployedseed>
+<deployedseed>3</deployedseed>
+<deployedseed>4</deployedseed>
+<deployedseed>5</deployedseed>
+<deployedseed>6</deployedseed>
+<deployedseed>7</deployedseed>
+<deployedseed>8</deployedseed>
+<deployedseed>9</deployedseed>
+<deployedseed>10</deployedseed>
+</question>
+</quiz>
