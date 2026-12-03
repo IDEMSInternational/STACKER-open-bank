@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Checks that a student can enter a single-character algebraic answer (here the variable x) in a single-character input box, with equivalent forms accepted.
-Kind of task: recall
-What the course has taught: single-letter variables; algebraic equivalence of expressions; typing answers into a STACK input box
-Source: Features/input-type-sample-questions/Single_char.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Type in x, entered in a single-character box.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): singlechar answer box; counts as right: any equivalent form; right answer x
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Type a single character, x, as a demonstration of the single-character input.
+DESCRIPTION: A demonstration of the singlechar input. The student types the letter x into a box that accepts one character only. One box.
+STRUCTURE: One part, singlechar input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Algebraic equivalence with x; anything longer than one character, such as 2*x, is invalid and not marked.
+FEEDBACK: No feedback text or worked solution; penalty 0.1 on a wrong try.
+KEYWORDS: single character input, singlechar, one-letter answer, STACK input type demo
 
-KEYWORDS: single-letter variables; algebraic equivalence of expressions; typing answers into a STACK input box, STACK input type; singlechar; single character input; algebraic equivalence; variable x; sample question; answer test AlgEquiv
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Compute the probability of exactly a given number of successes in a fixed-size sample from a binomial model, giving the result to two significant figures.
-Kind of task: calculate
-What the course has taught: binomial distribution; binomial probability formula P(X = x) = C(n, x) p^x (1 − p)^(n − x); significant figures; probability of a proportion in a sample
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-4-6-(Find-Binomial-probability).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Probability that exactly xx of the nn sampled members are in favour, using the binomial model with p equal to the population proportion; answer to two significant figures.
-RANDOMIZATION (negotiable): - perc: 0.01*(50+rand(50))
-- nn: integer 5..14
-- xx: integer 1..min(8, nn), never more than nn
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: rounded to 2 significant figures; right answer binomial(nn,xx)*perc^xx*(1-perc)^(nn-xx)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute a binomial probability P(X = k) for a sample of union members and give it to two significant figures.
+DESCRIPTION: A percentage of members favour a change; for a random sample of given size the student finds the probability that exactly a given number are in favour, entering a decimal to exactly two significant figures in `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `perc` is 0.50 to 0.99 in steps of 0.01; `nn` is an integer from 5 to 14; `xx` is from 1 to the smaller of 8 and `nn`.
+ANSWER TESTS: `prt1`: NumSigFigs, 2 significant figures, against the exact `ta1`; full marks or none.
+FEEDBACK: Only the test's automatic messages. Penalty 0.1. The worked solution sets X ~ B(n, p) and evaluates the binomial formula.
+KEYWORDS: binomial distribution, binomial probability, probability mass function, exactly k successes, significant figures, introductory statistics, introductory university mathematics
 
-KEYWORDS: binomial distribution; binomial probability formula P(X = x) = C(n, x) p^x (1 − p)^(n − x); significant figures; probability of a proportion in a sample, binomial probability; exactly x successes; union members sample; proportion in favour; significant figures; B(n, p); probability mass function; Week 09 binomial theorem
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

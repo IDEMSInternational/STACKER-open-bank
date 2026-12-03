@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Reduce an algebraic fraction to lowest terms by factorising a common compound factor out of the numerator and denominator, then cancelling it.
-Kind of task: calculate
-What the course has taught: factorising a common factor from a numerator; factorising a quadratic of the form a² − k·ab into a product; cancelling a common compound factor; reducing a fraction to lowest terms; checking equivalence of algebraic fractions.
-Source: Algebra-Refresher/14-Algebraic-fractions-involving-factorising/AlgMap-14-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Reduce the fraction (n/d) to its lowest terms as a single algebraic fraction.
-RANDOMIZATION (negotiable): - f: integer 2..4
-- cf1: integer 2..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer factor(n/d)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student simplifies an algebraic fraction by factorising and cancelling a common two-term factor.
+DESCRIPTION: One part. The numerator is f·a − cf1·f·b and the denominator a^2 − cf1·a·b. Both contain the factor a − cf1·b, so the answer is f/a, typed into one algebraic box `ans`.
+STRUCTURE: A single part marked by one tree, `prt1`.
+RANDOMIZATION: `f` is an integer from 2 to 4 and `cf1` an integer from 2 to 3.
+ANSWER TESTS: The key `ta` is factor(n/d), that is f/a. `prt1` checks algebraic equivalence, then single-fraction form, then that the gcd of numerator and denominator is 1, which gives the mark of 1.
+FEEDBACK: An equivalent answer that is not a single fraction gets a message asking for a single fraction in simplest form. An uncancelled equivalent fraction and a non-equivalent answer score 0 with no message. The worked solution factorises both parts and cancels the two-term factor.
+KEYWORDS: algebraic fractions, cancelling a common bracket, factorising, lowest terms, two variables, rational expressions, algebra refresher, secondary school, first-year university
 
-KEYWORDS: factorising a common factor from a numerator; factorising a quadratic of the form a² − k·ab into a product; cancelling a common compound factor; reducing a fraction to lowest terms; checking equivalence of algebraic fractions., algebraic fraction; lowest terms; simplify; factorise; cancel common factor; numerator; denominator; difference of terms in a and b; single fraction
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a sum of a scaled variable term and a cosine term with respect to x, using linearity, and give the antiderivative plus a constant.
-Kind of task: calculate
-What the course has taught: linearity of integration; constant multiple rule; standard antiderivatives (power rule for x, integral of cos(kx)); indefinite integral with constant of integration
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-2-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: integrate the given sum with respect to the variable and include the constant of integration
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `-p`, scores 0, hint: Hint: the answer you gave is the negative of the correct antiderivative; check the sign when integrating.; mistake `q`, scores 0, hint: Hint: you integrated the expression without the constant coefficient in front of the first term; keep that coefficient when applying linearity.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a sum of a multiple of x and a cosine of a multiple of x, using linearity.
+DESCRIPTION: The student integrates a·x + cos(b·x) with respect to x (a and b from 2 to 5) and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` and `rdm2` are independent integers from 2 to 5. The variable is x.
+ANSWER TESTS: The key is a·x^2/2 + sin(b·x)/b + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1.
+FEEDBACK: Two mistakes score 0 with a hint: an answer whose derivative is minus the integrand (check the signs), and one whose derivative is x + cos(b·x), the feedback variable `q`, meaning the coefficient `rdm1` was dropped. The worked solution splits the integral, takes the constant out and integrates each term.
+KEYWORDS: integration, linearity of integration, sum rule, constant multiple rule, integral of cosine, power rule, indefinite integral, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: linearity of integration; constant multiple rule; standard antiderivatives (power rule for x, integral of cos(kx)); indefinite integral with constant of integration, integration, linearity of integration, indefinite integral, antiderivative, constant multiple, cosine integral, sum rule, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

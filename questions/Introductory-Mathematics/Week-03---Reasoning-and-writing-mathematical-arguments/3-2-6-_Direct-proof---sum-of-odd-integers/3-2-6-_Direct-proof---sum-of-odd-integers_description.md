@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Fill in the blanks of a direct proof that the sum of two odd integers is even, then name the hypothesis and conclusion of the lemma.
-Kind of task: justify
-What the course has taught: direct proof; odd and even integers (odd means 2k+1 form); algebraic expansion and factoring out a common factor 2; hypothesis and conclusion of an if-then statement; integer closure under addition
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-2-6-(Direct-proof---sum-of-odd-integers).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) choose the set that k and l belong to (integers, not reals or naturals).; write a+b after substituting a = 2k+1 and b = 2l+1, before simplifying.; simplify the expression to the form 2 times an integer expression in k, l. (answer boxes: ans11, ans12, ans13)
-(2) the hypothesis of the lemma: pick the option stating what is assumed at the start.; the conclusion of the lemma: pick the option stating what is to be shown at the end. (answer boxes: ans2, ans3)
-(3) not a separate part in the code; no dropdown row matches this label, so treat as the third dropdown, which is the conclusion.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1, box ans11: algebraic answer box; counts as right: exactly as written, up to order; right answer (2*k+1)+(2*l+1)
-Part 1, box ans12: algebraic answer box; counts as right: exactly as written, up to order; right answer 2*k+2*l+2
-Part 1, box ans13: algebraic answer box; counts as right: exactly as written, up to order; right answer 2*(k+l+1)
-Part 2, box ans2: dropdown answer box; counts as right: the right option
-Part 2, box ans3: dropdown answer box; counts as right: the right option
-Part 3: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Completing a direct proof that the sum of two odd integers is even, and naming the lemma's hypothesis and conclusion.
+DESCRIPTION: The lemma "if a and b are odd integers then a+b is even" is shown as a fill-in-the-blanks proof. The student picks from a dropdown (`ansp`) what kind of numbers k and l are in a = 2k+1, b = 2l+1; types three lines of the calculation in algebraic boxes (`ans11` the substituted sum (2k+1)+(2l+1), `ans12` 2k+2l+2, `ans13` 2(k+l+1)); then picks the hypothesis (`ans2`) and the conclusion (`ans3`) from dropdowns of six statements.
+STRUCTURE: Four PRTs: `prtp` for the type of k and l, `prt1` for the three calculation boxes, `prt2` for the hypothesis, `prt3` for the conclusion; each box is checked against its own fixed key.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prtp`: option B (integers). `prt1`: `ans11`, `ans12`, `ans13` are each checked with EqualComAss against `ta11`, `ta12`, `ta13` (same form up to order), each worth one third. `prt2`: option E (a and b are odd). `prt3`: option C (a+b is an even integer).
+FEEDBACK: No feedback for particular mistakes. The worked solution says k and l are integers, shows the three-line calculation and names the hypothesis and conclusion.
+KEYWORDS: direct proof, odd integers, sum of odd numbers is even, parity, fill in the blanks proof, hypothesis, conclusion, factor out 2, lemma, introductory university mathematics, proof writing
 
-KEYWORDS: direct proof; odd and even integers (odd means 2k+1 form); algebraic expansion and factoring out a common factor 2; hypothesis and conclusion of an if-then statement; integer closure under addition, direct proof, sum of odd integers, odd plus odd is even, hypothesis conclusion lemma, fill in the blanks proof, 2k+1, factor out 2, parity
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

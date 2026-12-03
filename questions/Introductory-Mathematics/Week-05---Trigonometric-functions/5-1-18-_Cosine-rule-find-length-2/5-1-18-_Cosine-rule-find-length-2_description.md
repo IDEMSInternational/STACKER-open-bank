@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the third side of a triangle from two sides and the included angle, using the cosine rule, then round to the nearest whole unit.
-Kind of task: calculate
-What the course has taught: cosine rule; included angle between two given sides; squaring and square roots; rounding to the nearest whole number; degree-mode calculator use
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-18-(Cosine-rule-find-length-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the length of side AB, given BC, AC and the angle C between them, to the nearest centimetre.
-RANDOMIZATION (negotiable): - cc: integer 40..54
-- AC: integer 10..14
-- BC: integer 10..19
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(AB)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the third side of a triangle from two sides and the included angle with the cosine rule.
+DESCRIPTION: With a triangle figure, BC, AC and angle C are given; the student finds AB to the nearest centimetre. One algebraic box (an integer).
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `cc` is an integer from 40 to 54, `AC` from 10 to 14, `BC` from 10 to 19.
+ANSWER TESTS: Algebraic equivalence with `ta1`, the rounded square root of BC^2 + AC^2 - 2 BC AC cos C; full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution states the cosine rule, substitutes and gives the rounded length. Penalty 0.1.
+KEYWORDS: cosine rule, law of cosines, two sides and included angle, side length, solving triangles, rounding, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: cosine rule; included angle between two given sides; squaring and square roots; rounding to the nearest whole number; degree-mode calculator use, cosine rule; find side length; triangle; included angle; law of cosines; trigonometry; round to nearest centimetre; week 5
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the domain of a reciprocal of a square root of a downward-opening quadratic, using the domain convention, and express it as a strict double inequality.
-Kind of task: calculate
-What the course has taught: domain of a function; square root requires a non-negative argument; reciprocal excludes zero denominators so the root must be strictly positive; factorising a quadratic and sign analysis of a downward parabola; writing solution sets as inequalities.
-Source: Topics/Functions/Domain_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the domain as an inequality (strict on both ends) for the reciprocal of the square root of the quadratic.
-RANDOMIZATION (negotiable): - n1: integer 6..9 step 1
-- n2: integer 1..5 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ta1: -n1 < x < n2
-FEEDBACK (negotiable): mistake `v>=-n1 and v<=n2`, scores 0, hint: Endpoints are excluded: at v = -n1 or v = n2 the square root is zero, so the reciprocal is undefined. Use strict inequalities.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the natural domain of the reciprocal of a square root of a downward quadratic.
+DESCRIPTION: The student finds the domain of f(x) = 1/sqrt(n1·n2 - (n1 - n2)x - x²) and enters it as inequalities joined by and (e.g. x > -n1 and x < n2) in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`).
+RANDOMIZATION: `n1` is an integer 6 to 9 and `n2` an integer 1 to 5; the radicand factorises as -(x + n1)(x - n2).
+ANSWER TESTS: Full marks if `ans1` is algebraically equivalent to `ta1`, -n1 < x < n2 written as two strict inequalities.
+FEEDBACK: The non-strict version (endpoints included) is caught by a second node but scores 0 with no message. The worked solution factorises the radicand, requires it strictly positive (the root is in a denominator), and states the open interval.
+KEYWORDS: domain of a function, natural domain, domain convention, square root, reciprocal, quadratic inequality, open interval, pre-calculus, secondary school
 
-KEYWORDS: domain of a function; square root requires a non-negative argument; reciprocal excludes zero denominators so the root must be strictly positive; factorising a quadratic and sign analysis of a downward parabola; writing solution sets as inequalities., domain; domain convention; square root; reciprocal; quadratic inside root; strict inequality; sign of quadratic; factorise; real-valued function; open interval
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

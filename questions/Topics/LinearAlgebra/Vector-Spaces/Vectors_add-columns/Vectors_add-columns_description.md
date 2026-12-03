@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Combine three integer-scaled column vectors in R^3 using scalar multiplication and vector addition and subtraction, then report the resulting column vector.
-Kind of task: calculate
-What the course has taught: vectors in R^3 as column matrices; scalar multiplication; vector addition and subtraction; order of operations with linear combinations; distributivity of scalars over vector sums
-Source: Topics/LinearAlgebra/Vector-Spaces/Vectors_add-columns.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the linear combination ((n3 − n4)·c1 − n2·c2) + n1·c3 and enter the resulting column vector.
-RANDOMIZATION (negotiable): - c1: matrix([rand_with_step(-9,9,1)],[rand_with_step(-9,9,1)],[rand_with_step(-9,9,1)])
-- c2: matrix([rand_with_step(-9,9,1)],[rand_with_step(-9,9,1)],[rand_with_step(-9,9,1)])
-- c3: matrix([rand_with_step(-9,9,1)],[rand_with_step(-9,9,1)],[rand_with_step(-9,9,1)])
-- n1: integer 1..10
-- n2: integer 1..10
-- n3: integer 1..10
-- n4: integer 1..10
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer ev(((n3-n4)*c1-n2*c2)+n1*c3)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a linear combination of column vectors in R^3.
+DESCRIPTION: The student evaluates ((n3 - n4) c1 - n2 c2) + n1 c3 for three given integer column vectors and four positive integers, entering the resulting column in a 3 by 1 matrix box `ans1`.
+STRUCTURE: One part, one box.
+RANDOMIZATION: Every entry of `c1`, `c2` and `c3` from -9 to 9; `n1`, `n2`, `n3` and `n4` from 1 to 10.
+ANSWER TESTS: AlgEquiv to `correctanswer`, the evaluated column; right or wrong.
+FEEDBACK: No mistake feedback. The worked solution evaluates n3 - n4, then each scalar multiple, then the sum.
+KEYWORDS: vector addition, scalar multiplication, linear combination, column vector, matrix arithmetic, vectors in R^3, linear algebra, secondary school, first-year university
 
-KEYWORDS: vectors in R^3 as column matrices; scalar multiplication; vector addition and subtraction; order of operations with linear combinations; distributivity of scalars over vector sums, vector linear combination, column vector, scalar multiple, vector addition, evaluate expression, R3, matrix arithmetic, STACK, linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

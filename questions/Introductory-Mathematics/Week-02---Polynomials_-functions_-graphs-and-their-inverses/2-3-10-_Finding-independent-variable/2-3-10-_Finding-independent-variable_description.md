@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find an unknown input c of a quadratic function that gives a specified output, by setting the expanded expression equal to the target value and solving the resulting quadratic.
-Kind of task: calculate
-What the course has taught: quadratic equations in standard form; expanding a product of linear factors; factorising a monic quadratic; solving quadratics by factorisation; function notation and substitution; inverse-style reasoning from output back to input
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-3-10-(Finding-independent-variable).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of c such that f(c) equals minus the product aa times bb, entered as an algebraic expression.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an input of a quadratic function that gives a stated output, by setting up and factorising a quadratic equation.
+DESCRIPTION: A function f(x) = x^2 minus a multiple of x is given (its constant term cancels), together with a value f(c) equal to minus a product; the student finds c and types it in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `aa` and `bb` integers from 1 to 10 (they may be equal). `func2` is the expansion of (x-aa)(x-bb) minus aa times bb.
+ANSWER TESTS: Either root is accepted with full marks: the first node checks `aa`, the second `bb`, both by AlgEquiv.
+FEEDBACK: No mistake-specific feedback. The worked solution substitutes c, rearranges to a quadratic in standard form and factorises it as (c-aa)(c-bb). Penalty 0.1.
+KEYWORDS: quadratic equations, function notation, solving for the input, substitution, factorising, introductory university mathematics, pre-calculus
 
-KEYWORDS: quadratic equations in standard form; expanding a product of linear factors; factorising a monic quadratic; solving quadratics by factorisation; function notation and substitution; inverse-style reasoning from output back to input, quadratic, function, finding input, substitution, factorising, solve quadratic, f(c), inverse, polynomials, week 2, independent variable
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

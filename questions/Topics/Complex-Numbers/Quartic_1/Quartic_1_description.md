@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Given one complex root of a quartic with real coefficients, find the other three roots by using the conjugate root and factoring out the quadratic.
-Kind of task: calculate
-What the course has taught: complex conjugate root theorem; factor theorem; expanding a product of linear factors; solving a quadratic over the reals; set notation for roots
-Source: Topics/Complex-Numbers/Quartic_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the set of the remaining three roots of the quartic, where one complex root is already given (its conjugate and two real roots).
-RANDOMIZATION (negotiable): - n1: integer 1..9
-- n2: integer 2..9
-- n3: integer 1..11
-- n4: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {n1 - i*n2, n3, n4}
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the conjugate root theorem to find the remaining roots of a real quartic given one complex root.
+DESCRIPTION: The student is told that a + bi is a root of an expanded quartic equal to 0 and enters the remaining roots as a set in one algebraic box `ans1`; marks only for the complete set.
+STRUCTURE: One part, one input, one PRT (`Result`, worth 2).
+RANDOMIZATION: `n1` from 1 to 9 and `n2` from 2 to 9 give the complex root; the real roots are `n3` from 1 to 11 and `n4` from 1 to 5.
+ANSWER TESTS: Full marks if the set `ans1` is algebraically equivalent to {n1 - n2 i, n3, n4}.
+FEEDBACK: No feedback beyond right or wrong. The worked solution adds the conjugate root, divides by the quadratic factor and factorises the remaining quadratic.
+KEYWORDS: quartic equation, complex roots, conjugate root theorem, factor theorem, polynomial division, complex numbers, A-level Further Mathematics, first-year university
 
-KEYWORDS: complex conjugate root theorem; factor theorem; expanding a product of linear factors; solving a quadratic over the reals; set notation for roots, quartic equation, complex roots, complex conjugate, remaining roots, factor theorem, polynomial roots, complex numbers, Quartic_1
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

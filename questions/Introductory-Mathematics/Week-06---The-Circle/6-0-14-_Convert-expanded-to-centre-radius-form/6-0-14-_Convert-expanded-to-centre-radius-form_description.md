@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Turn a circle's expanded equation back into its centre-and-radius shape by completing the square, then read off the centre and the squared radius.
-Kind of task: convert
-What the course has taught: equation of a circle; expanded (general) form; completing the square; centre and radius of a circle; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-06---The-Circle/6-0-14-(Convert-expanded-to-centre-radius-form).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the circle's equation in centre-radius shape, with the squared bracket terms on the left and a squared radius on the right.
-RANDOMIZATION (negotiable): - rr: integer 1..5
-- gg: integer 1..10
-- ff: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (x+gg)^2 + (y+ff)^2 = rr^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Complete the square in x and y to turn an expanded circle equation into centre-radius form.
+DESCRIPTION: The student sees x^2 + y^2 + 2gx + 2fy + c = 0 with integer coefficients and enters the same circle as (x + g)^2 + (y + f)^2 = r^2. One part, one algebraic box `ans1` taking an equation.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `gg` and `ff` are integers from 1 to 10 and `rr` from 1 to 5; the shown equation is the expansion of (x + gg)^2 + (y + ff)^2 - rr^2 = 0, so the centre is always in the third quadrant.
+ANSWER TESTS: Right answer `ta1` = (x + gg)^2 + (y + ff)^2 = rr^2, with the right side evaluated to a number. EqualComAss is used, so the student must give exactly this shape, up to order.
+FEEDBACK: No answer-specific feedback. The worked solution recalls the expanded form, says to complete the square by adding g^2 and f^2 and gives the result. Penalty 0.1.
+KEYWORDS: equation of a circle, completing the square, centre-radius form, standard form of a circle, general form to standard form, coordinate geometry, introductory university mathematics, A-level
 
-KEYWORDS: equation of a circle; expanded (general) form; completing the square; centre and radius of a circle; algebraic equivalence of expressions, circle, centre radius form, expanded form, complete the square, equation of circle, general form to centre form, centre, radius, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

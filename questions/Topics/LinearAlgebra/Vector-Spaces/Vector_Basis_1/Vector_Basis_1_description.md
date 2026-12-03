@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Find a basis of a subspace of R^4 given by a spanning set of five vectors, by row-reducing a matrix whose rows are those vectors.
-Kind of task: calculate
-What the course has taught: spanning set; linear independence; basis and dimension; row space; Gaussian elimination to echelon form; rank
-Source: Topics/LinearAlgebra/Vector-Spaces/Vector_Basis_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter a basis of the subspace as rows of a 5 by 4 matrix, padding with zero rows at the bottom.
-RANDOMIZATION (negotiable): - am1: matrix([rand_with_step(-1,1,2),0,0,0,0],[0,rand_with_step(-1,1,2),0,0,0],[0,0,rand_with_step(-1,1,2),0,0],[0,0,0,rand_with_step(-1,1,2),0],[0,0,0,0,rand_with_step(-1,1,2)])
-- A: for i:1 thru 4 do for j: i+1 thru 5 do am1[i,j]:ev(rand_with_step(-5,5,1))
-- rankn: integer 2..3
-- am3: matrix([rand_with_step(-1,1,2),0,0,0],[0,rand_with_step(-1,1,2),0,0],[0,0,rand_with_step(-1,1,2),0],[0,0,0,rand_with_step(-1,1,2)])
-- C: for i:1 thru 3 do for j : i+1 thru 4 do am3[i,j]:ev(rand_with_step(-5,5,1))
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer zeromatrix(5,4)
-FEEDBACK (negotiable): mistake `rank(am)`, scores 0, hint: Hint: the rank of the matrix of spanning vectors is not zero here; the answer must contain the non-zero rows of the echelon form, so check that you have included all linearly independent rows and placed zero rows at the bottom.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a basis of a subspace of R^4 given by a spanning set of five vectors.
+DESCRIPTION: Five vectors in R^4 are shown as a spanning set S of a subspace U; the student enters a basis of U as the rows of a 5 by 4 matrix box `ans1`, filling the unused rows at the bottom with zeros.
+STRUCTURE: One part, one matrix box, marked by the tree `Result` (worth 2).
+RANDOMIZATION: The 5x4 matrix `am` of spanning vectors is the product of the transpose of a random 5x5 upper-triangular matrix `am1` (diagonal 1 or -1, entries above from -5 to 5), a 5x4 matrix `am2` with `rankn` ones on its diagonal (rankn 2 or 3), and a random 4x4 upper-triangular matrix `am3`; so U has dimension 2 or 3 (`rankam`).
+ANSWER TESTS: Any basis is accepted. Node 0 checks that every row below row `rankam` is zero; node 1 checks that the rank of `ans1` equals `rankam`; node 3 checks that stacking the student's rows under `am` does not raise the rank, so every non-zero row lies in U. Full marks need all three. The model answer `usualanswer` is the non-zero rows of an echelon form of `am`.
+FEEDBACK: Says whether the student has the right number of linearly independent vectors and whether all their non-zero vectors lie in the subspace; zero rows not at the bottom score 0. The worked solution writes the vectors as rows of a matrix, reduces it to echelon form and reads off the non-zero rows as a basis.
+KEYWORDS: basis, spanning set, subspace, row space, echelon form, rank, dimension, linear independence, Gaussian elimination, R^4, linear algebra, first-year university
 
-KEYWORDS: spanning set; linear independence; basis and dimension; row space; Gaussian elimination to echelon form; rank, basis, spanning set, subspace of R^4, row space, echelon form, rank, dimension, linear independence, Gaussian elimination, vector space
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

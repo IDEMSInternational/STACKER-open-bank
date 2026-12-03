@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the inverse of a function of the form a·eˣ divided by (1 + b·eˣ) by rearranging for x and taking a logarithm.
-Kind of task: calculate
-What the course has taught: inverse functions; exponential and logarithm laws; solving for x after swapping roles; simplifying logarithms (log of a quotient)
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/PT-4-6-(Inverse-with-exp).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the inverse f⁻¹(x) as a single simplified expression in x, using the natural logarithm; any equivalent form is accepted.
-RANDOMIZATION (negotiable): - a: integer 2..6
-- b: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ln(x/(a-b*x))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student finds the inverse of f(x) = a e^x / (1 + b e^x) by solving for e^x and taking a logarithm.
+DESCRIPTION: One part. The student enters f^(-1)(x) in one algebraic box (`ans1`); the answer is ln(x/(a - bx)). Decimals are refused.
+STRUCTURE: A single box marked by `prt1`, whose three nodes are successive attempts to recognise an equivalent form.
+RANDOMIZATION: `a` and `b` are integers 2 to 6; `c` is 1. The key `ta1` is ln(x/(`a`-`b`x)).
+ANSWER TESTS: Node 0: algebraic equivalence with `ta1`. Node 1: exp of the answer equivalent to exp of `ta1`. Node 2: the difference from `ta1`, expanded and contracted as logs, equals 0. Any of the three gives full marks.
+FEEDBACK: No feedback text. The worked solution multiplies out, isolates e^x, takes logs, then swaps x and y.
+KEYWORDS: inverse functions, exponential function, natural logarithm, rearranging formulas, laws of logarithms, introductory university mathematics, pre-calculus
 
-KEYWORDS: inverse functions; exponential and logarithm laws; solving for x after swapping roles; simplifying logarithms (log of a quotient), inverse function; exponential; logarithm; natural log; rearrange; swap x and y; ln; fractional exponential function; introductory mathematics week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

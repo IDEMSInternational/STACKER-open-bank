@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Solve a pair of linear simultaneous equations in x and y, where one equation has a negative x-coefficient, and give the answer as a list of equations.
-Kind of task: calculate
-What the course has taught: simultaneous linear equations; elimination or substitution; solving for two unknowns; writing a solution as x=..., y=...
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-9-(Two-linear-sim-eqns-with-fractions).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve the pair of linear equations for x and y, giving the answer as a list such as [x=..., y=...].
-RANDOMIZATION (negotiable): - a1: integer 1..5
-- a2: integer 1..5
-- a3: integer 1..5
-- b1: integer 1..5
-- b2: integer 1..5
-- b3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve two linear simultaneous equations in x and y whose solution is usually fractional.
+DESCRIPTION: Two equations a1 x + a2 y = a3 and -b1 x + b2 y = b3 with small positive integers are shown; the student types the solution as a list such as [x=2,y=3] in one algebraic box `ans1`.
+STRUCTURE: Single part, single box, one-node tree `prt1`.
+RANDOMIZATION: `a1`, `a2`, `a3`, `b1`, `b2`, `b3` are integers from 1 to 5; the determinant is always positive, so there is always one solution.
+ANSWER TESTS: The set of the student's equations against the set from `ta1` (Maxima's solve) by algebraic equivalence; order does not matter; a list is required and decimals are refused.
+FEEDBACK: Right or wrong only. The worked solution describes substitution in general and states the answer. Penalty 0.1.
+KEYWORDS: simultaneous equations, linear equations, two unknowns, substitution, elimination, fractional solutions, introductory algebra
 
-KEYWORDS: simultaneous linear equations; elimination or substitution; solving for two unknowns; writing a solution as x=..., y=..., simultaneous equations; two unknowns; linear equations; elimination; substitution; solve for x and y; list of equations; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find one side of a triangle from its area, an adjacent side, and the included angle, by rearranging the area formula ½·a·c·sin B.
-Kind of task: calculate
-What the course has taught: area of a triangle as ½ab sin C; rearranging a formula to make a side the subject; sine of an angle in degrees; substitution and evaluation with a calculator.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-3-(Find-side-of-triangle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the length of AB, as an expression equivalent to the rearranged area formula evaluated with the given area, BC and angle.
-RANDOMIZATION (negotiable): - aa: integer 3..12
-- cc: integer 1..10
-- tt: integer 30..49
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer cc
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a side of a triangle from its area, the other side and the included angle by rearranging the area formula.
+DESCRIPTION: The area of triangle ABC, the side BC in cm and the angle between AB and BC are given; the student finds AB in one algebraic box. One part.
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `aa` (BC) is an integer from 3 to 12, `cc` (AB) from 1 to 10, `tt` from 30 to 49 degrees; the area is computed from them.
+ANSWER TESTS: Algebraic equivalence with `cc`; full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution rearranges the area formula for c and substitutes. Penalty 0.1.
+KEYWORDS: area of a triangle, half ab sin C, rearranging a formula, side length, included angle, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: area of a triangle as ½ab sin C; rearranging a formula to make a side the subject; sine of an angle in degrees; substitution and evaluation with a calculator., area of triangle, side length, included angle, sine rule area formula, ½ab sin C, find side, trigonometry, rearrange formula, right-angled not needed, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

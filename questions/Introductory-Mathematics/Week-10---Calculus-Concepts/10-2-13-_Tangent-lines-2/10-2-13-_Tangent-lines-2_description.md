@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the equation of a tangent line at a given point from the point's value and the slope of the function there.
-Kind of task: calculate
-What the course has taught: tangent line, derivative as slope, point-slope form, linear equation
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-13-(Tangent-lines-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the equation y = ... of the tangent line, written in terms of x.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 2..15, not a
-- cc: integer -5..5, not 0, a, b
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer cc*x+AA
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of the tangent line at a point from the function value and derivative there.
+DESCRIPTION: The student is given f(x0) and f'(x0) and enters the tangent line as y = (expression in x) in one algebraic box `ans1`. One part. A copy of 10.2.10.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `aa` is an integer 1 to 5; `bb` an integer 2 to 15; `cc` an integer -5 to 5, not 0.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = cc·x + (bb - cc·aa) with AlgEquiv; any equivalent expression scores 1.
+FEEDBACK: No specific mistakes are recognised. The worked solution takes the slope from f'(x0) and finds the intercept from the known point.
+KEYWORDS: tangent line, equation of a tangent, derivative as slope, point-slope form, introductory calculus, first-year university
 
-KEYWORDS: tangent line, derivative as slope, point-slope form, linear equation, tangent line, tangent equation, derivative, slope, point of tangency, linear equation, calculus
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

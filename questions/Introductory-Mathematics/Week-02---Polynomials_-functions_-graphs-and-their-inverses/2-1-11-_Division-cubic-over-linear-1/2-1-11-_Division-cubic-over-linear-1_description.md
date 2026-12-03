@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Divide a cubic polynomial by a linear factor (x minus a constant) and write the result as a quadratic-type polynomial plus a remainder over the divisor.
-Kind of task: calculate
-What the course has taught: polynomial long division; factor theorem and remainders; expanding products of linear factors; writing a rational expression as polynomial plus proper fraction; equivalence of algebraic forms.
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-11-(Division-cubic-over-linear-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the fraction (a cubic numerator over a linear denominator x minus d) as a polynomial plus a remainder over x minus d, entering the answer as a single algebraic expression.
-RANDOMIZATION (negotiable): - r1: one of 1, 2, 3
-- r2: one of 1, 2, 3
-- r3: ev(-1*rand([1,2,3]),simp)
-- d: integer -2..-1, not r3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer unary_minus_sort(sol[1]+sol[2]/denom0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a cubic by a linear factor and write the result as quotient plus remainder over the divisor.
+DESCRIPTION: The student sees a fraction, a monic cubic over x-d, and types the result in the form quotient + remainder/(x-d) into one algebraic box (`ans1`), guided by a syntax hint shown in the box.
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: The cubic is (x-r1)(x-r2)(x-r3) with `r1`, `r2` from 1, 2, 3 and `r3` from -1, -2, -3; `d` is -1 or -2 but not `r3`, so the remainder is never 0.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` (quotient plus remainder over `denom0`, from divide) by AlgEquiv.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution writes the numerator as divisor times quotient plus remainder and gives the result.
+KEYWORDS: polynomial division, long division, quotient and remainder, remainder theorem, rational expressions, algebra, introductory university mathematics
 
-KEYWORDS: polynomial long division; factor theorem and remainders; expanding products of linear factors; writing a rational expression as polynomial plus proper fraction; equivalence of algebraic forms., polynomial division, cubic over linear, long division of polynomials, remainder theorem, rational function simplification, partial division, algebraic fraction, quotient and remainder, introductory mathematics, polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

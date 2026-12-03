@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise that a telescoping sum collapses to its first and last terms, and simplify the leftover expression.
-Kind of task: calculate
-What the course has taught: telescoping sums; expanding binomial cubes; cancellation of terms in a finite sum; algebraic simplification of polynomials
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-25-(Sum-of-squares-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Simplify the collapsed telescoping sum to a polynomial in n, leaving only the first negative term and the final cube.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer expand((n+1)^3-1)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Collapse a telescoping sum of differences of cubes to a polynomial in n.
+DESCRIPTION: The first step of a guided derivation of the sum of squares: the sum over k of (k + 1)^3 − k^3 is written out and its middle terms cancelled; the student types what is left, a polynomial in n, in one algebraic box.
+STRUCTURE: One part: box `ans1`, tree `prt1`. The first of three linked questions (8.2.25 to 8.2.27).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ta1` = (n + 1)^3 − 1 expanded, n^3 + 3n^2 + 3n; algebraic equivalence, so the unexpanded form is accepted too.
+FEEDBACK: No specific mistake is recognised. The worked solution states the leftover terms and their expansion.
+KEYWORDS: telescoping sum, sum of squares, sum of cubes, cancellation, expanding a binomial cube, sigma notation, proof of a summation formula, introductory university mathematics
 
-KEYWORDS: telescoping sums; expanding binomial cubes; cancellation of terms in a finite sum; algebraic simplification of polynomials, telescoping sum; sum of cubes; cancellation; collapsing sum; sum of squares; expand (n+1)^3; finite series; arithmetic sequences
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

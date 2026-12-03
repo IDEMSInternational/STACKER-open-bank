@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Convert a mixed number a b/c into a single improper fraction by computing (a·c + b)/c.
-Kind of task: calculate
-What the course has taught: Mixed numbers; improper fractions; multiplying an integer by a denominator; adding a whole number to a fraction; simplifying to lowest terms.
-Source: Algebra-Refresher/02-Factorisation-of-whole-numbers/AlgMap-2-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the mixed fraction a b/c as one improper fraction.
-RANDOMIZATION (negotiable): - a: ev(rand(8)+1,simp)
-- c: ev(rand(3)+2,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev((a*c+b)/c,simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises converting a mixed number into an improper fraction.
+DESCRIPTION: The student sees a mixed number such as 3 and 2/3 and types it as a single improper fraction in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1`.
+RANDOMIZATION: The whole part `a` is drawn from 1 to 9, the denominator `c` from 2 to 4, and the numerator `b` is `c` minus 1.
+ANSWER TESTS: The answer `ta` is (a times c plus b) over c, which is already in lowest terms. Node 0 uses EqualComAss with simplification off, so the single fraction must be written out.
+FEEDBACK: An equal answer in another form, such as a + b/c, gets 0 and a message about form or lowest terms. Other wrong answers get 0 silently. The worked solution explains the mixed number as a sum and applies the rule (ac + b)/c to the drawn values. Penalty 0.1.
+KEYWORDS: mixed numbers, improper fractions, converting fractions, fractions, algebra refresher, primary or lower secondary arithmetic, university bridging
 
-KEYWORDS: Mixed numbers; improper fractions; multiplying an integer by a denominator; adding a whole number to a fraction; simplifying to lowest terms., mixed fraction, improper fraction, convert mixed number, single fraction, algebra refresher, factorisation of whole numbers
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

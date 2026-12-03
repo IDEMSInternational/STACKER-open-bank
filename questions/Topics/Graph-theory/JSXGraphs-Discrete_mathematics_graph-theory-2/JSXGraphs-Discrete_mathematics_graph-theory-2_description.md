@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise that a graph whose vertices can be arranged into two sides with no edge inside a side is bipartite, and so has chromatic number 2.
-Kind of task: calculate
-What the course has taught: chromatic number; proper vertex colouring; bipartite graphs; cycles of even and odd length; edges and adjacency in a drawn graph
-Source: Topics/Graph-theory/JSXGraphs-Discrete_mathematics_graph-theory-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the chromatic number of the drawn graph, as a single number.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the chromatic number of a small graph by recognising it is bipartite, using a draggable JSXGraph drawing.
+DESCRIPTION: A demonstration of drawing a graph with JSXGraph from question variables: six draggable vertices and eight edges are shown, and the student, invited to rearrange the points, types the chromatic number in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by `prt1` with one node.
+RANDOMIZATION: None: the values are fixed. Comments say the point and edge lists could be randomised.
+ANSWER TESTS: `ans1` is compared with `ta1` = 2 by algebraic equivalence.
+FEEDBACK: A wrong answer gets the hint to try rearranging the points. The worked solution says the graph can be rearranged into a clear bipartite layout, so the chromatic number is 2.
+KEYWORDS: chromatic number, graph colouring, bipartite graph, JSXGraph, interactive graph, discrete mathematics, graph theory, first-year university
 
-KEYWORDS: chromatic number; proper vertex colouring; bipartite graphs; cycles of even and odd length; edges and adjacency in a drawn graph, chromatic number, bipartite graph, graph colouring, two-colourable, even cycle, JSXGraph, graph theory, rearrange vertices
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

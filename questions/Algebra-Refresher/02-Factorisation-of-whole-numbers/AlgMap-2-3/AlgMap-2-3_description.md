@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the highest common factor of two whole numbers, each built from small powers of 2, 3, 5 and 7, by comparing their prime factorisations.
-Kind of task: calculate
-What the course has taught: prime factorisation; common prime factors; highest common factor (gcd); taking the lowest power of each shared prime
-Source: Algebra-Refresher/02-Factorisation-of-whole-numbers/AlgMap-2-3.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the hcf of the two given whole numbers as a single number.
-RANDOMIZATION (negotiable): - a: 2^rand([0,1,2])*3^rand([0,1,2])*5^rand([0,1,2])*7^rand([0,1,2])
-- b: 2^rand([0,1,2])*3^rand([0,1,2])*5^rand([0,1,2])*7^rand([0,1,2])
-- Cases: a and b share no prime, so the hcf is 1; one number divides the other, so the hcf is the smaller number; both numbers equal, so the hcf is that number; the powers of shared primes differ, so the lower power is kept
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer gcd(a,b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the highest common factor of two whole numbers.
+DESCRIPTION: The student sees two whole numbers and types their highest common factor in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1`.
+RANDOMIZATION: `a` and `b` are each a product of 2, 3, 5 and 7, each raised to a power 0, 1 or 2, drawn independently, so either can be as large as 44100. Draws where a number is 1, or the two are equal, are possible.
+ANSWER TESTS: The answer `ta` is gcd of `a` and `b`. The single node is AlgEquiv, so an unevaluated product of the right primes is also accepted.
+FEEDBACK: No specific mistakes are recognised: a wrong value, including the lowest common multiple, gets 0 with no message. The worked solution mentions the Euclidean algorithm, shows both prime factorisations and multiplies the common factors. Penalty 0.1.
+KEYWORDS: highest common factor, HCF, greatest common divisor, GCD, prime factorisation, whole numbers, number theory, algebra refresher, secondary school, university bridging
 
-KEYWORDS: prime factorisation; common prime factors; highest common factor (gcd); taking the lowest power of each shared prime, highest common factor, hcf, gcd, greatest common divisor, prime factors, factorisation, whole numbers, Euclidean algorithm
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

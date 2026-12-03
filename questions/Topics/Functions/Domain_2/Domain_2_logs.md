@@ -12,3 +12,8 @@
 - **Changed:** the input's model answer `answer1`, a name the question never defines, is now `ta1`, the inequalities the PRT compares with; the plan's right answer says what they are.
 - **Why:** students were shown "answer1" as the right answer, and it got 0 marks itself.
 - **Checked:** tools/check_open_bank.py before: grading problem (model answer 0 marks on every variant); after: clean.
+
+## Entry 3 — description written from the question
+
+- **Changed:** the description written from the whole question by Claude Opus (tools/describe_by_hand.py): what a student sees and does, its marking and its notes; a rough quality of 4 of 5 (quality/review.jsonl).
+- **Why:** each question should have a full description like the one the pipeline writes, the basis for the search (Michele, 2026-11-28).

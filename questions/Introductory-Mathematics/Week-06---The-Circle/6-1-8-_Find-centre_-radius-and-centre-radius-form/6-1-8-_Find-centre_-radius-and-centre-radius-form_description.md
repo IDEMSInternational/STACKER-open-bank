@@ -1,25 +1,9 @@
-GOAL (non-negotiable): Recognise that a circle equation with expanded terms can be rewritten in centre-radius form by completing the square, then read off the centre and radius.
-Kind of task: calculate
-What the course has taught: equation of a circle; centre-radius form; completing the square; reading centre and radius from an equation
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-8-(Find-centre,-radius-and-centre-radius-form).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the x-coordinate of the centre
-(2) the y-coordinate of the centre
-(3) the equation written in centre-radius form
-(4) the radius (not asked in this version as a separate part; the radius box is part 2 of the radius entry, see solution)
-RANDOMIZATION (negotiable): - xx: integer 1..10
-- yy: integer 1..10
-- rr: integer 1..10
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer xx
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer yy
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer rr
-Part 4: algebraic answer box; counts as right: exactly as written, up to order; right answer eqn1
-FEEDBACK (negotiable): Part 1: mistake `yy`, scores 0.5, hint: Hint: the y-value belongs to the second bracket, not the first. Check which bracket each constant sits in.
-Part 2: mistake `yy`, scores 0.5, hint: Hint: the y-coordinate of the centre is the constant subtracted from y in the bracket, with its sign changed. Check the sign.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rewrite an expanded circle equation in centre-radius form and read off the centre and radius.
+DESCRIPTION: The student sees the expanded equation of a circle with integer centre and radius and fills three lines: the equation in centre-radius form (a wide box taking an equation), the two centre coordinates (two small boxes) and the radius (one box).
+STRUCTURE: Three independent marked parts: the centre-radius equation (`ans3`, `prt3`), the centre (`ans11`, `ans12`, `prt1`) and the radius (`ans2`, `prt2`). The text says "hence", but the parts are marked separately.
+RANDOMIZATION: Centre coordinates `xx` and `yy` and radius `rr` are each integers from 1 to 10, independent.
+ANSWER TESTS: Equation: `ans3` against `ta3`, the equation (x - xx)^2 + (y - yy)^2 = rr^2 with rr^2 evaluated, by EqualComAss, so terms may be reordered but nothing else rewritten. Centre: each coordinate by algebraic equivalence, 0.5 each. Radius: `ans2` against `rr` by algebraic equivalence.
+FEEDBACK: No named mistakes; partial credit for one correct centre coordinate. The worked solution recalls the centre-radius form, completes the square and reads off the centre and radius.
+KEYWORDS: circle, centre-radius form, standard form of a circle, completing the square, centre and radius, circle equation, coordinate geometry, introductory mathematics, university foundation year
 
-KEYWORDS: equation of a circle; centre-radius form; completing the square; reading centre and radius from an equation, circle equation, centre, radius, completing the square, centre-radius form, standard form of circle, coordinates of centre
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise that arcsin undoes sin only on its principal range, so a full-turn shift inside sin is removed and the result is the original angle when it lies between -90° and 90°.
-Kind of task: simplify
-What the course has taught: inverse trigonometric functions; periodicity of sine; principal range of arcsin; degree measure
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-3-18-(Arctrig-of-trig).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Simplify arcsin(sin(x + k·360°)) to a plain expression in x, given -90° ≤ x ≤ 90°.
-RANDOMIZATION (negotiable): - k: integer 3..12
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer x
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify arcsin of sin of an angle shifted by whole turns, for an angle in the principal range.
+DESCRIPTION: The student simplifies f(x) = arcsin(sin(x + 360k degrees)) for x between -90 and 90 degrees and types the result as an expression in x in one algebraic box.
+STRUCTURE: One part, one box.
+RANDOMIZATION: k is an integer 3..12.
+ANSWER TESTS: `ans1` against x by algebraic equivalence; full marks or nothing.
+FEEDBACK: No specific feedback. The worked solution uses 360-degree periodicity of sine and the definition of arcsin on its principal range to conclude f(x) = x.
+KEYWORDS: inverse sine, arcsin, periodicity of sine, principal value, composition of functions, degrees, introductory mathematics
 
-KEYWORDS: inverse trigonometric functions; periodicity of sine; principal range of arcsin; degree measure, arcsin, arctrig of trig, inverse sine, sine periodicity, principal range, 360 degrees, simplify composition, trigonometry week 5
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the equation, in centre-radius form, of the circle that has a given segment AB as its diameter, using the midpoint as centre and half the length as radius.
-Kind of task: calculate
-What the course has taught: equation of a circle in centre-radius form; midpoint of a segment; distance between two points; squaring and completing the circle equation
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-9-(Find-equation-of-circle-given-points-on-circumference).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation of the circle with AB as diameter, written in centre-radius form.
-RANDOMIZATION (negotiable): - ax: integer -11..-2
-- ay: integer 1..10
-- bx: integer 1..5
-- by: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (x - midx)^2 + (y-midy)^2 = rrsq
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the centre-radius equation of the circle that has a given segment AB as a diameter.
+DESCRIPTION: The student is given two points A and B with integer coordinates and types the equation of the circle with AB as diameter, in centre-radius form, into one box that takes an equation.
+STRUCTURE: One part, one box (`ans1`), marked by `prt1`.
+RANDOMIZATION: A = (`ax`, `ay`) with `ax` an integer from -11 to -2 and `ay` from 1 to 10; B = (`bx`, `by`) with both from 1 to 5. The centre (`midx`, `midy`) is the midpoint, often with halves, and `rrsq`, the squared radius, may be a fraction.
+ANSWER TESTS: `ans1` against (x - midx)^2 + (y - midy)^2 = rrsq, simplified, by EqualComAss: reordering is allowed but the brackets and the right side must match the simplified form.
+FEEDBACK: No named mistakes; right or wrong. The worked solution takes the midpoint as the centre, finds r^2 as the squared distance from A to the centre and writes the equation.
+KEYWORDS: equation of a circle, centre-radius form, diameter, midpoint, distance between two points, radius squared, coordinate geometry, introductory mathematics, university foundation year
 
-KEYWORDS: equation of a circle in centre-radius form; midpoint of a segment; distance between two points; squaring and completing the circle equation, circle equation, centre-radius form, diameter, midpoint, endpoints of diameter, circle through two points, radius squared, coordinate geometry, week 6 circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

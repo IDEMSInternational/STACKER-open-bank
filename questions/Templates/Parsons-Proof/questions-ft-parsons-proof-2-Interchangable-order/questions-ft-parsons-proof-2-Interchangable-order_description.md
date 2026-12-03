@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Order scrambled proof blocks into a valid two-way argument showing that a whole number is odd precisely when its square is odd, where either direction may come first.
-Kind of task: construct an example
-What the course has taught: parity of integers; direct proof; proof by contrapositive; two-way (biconditional) proof structure; expanding (2m+1)^2 algebraically
-Source: Templates/Parsons-Proof/questions-ft-parsons-proof-2-Interchangable-order.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Arrange the shuffled steps into a complete proof, with the odd-to-odd-square direction and the contrapositive direction each as a block.
-RANDOMIZATION (negotiable): - proof_steps: random_permutation(proof_steps)
-ANSWER TESTS (negotiable): parsons answer box; counts as right: has the property: check; right answer [ta, proof_steps]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Order the steps of a proof that n is odd if and only if n^2 is odd, where the two directions may come in either order.
+DESCRIPTION: The second example of the Parsons proof series. For n a natural number, the student builds the proof from eleven shuffled steps: the direct half (n = 2m+1, so n^2 = 2(2m^2+2m)+1 is odd) and the contrapositive half (n not odd, so n = 2m and n^2 = 2(2m^2) is even). One part, one Parsons box `ans1`.
+STRUCTURE: One part. The teacher's answer `ta` is an iff of two sub-proofs whose order is interchangeable.
+RANDOMIZATION: Only the display order of `proof_steps` is shuffled.
+ANSWER TESTS: `prt1` computes `check`, whether the decoded answer is one of the flattened acceptable proofs in `tas` (both orders of the halves); true scores 1, otherwise 0.
+FEEDBACK: No feedback on wrong answers. Penalty 0.1. The general feedback shows the proof with its structure, then both valid orders side by side.
+KEYWORDS: Parsons problem, proof ordering, if and only if, biconditional proof, contrapositive, odd and even integers, parity, interchangeable order, introduction to proof, first-year university
 
-KEYWORDS: parity of integers; direct proof; proof by contrapositive; two-way (biconditional) proof structure; expanding (2m+1)^2 algebraically, parsons proof; odd integer; square is odd; parity; two-way proof; contrapositive; even and odd; interchangeable order; proof ordering; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

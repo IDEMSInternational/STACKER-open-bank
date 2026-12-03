@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Rewrite cos²A and sin²A using the double-angle identity for cosine, so that each square is expressed in terms of cos(2A).
-Kind of task: calculate
-What the course has taught: double-angle formulae for cosine; rearranging a formula to isolate a squared trig term; equivalence of algebraic expressions
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-19-(Cos-squared-in-terms-of-double-angle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write cos²A in terms of cos(2A), e.g. as a half times one plus cos(2A).
-(2) Write sin²A in terms of cos(2A), e.g. as a half times one minus cos(2A).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (1 + cos(2*A))/2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer (1 - cos(2*A))/2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rearrange the double-angle formulae for cosine to write cos²A and sin²A in terms of cos 2A.
+DESCRIPTION: Given cos 2A = 2cos²A − 1 and cos 2A = 1 − 2sin²A, the student types cos²A (part a) and sin²A (part b) in terms of cos(2A), one algebraic box each.
+STRUCTURE: Two independent parts, boxes `ans1` and `ans2`, trees `prt1` and `prt2`, each with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Part a: `ta1` = (1+cos 2A)/2; part b: `ta2` = (1−cos 2A)/2. Each first node checks algebraic equivalence; each second node replaces cos(2*A) by a placeholder (`ans1_aa`, `ans2_aa`) and compares with `ta1_aa` or `ta2_aa`, so the answer must use cos 2A.
+FEEDBACK: An equivalent answer not written with cos 2A (for example cos(A)^2 typed back) scores 0 with a message that it can be simplified; a non-equivalent one scores 0 with no message. Penalty 0.1. The worked solution rearranges each identity.
+KEYWORDS: double-angle formulae, power reduction, cos squared, sin squared, cos 2A, trigonometric identities, rearranging formulae, introductory mathematics, secondary school
 
-KEYWORDS: double-angle formulae for cosine; rearranging a formula to isolate a squared trig term; equivalence of algebraic expressions, cos squared, sin squared, double angle, cos 2A, half angle, power reduction, trigonometric identity, rearrange, Week 05 trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

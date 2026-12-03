@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Work out how many independent directions three given row vectors span, by row-reducing the matrix they form and counting its non-zero rows.
-Kind of task: calculate
-What the course has taught: span of a set of vectors; row space of a matrix; rank as the number of non-zero rows in echelon form; Gaussian elimination; dimension of a subspace
-Source: Topics/LinearAlgebra/Vector-Spaces/Subspace_Dimension_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter a whole number: how many independent directions the three vectors span.
-RANDOMIZATION (negotiable): - r1: matrix([rand_with_step(-1,1,2),ev(rand(7)-3),ev(rand(7)-3)],[0,rand_with_step(-1,1,2),ev(rand(7)-3)],[0,0,rand_with_step(-1,1,2)])
-- r2: matrix([rand_with_step(-1,1,2),ev(rand(7)-3),ev(rand(7)-3)],[0,rand_with_step(-1,1,2),ev(rand(7)-3)],[0,0,rand_with_step(-1,1,2)])
-- r3: integer 0..2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer rank(r5)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the dimension of the subspace spanned by three vectors in R3.
+DESCRIPTION: The student sees a set of three row vectors in R3 and types the dimension of their span in an algebraic input `ans1`.
+STRUCTURE: One part, one input, one PRT `Result` with a single node.
+RANDOMIZATION: An upper triangular matrix `r1` with diagonal entries plus or minus 1 has zeros forced in by `r3` (0, 1 or 2) to give rank 3, 2 or 1; it is transposed and conjugated by a second random unit-diagonal triangular matrix `r2`, and the rows of the result are the vectors. So the answer is 1, 2 or 3 with equal chance.
+ANSWER TESTS: AlgEquiv against `correctanswer`, the rank of the matrix of the vectors.
+FEEDBACK: No specific mistakes are recognised. The worked solution places the vectors as rows, shows an echelon form and counts its non-zero rows.
+KEYWORDS: dimension of a subspace, span, row space, rank, echelon form, linear independence, vector spaces, linear algebra, first-year university
 
-KEYWORDS: span of a set of vectors; row space of a matrix; rank as the number of non-zero rows in echelon form; Gaussian elimination; dimension of a subspace, dimension of subspace; span; row space; rank; echelon form; linear independence; vector space; linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

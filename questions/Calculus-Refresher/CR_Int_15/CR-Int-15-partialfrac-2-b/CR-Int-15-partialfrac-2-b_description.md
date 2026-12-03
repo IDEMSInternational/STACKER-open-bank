@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a rational function by splitting it into partial fractions and applying the fundamental theorem of calculus.
-Kind of task: calculate
-What the course has taught: Partial fraction decomposition of a rational function with two distinct linear factors; antiderivative of 1/(x+a) giving a logarithm; evaluating a definite integral using F(b) − F(a); simplifying logarithms (log of a ratio, log of powers).
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-2-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of the definite integral of the given rational function between the two stated limits, as an exact expression in logarithms.
-RANDOMIZATION (negotiable): - rdm1: integer 2..4
-- rdm2: integer 2..4
-- rdm3: 2*rand(4)
-- rdm4: 2*rand(4)+1
-- rdm5: integer 4..5
-- rdm6: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm6,rdm5)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of a rational function by splitting it into partial fractions with two distinct linear denominators.
+DESCRIPTION: The student sees a definite integral, between two positive integer limits, of a rational function in x that is the combined form of a/(x+b) + c/(x+d), and is told to use partial fractions. One part with one algebraic box, `ans1`, for the exact value in logarithms.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm3` is an even number 0 to 6 and `rdm4` an odd number 1 to 7 (the shifts in the two linear factors, so they never coincide), `rdm1` and `rdm2` 2 to 4 (the numerators), lower limit `rdm6` 1 to 3, upper limit `rdm5` 4 or 5. The integrand is continuous on every interval drawn.
+ANSWER TESTS: `Result` checks `ans1` with algebraic equivalence against int(p,v,rdm6,rdm5). Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution writes the integrand as A/(x+b) + B/(x+d), clears denominators to find A and B, integrates to logarithms, recalls F(a) - F(b), and evaluates.
+KEYWORDS: partial fractions, definite integral, rational function, logarithm, distinct linear factors, fundamental theorem of calculus, integration, calculus refresher, first-year university calculus
 
-KEYWORDS: Partial fraction decomposition of a rational function with two distinct linear factors; antiderivative of 1/(x+a) giving a logarithm; evaluating a definite integral using F(b) − F(a); simplifying logarithms (log of a ratio, log of powers)., partial fractions, definite integral, logarithm integral, integration of rational functions, fundamental theorem of calculus, Calculus refresher, integration by partial fractions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

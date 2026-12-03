@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Count the pairs of rabbits after a given number of months by recognising the Fibonacci pattern and reading off the matching term of the sequence.
-Kind of task: calculate
-What the course has taught: Fibonacci sequence; recurrence relations; arithmetic and geometric sequences; closed form via Binet's formula; indexing terms of a sequence
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-4-8-(Fibonacci-rabbits-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of pairs of rabbits after n months, as an algebraic expression that is equivalent to the Binet form.
-RANDOMIZATION (negotiable): - nn: integer 1..50
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer simplify(1/sqrt(5)*(gg1^nn - gg2^nn))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise Fibonacci's rabbit problem and give the number of pairs after a given number of months.
+DESCRIPTION: The rabbit-breeding story starting from one pair; the student enters the number of pairs after the given number of months in `ans1`. One part, one number.
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: The number of months `nn` is 1 to 50.
+ANSWER TESTS: `ans1` must be algebraically equivalent to `ta1`, the simplified Binet formula giving F(nn).
+FEEDBACK: No mistake-specific feedback. The worked solution names the Fibonacci sequence and gives the term.
+KEYWORDS: Fibonacci sequence, rabbit problem, recurrence relation, Binet formula, golden ratio, nth term, population growth, sequences and series, introductory university mathematics
 
-KEYWORDS: Fibonacci sequence; recurrence relations; arithmetic and geometric sequences; closed form via Binet's formula; indexing terms of a sequence, Fibonacci, rabbits, rabbit problem, Fibonacci sequence, Binet formula, recurrence, population growth, nth term, sequences, Week 08
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

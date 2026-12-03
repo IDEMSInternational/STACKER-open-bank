@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Show that if A and B are similar square matrices and A cubed is the identity, then B cubed is also the identity, by ordering shuffled proof lines.
-Kind of task: justify
-What the course has taught: similar matrices (B = P^{-1}AP), matrix powers, associativity of matrix multiplication, identity matrix, inverse matrices, proof structure
-Source: Topics/LinearAlgebra/Proof/Matrix-similarity-proof-Parsons.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: arrange the shuffled proof lines into a valid proof that similar matrices A, B with A^3 = I satisfy B^3 = I, leaving out any unneeded line.
-RANDOMIZATION (negotiable): - proof_steps: random_permutation(proof_steps)
-ANSWER TESTS (negotiable): parsons answer box; counts as right: any equivalent form; right answer [ta1, proof_steps]
-FEEDBACK (negotiable): mistake `0`, scores 0, hint: Check the order of your steps: start from the hypothesis that A and B are similar, write B as P^{-1}AP, expand B cubed, cancel the P P^{-1} pairs, then substitute A cubed = I. Lines that do not follow from these steps, or that merely restate the goal, do not belong in the proof.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises proving that if A and B are similar and A cubed is the identity then B cubed is the identity, by ordering proof lines.
+DESCRIPTION: A demonstration of the Parsons (drag-and-drop proof) input: the student drags shuffled proof lines into order, leaving out the ones not needed. Twelve lines are offered, four of them distractors (a conclusion about A, a hypothesis about B, a definition with P transpose, an appeal to commutativity). One input `ans1` (parsons).
+STRUCTURE: One part, one PRT `prt1` with three nodes.
+RANDOMIZATION: The order of the proof lines is shuffled.
+ANSWER TESTS: The prooflib contrib library compares the student's order with a list of accepted proofs (with or without the opening hypothesis, with or without the line invoking A cubed = I, and with that line in two positions) and counts the edit distance. Distance 0 scores 1; otherwise the score is (4 - distance)/4.
+FEEDBACK: Not starting with the hypothesis line triggers a message; a mismatch shows the prooflib display of what is wrong. Using the commutativity line triggers an explanation that associativity, not commutativity, is what is used. Penalty 0.1. The worked solution shows the full proof and the associativity expansion.
+KEYWORDS: similar matrices, matrix similarity, Parsons problem, proof ordering, matrix powers, associativity, identity matrix, linear algebra proof, first-year university
 
-KEYWORDS: similar matrices (B = P^{-1}AP), matrix powers, associativity of matrix multiplication, identity matrix, inverse matrices, proof structure, similar matrices, matrix similarity, proof, Parsons problem, matrix cube, identity matrix, associativity, P inverse A P, linear algebra proof ordering
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

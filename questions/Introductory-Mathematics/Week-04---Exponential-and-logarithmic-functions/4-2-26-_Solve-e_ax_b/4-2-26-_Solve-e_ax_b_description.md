@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve an exponential equation of the form (e^x)^2 = b for x, taking the positive square root and then a logarithm, and give the answer as a natural logarithm.
-Kind of task: calculate
-What the course has taught: exponential and logarithmic laws; the positivity of exponentials; square roots; the power rule for logarithms; natural logarithm notation; equivalent forms of an answer
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-26-(Solve-e^ax=b).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find x, giving the answer as a natural logarithm of the form \(\log(n)\) or an equivalent form, where (e^x)^2 equals the given integer between 10 and 49.
-RANDOMIZATION (negotiable): - n1: integer 10..49
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ln(n1)/2
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve (e^x)^2 = n by taking the positive square root and a natural logarithm.
+DESCRIPTION: The student sees the equation and enters x, as a natural logarithm, in one algebraic box; the answer is ln(n)/2. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `Result`.
+RANDOMIZATION: `n1` an integer from 10 to 49.
+ANSWER TESTS: `Result` compares `ans1` with `ta` = ln(n1)/2 by algebraic equivalence for 1 mark, so forms such as ln(sqrt(n1)) also score.
+FEEDBACK: A wrong answer gets feedback giving the value of (e^x)^2 for the student's x, which is not the target. The worked solution takes the positive square root, since exponentials are positive, and then logs.
+KEYWORDS: exponential equation, natural logarithm, square root, positivity of exponentials, power law, solve for x, introductory mathematics, first-year university
 
-KEYWORDS: exponential and logarithmic laws; the positivity of exponentials; square roots; the power rule for logarithms; natural logarithm notation; equivalent forms of an answer, solve exponential equation; square of exponential; natural logarithm; ln; e^x squared; log of square root; STACK; exponential and logarithmic functions; week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate a sum of two terms, each scaled by a different constant, by applying linearity of differentiation (constants pull out of the derivative).
-Kind of task: calculate
-What the course has taught: linearity of differentiation; derivative of a constant multiple; derivative of cos and exponential functions; chain rule with a scaled variable
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-2-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the sum with respect to v, keeping the coefficients on each term
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: -2-rand(6)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `ev(diff(q2,v),simp)`, scores 0, hint: You appear to have forgotten the coefficients. Remember: d/dx(k·f) = k·df/dx. Keep each constant multiplying its term when you differentiate.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a cos(z/(2a)) + b e^(-z/(2a)) term by term with the constant multiple and chain rules.
+DESCRIPTION: A one-part calculus refresher exercise on linearity. The student sees a cos(z/(2a)) + b e^(-z/(2a)), a from 2 to 5 and b from -2 to -7, and types the derivative with respect to z into one algebraic box `ans1`; the expected answer is -(1/2)sin(z/(2a)) - (b/(2a))e^(-z/(2a)).
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with two nodes; the answers are kept in question variables `ta1` and `ta2`.
+RANDOMIZATION: `rdm1` = 2+rand(4) (2 to 5), `rdm2` = -2-rand(6) (-2 to -7); `v` is fixed as z.
+ANSWER TESTS: Node 0 uses the Diff test against `ta1` = diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Node 1 catches `ta2`, the derivative with both coefficients dropped (score 0), with a reminder of the constant multiple rule. The worked solution links the linearity fact sheet, splits the sum, pulls out the constants and differentiates each term. Penalty 0.1.
+KEYWORDS: differentiation, linearity, constant multiple rule, derivative of cosine, exponential function, chain rule, calculus refresher, first-year university calculus
 
-KEYWORDS: linearity of differentiation; derivative of a constant multiple; derivative of cos and exponential functions; chain rule with a scaled variable, linearity, differentiation, derivative, constant multiple, sum rule, cosine, exponential, chain rule, coefficients
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

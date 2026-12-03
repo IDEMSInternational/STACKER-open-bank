@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic-in-a-product expression by spotting that it is a perfect square after the substitution u = xy.
-Kind of task: factorise
-What the course has taught: perfect square trinomials; substitution to simplify an expression; factorising quadratics; expanding brackets to check a factorisation
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-16.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the expression x^2y^2 - 2xy + 1 in factorised form.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor(x^2*y^2-2*x*y+1)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise an expression that is a perfect square in the product xy.
+DESCRIPTION: The student sees x²y² − 2xy + 1 and types its factorised form, (xy − 1)², into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is `ta` = (xy − 1)². FacForm with variable x gives 1 to an equivalent factored answer and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution substitutes u = xy, factorises u² − 2u + 1 as (u − 1)² and substitutes back. Penalty 0.1.
+KEYWORDS: factorising, perfect square, substitution, quadratic in disguise, two variables, algebra refresher, secondary school algebra
 
-KEYWORDS: perfect square trinomials; substitution to simplify an expression; factorising quadratics; expanding brackets to check a factorisation, factorise, factorising, perfect square, completing the square, substitution, quadratic in xy, algebraic expression, (xy-1)^2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

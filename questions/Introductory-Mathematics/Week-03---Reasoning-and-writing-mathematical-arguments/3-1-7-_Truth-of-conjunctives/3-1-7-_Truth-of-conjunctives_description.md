@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Judge whether a conjunction of two simple statements is true, using the truth of each part (AND requires both parts true).
-Kind of task: classify
-What the course has taught: conjunction (and); truth of primes and composites; logical truth values of compound statements
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-1-7-(Truth-of-conjunctives).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Judge whether 11 is prime and 17 is composite is true or false.
-(2) Judge whether 11 is prime and 23 is prime is true or false.
-(3) Judge whether 17 is composite and 23 is prime is true or false.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: boolean answer box; counts as right: the right option
-Part 2: boolean answer box; counts as right: the right option
-Part 3: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide the truth of "and" statements from the truth of their parts.
+DESCRIPTION: Three conjunctions about whether 11, 17 and 23 are prime or composite; the student answers true or false for each in three boolean inputs (`ans1`, `ans2`, `ans3`).
+STRUCTURE: Three independent parts, one PRT each (`prt1`, `prt2`, `prt3`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Exact match (CasEqual) with false, true, false.
+FEEDBACK: No mistakes are recognised. The worked solution says which part of each conjunction is false or why both are true.
+KEYWORDS: conjunction, and, truth values, compound statements, prime numbers, composite numbers, logic, introductory university mathematics
 
-KEYWORDS: conjunction (and); truth of primes and composites; logical truth values of compound statements, conjunction, truth value, AND statement, prime number, composite number, true or false, logic, reasoning
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

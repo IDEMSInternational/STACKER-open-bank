@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Add 1 to a algebraic fraction with a single-letter denominator and write the result as one simplified fraction.
-Kind of task: calculate
-What the course has taught: adding fractions with a common denominator; writing 1 as a fraction; expanding and collecting terms in a numerator; reducing to lowest terms
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-11.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write u/v + 1 as a single fraction in lowest terms, where u is x or t and v is y or z.
-RANDOMIZATION (negotiable): - u: one of x, t
-- v: one of y, z
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ratsimp(u/v+1)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Add 1 to a simple algebraic fraction and write the result as one fraction in lowest terms.
+DESCRIPTION: The student sees a fraction of two single letters plus 1 (for example x/y + 1) and must write it as a single fraction in lowest terms. One part, one algebraic box `ans` that takes an expression such as (x+y)/y.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `u` is x or t and `v` is y or z, giving four variants; no numbers are drawn.
+ANSWER TESTS: The answer `ta` is ratsimp(u/v+1), that is (u+v)/v. Node 0 of `prt1` uses EqualComAss against `ta`, so full marks go only to that single fraction, up to the order of terms and factors.
+FEEDBACK: An answer equivalent to `ta` but not in that form (for example the sum left as it is) scores 0 with a message that it is right but not simplified. Any other answer scores 0 with no hint. The worked solution writes 1 as v/v and adds the numerators over the common denominator. Penalty 0.1.
+KEYWORDS: algebraic fractions, adding fractions, writing 1 as a fraction, single fraction, lowest terms, common denominator, rational expressions, algebra refresher, secondary school algebra
 
-KEYWORDS: adding fractions with a common denominator; writing 1 as a fraction; expanding and collecting terms in a numerator; reducing to lowest terms, algebraic fractions; adding 1 to a fraction; single fraction; lowest terms; common denominator; simplify rational expression; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

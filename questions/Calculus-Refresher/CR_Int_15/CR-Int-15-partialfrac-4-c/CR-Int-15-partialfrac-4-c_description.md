@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a rational function by splitting it into partial fractions, with one linear and one squared linear denominator, then applying the fundamental theorem of calculus between 0 and 2.
-Kind of task: calculate
-What the course has taught: partial fraction decomposition; repeated linear factors; antiderivative of 1/(x+a) and 1/(x+a)^2; logarithms; fundamental theorem of calculus; evaluating definite integrals
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-4-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the definite integral from 0 to 2 of the rational function p in x, given as an equivalent algebraic expression
-RANDOMIZATION (negotiable): - rdm1: integer 1..3
-- rdm2: -1-rand(4)
-- rdm3: -1-rand(4)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm5,rdm4)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral from 0 to 2 of a rational function with a repeated linear factor, using partial fractions.
+DESCRIPTION: The student sees the integral from 0 to 2 of a rational function (ax + b)/(x + k)^2, built from two negative numerators over x+k and (x+k)^2, and is asked for its exact value by partial fractions. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 1 to 3 (the factor x+`rdm1`), `rdm2` and `rdm3` -1 to -4 (the two numerators); the limits are fixed at `rdm5` = 0 and `rdm4` = 2. The factor never vanishes on the interval.
+ANSWER TESTS: `Result` checks `ans1` with algebraic equivalence against int(p,v,rdm5,rdm4). Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution states the decomposition without details, integrates to a logarithm and a reciprocal term, defines F, and computes F(2) - F(0).
+KEYWORDS: partial fractions, repeated linear factor, definite integral, rational function, logarithm, fundamental theorem of calculus, integration, calculus refresher, first-year university calculus
 
-KEYWORDS: partial fraction decomposition; repeated linear factors; antiderivative of 1/(x+a) and 1/(x+a)^2; logarithms; fundamental theorem of calculus; evaluating definite integrals, partial fractions; definite integral; integration; rational function; repeated linear factor; logarithm; fundamental theorem of calculus; integrate from 0 to 2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

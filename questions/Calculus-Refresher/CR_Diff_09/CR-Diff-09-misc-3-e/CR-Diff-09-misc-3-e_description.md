@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a power of x·log(x) with respect to x by combining the chain rule and the product rule, then give the result in factored form.
-Kind of task: calculate
-What the course has taught: chain rule; product rule; derivative of log(x); power rule; factorising an algebraic expression
-Source: Calculus-Refresher/CR_Diff_09/CR-Diff-09-misc-3-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate (x log x) raised to a random power from 3 to 5 with respect to x; enter the answer factored
-RANDOMIZATION (negotiable): - rdm1: integer 3..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer factor(diff(p,v))
-FEEDBACK (negotiable): mistake `-factor(diff(p,v))`, scores 0, hint: Your answer has the opposite sign to the correct derivative. Recheck the signs at each step of the chain rule and the product rule.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a whole power of x ln x with the chain rule and the product rule.
+DESCRIPTION: One part. The student differentiates (x ln x)^n with respect to x and types the derivative in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The power n (`rdm1`) is drawn from 3 to 5.
+ANSWER TESTS: Node 0 uses the Diff test against the factorised derivative of `p`; any equivalent form scores 1.
+FEEDBACK: Node 1 recognises the negative of the derivative and gives a lost-minus-sign hint for 0. The worked solution differentiates x ln x by the product rule, then applies the chain rule to the outer power and factorises.
+KEYWORDS: chain rule, product rule, derivative of x ln x, logarithm, power of a product, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; product rule; derivative of log(x); power rule; factorising an algebraic expression, derivative; chain rule; product rule; logarithm; power of a product; x ln x; differentiation; calculus refresher; factorise
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

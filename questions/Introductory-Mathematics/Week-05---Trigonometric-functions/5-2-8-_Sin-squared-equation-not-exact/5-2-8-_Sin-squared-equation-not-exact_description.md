@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic-in-sine equation a·sin²x = b over 0 to 360 degrees, counting every solution in all four quadrants and then finding the smallest.
-Kind of task: calculate
-What the course has taught: sine function and its sign in each quadrant; solving sin²x = k by taking square roots; inverse sine on the principal range; reading solutions from 180° minus and plus the reference angle, and 360° minus the reference angle; rounding to the nearest degree
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-8-(Sin-squared-equation-not-exact).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) count how many solutions the equation has in the open interval 0 < x < 360°
-(2) give the smallest solution in that interval, rounded to the nearest degree
-RANDOMIZATION (negotiable): - ang: integer 1..5
-- aa: integer ang+1..20, above ang so that sin²x = ang/aa has four solutions
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 4
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer soln1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a·sin²x = b between 0° and 360°: count the solutions and give the smallest to the nearest degree.
+DESCRIPTION: The student is shown an equation such as 9 sin²x = 2 and types how many solutions lie in (0°, 360°) in the first box and the smallest solution, rounded to the nearest degree, in the second.
+STRUCTURE: Two independent parts, boxes `ans1` and `ans2`, trees `prt1` and `prt2`.
+RANDOMIZATION: `ang` is an integer from 1 to 5; `aa` is from `ang` + 1 to 20, so sin²x is strictly between 0 and 1 and there are always four solutions.
+ANSWER TESTS: Part 1: `ta1` = 4; part 2: `ta2` = `soln1`, the rounded inverse sine of `sqrtang`; both by algebraic equivalence.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. Penalty 0.1. The worked solution takes ± square roots and lists the four solutions from all quadrants.
+KEYWORDS: trigonometric equations, sin squared, number of solutions, inverse sine, quadrants, 0 to 360 degrees, rounding to nearest degree, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: sine function and its sign in each quadrant; solving sin²x = k by taking square roots; inverse sine on the principal range; reading solutions from 180° minus and plus the reference angle, and 360° minus the reference angle; rounding to the nearest degree, sin squared equation; trigonometric equation; number of solutions; quadrants; 0 to 360 degrees; inverse sine; smallest solution; sin^2 x
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

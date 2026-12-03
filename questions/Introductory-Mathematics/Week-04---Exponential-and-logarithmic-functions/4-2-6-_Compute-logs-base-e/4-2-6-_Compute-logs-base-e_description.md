@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Evaluate natural logarithms of a decimal number, and use the identity ln(e^k) = k to simplify a log of an exponential, giving a rounded decimal or an exact fraction.
-Kind of task: calculate
-What the course has taught: natural logarithm (log base e); log of an exponential; the identity log_e e^k = k; rounding to a set number of decimal places
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-6-(Compute-logs-base-e).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Evaluate ln of a number near 27 to 29 (decimal), rounded to 4 decimal places.
-(2) Evaluate ln(e raised to a negative fraction), entering an exact fraction.
-(3) Evaluate ln of a tenth-based decimal between 0.1 and 0.9, rounded to 4 decimal places.
-RANDOMIZATION (negotiable): - aa: rand([27,28,29])+0.42
-- bb: (-rand(4)-1)/5
-- cc: (rand([1,3,5,7,9]))/10
-ANSWER TESTS (negotiable): Part 1: numerical answer box; counts as right: rounded to 4 decimal places; right answer dispdp(ta1,4)
-Part 2: numerical answer box; counts as right: any equivalent form; right answer bb
-Part 3: numerical answer box; counts as right: rounded to 4 decimal places; right answer dispdp(ta3,4)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate natural logarithms on a calculator to 4 decimal places and use ln(e^k) = k exactly.
+DESCRIPTION: Three natural logarithms: of a decimal between 27 and 30, of e raised to a negative fraction, and of a decimal between 0.1 and 0.9. Parts (a) and (c) take a value to exactly 4 decimal places, part (b) an exact fraction. Three numerical boxes.
+STRUCTURE: Three independent parts: `ans1` with `prt1`, `ans2` with `prt2`, `ans3` with `prt3`.
+RANDOMIZATION: `aa` is 27.42, 28.42 or 29.42; `bb` one of -1/5, -2/5, -3/5, -4/5; `cc` one of 0.1, 0.3, 0.5, 0.7, 0.9.
+ANSWER TESTS: Parts (a) and (c) use NumDecPlaces with 4 places against `ta1` and `ta3`, and the inputs require exactly 4 decimal places. Part (b) compares `ans2` with `ta2` = `bb` by algebraic equivalence; floats are forbidden and lowest terms required.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution gives the calculator values and applies ln(e^k) = k.
+KEYWORDS: natural logarithm, ln, logarithm of an exponential, calculator, decimal places, rounding, introductory mathematics, first-year university
 
-KEYWORDS: natural logarithm (log base e); log of an exponential; the identity log_e e^k = k; rounding to a set number of decimal places, natural log, ln, log base e, logarithm of exponential, inverse of exponential, evaluate logarithm, round to 4 decimal places, STACK, exponential and logarithmic functions, week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

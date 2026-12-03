@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Multiply out the product of two brackets, each holding a linear term in x and a constant, and write the result as a simplified quadratic polynomial.
-Kind of task: calculate
-What the course has taught: expanding two brackets; collecting like terms; powers of x; signs of negative coefficients; simplifying to a polynomial in lowest terms
-Source: Algebra-Refresher/07-Removing-brackets/AlgMap-7-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand the product of the two brackets (linear term plus constant in each) and enter it as a simplified polynomial in x.
-RANDOMIZATION (negotiable): - a: integer 1..10
-- b: integer 1..10
-- e: one of -1, 1
-- f: one of -1, 1
-- cf1: (rand(3)+2)*(-1)^rand([-1,1])
-- cf2: (rand(3)+2)*(-1)^rand([-1,1])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand((cf1*x+c)*(cf2*x+d))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of two linear brackets with coefficients other than 1 into a quadratic.
+DESCRIPTION: The student sees (cf1·x + c)(cf2·x + d), with coefficients of x from 2 to 4 in size, and enters the expanded quadratic in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `a`, `b` from 1 to 10 with signs `e`, `f` give `c` and `d`. `cf1` and `cf2` are 2 to 4 times (−1)^rand([−1,1]), and since both possible powers of −1 equal −1, both x coefficients are always negative.
+ANSWER TESTS: Node 0 compares `ans` with `ta`, the expanded product, by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta`, catching the factored form. The word expand is forbidden.
+FEEDBACK: An equivalent but unexpanded answer scores 0 with a message to multiply out the brackets. The general feedback gives the four-term expansion and collects it. Penalty 0.1.
+KEYWORDS: expanding brackets, multiplying binomials, distributive law, removing brackets, quadratics, algebra refresher, pre-university
 
-KEYWORDS: expanding two brackets; collecting like terms; powers of x; signs of negative coefficients; simplifying to a polynomial in lowest terms, expand brackets, multiply out, removing brackets, two binomials, quadratic expansion, algebra refresher, FOIL, polynomial, like terms
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

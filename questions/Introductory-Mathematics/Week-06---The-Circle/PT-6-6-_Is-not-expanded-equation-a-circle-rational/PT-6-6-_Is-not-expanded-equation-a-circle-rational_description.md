@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Decide whether an equation with a common coefficient on the squared terms and an unexpanded form is a circle, by dividing through and checking the sign of g²+f²−c.
-Kind of task: calculate
-What the course has taught: General form of a circle x²+y²+2gx+2fy+c=0; normalising by dividing by the leading coefficient; completing the square; the condition g²+f²−c>0 for a real circle.
-Source: Introductory-Mathematics/Week-06---The-Circle/PT-6-6-(Is-not-expanded-equation-a-circle-rational).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Calculate the value of the quantity g² + f² − c for the divided equation, entered as an expression in the given numbers.
-(2) State whether the equation represents a circle, choosing true or false based on the sign of that quantity.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- gg: integer 1..5
-- ff: integer 1..5
-- cc: integer 1..30
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (gg/aa)^2+(ff/aa)^2 -cc/aa
-Part 2: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether an equation A x^2 + A y^2 + 2Gx + 2Fy + C = 0 is a circle, by dividing by A and checking the sign of g^2 + f^2 - c.
+DESCRIPTION: The student sees such an equation with numbers, enters "the appropriate quantity" in an algebraic box, `ans1`, then says true or false in a boolean box, `ans2`, to the statement that the equation represents a circle.
+STRUCTURE: Two parts: the quantity (`ans1`, `prt1`) and the true/false verdict (`ans2`, `prt2`); the verdict is meant to follow from the quantity's sign, but they are marked independently.
+RANDOMIZATION: The common coefficient `aa`, and `gg` and `ff`, are integers from 1 to 5; the constant `cc` an integer from 1 to 30. Both verdicts occur.
+ANSWER TESTS: `prt1` checks ans1 is algebraically equivalent to (gg/aa)^2 + (ff/aa)^2 - cc/aa (`ta1`): 1 or 0. `prt2` checks the verdict equals `ta2`, true only when that quantity is strictly positive: 1 or 0, quietly.
+FEEDBACK: No mistake is recognised and there is no feedback text. The worked solution divides by the coefficient, identifies g, f and c, computes g^2 + f^2 - c and states the verdict. Penalty 0.1.
+KEYWORDS: circle, general equation of a circle, condition for a circle, g^2 + f^2 - c, completing the square, coordinate geometry, secondary school, introductory university mathematics
 
-KEYWORDS: General form of a circle x²+y²+2gx+2fy+c=0; normalising by dividing by the leading coefficient; completing the square; the condition g²+f²−c>0 for a real circle., circle, general equation, not expanded, leading coefficient, g squared plus f squared minus c, real circle test, centre and radius condition, introductory circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate an exponential function of the form c·e^(mx), where the constant multiplier and the exponent's coefficient are both randomised, so the student must keep the chain-rule factor m.
-Kind of task: calculate
-What the course has taught: derivative of e^z; chain rule for e^(mx); constant multiple rule; negative exponent coefficients; algebraic simplification of the result
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-3-d.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate c·e^(mx) with respect to x, where c and m are random constants
-RANDOMIZATION (negotiable): - rdm1: -1/(rand(4)+2)
-- rdm2: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm1`, scores 0, hint: Hint: you divided by m instead of multiplying; the factor m from the chain rule must multiply the expression, not divide it.; mistake `-diff(p,v)`, scores 0, hint: Hint: the sign is wrong; the derivative of e^(mx) keeps the same sign as the original function, so do not negate the result.; mistake `rdm1*rdm2*exp(v)`, scores 0, hint: Hint: the exponent must stay mx, so the derivative is m·c·e^(mx), not m·c·e^x; the chain-rule exponent cannot be dropped.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate c e^(-x/n) using the constant multiple and chain rules.
+DESCRIPTION: A one-part calculus refresher exercise. The student sees d/dx of c e^(-x/n), c from 2 to 6 and n from 2 to 5, and types the result into one algebraic box `ans1`; the expected answer is -(c/n)e^(-x/n).
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with four nodes.
+RANDOMIZATION: `rdm1` = -1/(rand(4)+2), so -1/2 to -1/5; `rdm2` = 2+rand(5), an integer 2 to 6; `v` is fixed as x.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Score 0 with feedback for: the answer divided by the inner factor, i.e. the function itself (node 1); the negated derivative (node 2); the factors kept but the exponent reduced to x (node 3). The worked solution writes the inner factor times the function, then the simplified result. Penalty 0.1.
+KEYWORDS: differentiation, exponential function, chain rule, constant multiple rule, exponential decay, calculus refresher, first-year university calculus
 
-KEYWORDS: derivative of e^z; chain rule for e^(mx); constant multiple rule; negative exponent coefficients; algebraic simplification of the result, derivative; differentiate; exponential function; e to the power; chain rule; constant multiple; calculus refresher; basic derivatives
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

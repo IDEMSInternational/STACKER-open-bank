@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Recognise how the sign of the common difference determines whether an arithmetic sequence is increasing, decreasing, or bounded, and give an example or show that none exists.
-Kind of task: construct an example
-What the course has taught: arithmetic sequences; general term u_n = an + d; common difference; monotonicity; bounded above and below sequences
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-18-(Give-examples-with-properties).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) a general term for an increasing arithmetic sequence
-(2) a general term for a decreasing arithmetic sequence
-(3) a general term for an arithmetic sequence bounded above, or none
-(4) a general term for a decreasing arithmetic sequence bounded below, or none
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: has the property: constantp(theira) and constantp(theird); right answer n
-Part 2: algebraic answer box; counts as right: has the property: constantp(theira) and constantp(theird); right answer -n
-Part 3: algebraic answer box; counts as right: has the property: constantp(theira) and constantp(theird); right answer -n
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer none
-FEEDBACK (negotiable): Part 1: mistake `none`, scores 0
-Part 2: mistake `none`, scores 0
-Part 3: mistake `none`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the sign of the common difference to give arithmetic sequences with stated properties, or recognise when none exists.
+DESCRIPTION: Four boxes, each an expression for u_n or the word none: (a) an increasing arithmetic sequence `ans1`, (b) a decreasing one `ans2`, (c) one bounded above `ans3`, (d) one decreasing and bounded below `ans4`, which is impossible.
+STRUCTURE: Four independent parts, each with its own tree `prt1` to `prt4`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: For (a) to (c) the tree first checks that none was not entered, then reads the coefficient of n as the common difference `theird` and requires the expression to look linear; (a) needs `theird` > 0, (b) `theird` < 0, (c) `theird` <= 0 (so a constant sequence counts). Model answers n, -n, -n. Part (d) needs none, compared exactly.
+FEEDBACK: Entering none in (a) to (c) says such a sequence does exist; a non-linear form is told it is not of the form an+d; a wrong sign is told its common difference and why it fails. Part (d) gives no feedback. The worked solution argues from d>0, d<0, d<=0, and explains why (d) is impossible.
+KEYWORDS: arithmetic sequence, common difference, increasing, decreasing, bounded above, bounded below, example construction, impossible case, sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; general term u_n = an + d; common difference; monotonicity; bounded above and below sequences, arithmetic sequence, increasing, decreasing, bounded above, bounded below, common difference, general term, monotone, none possible
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

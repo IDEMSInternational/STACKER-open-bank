@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Give a value that disproves a claim about the roots of a quadratic by checking that one root is not positive.
-Kind of task: construct an example
-What the course has taught: roots of a quadratic; factorised form; sign of a root; counterexample to a universal statement
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-2-13-(Give-a-counterexample-quadratic).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter one root of the factorised quadratic that is not positive.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer -aa
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Disprove a universal claim about the roots of a quadratic by giving a counterexample.
+DESCRIPTION: The student sees an expanded quadratic with one negative and one positive root, and is asked for a counterexample to the claim that all its roots are positive, entered as a value of x in one algebraic box (`ans1`).
+STRUCTURE: One part, one PRT (`prt1`).
+RANDOMIZATION: `aa` and `bb` are integers from 1 to 10; the quadratic is (x + aa)(x - bb) expanded.
+ANSWER TESTS: Algebraic equivalence with -`aa`, the only negative root.
+FEEDBACK: No mistakes are recognised; the positive root scores 0 with no hint. The worked solution factorises and picks the negative root.
+KEYWORDS: counterexample, disproving a statement, roots of a quadratic, factorising quadratics, mathematical reasoning, introductory university mathematics
 
-KEYWORDS: roots of a quadratic; factorised form; sign of a root; counterexample to a universal statement, counterexample, quadratic, roots, factorised form, negative root, disprove statement, universal claim
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

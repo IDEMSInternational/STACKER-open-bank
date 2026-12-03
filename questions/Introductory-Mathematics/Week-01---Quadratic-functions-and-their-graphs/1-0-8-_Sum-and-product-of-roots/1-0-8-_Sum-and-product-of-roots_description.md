@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Apply Vieta's relations to a quadratic with a non-unit leading coefficient, reading off the root sum and product from the coefficients.
-Kind of task: calculate
-What the course has taught: quadratic equations in standard form; relations between roots and coefficients (Vieta); dividing through by the leading coefficient
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-0-8-(Sum-and-product-of-roots).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) give the total of the two roots as a fraction of the coefficients
-(2) give the multiplied value of the two roots as a fraction of the coefficients
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: (1+ rand(10))
-- cc: integer 1..5
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (bb/aa)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer cc/aa
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student reads the sum and product of the roots of a quadratic from its coefficients (Vieta's relations).
+DESCRIPTION: The student sees `aa` x^2 - `bb` x + `cc` = 0 and enters the sum of the roots in `ans1` and their product in `ans2`, both algebraic boxes. Two parts.
+STRUCTURE: Two independent parts, `prt1` for the sum and `prt2` for the product.
+RANDOMIZATION: `aa` and `bb` are integers 1 to 10, `cc` an integer 1 to 5.
+ANSWER TESTS: `prt1`: `ans1` equivalent to `ta1` = `bb`/`aa`. `prt2`: `ans2` equivalent to `ta2` = `cc`/`aa`. Floats are forbidden; unreduced fractions pass. 1 mark each.
+FEEDBACK: Right or wrong only. The worked solution recalls the sum -b/a and product c/a and substitutes.
+KEYWORDS: sum of roots, product of roots, Vieta's formulas, roots and coefficients, quadratic equation, quadratic functions, introductory university mathematics
 
-KEYWORDS: quadratic equations in standard form; relations between roots and coefficients (Vieta); dividing through by the leading coefficient, root sum; root product; Vieta; quadratic coefficients; alpha beta; leading coefficient; roots from coefficients
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

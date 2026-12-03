@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Identifying the coefficients a, b, c of a quadratic equation in standard form and using the quadratic formula to find its two roots.
-Kind of task: calculate
-What the course has taught: standard form of a quadratic; coefficients a, b, c; quadratic formula; discriminant; real roots of a quadratic
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-2-14-(Solve-by-quadratic-formula-x).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) state the coefficient a (the x² coefficient) of the given quadratic.
-(2) state the coefficient b (the x coefficient) of the given quadratic.
-(3) state the constant term c of the given quadratic, including its sign.
-(4) enter both roots as a list, using the quadratic formula; a repeated root is entered twice.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- cc: -(1+ rand(10))
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 1+ rand(10)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 1+ rand(10)
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer -(1+ rand(10))
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer solve(quad, x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student identifies a, b, c in a quadratic in x and solves it with the quadratic formula.
+DESCRIPTION: The student sees `quad` = 0 and enters a, b, c in three small algebraic boxes `ans11`, `ans12`, `ans13`, then the roots as a list of equations in `ans2`. Two parts.
+STRUCTURE: Part 1 (three boxes, one tree `prt1`) and part 2 (`prt2`), marked independently.
+RANDOMIZATION: `aa` and `bb` are integers 1 to 10; `cc` is -1 to -10. With `cc` negative the discriminant is always positive, so two distinct real roots.
+ANSWER TESTS: `prt1`: each coefficient checked in turn by algebraic equivalence, each true branch giving 1. `prt2`: set of `ans2` equal to set of `ta2` from solve, the equations x = root.
+FEEDBACK: `prt1` says which coefficient is wrong. The worked solution substitutes into the formula and states the roots.
+KEYWORDS: quadratic formula, coefficients of a quadratic, solving quadratic equations, discriminant, surds, roots, introductory university mathematics
 
-KEYWORDS: standard form of a quadratic; coefficients a, b, c; quadratic formula; discriminant; real roots of a quadratic, quadratic formula, coefficients, standard form, roots, solve quadratic, discriminant, STACK, week 01
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

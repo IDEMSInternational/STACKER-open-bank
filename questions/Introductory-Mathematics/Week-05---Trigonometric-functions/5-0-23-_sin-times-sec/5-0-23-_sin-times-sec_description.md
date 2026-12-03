@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify the product sin t · sec t into a single expression in tan t, using the reciprocal identity for secant and the quotient identity for tangent.
-Kind of task: calculate
-What the course has taught: reciprocal trigonometric functions (sec as 1/cos); quotient identity tan = sin/cos; simplifying trigonometric expressions
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-23-(sin-times-sec).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Reduce sin t · sec t to a formula in tan t alone; the answer box is algebraic and accepts an equivalent expression, with a note that a non-simplified form such as sin(t)/cos(t) is marked as needing further simplification.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer tan(t)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify sin t times sec t to tan t using the reciprocal and quotient identities.
+DESCRIPTION: The student reduces sin t sec t to an expression in tan t only and enters it in one algebraic box. One part.
+STRUCTURE: One part: input `ans1`, PRT `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Node 0 checks algebraic equivalence with tan(t); an inequivalent answer scores 0. An equivalent answer goes to node 1, which checks the form with EqualComAss against tan(t): full mark if it is tan(t) up to order, otherwise 0.
+FEEDBACK: An equivalent but unsimplified answer such as sin(t)/cos(t) scores 0 with the note that it can be simplified. The worked solution rewrites sec as 1/cos and recognises sin/cos as tan. Penalty 0.1.
+KEYWORDS: trigonometric identities, secant, reciprocal trigonometric functions, quotient identity, simplifying trigonometric expressions, tangent, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: reciprocal trigonometric functions (sec as 1/cos); quotient identity tan = sin/cos; simplifying trigonometric expressions, simplify sin times sec; reduce to tangent; secant reciprocal identity; sin t sec t equals tan t; trigonometric identity simplification; week 5 trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Count the ways to choose a group of k items from N distinct items when order does not matter, using a binomial coefficient.
-Kind of task: calculate
-What the course has taught: combinations (unordered selection); binomial coefficient nCk; factorial formula for binomial coefficients; the binomial theorem context
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/PT-9-5-(Choosing-student-societies-combinations).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the number of ways to choose k of the N societies, as a binomial coefficient or its numerical value.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer binomial(N,k)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count unordered selections, the ways to choose k of N distinct items, with a binomial coefficient.
+DESCRIPTION: A short word problem: there are N societies at a fair; in how many ways can one join k of them? The student types the count, a large whole number or an arithmetic expression giving it, into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `N` is an integer from 100 to 120 and `k` from 4 to 6.
+ANSWER TESTS: `ans1` must be algebraically equivalent to `ta` = binomial(N, k). Floats are forbidden, and the factorial sign and the word binom are on the forbidden list.
+FEEDBACK: No particular mistake is recognised (the test cases try k and N times k as wrong answers); penalty 0.1. The worked solution writes N choose k and its value.
+KEYWORDS: combinations, binomial coefficient, n choose k, counting, unordered selection, combinatorics, introductory university mathematics
 
-KEYWORDS: combinations (unordered selection); binomial coefficient nCk; factorial formula for binomial coefficients; the binomial theorem context, combinations; choose; binomial coefficient; nCk; counting; societies; unordered selection; binomial theorem; week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

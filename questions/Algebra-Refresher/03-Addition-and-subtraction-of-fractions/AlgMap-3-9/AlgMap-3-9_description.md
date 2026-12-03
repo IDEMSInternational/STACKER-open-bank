@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Add two fractions whose denominators share a common factor, by finding the lowest common denominator and then reducing the result to lowest terms.
-Kind of task: calculate
-What the course has taught: adding fractions; lowest common multiple; equivalent fractions; simplifying fractions to lowest terms; order of operations in algebraic expressions
-Source: Algebra-Refresher/03-Addition-and-subtraction-of-fractions/AlgMap-3-9.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write a/b + c/d as one fraction in lowest terms, with the denominator the lowest common multiple of b and d.
-RANDOMIZATION (negotiable): - f: integer 2..3
-- b: f*rand([1,3])
-- d: f*rand([2,4])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (a/b)+(c/d)
-FEEDBACK (negotiable): mistake `(a+c)/(b+d)`, scores 0, hint: Adding denominators and numerators directly is wrong: first make the denominators equal using a common multiple, then add the numerators only.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises adding two improper fractions whose denominators share a common factor.
+DESCRIPTION: The student sees a/b + c/d, both fractions just over 1, and types the sum as a single fraction in lowest terms in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1` of three nodes: exact form, then equal value, then the naive sum.
+RANDOMIZATION: `f` is 2 or 3. `b` is f or 3f and `d` is 2f or 4f, so the denominators share the factor `f` and are never equal. `a` = b + 1 and `c` = d + 1.
+ANSWER TESTS: The answer `ta` is the simplified sum. Node 0 uses EqualComAss with simplification off.
+FEEDBACK: An equal but unsimplified answer gets 0 and a request to simplify. The naive (a+c)/(b+d) gets 0 and a reminder to make the denominators equal. Other wrong answers get 0 silently. The worked solution finds the LCM, scales both fractions and adds. Penalty 0.1.
+KEYWORDS: adding fractions, unlike denominators, lowest common multiple, LCM, equivalent fractions, improper fractions, lowest terms, algebra refresher, secondary school, university bridging
 
-KEYWORDS: adding fractions; lowest common multiple; equivalent fractions; simplifying fractions to lowest terms; order of operations in algebraic expressions, adding fractions, add fractions, fraction addition, lowest common denominator, LCM, lowest terms, simplify fraction, equivalent fractions, single fraction
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

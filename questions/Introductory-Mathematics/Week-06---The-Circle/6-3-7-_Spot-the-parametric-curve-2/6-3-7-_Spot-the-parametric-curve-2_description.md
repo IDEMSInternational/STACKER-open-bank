@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Recognise which of four graphs is the curve traced by a given pair of parametric equations, x = t² + t and y = t² − t, over the interval −2 ≤ t ≤ 2, by building a table of points or eliminating the parameter.
-Kind of task: classify
-What the course has taught: parametric equations; plotting curves from parametric form; substituting values of a parameter to get coordinates; reading a graph's shape, symmetry and range; the parameter interval as a restriction on the curve.
-Source: Introductory-Mathematics/Week-06---The-Circle/6-3-7-(Spot-the-parametric-curve-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: choose from the dropdown the letter (A, B, C or D) of the graph that matches the parametric curve.
-RANDOMIZATION (negotiable): - amag: integer 2..3
-- pm1: one of -1, 1
-- pm2: one of -1, 1
-- bmag: integer 1..2
-- flist: random_permutation(flist)
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise the graph of the parametric curve x = t^2 + t, y = t^2 - t for -2 ≤ t ≤ 2 among four plots.
+DESCRIPTION: The student sees the two formulas and four plotted curves labelled Graph A to Graph D, and picks one letter from a dropdown, `ans1`. The correct curve is a parabola whose axis is tilted at 45 degrees.
+STRUCTURE: One part, marked by `prt1`.
+RANDOMIZATION: The target curve is fixed. Three distractors are drawn from six other parametric curves (unit circle, (t^2, t^3), (t^3, t), (t^2, t), (t^2, 1 - t), (t, t^2)) and the four are shuffled, so the correct letter varies.
+ANSWER TESTS: `prt1` checks the chosen letter equals `corletter`: 1 or 0.
+FEEDBACK: No feedback text and the general feedback is empty, so there is no worked solution. A wrong choice carries a 0.1 penalty.
+KEYWORDS: parametric curves, graph of a parametric curve, parabola, curve sketching, matching graphs, multiple choice, introductory university mathematics, foundation year
 
-KEYWORDS: parametric equations; plotting curves from parametric form; substituting values of a parameter to get coordinates; reading a graph's shape, symmetry and range; the parameter interval as a restriction on the curve., parametric curve; parametric equations; spot the graph; match graph to parametric; plot parametric; parameter interval; Week 06 circle; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

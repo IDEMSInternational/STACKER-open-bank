@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Complete the square for a monic quadratic with a constant term, then solve it by taking square roots, returning the solution set.
-Kind of task: calculate
-What the course has taught: completing the square; rearranging to a squared term; square roots with plus and minus; solution sets; expanding brackets
-Source: Algebra-Refresher/15-Quadratic-equations/AlgMap-15-3.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the quadratic in completed square form (x+a)^2+b, with the variable named at random.
-(2) Solve the quadratic equal to zero, entering both roots as a set.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- b: integer 2..3
-- c: -(rand(5)+1)^2
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: completed square; right answer a*(v+b)^2+c
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer {sqrt(-c/a)-b,-sqrt(-c/a)-b}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student writes a monic quadratic in completed-square form and then solves it by taking square roots.
+DESCRIPTION: Two boxes. The student sees an expanded quadratic, types its completed-square form (v + b)^2 + c into `ans1`, then solves the quadratic equal to zero and gives the two roots as a set in `ans2`.
+STRUCTURE: Two parts with separate trees: `prt2` marks the completed square and `prt1` the solution set.
+RANDOMIZATION: `v` is one of x, y, z, t. `a` is fixed at 1. `b` is 2 or 3 and `c` is minus a square from 1 to 25, so the roots are always integers.
+ANSWER TESTS: `prt2` uses the CompSquare test with variable `v` against `ta`. `prt1` checks the set against `ts`, the two roots ±sqrt(−c) − b, by algebraic equivalence.
+FEEDBACK: CompSquare gives STACK's own feedback, and wrong roots score 0 silently. The worked solution states a general rule, completes the square, rearranges and takes both square roots.
+KEYWORDS: completing the square, quadratic equations, solution set, square roots, vertex form, algebra refresher, secondary school, first-year university
 
-KEYWORDS: completing the square; rearranging to a squared term; square roots with plus and minus; solution sets; expanding brackets, completing the square; quadratic equation; solution set; square root; vertex form; algebra refresher; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

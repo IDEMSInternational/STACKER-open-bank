@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find one coordinate of a 3-by-3 linear system's solution by Cramer's rule, by forming the determinant with one column replaced by the right-hand side and dividing by the coefficient determinant.
-Kind of task: calculate
-What the course has taught: Linear systems of equations; determinants of 3x3 matrices; Cramer's rule; matrix multiplication and transposition; solution by inverting the coefficient matrix.
-Source: Topics/LinearAlgebra/LinearSystems/Cramers_Rule_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the y-value of the solution, as an algebraic expression or number, with a box for the answer.
-RANDOMIZATION (negotiable): - Au: matrix([rand_with_step(-1,1,2),ev(rand(7)-3),ev(rand(7)-3)],[0,rand_with_step(-1,1,2),ev(rand(7)-3)],[0,0,rand_with_step(-1,1,2)])
-- Bu: matrix([rand_with_step(-1,1,2),ev(rand(7)-3),ev(rand(7)-3)],[0,rand_with_step(-1,1,2),ev(rand(7)-3)],[0,0,rand_with_step(-1,1,2)])
-- bmat: matrix([rand(5)+1],[rand(5)+1],[rand(5)+1])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer truesolm[2,1]
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use Cramer's rule to find the y-coordinate of the solution of a 3×3 linear system.
+DESCRIPTION: The student sees three linear equations in x, y, z with integer coefficients and enters y in one algebraic box (`ans1`).
+STRUCTURE: One part, one response tree (`Result`).
+RANDOMIZATION: The coefficient matrix is the transpose of one random upper triangular integer matrix times another, each with diagonal entries ±1, so its determinant is ±1 and the solution is an integer; the right-hand sides are integers from 1 to 5.
+ANSWER TESTS: Full marks when the answer is algebraically equivalent to the true y; decimals are refused and fractions must be in lowest terms.
+FEEDBACK: No specific feedback for wrong answers. The worked solution states Cramer's rule y = Dy/D and shows D and Dy as determinants with their values.
+KEYWORDS: Cramer's rule, system of linear equations, 3x3 system, determinant, linear algebra, first-year university
 
-KEYWORDS: Linear systems of equations; determinants of 3x3 matrices; Cramer's rule; matrix multiplication and transposition; solution by inverting the coefficient matrix., Cramer's rule; linear system; 3x3 system; determinant; y-coordinate; solve simultaneous equations; column replacement; matrix inverse; linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

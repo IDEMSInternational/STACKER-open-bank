@@ -1,11 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Calculus-Refresher/CR_Diff_05/CR-Diff-05-quotient-1-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm1: integer 1..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer factor(diff(p,v))
-FEEDBACK (negotiable): mistake `diff(pp1,v)/diff(pp2,v)`, scores 0; mistake `(diff(pp1,v)*pp2-pp1*diff(pp2,v))/(pp1^2)`, scores 0; mistake `(diff(pp1,v)*pp2-pp1*diff(pp2,v))/(pp2)`, scores 0; mistake `(diff(pp1,v)*pp2+pp1*diff(pp2,v))/(pp2^2)`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a rational function with the quotient rule.
+DESCRIPTION: The student differentiates x/(c - x^2) with respect to x, c a small positive integer. One part, one algebraic box `ans1` for the derivative.
+STRUCTURE: A single part marked by the tree `Result`.
+RANDOMIZATION: `rdm1` is drawn from the integers 1 to 6 and is the constant in the denominator.
+ANSWER TESTS: The right answer is (c + x^2)/(c - x^2)^2 (stored factored); the first node uses the Diff test with respect to `v`, so any equivalent form scores 1.
+FEEDBACK: Four quotient-rule slips score 0, each with the correct rule restated: dividing the derivatives; dividing by the numerator squared instead of the denominator squared; dividing by the denominator only once; and a plus instead of a minus in the numerator. A worked solution applies the quotient rule and simplifies.
+KEYWORDS: quotient rule, differentiation, rational functions, calculus refresher, first-year university calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

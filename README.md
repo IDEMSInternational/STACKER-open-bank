@@ -12,7 +12,7 @@ these when it fits what is asked, instead of writing from scratch.
 ## Where the questions come from
 
 Seeded from STACK's question library (`samplequestions/stacklibrary` in
-[STACK's source](https://github.com/maths/moodle-qtype_stack), commit f0a8aa51 2026-10-14), by STACKER's
+[STACK's source](https://github.com/maths/moodle-qtype_stack), commit f0a8aa51b 2026-10-14), by STACKER's
 `tools/build_open_bank.py`. STACK's licence page says: "The other STACK sample questions and materials,
 contained in the subdirectories of `samplequestions/`, is Licensed under the Creative Commons
 Attribution-ShareAlike 4.0 International License" (https://creativecommons.org/licenses/by-sa/4.0/).

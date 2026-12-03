@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Turn an expanded quadratic back into vertex form by finding the shift and constant term that complete the square.
-Kind of task: calculate
-What the course has taught: completing the square; expanding a squared binomial; algebraic equivalence of expressions; vertex form of a quadratic; leading coefficient; sign of the constant term
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-3-10-(Completing-the-square-(based-on-DiagTest03-GK4)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the expanded quadratic as a single expression in the vertex-style form with the leading factor, the shift and the constant, using the random values for a, p and q.
-RANDOMIZATION (negotiable): - a: one of 2, 3, 4
-- p: one of 1, 2, 3, 4, 5
-- q: one of -5, -4, -3, -2, -1, 1, 2, 3, 4, 5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: completed square; right answer a*(x-p)^2+q
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student rewrites an expanded quadratic in the form a(x - p)^2 + q.
+DESCRIPTION: The student sees an expanded quadratic with leading coefficient 2, 3 or 4 and types it as a(x - p)^2 + q in one algebraic box `ans1`. One part.
+STRUCTURE: One part; `prt1` first checks equivalence, then the completed square form.
+RANDOMIZATION: `a` is 2, 3 or 4; `p` 1 to 5; `q` from -5 to 5, not 0. `quad` is the expansion of `ta`.
+ANSWER TESTS: Node 0: `ans1` algebraically equivalent to `ta`, else 0 with a message. Node 1: CompSquare in x; 1 mark if in completed square form.
+FEEDBACK: A non-equivalent answer is told it does not equal the quadratic. The worked solution groups the x terms, completes the square and collects the constant.
+KEYWORDS: completing the square, vertex form, turning point form, quadratic, diagnostic test, algebra, introductory university mathematics
 
-KEYWORDS: completing the square; expanding a squared binomial; algebraic equivalence of expressions; vertex form of a quadratic; leading coefficient; sign of the constant term, completing the square; vertex form; quadratic; rewrite quadratic; turning point; algebraic equivalence; Week 01 quadratic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

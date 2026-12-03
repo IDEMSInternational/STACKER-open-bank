@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the average rate of change of a function between two marked points on its graph, using the values at the endpoints.
-Kind of task: calculate
-What the course has taught: average rate of change; secant slope between two points; difference quotient; reading function values from a graph
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-4-(Average-rate-of-change).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Compute the average rate of change of f between x = a and x = b, reading the function values from the graph.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (7-1)/(3-2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute the average rate of change of a function between two points read from its graph.
+DESCRIPTION: A picture shows a curve with two marked points a and b; the student reads the function values and types the average rate of change into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1` = (7-1)/(3-2) = 6.
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution recalls the formula (f(b)-f(a))/(b-a) and evaluates it.
+KEYWORDS: average rate of change, secant gradient, difference quotient, reading a graph, rate of change, calculus concepts, introductory university mathematics
 
-KEYWORDS: average rate of change; secant slope between two points; difference quotient; reading function values from a graph, average rate of change; secant slope; graph; difference quotient; two points; calculus concepts; week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

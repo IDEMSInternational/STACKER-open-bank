@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the sum of a finite geometric progression when the number of terms is not stated but must be deduced from the last term given.
-Kind of task: calculate
-What the course has taught: geometric progression, common ratio, nth term formula, sum of the first n terms of a geometric progression, solving for n from a power equation
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-21-(Sum-GP-where-num-terms-is-not-given).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the sum of the progression as a single algebraic expression (any equivalent form is accepted).
-RANDOMIZATION (negotiable): - a: one of 3, 2, 5
-- b: one of 2, 3
-- n_val: one of 6, 8, 10, 12, 14
-- p: integer 2..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a1*(1-r^n_val)/(1-r)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Sum a finite geometric progression when the number of terms must first be deduced from the last term.
+DESCRIPTION: The student sees a geometric progression with alternating signs written as its first three terms and its last, and types its sum, a single fraction, in one algebraic box ("+" and "*" forbidden).
+STRUCTURE: One part: box `ans1`, tree `prt1`.
+RANDOMIZATION: `a` one of 3, 2, 5 and `b` one of 2, 3 give the ratio `r` = −a/b; the first term `a1` = b^p/a^(p+1) with `p` 2 or 3; the number of terms `n_val` is one of 6, 8, 10, 12, 14.
+ANSWER TESTS: `ta1` = a1(1 − r^n_val)/(1 − r); algebraic equivalence, full marks or nothing.
+FEEDBACK: No specific mistake is recognised. The worked solution reads off the first term and ratio, solves u_n = a·r^(n − 1) for n, and applies the partial-sum formula.
+KEYWORDS: geometric progression, geometric series, finite sum, common ratio, number of terms, nth term, negative ratio, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: geometric progression, common ratio, nth term formula, sum of the first n terms of a geometric progression, solving for n from a power equation, geometric progression, geometric sequence, sum of GP, finite geometric series, common ratio, number of terms, nth term, sum of first n terms, arithmetic and geometric sequences, week 8
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

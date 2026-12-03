@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate a product of log(v) and 1/v with respect to v by parts, noticing that the same integral reappears and can be solved for.
-Kind of task: calculate
-What the course has taught: integration by parts; derivative and antiderivative of log; the logarithm rule for 1/v; solving for an integral that recurs on both sides; the constant of integration
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of log(v)/v with respect to v, using integration by parts, plus a constant.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate log(x)/x by parts, noticing that the original integral reappears and solving for it.
+DESCRIPTION: The student integrates log(x) times 1/x with respect to x using integration by parts and enters an antiderivative plus a constant in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, one single-node PRT `Result`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The Int answer test compares `ans1` with int(p,v)+c with respect to x: (log x)^2/2 plus any constant earns full marks.
+FEEDBACK: No authored feedback beyond the Int test's own messages. Penalty 0.1. The worked solution sets u = log(x), dv = dx/x, observes the same integral on both sides, and solves 2 times the integral = (log x)^2 + c; it notes the modulus is dropped because x > 0.
+KEYWORDS: integration by parts, recurring integral, log x over x, natural logarithm, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by parts; derivative and antiderivative of log; the logarithm rule for 1/v; solving for an integral that recurs on both sides; the constant of integration, integration by parts, log(v), 1/v, logarithm, recurring integral, indefinite integral, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

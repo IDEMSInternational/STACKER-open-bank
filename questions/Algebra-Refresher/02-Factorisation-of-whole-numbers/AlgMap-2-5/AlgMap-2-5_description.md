@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Reduce a fraction whose numerator and denominator share a common factor to its lowest terms, by cancelling the shared factor.
-Kind of task: calculate
-What the course has taught: common factors; prime factorisation of integers; cancelling common factors in a fraction; signs of negative numbers in fractions; lowest terms (simplest form).
-Source: Algebra-Refresher/02-Factorisation-of-whole-numbers/AlgMap-2-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the fraction (numerator over denominator) in lowest terms, typed as a single algebraic expression.
-RANDOMIZATION (negotiable): - a: ev((rand([1,3,5,7,9])*rand([1,-1])),simp)
-- b: ev((rand([2,4,6,8,10])*rand([1,-1])),simp)
-- c: ev(rand(5)+2,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: a fraction in lowest terms; right answer ev((a*c)/(b*c),simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises reducing a numerical fraction to lowest terms by cancelling common factors.
+DESCRIPTION: The student sees a fraction whose numerator and denominator share a factor, possibly with negative signs, and types it in lowest terms in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1` of two nodes: value first, then form.
+RANDOMIZATION: `a` is an odd number from 1 to 9 with a random sign, `b` an even number from 2 to 10 with a random sign, and `c` a common factor from 2 to 6. The question shows a times c over b times c.
+ANSWER TESTS: The answer `ta` is a over b reduced. Node 0 checks AlgEquiv quietly with no score. If equal, node 1 applies LowestTerms for the full mark.
+FEEDBACK: An equal fraction not in lowest terms gets 0 and a message that the form is wrong. A wrong value gets 0 silently. The worked solution factors numerator and denominator into primes and shows the reduced fraction. Penalty 0.1.
+KEYWORDS: simplifying fractions, lowest terms, cancelling common factors, equivalent fractions, negative fractions, prime factorisation, algebra refresher, secondary school, university bridging
 
-KEYWORDS: common factors; prime factorisation of integers; cancelling common factors in a fraction; signs of negative numbers in fractions; lowest terms (simplest form)., reduce fraction, lowest terms, simplest form, cancel common factor, factorise numerator and denominator, whole numbers, integer fraction, highest common factor, algebraic fraction, factorisation refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find a missing middle term of an arithmetic sequence from the two terms on either side of it, using the common difference.
-Kind of task: calculate
-What the course has taught: arithmetic sequences; common difference; nth-term reasoning; algebraic simplification of linear expressions
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-5-(Arithmetic-seq-find-missing-value-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the value of the missing term x, the term between the given terms s2 and s4, written as an algebraic expression.
-RANDOMIZATION (negotiable): - a: integer -19..19 step 2
-- d: integer 4..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a+2*d
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a missing term of an arithmetic sequence from its neighbouring terms.
+DESCRIPTION: The student sees five consecutive terms of an arithmetic sequence with the middle one replaced by x and types the value of x, a number, in one algebraic box.
+STRUCTURE: One part: box `ans1`, tree `prt1`.
+RANDOMIZATION: `a` is an odd integer from −19 to 19; the difference `d` is an integer from 4 to 8.
+ANSWER TESTS: `ta1` = a + 2d; algebraic equivalence, full marks or nothing.
+FEEDBACK: No specific mistake is recognised. The worked solution finds the difference from two neighbouring terms and adds it to the second term.
+KEYWORDS: arithmetic sequence, missing term, common difference, arithmetic progression, number patterns, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; common difference; nth-term reasoning; algebraic simplification of linear expressions, arithmetic sequence; common difference; missing term; find missing value; linear sequence; algebraic input; nth term
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

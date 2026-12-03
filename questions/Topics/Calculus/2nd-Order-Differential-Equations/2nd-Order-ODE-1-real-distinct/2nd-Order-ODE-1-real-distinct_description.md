@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a second-order linear homogeneous ODE with constant coefficients whose characteristic equation has two distinct real roots, and write the general solution with two arbitrary constants.
-Kind of task: calculate
-What the course has taught: second-order linear ODEs with constant coefficients; characteristic (auxiliary) equation; quadratic formula; distinct real roots; general solution as a linear combination of exponentials; linear independence of solutions
-Source: Topics/Calculus/2nd-Order-Differential-Equations/2nd-Order-ODE-1-real-distinct.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the general solution y(t) of the given second-order ODE, using two arbitrary constants.
-RANDOMIZATION (negotiable): - n1: integer 2..9
-- n2: integer 6..11
-- n3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer A*e^(m1*t)+B*e^(m2*t)
-FEEDBACK (negotiable): mistake `2`, scores 0, hint: The answer has only one exponential term, or both terms use the same root. A second-order equation needs two independent exponential terms, each with its own constant and a different root m1 or m2.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the general solution of a second-order linear homogeneous ODE with constant coefficients whose auxiliary equation has two distinct real roots.
+DESCRIPTION: The student solves n1 y'' - bc y' = cc y and enters y(t) with two arbitrary constants in one algebraic box `ans1` (the word solve is forbidden). One part.
+STRUCTURE: One part, one PRT `Result`.
+RANDOMIZATION: `n1` from 2 to 9, `n2` from 6 to 11, `n3` from 1 to 5; `bc` = n1(n2-n3) and `cc` = n1 n2 n3, so the roots are n2 and -n3, always distinct and real.
+ANSWER TESTS: Marked by properties: the answer must satisfy the ODE on substitution, contain exactly two constants (any letters other than t) and have two linearly independent parts; then it scores 1. Any constant names and any order are accepted.
+FEEDBACK: Not a solution: 0, showing the non-zero residual; if it would satisfy the equation with x in place of t, a message says the wrong variable was used. A solution with the wrong number of constants: 0.75 with a message. Two constants but dependent terms: 0.5 with a message. Penalty 0. Worked solution: substitute e^(mt), solve the auxiliary quadratic, write A e^(m1 t) + B e^(m2 t).
+KEYWORDS: second-order differential equations, linear ODE with constant coefficients, auxiliary equation, characteristic equation, distinct real roots, general solution, exponential solutions, linear independence, university calculus
 
-KEYWORDS: second-order linear ODEs with constant coefficients; characteristic (auxiliary) equation; quadratic formula; distinct real roots; general solution as a linear combination of exponentials; linear independence of solutions, second order ODE; differential equation; characteristic equation; auxiliary equation; distinct real roots; general solution; exponential solution; constant coefficients; linear homogeneous; two arbitrary constants
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Recognise that a quadratic with equal outer and inner coefficients is a perfect square trinomial, and write it in squared factored form.
-Kind of task: factorise
-What the course has taught: expanding a product of two binomials; perfect square trinomials (square, twice product, square); factoring a quadratic in one variable; equating coefficients
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-10.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: factorise the expanded product of two identical binomials (cf1·v + a) and (cf1·v + a) into squared form
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 3..4
-- a: (rand(9)+1)
-- Cases: the perfect-square case where cf1 = cf2 and a = b, so the expansion is (cf1·v + a)²
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise a perfect-square quadratic and write it as a squared bracket.
+DESCRIPTION: The student sees the expansion of (cf1 v + a)^2, a perfect square, and types its factorised form into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: `v` is one of x, y, z, t; `cf1` is 3 or 4 with `cf2` equal to it; `a` is 1 to 9 with `b` equal to it.
+ANSWER TESTS: `prt1` uses FacForm in `v` against `ta` = factor((cf1 v + a)^2); an equivalent, fully factorised answer scores 1. When `cf1` and `a` share a factor, the number must be taken out of the bracket (for example 9(v + 1)^2 rather than (3v + 3)^2).
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution spots the square, twice the product, square pattern and gives the squared form with constants removed. Penalty 0.1.
+KEYWORDS: factorising quadratics, perfect squares, square of a binomial, completing patterns, algebra refresher, pre-university algebra
 
-KEYWORDS: expanding a product of two binomials; perfect square trinomials (square, twice product, square); factoring a quadratic in one variable; equating coefficients, factorise, factor, quadratic, perfect square, square of a binomial, (a+b)^2, expand, algebra refresher, AlgMap
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

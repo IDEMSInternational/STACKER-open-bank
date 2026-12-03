@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Expand a product of two brackets, each holding a sum of terms in x and 1/x, then differentiate the resulting expression with respect to x.
-Kind of task: calculate
-What the course has taught: expanding brackets; powers of x including negative powers; the power rule for differentiation; simplifying algebraic expressions
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-1-19-(Expand-and-diff-CAP-W2-11-unused-edited).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give f'(x), the derivative of the expanded function f(x), as an algebraic expression in x.
-RANDOMIZATION (negotiable): - rdm1: integer 2..3
-- rdm2: -2-rand(2)
-- rdm3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(q,v)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of two sums of powers of x (including negative powers) and differentiate the result term by term.
+DESCRIPTION: The student sees f(x) = (r1·x + r2/x)(r3/x^2 + x), is told to expand it and differentiate, and enters f'(x) in one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input `ans1` and one tree, `Result`.
+RANDOMIZATION: `rdm1` is 2 or 3, `rdm2` is -2 or -3, `rdm3` is an integer 1 to 5; the shape of the function is fixed.
+ANSWER TESTS: `Result` uses the Diff answer test against diff(q, x), the derivative of the expanded function; any equivalent expression scores 1. The input requires fractions in lowest terms and refuses floats.
+FEEDBACK: No specific mistakes are recognised; the Diff test can only add its own note when an answer looks integrated rather than differentiated. The worked solution shows the expansion, then differentiates each power: 2·rdm1·x - rdm1·rdm3/x^2 - 3·rdm2·rdm3/x^4.
+KEYWORDS: differentiation, power rule, negative powers, expanding brackets, derivative of 1/x, introductory calculus, first-year university
 
-KEYWORDS: expanding brackets; powers of x including negative powers; the power rule for differentiation; simplifying algebraic expressions, expand brackets, differentiate, power rule, negative powers, product of sums, derivative of polynomial in x and 1/x, calculus concepts, Week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

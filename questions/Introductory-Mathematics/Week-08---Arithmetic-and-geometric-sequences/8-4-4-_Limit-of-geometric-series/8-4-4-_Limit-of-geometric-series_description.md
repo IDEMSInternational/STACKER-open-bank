@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Finds the limit of a constant plus a convergent geometric series, by recognising that the series sums to a known value and adding it to the constant.
-Kind of task: calculate
-What the course has taught: geometric series; sum of an infinite geometric series with ratio strictly between -1 and 1; limits of sums; adding a constant to a series
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-4-4-(Limit-of-geometric-series).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the limit of the constant plus the infinite series sum of (1/2)^n from n=1, as an expression in the parameter.
-RANDOMIZATION (negotiable): - aa: integer 1..20
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa + 1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a constant plus the infinite geometric series of (1/2)^n from n = 1.
+DESCRIPTION: The student sees a number plus the sum of (1/2)^n for n from 1 to infinity and enters the value in `ans1`. One part, one number.
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: `aa` is 1 to 20; the key `ta1` is aa + 1.
+ANSWER TESTS: `ans1` must be algebraically equivalent to `ta1`.
+FEEDBACK: No mistake-specific feedback. The worked solution says the series sums to 1 and adds the constant.
+KEYWORDS: geometric series, infinite sum, sum to infinity, ratio one half, convergent series, limit, sequences and series, introductory university mathematics
 
-KEYWORDS: geometric series; sum of an infinite geometric series with ratio strictly between -1 and 1; limits of sums; adding a constant to a series, geometric series, infinite sum, limit, sum to infinity, ratio one half, convergent series, Week 08, arithmetic and geometric sequences
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

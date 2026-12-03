@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Use the sine rule to find an unknown angle in a triangle from two sides and a non-included angle, then round to the nearest whole degree.
-Kind of task: calculate
-What the course has taught: sine rule; inverse sine; rounding to nearest degree; degree mode for trigonometric functions
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-11-(Sine-rule-find-angle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the size of angle B in degrees, rounded to the nearest whole degree
-RANDOMIZATION (negotiable): - AB: integer 10..14
-- AC: integer 5..9
-- cc: integer 30..44
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(bb)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an angle of a triangle with the sine rule from two sides and a non-included angle, to the nearest degree.
+DESCRIPTION: With a triangle figure, AB, AC and angle C are given; the student finds angle B to the nearest whole degree. One algebraic box (an integer).
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `AB` is an integer from 10 to 14, `AC` from 5 to 9, `cc` from 30 to 44; since AC < AB the angle B is acute and unique.
+ANSWER TESTS: Algebraic equivalence with `ta1`, the inverse sine of AC sin C / AB in degrees, rounded; full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution states the sine rule and isolates sin B, then gives the rounded angle. Penalty 0.1.
+KEYWORDS: sine rule, law of sines, finding an angle, inverse sine, solving triangles, rounding to the nearest degree, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: sine rule; inverse sine; rounding to nearest degree; degree mode for trigonometric functions, sine rule, find angle, triangle, inverse sine, trigonometry, nearest degree, STACK, week 05
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

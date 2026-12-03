@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the maximum storage volume from buying two cabinet types under a budget and a floor-space limit, by solving a linear programme graphically via corner points of the feasible region.
-Kind of task: calculate
-What the course has taught: linear programming; feasible region; corner points; simultaneous linear equations; substitution into an objective function; constraints as inequalities
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-2-12-(Linear-programming-cabinets-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the maximum storage volume (cubic feet) reached at a corner point of the feasible region, given as an algebraic value.
-RANDOMIZATION (negotiable): - f1: 10+ rand([10,20,30,40])
-- f3: 100+ rand([10,20,30,40])
-- g1: 24+ rand([4,8,12,16,20])
-- g3: 64+ rand([8,16,24,32,40])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ss[3]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Setting up and solving a two-variable linear programme (budget and floor-space limits) to find the maximum storage volume.
+DESCRIPTION: A word problem: two cabinet models with given price, floor space and volume, a budget and a floor-space limit. The student types the maximum storage volume in one algebraic box. The objective is 8x + 12y with constraints f1 x + 20 y <= f3, g1 x + 8 y <= g3, x, y >= 0. One part. Its code is identical to 7.2.11.
+STRUCTURE: A single part: input `ans1`, tree `prt1`.
+RANDOMIZATION: `f1` from 20, 30, 40, 50; `f3` from 110, 120, 130, 140; `g1` from 28, 32, 36, 40, 44; `g3` from 72, 80, 88, 96, 104. The rest is fixed.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1`, the largest objective value at three candidate corners, by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution lists the constraints and boundary lines, five candidate corners (two declared outside the region), evaluates three and states the maximum.
+KEYWORDS: linear programming, feasible region, corner point method, objective function, constraints, optimisation word problem, simultaneous equations, introductory university mathematics, decision mathematics
 
-KEYWORDS: linear programming; feasible region; corner points; simultaneous linear equations; substitution into an objective function; constraints as inequalities, linear programming; cabinets; feasible region; corner points; simultaneous equations; maximise volume; budget constraint; floor space; optimisation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function by splitting it into partial fractions over three distinct linear factors, then integrating each term to get logarithms.
-Kind of task: calculate
-What the course has taught: partial fractions with distinct linear factors; integration of 1/(x+a) giving logarithms; linearity of integration; factorising a rational expression; adding an arbitrary constant of integration
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-13.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of the given rational function in v, with an arbitrary constant c
-RANDOMIZATION (negotiable): - rdm1: integer 0..1
-- rdm2: integer 2..5
-- rdm3: -1-rand(4)
-- rdm4: integer 2..4
-- rdm5: -1-rand(2)
-- rdm6: -1-rand(3)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a rational function by partial fractions over three distinct linear factors.
+DESCRIPTION: The student finds the integral of a rational function shown in factored form, with three distinct linear factors in the denominator, and types the sum of logarithms with a constant into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node.
+RANDOMIZATION: The shifts are `rdm1` 0 or 1, `rdm2` 2 to 5 and `rdm3` -1 to -4, so the three factors are always distinct; the coefficients are `rdm4` 2 to 4, `rdm5` -1 or -2 and `rdm6` -1 to -3. The integrand is the factored sum of these three fractions.
+ANSWER TESTS: Int test with respect to `v` against int(`p`,`v`)+c, a combination of three logarithms plus a constant; any form differing by a constant is accepted, and a missing constant is marked wrong.
+FEEDBACK: No answer-specific feedback beyond the Int test's messages. The worked solution sets up A, B and C, clears denominators, states their values and integrates term by term, with a link to the partial-fractions fact sheet.
+KEYWORDS: partial fractions, three linear factors, integration of rational functions, logarithm, natural log, indefinite integral, constant of integration, calculus refresher, first-year university
 
-KEYWORDS: partial fractions with distinct linear factors; integration of 1/(x+a) giving logarithms; linearity of integration; factorising a rational expression; adding an arbitrary constant of integration, integration, partial fractions, rational function, logarithm, indefinite integral, distinct linear factors, integrate rational expression, natural log, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

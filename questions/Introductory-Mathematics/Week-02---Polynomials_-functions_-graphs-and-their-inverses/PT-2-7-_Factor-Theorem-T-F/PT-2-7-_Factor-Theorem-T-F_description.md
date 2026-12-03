@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise which statements about the Factor Theorem are valid deductions, and which misuse it by confusing p(a)=0 with p(0)=a or the sign of the root.
-Kind of task: classify
-What the course has taught: Factor Theorem; remainder theorem; roots of a polynomial; factors of the form (x - a) and (x + b); evaluating a polynomial at a point; the link between a factor and a root.
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/PT-2-7-(Factor-Theorem-T-F).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every statement that is a valid deduction from the Factor Theorem, out of four lettered statements about p(x) and f(x).
-RANDOMIZATION (negotiable): - a: one of 1, 2, 3, 4, 5
-- b: integer 1..5, not a
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which deductions are valid uses of the factor theorem.
+DESCRIPTION: Four lettered statements linking a value of a polynomial to a linear factor are shown in random order; the student ticks every valid deduction in one checkbox input (`ans1`). Two are valid and two misuse the theorem (p(0) = a, or the wrong sign for a factor x + b).
+STRUCTURE: One part, one PRT (`prt1`) with three nodes.
+RANDOMIZATION: `a` is from 1 to 5 and `b` from 1 to 5 but not `a`; the four statements are shuffled and relabelled (a) to (d).
+ANSWER TESTS: Exactly the two valid statements score 1; a selection containing only one valid statement scores 0.5; any selection containing an invalid statement scores 0.
+FEEDBACK: A partial selection is told which correct statement was missed; a selection with a wrong statement is told which ones were wrong. The general feedback lists the valid statements. Penalty 0.1.
+KEYWORDS: factor theorem, roots and factors, polynomials, valid deductions, multiple response, checkbox, introductory university mathematics
 
-KEYWORDS: Factor Theorem; remainder theorem; roots of a polynomial; factors of the form (x - a) and (x + b); evaluating a polynomial at a point; the link between a factor and a root., factor theorem; polynomial; root; factor; true or false; valid deduction; checkbox; polynomial evaluation; sign of root; p(a)=0
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

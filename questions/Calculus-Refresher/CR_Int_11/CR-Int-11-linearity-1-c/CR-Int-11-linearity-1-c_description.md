@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a difference of two fractional powers of x term by term using linearity, then add the constant of integration.
-Kind of task: calculate
-What the course has taught: linearity of integration; indefinite integral; power rule for fractional exponents; constant of integration
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-1-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the indefinite integral with respect to x of the expression p, written as an antiderivative plus c
-RANDOMIZATION (negotiable): - rdm1: 1/(2+2*rand(3))
-- rdm2: 1/(3+2*rand(3))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `q`, scores 0, hint: HINT: The sign of the second term has been dropped when the integrand is formed. Differentiating your answer should return the original integrand, so check that the minus sign between the two terms is kept.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a sum of two root powers of x term by term using linearity.
+DESCRIPTION: One part. The student integrates x^(1/j) + x^(1/k) with respect to x and types an antiderivative with a constant c in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The first exponent `rdm1` is 1/2, 1/4 or 1/6; the second `rdm2` is 1/3, 1/5 or 1/7, so the two terms never coincide.
+ANSWER TESTS: Node 0 uses the Int test against the sum of the two power-rule integrals plus c; any correct antiderivative with an arbitrary constant scores 1, while a missing constant fails.
+FEEDBACK: Node 1 checks whether the derivative of the answer is the difference of the two terms, held in `q`, and gives a hint for 0. The worked solution splits the integral by linearity and integrates each term.
+KEYWORDS: linearity of integration, sum rule, integrate term by term, fractional exponent, power rule for integration, indefinite integral, calculus refresher, first-year university calculus
 
-KEYWORDS: linearity of integration; indefinite integral; power rule for fractional exponents; constant of integration, linearity of integration; sum of integrals; fractional power; indefinite integral; antiderivative; power rule; constant of integration; term by term
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

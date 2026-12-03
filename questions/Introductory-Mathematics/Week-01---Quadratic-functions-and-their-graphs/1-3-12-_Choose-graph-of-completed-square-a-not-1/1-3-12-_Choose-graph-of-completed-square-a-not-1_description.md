@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Recognise which of four parabola sketches matches a given completed-square quadratic, by reading its turning point and whether it opens up or down.
-Kind of task: classify
-What the course has taught: completing the square; vertex form of a quadratic; turning point of a parabola; sign of the leading coefficient and concavity; reflections of graphs in the axes
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-3-12-(Choose-graph-of-completed-square-a-not-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Which of graphs A, B, C or D is the graph of the given completed-square quadratic (choose one letter from the dropdown).
-RANDOMIZATION (negotiable): - p: integer -4..4, not 0
-- q: integer -4..4, not 0, p, -p
-- a: integer -4..4, not 0, 1, p, -p, q, -q
-- reordering: random_permutation([1,2,3,4])
-- Cases: a negative (parabola opens down); a positive (parabola opens up); p and q of opposite or same sign, placing the vertex in different quadrants; a equal to 1 or -1 excluded from the parameter draw so the scale is not trivial
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student matches y = a(x - p)^2 + q, with a not 1, to its graph by its turning point and concavity.
+DESCRIPTION: Four plotted parabolas, Graphs A to D, are shown; the student picks the one that could be y = `compsq` from a dropdown `ans1`. One part.
+STRUCTURE: One part, tree `prt1`.
+RANDOMIZATION: `p` from -4 to 4, not 0; `q` from -4 to 4, not 0 or plus or minus `p`; `a` from -4 to 4, not 0, 1, plus or minus `p`, plus or minus `q` (so -1 is possible). Distractors: x-shift flipped, the whole function negated, and both; shuffled by `reordering`.
+ANSWER TESTS: `prt1`: the chosen letter equals `corr1`. 1 mark, penalty 0.1.
+FEEDBACK: Right or wrong only. The worked solution gives the turning point and the concavity from the sign of a, then names the right graph.
+KEYWORDS: graphs of quadratics, completed square form, vertex form, turning point, concavity, reflections, parabola, matching graphs, introductory university mathematics
 
-KEYWORDS: completing the square; vertex form of a quadratic; turning point of a parabola; sign of the leading coefficient and concavity; reflections of graphs in the axes, completed square, vertex form, turning point, parabola graph, concave up, concave down, quadratic graph matching, choose graph, dropdown multiple choice, a(x-p)^2+q
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

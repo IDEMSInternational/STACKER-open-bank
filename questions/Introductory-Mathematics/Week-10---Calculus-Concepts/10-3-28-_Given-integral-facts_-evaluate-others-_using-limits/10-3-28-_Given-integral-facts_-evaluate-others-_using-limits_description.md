@@ -1,27 +1,9 @@
-GOAL (non-negotiable): Use known definite integrals and the interval-additivity and linearity rules to evaluate some integrals, and recognise when one cannot be found from the given information.
-Kind of task: calculate
-What the course has taught: definite integrals as limits of sums; additivity over intervals (reversing limits gives a sign change); linearity of integrals (constant multiples and sums); the zero-width interval; recognising when the given data is insufficient
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-28-(Given-integral-facts,-evaluate-others-(using-limits)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the integral of f from b to c, found by subtracting the integral from a to b from the integral from a to c
-(2) the integral from a to b of n f plus m g, using linearity with the given values
-(3) the integral of f minus g from a to c, using additivity of g across a to b and b to c
-(4) the integral of x f(x) from a to b, which cannot be found from the given information (answer none)
-(5) the integral of x f(x) from a to a, which is zero because the limits coincide
-RANDOMIZATION (negotiable): - b: rand_with_prohib(a+1,2,[0])
-- B: integer 5..15, not A
-- C: integer 1..15, not A, B
-- D: integer 1..15, not A, B, D
-- reordering: random_permutation([1,2,3,4,5])
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ta[1]
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ta[2]
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer ta[3]
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer ta[4]
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer ta[5]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use additivity over intervals, reversal of limits and linearity of definite integrals to evaluate integrals from given values, and recognise a zero-width integral and an integral that cannot be found.
+DESCRIPTION: Given four values (the integrals of f over [a, b] and [a, c], and of g over [a, b] and [b, c]), the student evaluates five integrals in a shuffled order: f over [b, c]; n f + m g over [a, b]; f - g over [a, c]; x f(x) over [a, b], which cannot be found (answer none); and x f(x) over [a, a], which is 0. Each answer goes into an algebraic box `ans1` to `ans5`. Five parts.
+STRUCTURE: Five independent parts, each with its own input and PRT (`prt1` to `prt5`); `reordering` shuffles which integral appears in which part.
+RANDOMIZATION: `a` from -4 to -1; `b` from `a`+1 to 2, not 0; `c` from `b`+1 to 5; `A` from 5 to 10; `B` from 5 to 15, not `A`; `C` from 1 to 15, not `A` or `B`; `D` from 1 to 15; `n` from 2 to 4; `m` from 2 to 5; the order of the five integrals is a random permutation.
+ANSWER TESTS: The keys are B - A, nA + mC, B - (C + D), none and 0, in the drawn order, each tested by AlgEquiv. Validation is hidden for all inputs.
+FEEDBACK: Right or wrong per part. The worked solution rewrites each integral in terms of the given ones and simplifies; for the zero-width and the not-enough-information parts it states the reason instead (located through `ans_zero` and `ans_none`). Penalty 0.1.
+KEYWORDS: properties of definite integrals, additivity over intervals, reversing limits, linearity, zero-width interval, insufficient information, calculus, introductory university mathematics
 
-KEYWORDS: definite integrals as limits of sums; additivity over intervals (reversing limits gives a sign change); linearity of integrals (constant multiples and sums); the zero-width interval; recognising when the given data is insufficient, definite integral, additivity of integrals, linearity, reversed limits, integral of linear combination, given integral facts, evaluate using limits, not enough information
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the derivative with respect to v of a cosine whose argument is a random integer multiple of v, by applying the chain rule.
-Kind of task: calculate
-What the course has taught: chain rule; derivative of cosine; derivative of a linear inner function; sign of trigonometric derivatives
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-2-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate a cosine of a constant multiple of v with respect to v; enter the derivative as an algebraic expression
-RANDOMIZATION (negotiable): - rdm: integer 2..9
-- Cases: the inner multiplier m equal to 1 (plain cos(v)) versus m greater than 1 (the chain-rule factor appears); the sign of the result
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm`, scores 0, hint: Dividing by the multiplier is wrong: the inner factor should multiply the result, not divide it, so check how the chain rule scales the derivative.; mistake `-diff(p,v)`, scores 0, hint: The sign is wrong: the derivative of cosine is negative sine, and the answer has flipped it, so recheck the overall sign.; mistake `-rdm*sin(v)`, scores 0, hint: The sine's argument has lost the multiplier: after differentiating, the sine must still carry the same scaling inside it as the original cosine.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate cos(mz) with respect to z, keeping the chain-rule factor and the minus sign.
+DESCRIPTION: A one-part calculus refresher exercise. The student sees cos(mz), m an integer from 2 to 9, and types its derivative with respect to z into one algebraic box `ans1`; the expected answer is -m sin(mz).
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with four nodes.
+RANDOMIZATION: `rdm` = rand(8)+2, an integer from 2 to 9; `v` is fixed as z.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Three recognised mistakes, each scoring 0: -sin(mz) without the factor m (node 1); m sin(mz) with the wrong sign, as if the derivative of cosine were sine (node 2); -m sin(z), with the factor out but the argument lost (node 3). The worked solution states that cosine differentiates to minus sine and gives the result. Penalty 0.1.
+KEYWORDS: differentiation, derivative of cosine, chain rule, trigonometric functions, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; derivative of cosine; derivative of a linear inner function; sign of trigonometric derivatives, differentiate, derivative, cosine, chain rule, scaled argument, trigonometric derivative, calculus refresher, basic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether the learner can identify the single missing term in a left or right Riemann sum for x squared on [0,6] and evaluate the function at that sample point.
-Kind of task: calculate
-What the course has taught: Riemann sums; left and right endpoint approximations; sigma notation for finite sums; evaluating a function at a sample point; subinterval width as the interval length divided by n.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-2-(Understanding-Riemann-sums-(x^2-on-[0,6])).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the value of the missing term, which is f evaluated at the omitted sample point i, that completes the bracketed sum.
-RANDOMIZATION (negotiable): - n: one of 3, 6
-- ver: one of 1, 2
-- missingterm: rand(makelist(i,i,imin+1,imax-1))
-ANSWER TESTS (negotiable): numerical answer box; counts as right: exactly as written, up to order; right answer ev(f(i*Rend/n), i=missingterm)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Understand how a left or right Riemann sum for x^2 on [0, 6] is built, by supplying one missing term.
+DESCRIPTION: Following the slider applet of 10.3.1, the student is told the left and right sums for n = 3 or 6 rectangles, shown the sigma form of the left or right sum, and its expansion as the width times a sum of function values with one value missing. The student types that missing value (a whole number) into one numerical box `ans1`. One part.
+STRUCTURE: A single part with one input and one PRT `prt1`; it depends on the applet in 10.3.1 being available to the student.
+RANDOMIZATION: `n` is 3 or 6; `ver` chooses a left or right sum; `missingterm` is an interior index chosen at random. The quoted sums `ls` and `rs` come from a fixed table (40 and 112 for n = 3, 55 and 91 for n = 6), which is correct.
+ANSWER TESTS: The right answer `ta1` is f at the omitted sample point, i.e. (6i/n)^2. The test is EqualComAss, so the number must be entered as a number, not an unevaluated expression.
+FEEDBACK: No tailored hints. The worked solution names the missing index and states the missing value. Penalty 0.1.
+KEYWORDS: Riemann sum, left sum, right sum, sigma notation, area under a curve, approximating integrals, x squared, calculus, introductory university mathematics
 
-KEYWORDS: Riemann sums; left and right endpoint approximations; sigma notation for finite sums; evaluating a function at a sample point; subinterval width as the interval length divided by n., Riemann sum; left sum; right sum; sigma notation; x squared; definite integral approximation; endpoint rule; missing term; subinterval width; calculus concepts
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

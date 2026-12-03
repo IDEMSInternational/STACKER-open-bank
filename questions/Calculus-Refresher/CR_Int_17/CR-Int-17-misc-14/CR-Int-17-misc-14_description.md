@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function whose numerator has higher degree than its denominator, by first using long division and then partial fractions with two distinct linear factors.
-Kind of task: calculate
-What the course has taught: polynomial long division; partial fractions with distinct linear factors; integration of 1/(x+a) and polynomials; logarithm integrals; adding an arbitrary constant
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-14.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of the rational function p with respect to v, entered as an algebraic expression plus c
-RANDOMIZATION (negotiable): - rdm1: -1-rand(3)
-- rdm3: integer 1..2
-- rdm4: -1-rand(2)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate an improper rational function using long division and then partial fractions.
+DESCRIPTION: The student finds the integral of a rational function whose numerator is of degree 3 over a denominator (x - r)(x + r), and types the antiderivative (a quadratic plus two logarithms) with a constant into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node.
+RANDOMIZATION: `rdm1` is -1 to -3 and `rdm2` its negative; the partial-fraction coefficients are `rdm3` 1 or 2 and `rdm4` -1 or -2; the polynomial part is always x + 2.
+ANSWER TESTS: Int test with respect to `v` against int(`p`,`v`)+c, that is x^2/2 + 2x plus two logarithms plus a constant; any form differing by a constant is accepted.
+FEEDBACK: No answer-specific feedback beyond the Int test's messages. The worked solution divides to get x + 2 plus a proper fraction, finds A and B, then integrates each term.
+KEYWORDS: improper rational function, polynomial long division, partial fractions, logarithm, indefinite integral, constant of integration, calculus refresher, first-year university
 
-KEYWORDS: polynomial long division; partial fractions with distinct linear factors; integration of 1/(x+a) and polynomials; logarithm integrals; adding an arbitrary constant, indefinite integral, rational function, improper fraction, long division, partial fractions, logarithm integral, distinct linear factors, algebraic input
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

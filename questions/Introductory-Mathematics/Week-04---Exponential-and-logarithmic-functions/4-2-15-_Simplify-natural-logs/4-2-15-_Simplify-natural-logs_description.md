@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Combine a sum and difference of multiples of logarithms into one fully simplified natural logarithm, using the power, product and quotient laws.
-Kind of task: calculate
-What the course has taught: laws of logarithms (product, quotient, power); natural logarithm; simplifying a logarithmic expression to a single term; exponent rules for negative powers
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-15-(Simplify-natural-logs).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the expression as a single natural logarithm in simplest form, with the coefficient of each log absorbed as a power.
-RANDOMIZATION (negotiable): - n: integer 3..12
-- m: integer 3..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer logcontract(p)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write m ln(x) + ln(y) - n ln(z) as a single fully simplified logarithm.
+DESCRIPTION: The student sees a sum and difference of multiples of logarithms and enters one logarithm, of the form ln(x^m y / z^n), in an algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: `m` from 3 to 10, `n` from 3 to 12; the variable order is fixed with ordergreat.
+ANSWER TESTS: `prt1` uses EqualComAss against `ta`, the log-contracted form of `p`, so the single logarithm must match in form up to order; the minus sign is in the forbidden words.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution states the product and power laws, then shows two intermediate lines and the result, and remarks that the negative-power form is correct in value but not fully simplified.
+KEYWORDS: laws of logarithms, single logarithm, power rule, product rule, quotient rule, natural logarithm, simplifying logarithms, introductory mathematics, first-year university
 
-KEYWORDS: laws of logarithms (product, quotient, power); natural logarithm; simplifying a logarithmic expression to a single term; exponent rules for negative powers, simplify natural log; single logarithm; log laws; combine logarithms; power rule logarithm; product and quotient of logs; ln simplify; fully simplify logarithm
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

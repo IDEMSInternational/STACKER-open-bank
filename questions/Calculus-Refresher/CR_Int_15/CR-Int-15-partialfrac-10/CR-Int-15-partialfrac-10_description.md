@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function whose numerator has higher degree than its denominator by first doing polynomial long division, then splitting the proper remainder into partial fractions with two linear denominators.
-Kind of task: calculate
-What the course has taught: polynomial long division; partial fraction decomposition with distinct linear factors; integration of rational functions to logarithms; integration of a linear polynomial; constant of integration
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-10.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of the given rational function in v, by writing it in partial fractions and integrating term by term, plus a constant c.
-RANDOMIZATION (negotiable): - rdm1: integer 1..2
-- rdm2: integer 2..4
-- rdm3: integer 2..6
-- rdm4: integer 1..6
-- rdm5: -1-rand(4)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate an improper rational function by first doing polynomial long division and then splitting the proper part into partial fractions with two distinct linear denominators.
+DESCRIPTION: The student sees one rational function in x, numerator of degree 3 over a denominator of degree 2 (built as a/(2x+b) + c/x + dx + e and combined), and is asked for its indefinite integral by partial fractions. One part with one algebraic box, `ans1`, for the antiderivative including the constant of integration c.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` is 1 or 2 (the factor 2x+`rdm1`), `rdm2` 2 to 4 and `rdm3` 2 to 6 (the two fraction numerators), `rdm4` 1 to 6 and `rdm5` -1 to -4 (the linear polynomial part). No condition is needed: the two linear factors are always distinct.
+ANSWER TESTS: `Result` uses the Int test in `v` (that is x) against int(p,v)+c: any correct antiderivative is accepted, but the constant of integration must be written; an antiderivative without it scores 0, as the second test case checks. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution does the long division, sets the proper part equal to A/(2x+b) + B/x, clears denominators, states A and B, and integrates term by term to two logarithms plus a quadratic, then adds c.
+KEYWORDS: partial fractions, integration of rational functions, improper rational function, polynomial long division, logarithmic integral, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: polynomial long division; partial fraction decomposition with distinct linear factors; integration of rational functions to logarithms; integration of a linear polynomial; constant of integration, partial fractions; integration; improper rational function; long division; logarithm integral; linear factors; antiderivative; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

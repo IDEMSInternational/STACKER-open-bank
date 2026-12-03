@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Divide a quadratic by a linear factor (x + d) with a nonzero remainder, and write the result as a linear polynomial plus a proper fraction.
-Kind of task: calculate
-What the course has taught: polynomial long division; dividing a quadratic by a linear expression; remainder and proper fractions; equivalent algebraic forms of a rational expression; partial-fraction-style splitting into polynomial plus remainder over divisor
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-9-(Division-quadratic-over-linear-no-scaffolding).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Divide the quadratic numerator by (x + d) and enter the quotient plus the remainder over (x + d), in any equivalent form.
-RANDOMIZATION (negotiable): - d2: one of -1, -2, -3
-- b2: integer -5..5, not 0
-- c2: integer -3..3, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer unary_minus_sort(ev((a2*x+b2),simp)+c2/(x+d2))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a monic quadratic by a linear factor without scaffolding and write it as a linear quotient plus a constant remainder over the divisor.
+DESCRIPTION: A quadratic over (x+d) is shown and one box `ans4` takes the result as an algebraic expression, quotient plus remainder over the divisor, with a syntax hint of that shape.
+STRUCTURE: One part, one input, one tree `prt2`.
+RANDOMIZATION: `d2` from -1, -2, -3 (divisor x-1, x-2 or x-3); `a2` fixed at 1; `b2` an integer from -5 to 5, not 0; `c2` an integer from -3 to 3, not 0, so there is always a remainder.
+ANSWER TESTS: AlgEquiv with `ta4` = x + b2 + c2/(x+d2) earns 0.5; a check that the answer minus c2/(x+d2) is a polynomial adds 0.5.
+FEEDBACK: An equivalent answer not split gets 0.5 and a note on the form; a wrong value gets 0 with no message. Worked solution as in the rest of the trio. Penalty 0.1.
+KEYWORDS: polynomial division, algebraic division, quadratic over linear, quotient and remainder, rational expression, proper fraction, introductory university mathematics, pre-calculus algebra
 
-KEYWORDS: polynomial long division; dividing a quadratic by a linear expression; remainder and proper fractions; equivalent algebraic forms of a rational expression; partial-fraction-style splitting into polynomial plus remainder over divisor, polynomial division, quadratic over linear, long division, remainder, algebraic division, rational expression, improper fraction, splitting a fraction, STACK practice, Week 2 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Count the distinct arrangements of the letters of a given word by applying the factorial rule for permutations of n distinct objects.
-Kind of task: calculate
-What the course has taught: permutations; factorial notation; the multiplication principle; counting arrangements of distinct letters
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-9-(Rearranging-word-permutation).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the number of different words formed by rearranging the letters of the given word, as an algebraic expression such as n! (any equivalent form accepted).
-RANDOMIZATION (negotiable): - letters: one of "SQUARE", "LOGIC", "FORMULA", "FRACTION", "GRAPH", "CURVE", "SHAPE", "EQUATION", "LINEAR", "LEAST", "MATRIX", "PRIME", "PLANE", "SLOPE", "VECTOR"
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count the rearrangements of the letters of a word with distinct letters as n!.
+DESCRIPTION: The student gives the number of different "words" made by rearranging the letters of a given word, such as SQUARE or VECTOR, in one algebraic box `ans2`.
+STRUCTURE: One part, one tree `prt1`, with feedback shown after the box.
+RANDOMIZATION: `letters` is one of 15 words (SQUARE, LOGIC, FORMULA, FRACTION, GRAPH, CURVE, SHAPE, EQUATION, LINEAR, LEAST, MATRIX, PRIME, PLANE, SLOPE, VECTOR), all with distinct letters; `n` is its length; `ta2` = n!.
+ANSWER TESTS: `ans2` against `ta2` by algebraic equivalence; n!, the product or the number are right.
+FEEDBACK: No specific mistakes are recognised. The worked solution counts n choices for the first letter, n-1 for the second, and so on, and shows n! as a product and as a number. Penalty 0.1.
+KEYWORDS: permutations, anagrams, rearranging letters, factorial, multiplication principle, counting, introductory university mathematics
 
-KEYWORDS: permutations; factorial notation; the multiplication principle; counting arrangements of distinct letters, permutations; rearranging letters; word arrangements; factorial; counting words; anagrams; multiplication principle; binomial theorem week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the constant term of a line that is tangent to a given parabola, by setting the discriminant of the intersection equation to zero.
-Kind of task: calculate
-What the course has taught: quadratic equations; discriminant; tangency of a line and a parabola; completing the square; solving for a parameter
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-11-(Line-tangent-to-parabola).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the value of k so that the line y = mx + k touches the parabola y = x² + 2mx + c at exactly one point.
-RANDOMIZATION (negotiable): - m: integer -2..2, not 0
-- c: integer -3..3, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer k_val
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the intercept k that makes a given line tangent to a given parabola, by setting the discriminant to zero.
+DESCRIPTION: The student is told the line y = m x + k is tangent to the parabola y = x^2 + 2m x + c (with numbers) and types k into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `m` is an integer in -2..2 other than 0; `c` is an integer in -3..3 other than 0; `a` = 1, `b` = 2m. The answer `k_val` = c - (b-m)^2/(4a), which is c - 1/4 or c - 1.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = `k_val` with AlgEquiv.
+FEEDBACK: No targeted feedback. The worked solution forms p - l = 0, sets its discriminant to zero and solves for k.
+KEYWORDS: tangent line, parabola, discriminant, double root, intersection of line and parabola, quadratic equations, introductory university mathematics
 
-KEYWORDS: quadratic equations; discriminant; tangency of a line and a parabola; completing the square; solving for a parameter, tangent line; parabola; discriminant; quadratic; tangency condition; find constant; line meets parabola at one point; quadratic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

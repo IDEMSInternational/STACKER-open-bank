@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve an exponential equation of the form e^(2x) = b·e^x by dividing out the common exponential factor and taking a logarithm, giving an exact answer.
-Kind of task: calculate
-What the course has taught: exponent laws (e^a / e^b = e^(a−b)); natural logarithm as the inverse of e^x; solving exponential equations; exact versus decimal answers
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/PT-4-10-(Solve-e^ax=be^x).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the exact value of x that solves e^(2x) = b·e^x, where b is a whole number between 10 and 49, as an expression involving ln.
-RANDOMIZATION (negotiable): - n1: integer 10..49
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ln(n1)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student solves e^(2x) = n e^x exactly by dividing by e^x and taking natural logarithms.
+DESCRIPTION: One part. The student enters the exact solution x = ln(n) in one algebraic box (`ans1`); decimals and the word solve are refused, and the answer must be in lowest terms.
+STRUCTURE: A single box marked by one PRT named `Result`.
+RANDOMIZATION: `n1` is an integer 10 to 49; the key `ta` is ln(`n1`).
+ANSWER TESTS: `Result` compares with `ta` using the default test (algebraic equivalence); any equivalent exact form scores 1. Penalty is 0.
+FEEDBACK: A wrong answer is substituted back: the feedback shows the values of e^(2x) and n e^x at the student's x, showing they differ. The worked solution divides by e^x and takes logs.
+KEYWORDS: exponential equations, natural logarithm, laws of exponents, exact answers, solving equations, introductory university mathematics, pre-calculus
 
-KEYWORDS: exponent laws (e^a / e^b = e^(a−b)); natural logarithm as the inverse of e^x; solving exponential equations; exact versus decimal answers, exponential equation, solve e^(2x), natural logarithm, ln, exact answer, divide by e^x, exponential laws, logarithms
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

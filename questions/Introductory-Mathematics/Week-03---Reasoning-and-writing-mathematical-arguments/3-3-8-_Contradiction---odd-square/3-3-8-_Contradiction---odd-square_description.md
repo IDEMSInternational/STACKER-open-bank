@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Fill in the gaps of a contradiction proof that an integer whose square is odd must itself be odd, by choosing the parity of a sum, of n² + n, and of a product of consecutive integers.
-Kind of task: classify
-What the course has taught: parity of integers; parity of a sum of odd and even numbers; parity of n(n+1) for consecutive integers; proof by contradiction
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-3-8-(Contradiction---odd-square).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Choose whether an odd number plus an even number is odd or even.
-(2) Under the contradiction assumption, choose whether n² + n, which equals n(n+1), is odd or even.
-(3) Choose whether the product of two consecutive integers, n(n+1), is odd or even.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2: dropdown answer box; counts as right: the right option
-Part 3: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Following a proof by contradiction that if n^2 is odd then n is odd, by deciding the parity at each step.
+DESCRIPTION: A proof is shown that assumes n^2 odd and n even. In three dropdowns (each offering even or odd) the student says that an odd plus an even number is odd (`ans1`), that n^2 + n = n(n+1) is therefore odd (`ans2`), and that the product of the consecutive integers n and n+1 is even (`ans3`), which gives the contradiction.
+STRUCTURE: Three dropdowns, each with its own PRT (`prt1` to `prt3`); the steps follow each other but are marked separately.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1`: option B (odd). `prt2`: option B (odd). `prt3`: option A (even).
+FEEDBACK: No feedback for particular mistakes. The worked solution states the three answers.
+KEYWORDS: proof by contradiction, parity, odd square, even and odd integers, consecutive integers, product of consecutive integers is even, fill in the blanks proof, introductory university mathematics, proof writing
 
-KEYWORDS: parity of integers; parity of a sum of odd and even numbers; parity of n(n+1) for consecutive integers; proof by contradiction, proof by contradiction; odd square; parity; even and odd; consecutive integers; fill in the blanks; lemma n squared odd
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

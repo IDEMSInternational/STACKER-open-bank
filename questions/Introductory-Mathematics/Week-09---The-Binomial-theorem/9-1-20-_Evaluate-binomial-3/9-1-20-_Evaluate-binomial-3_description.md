@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Evaluate a large binomial coefficient by recognising it as a choose-from-the-top-few product, so the calculation can be done by hand without a calculator.
-Kind of task: calculate
-What the course has taught: binomial coefficients; the identity C(n, n−k) = C(n, k); factorial definition of binomial coefficients; cancelling factorials to a short product; simplifying integer products.
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-20-(Evaluate-binomial-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of the binomial coefficient C(n, n−k) for the randomised n and k, entered as a number or an integer product.
-RANDOMIZATION (negotiable): - k: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer binomial(n,n-k)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate C(n, n-k) by hand by recognising it as C(n,k), a short product of k factors over k!.
+DESCRIPTION: The student is asked to evaluate C(n, n-k) for n between 80 and 99 without a calculator, entering the value in one algebraic box `ans1`; a note allows a product of integers such as 12*11.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `n` is drawn from 80 to 99 and `k` from 1 to 10; `ta1` = binomial(n, n-k); `prod2` is the falling product used in the worked solution.
+ANSWER TESTS: `ans1` against `ta1` by algebraic equivalence; any expression equal to the number is right, including a product divided by a number; `!` and `binomial` are forbidden.
+FEEDBACK: No specific mistakes are recognised. The worked solution writes n!/((n-k)! k!) as the product over k! and gives the value. Penalty 0.1.
+KEYWORDS: binomial coefficient, n choose k, symmetry of binomial coefficients, factorial, combinations, evaluating without a calculator, introductory university mathematics
 
-KEYWORDS: binomial coefficients; the identity C(n, n−k) = C(n, k); factorial definition of binomial coefficients; cancelling factorials to a short product; simplifying integer products., binomial coefficient, choose, combinations, n choose k, binomial theorem, factorial, evaluate without calculator, symmetry of binomial, Pascal, week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

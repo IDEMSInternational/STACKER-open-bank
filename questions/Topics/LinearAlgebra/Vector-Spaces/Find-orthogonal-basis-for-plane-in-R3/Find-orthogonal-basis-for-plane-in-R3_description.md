@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Find an orthogonal basis for a plane through the origin in R3, given by a linear equation, and check that the basis vectors lie in the plane and are mutually orthogonal.
-Kind of task: construct an example
-What the course has taught: subspaces of R3; plane as the null space of a normal vector; cross product; linear independence; spanning sets; orthogonality via dot product; Gram-Schmidt orthogonalisation
-Source: Topics/LinearAlgebra/Vector-Spaces/Find-orthogonal-basis-for-plane-in-R3.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give a set of column vectors forming an orthogonal basis for the plane given by the equation.
-RANDOMIZATION (negotiable): - nn: scale_nicely(rand_selection([-4,-3,-2,-1,1,2,3,4],3))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: has the property: check_form and not(check_row_vecs); right answer { apply(c,list_matrix_entries(v1)), apply(c,list_matrix_entries(v2)) }
-FEEDBACK (negotiable): Marking: penalty 0.5
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding an orthogonal basis for a plane through the origin in R3 given by its equation.
+DESCRIPTION: The student sees a plane ax + by + cz = 0 and enters an orthogonal basis as a set of column vectors written with c(...) in an algebraic input `stu_basis`. A hint box explains the checks to make.
+STRUCTURE: One part, one PRT `prt_basis` with four nodes: form, spans the plane, independent, orthogonal.
+RANDOMIZATION: The normal vector `nn` is three distinct values from -4 to 4 (non-zero), scaled to lowest integers; the key basis comes from cross products with the normal.
+ANSWER TESTS: Using the vectorspaces contrib library: the answer must be a set of column vectors, span the plane, be linearly independent, and its first two vectors must have dot product 0; only then does it score 1.
+FEEDBACK: Wrong form, not spanning, dependent, and not orthogonal each get a message. Penalty 0.5. No worked solution.
+KEYWORDS: orthogonal basis, plane in R3, subspace, normal vector, cross product, Gram-Schmidt, linear independence, dot product, linear algebra, first-year university
 
-KEYWORDS: subspaces of R3; plane as the null space of a normal vector; cross product; linear independence; spanning sets; orthogonality via dot product; Gram-Schmidt orthogonalisation, orthogonal basis, plane in R3, subspace, normal vector, cross product, Gram-Schmidt, linear independence, dot product, vector space, linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

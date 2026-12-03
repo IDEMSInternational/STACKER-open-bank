@@ -1,25 +1,9 @@
-GOAL (non-negotiable): Recognise the degree of a polynomial and how multiplying by a power of x, multiplying by a constant, or removing a term changes it.
-Kind of task: calculate
-What the course has taught: degree of a polynomial; leading term; powers of x; multiplying polynomials by x^n or a constant; subtracting terms
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-0-5-(Degree-of-polynomials).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the degree of p(x), the highest power of x present.
-(2) the degree of x^3 p(x), after multiplying by x cubed.
-(3) the degree of 3p(x), after multiplying by the constant 3.
-(4) the degree of p(x) minus the single term with the large power of x, which becomes the new leading term.
-(5) the degree of p(x) minus its leading term, so the next highest power is now the top one.
-RANDOMIZATION (negotiable): - deg: one of 3, 4, 5
-- an: rand(delete(deg,[2,3,4]))
-- p: an*x^deg+apply("+",makelist(rand_with_prohib(-5,5,[0])*x^(k-1),k,deg))
-ANSWER TESTS (negotiable): Part 1: numerical answer box; counts as right: any equivalent form; right answer deg
-Part 2: numerical answer box; counts as right: any equivalent form; right answer deg+3
-Part 3: numerical answer box; counts as right: any equivalent form; right answer deg
-Part 4: numerical answer box; counts as right: any equivalent form; right answer bigdeg
-Part 5: numerical answer box; counts as right: any equivalent form; right answer deg-1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the degree of a polynomial and of polynomials made from it by multiplying by x^3, by a constant, or by subtracting a term.
+DESCRIPTION: The student sees a polynomial p(x) of degree 3, 4 or 5 and enters five degrees in numerical boxes: of p(x) (`ans1`), of x^3 p(x) (`ans2`), of 3p(x) (`ans3`), of p(x) minus a higher-power term (`ans4`), and of p(x) minus its own leading term (`ans5`).
+STRUCTURE: Five independent parts, each with its own input and PRT (`prt1` to `prt5`), feedback beside each.
+RANDOMIZATION: `deg` is 3, 4 or 5; the leading coefficient `an` is drawn from 2, 3, 4 but never equal to `deg`; every lower term has a nonzero coefficient from -5 to 5; `bigdeg` is an integer from `deg`+1 to 7.
+ANSWER TESTS: AlgEquiv against `ta1` = deg, `ta2` = deg+3, `ta3` = deg, `ta4` = bigdeg, `ta5` = deg-1.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution explains each degree from the leading term.
+KEYWORDS: degree of a polynomial, leading term, polynomial arithmetic, polynomials, algebra, introductory university mathematics
 
-KEYWORDS: degree of a polynomial; leading term; powers of x; multiplying polynomials by x^n or a constant; subtracting terms, polynomial degree, leading term, highest power, multiply by x cubed, multiply by constant, subtract term, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

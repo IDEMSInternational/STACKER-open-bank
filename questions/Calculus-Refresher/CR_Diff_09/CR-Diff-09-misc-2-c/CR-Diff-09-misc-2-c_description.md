@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a product of two cosines, after first simplifying a quotient of sine and cosine terms using trigonometric identities.
-Kind of task: calculate
-What the course has taught: product rule; chain rule; basic trigonometric identities (tan as sin over cos, simplifying a quotient of trig functions); derivatives of sine and cosine
-Source: Calculus-Refresher/CR_Diff_09/CR-Diff-09-misc-2-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Differentiate the simplified trigonometric expression with respect to x, giving an equivalent form of the derivative.
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p2,v)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify a trigonometric quotient and then differentiate it with the product and chain rules.
+DESCRIPTION: The student differentiates sin(a x) cos(b x)/tan(a x) with respect to x, best by first simplifying it to cos(a x) cos(b x), and types the derivative in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with a single node.
+RANDOMIZATION: a = `rdm1` is an integer from 2 to 5 and b = `rdm2` from 2 to 6.
+ANSWER TESTS: The answer `ta`, -a sin(a x) cos(b x) - b cos(a x) sin(b x), is checked with the Diff answer test (variable x); any equivalent form is accepted.
+FEEDBACK: No specific mistakes are recognised: any wrong answer scores 0. The worked solution rewrites the expression as a product of two cosines and applies the product rule. Penalty 0.1.
+KEYWORDS: product rule, chain rule, trigonometric identities, simplify before differentiating, derivative of cos, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: product rule; chain rule; basic trigonometric identities (tan as sin over cos, simplifying a quotient of trig functions); derivatives of sine and cosine, derivative; differentiation; product rule; chain rule; trigonometric identities; cosine; sine; tangent; simplify before differentiating; miscellaneous differentiation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Multiply out a product of two brackets, each containing a constant and a term in x, and write the result as a quadratic polynomial with the x² term, the x term and the constant term collected.
-Kind of task: calculate
-What the course has taught: expanding two brackets (distributive law); collecting like terms; quadratic polynomials in standard form; sign handling with negative coefficients; algebraic equivalence checking in STACK.
-Source: Algebra-Refresher/07-Removing-brackets/AlgMap-7-6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand the product of the two brackets (c + f x)(d + e x), where c, d, e, f are fixed by the random draw, and enter the result as a polynomial in x.
-RANDOMIZATION (negotiable): - a: integer 1..10
-- b: integer 1..10
-- e: one of -1, 1
-- Cases: e = 1 and e = -1 (which sets the sign of the x² coefficient and of the x term); the two random integers a and b give the constant terms, so the constant term c·d takes a range of values from 1 to 100 in size.
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand((c+f*x)*(d+e*x))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of two brackets, each a constant plus a multiple of x, into a quadratic.
+DESCRIPTION: The student sees a product such as (3 − x)(x − 5) and enters the expanded quadratic in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `a` and `b` from 1 to 10 and `e` = ±1, with `f` = −e, `c` = a·e and `d` = b·f. Because f·e is always −1, the product is always −(x − a)(x − b), so the x² coefficient is always −1.
+ANSWER TESTS: Node 0 compares `ans` with `ta`, the expanded product, by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta`, catching the factored form. The word expand is forbidden.
+FEEDBACK: An equivalent but unexpanded answer scores 0 with a message to multiply out the brackets. The general feedback gives the four-term expansion and collects it. Penalty 0.1.
+KEYWORDS: expanding brackets, multiplying binomials, distributive law, removing brackets, quadratics, negative coefficients, algebra refresher, pre-university
 
-KEYWORDS: expanding two brackets (distributive law); collecting like terms; quadratic polynomials in standard form; sign handling with negative coefficients; algebraic equivalence checking in STACK., expand brackets; multiply out brackets; removing brackets; expanding two brackets; distributive law; quadratic expansion; collect like terms; polynomial; STACK algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

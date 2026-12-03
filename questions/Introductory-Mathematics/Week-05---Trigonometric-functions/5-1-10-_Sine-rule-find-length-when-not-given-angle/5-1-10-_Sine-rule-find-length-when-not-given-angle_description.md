@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find a side length in a triangle by the sine rule, after first deriving the missing angle from the angle sum of 180 degrees.
-Kind of task: calculate
-What the course has taught: angle sum of a triangle; sine rule; rounding to the nearest whole number; using sine of an angle in degrees
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-10-(Sine-rule-find-length-when-not-given-angle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the length of side BC, rounded to the nearest centimetre, from the given side AB and angles B and C.
-RANDOMIZATION (negotiable): - bb: integer 50..59
-- cc: integer 40..54
-- AB: integer 1..15
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(BC)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a side of a triangle with the sine rule after working out the missing angle from the angle sum.
+DESCRIPTION: With a triangle figure, AB in cm and angles B and C given, the student finds side BC to the nearest centimetre. One algebraic box (an integer).
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `bb` is an integer from 50 to 59, `cc` from 40 to 54, `aa` = 180 - `bb` - `cc`; `AB` is an integer from 1 to 15.
+ANSWER TESTS: Algebraic equivalence with `ta1`, BC = AB sin A / sin C rounded to the nearest integer; full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution states the sine rule, finds angle A from the angle sum and solves for BC. Penalty 0.1.
+KEYWORDS: sine rule, law of sines, angle sum of a triangle, side length, solving triangles, rounding, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: angle sum of a triangle; sine rule; rounding to the nearest whole number; using sine of an angle in degrees, sine rule; triangle; missing angle; angle sum; side length; trigonometry; find BC; nearest centimetre; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

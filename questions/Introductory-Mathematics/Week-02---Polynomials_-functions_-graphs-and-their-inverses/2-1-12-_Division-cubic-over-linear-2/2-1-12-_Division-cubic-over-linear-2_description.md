@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Divide a cubic polynomial by a linear factor (x minus a number) using polynomial long division, and write the result as a polynomial quotient plus a remainder over the divisor.
-Kind of task: calculate
-What the course has taught: polynomial long division; remainder theorem; partial fractions of the form quotient plus remainder over linear denominator; algebraic simplification of rational expressions; equivalence of algebraic forms
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-12-(Division-cubic-over-linear-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of the rational expression (a cubic over a linear binomial) as a polynomial plus a remainder term over the linear denominator.
-RANDOMIZATION (negotiable): - r1: one of 1, 2, 3, 4
-- r2: one of 1, 2, 3
-- r3: ev(-1*rand([1,2,3,4]),simp)
-- d: integer -2..-1, not r3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer unary_minus_sort(sol[1]+sol[2]/denom0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a non-monic cubic by a linear factor and write the result as quotient plus remainder over the divisor.
+DESCRIPTION: The student sees a fraction, a cubic with leading coefficient 2 or 3 over x-d, and types quotient + remainder/(x-d) into one algebraic box (`ans1`), guided by a syntax hint.
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: The cubic is (rdenom1 x - r1)(x-r2)(x-r3) with `r1` from 1 to 4, `rdenom1` chosen from it so the first factor has no common factor, `r2` from 1 to 3, `r3` from -1 to -4; `d` is -1 or -2 but not `r3`, so the remainder is never 0.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` (quotient plus remainder over `denom0`) by AlgEquiv.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution writes the numerator as divisor times quotient plus remainder and gives the result.
+KEYWORDS: polynomial division, long division, quotient and remainder, remainder theorem, rational expressions, algebra, introductory university mathematics
 
-KEYWORDS: polynomial long division; remainder theorem; partial fractions of the form quotient plus remainder over linear denominator; algebraic simplification of rational expressions; equivalence of algebraic forms, polynomial division, long division, cubic over linear, quotient and remainder, rational expression, remainder theorem, algebraic fraction, improper fraction, introductory mathematics, week 2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

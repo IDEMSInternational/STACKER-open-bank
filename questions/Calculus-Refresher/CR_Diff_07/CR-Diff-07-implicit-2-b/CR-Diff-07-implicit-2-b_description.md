@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find dy/dx by implicit differentiation of a relation x + y² − y + x² = 0 and simplify to a rational expression in x and y.
-Kind of task: calculate
-What the course has taught: implicit differentiation; chain rule; differentiating powers and sums; solving a linear equation for the derivative; factorising a common factor
-Source: Calculus-Refresher/CR_Diff_07/CR-Diff-07-implicit-2-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the expression for dy/dx, given as a fraction in x and y
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer rhs(ta[1])
-FEEDBACK (negotiable): mistake `-ans`, scores 0, hint: Check the sign: when you move terms across the equation, one term may have flipped its sign, so the result is the negative of the correct derivative.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find dy/dx by implicit differentiation of a polynomial relation in x and y.
+DESCRIPTION: For x + y^2 - y + x^2 = 0 the student finds dy/dx and types it in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ans`, equivalent to -(2x + 1)/(2y - 1), is computed by the CAS and checked for algebraic equivalence (no test is named on the node, so it appears to be the default).
+FEEDBACK: The negative of the answer scores 0 with a sign hint; other wrong answers score 0 silently. The worked solution differentiates term by term, factors out dy/dx and divides. Penalty 0.1.
+KEYWORDS: implicit differentiation, dy/dx, chain rule, implicit curve, calculus refresher, first-year university calculus
 
-KEYWORDS: implicit differentiation; chain rule; differentiating powers and sums; solving a linear equation for the derivative; factorising a common factor, implicit differentiation, dy/dx, chain rule, implicit derivative, quadratic in y, sign error, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

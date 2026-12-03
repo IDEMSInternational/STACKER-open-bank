@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Solving an exponential equation by equating the exponents of two powers of e, then isolating x in a linear expression.
-Kind of task: calculate
-What the course has taught: exponential functions; equating exponents when bases are equal; solving linear equations; rearranging to isolate a variable
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-1-13-(Easy-exp).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of x, as a number or expression, that makes the exponent on the left equal to the exponent on the right.
-RANDOMIZATION (negotiable): - a: integer 2..10
-- b: -(1+rand(9))
-- c: integer 0..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (c-b)/a
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an equation between two powers of e by equating the exponents and solving the resulting linear equation.
+DESCRIPTION: The student sees an equation of the form e^(ax+b) = e^c with integer a, b, c and types one value of x in a single algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: `a` is an integer from 2 to 10, `b` a negative integer from -9 to -1, `c` an integer from 0 to 8; the exponent on the left is a*x + b.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` = (c - b)/a by algebraic equivalence; any equivalent exact form scores 1. Floats are forbidden, so a non-integer answer must be a fraction.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution equates the two exponents and states the value of x.
+KEYWORDS: exponential equation, base e, equating exponents, linear equation, solve for x, natural exponential, introductory algebra, pre-calculus, first-year university
 
-KEYWORDS: exponential functions; equating exponents when bases are equal; solving linear equations; rearranging to isolate a variable, exponential equation; base e; equate powers; solve for x; linear exponent; e to the power; introductory algebra; week 04
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

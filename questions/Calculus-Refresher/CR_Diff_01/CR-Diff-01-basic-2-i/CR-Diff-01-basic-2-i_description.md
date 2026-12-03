@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Differentiate a cosine of a scaled variable with respect to that variable, applying the chain rule to get the inner-coefficient factor.
-Kind of task: calculate
-What the course has taught: derivative of cosine; chain rule; differentiation with respect to a chosen variable; the sine derivative sign
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-2-i.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the cosine of a random multiple of the variable, with respect to that variable, as a algebraic expression
-RANDOMIZATION (negotiable): - v: one of x, z, t
-- rdm: (rand(6)+3)*pi
-- Cases: cos(mx) with m a random multiple of pi, for x, z or t
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm`, scores 0, hint: Hint: you divided by the inner coefficient instead of multiplying; the chain rule brings that factor in as a multiplier.; mistake `-diff(p,v)`, scores 0, hint: Hint: you gave the negative of the correct answer; check the sign of the cosine's derivative.; mistake `-rdm*sin(v)`, scores 0, hint: Hint: you dropped the coefficient inside the sine; the sine's argument must also carry the scaling constant.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate cos(k v), with k a multiple of pi and v a random letter, using the chain rule.
+DESCRIPTION: A one-part calculus refresher exercise. The student sees cos(n pi v), n from 3 to 8, where the variable is x, z or t, and types the derivative with respect to that variable into one algebraic box `ans1`; the expected answer is -n pi sin(n pi v).
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with four nodes.
+RANDOMIZATION: `v` is drawn from x, z, t; `rdm` = (rand(6)+3)*pi, so 3pi to 8pi.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Score 0 with feedback for: the answer without the factor (node 1); the opposite sign, as if cosine differentiated to sine (node 2); the factor kept but the argument reduced to the bare variable (node 3). The worked solution states the rule for cosine and gives the result. Penalty 0.1.
+KEYWORDS: differentiation, derivative of cosine, chain rule, trigonometric functions, calculus refresher, first-year university calculus
 
-KEYWORDS: derivative of cosine; chain rule; differentiation with respect to a chosen variable; the sine derivative sign, differentiate, derivative, cosine, chain rule, basic functions, calculus refresher, sine, scalar factor
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

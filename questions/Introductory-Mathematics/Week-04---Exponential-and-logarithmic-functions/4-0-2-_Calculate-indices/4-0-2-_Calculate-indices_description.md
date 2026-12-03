@@ -1,26 +1,9 @@
-GOAL (non-negotiable): Evaluate small integer and decimal powers of a base, without a calculator, by repeated multiplication of the base.
-Kind of task: calculate
-What the course has taught: laws of indices, positive integer powers, powers of decimals, powers of 2, squaring of decimals
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-0-2-(Calculate-indices).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) cube of a whole number (3, 4 or 5)
-(2) fifth power of the next integer after the base in part 1
-(3) power of 2 with index 4, 5 or 6
-(4) square of a decimal (0.4 or 0.3), to 2 decimal places
-(5) square of a multiple of 5 or 100
-RANDOMIZATION (negotiable): - aa: one of 3, 4, 5
-- cc: one of 4, 5, 6
-- dd: one of 0.4, 0.3
-- ee: one of 15, 20, 25, 100
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer aa^3
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer bb^5
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer 2^cc
-Part 4: algebraic answer box; counts as right: rounded to 2 decimal places; right answer (dd)^2
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer ee^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluating whole-number and decimal powers without a calculator.
+DESCRIPTION: Five powers to evaluate, each into an algebraic box where the power sign is forbidden: a cube (`ans1`), a fifth power (`ans2`), a power of 2 (`ans3`), the square of a decimal (`ans4`), and the square of a larger whole number (`ans5`).
+STRUCTURE: Five independent parts, each with its own PRT (`prt1` to `prt5`).
+RANDOMIZATION: `aa` from 3, 4, 5 and `bb` = `aa` + 1; `cc` from 4, 5, 6; `dd` from 0.4, 0.3; `ee` from 15, 20, 25, 100.
+ANSWER TESTS: `prt1`, `prt2`, `prt3`, `prt5`: algebraic equivalence with the integer value. `prt4`: NumDecPlaces with 2 decimal places against `ta4` (0.16 or 0.09), so the decimal must be written with exactly two places.
+FEEDBACK: No feedback for particular mistakes. The worked solution only recalls that a power is repeated multiplication.
+KEYWORDS: powers, indices, evaluating powers, mental arithmetic, squares, cubes, powers of 2, decimals, exponents, introductory university mathematics, number skills
 
-KEYWORDS: laws of indices, positive integer powers, powers of decimals, powers of 2, squaring of decimals, indices, powers, evaluate without calculator, integer powers, decimal powers, squares, cubes, fifth power, powers of 2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

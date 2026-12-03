@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Decide whether a sequence given by a rational formula 1/(an+b) is increasing or decreasing, and whether it is bounded.
-Kind of task: classify
-What the course has taught: sequences; terms of a sequence; monotonic (increasing/decreasing) sequences; bounded sequences; reciprocal of a linear expression
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-14-(Given-sequence,-decide-its-properties-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Choose whether the sequence is increasing, decreasing, or neither.
-(2) Choose whether the sequence is bounded or unbounded.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: radio answer box; counts as right: the right option
-Part 2: radio answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether a sequence is increasing or decreasing, and whether it is bounded.
+DESCRIPTION: The student sees u_n = 1/(a n + b) and makes two radio choices: increasing, decreasing or neither (`ans1`), and bounded or unbounded (`ans2`).
+STRUCTURE: Two independent trees, `prt1` and `prt2`.
+RANDOMIZATION: `a` and `b` are integers from 2 to 5 (`c` is drawn too but unused). Only the formula changes; the answers are always decreasing and bounded.
+ANSWER TESTS: `ans1` must be the option `corr1` (Decreasing) and `ans2` the option `corr2` (Bounded).
+FEEDBACK: No mistakes are recognised. The worked solution lists the first four terms, explains why they decrease, and bounds them between 0 and the first term.
+KEYWORDS: sequences, monotonic sequence, increasing, decreasing, bounded sequence, reciprocal sequence, introductory analysis, Introductory Mathematics week 8
 
-KEYWORDS: sequences; terms of a sequence; monotonic (increasing/decreasing) sequences; bounded sequences; reciprocal of a linear expression, sequence; monotonic; decreasing; increasing; bounded; reciprocal; term; u_n; arithmetic-geometric week 8
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

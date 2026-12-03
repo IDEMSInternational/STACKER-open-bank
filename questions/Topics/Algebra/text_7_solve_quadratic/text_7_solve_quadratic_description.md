@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic equation by factoring, showing the factored form on one line of working and giving the two roots in simplified form.
-Kind of task: calculate
-What the course has taught: expanding brackets; factorising a quadratic into two linear factors; zero product property; solving linear equations; writing solutions as a list of roots
-Source: Topics/Algebra/text_7_solve_quadratic.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve the quadratic equation by factoring, showing the factored form as one line of working, and give both roots in the form v = ... or v = ... in fully simplified form.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): equiv answer box; counts as right: any equivalent form; right answer [p=0,(v-n1)*(v-n2)=0,v-n1=0 nounor v-n2=0,v=n1 nounor v=n2]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a quadratic equation by factoring, writing the working line by line with reasoning by equivalence.
+DESCRIPTION: The student solves x^2 - 7x + 10 = 0 in an equivalence-reasoning box (`ans1`, type equiv), which starts pre-filled with the equation; each line must follow from the previous one, one line should be the factored form, and the last line x = 2 or x = 5. One part.
+STRUCTURE: One part, one PRT `prt1` with three nodes.
+RANDOMIZATION: None: the values are fixed (roots 2 and 5).
+ANSWER TESTS: Node 0 uses EquivFirst: every step equivalent and the first line the given equation; this scores 1. Node 1 checks the last line is exactly x = 2 or x = 5 (EqualComAss); node 2 checks that some line has a factored expression equal to 0. Both later nodes add 0.
+FEEDBACK: A message if the final line is not in the form x = ... or x = ... fully simplified, and another if no factored line appears; neither reduces the mark. Penalty 0.1. The worked solution shows the four lines of the model argument.
+KEYWORDS: solving quadratic equations, factorising, zero product property, reasoning by equivalence, line by line working, equiv input, algebra, secondary school
 
-KEYWORDS: expanding brackets; factorising a quadratic into two linear factors; zero product property; solving linear equations; writing solutions as a list of roots, solve quadratic by factoring; factorise quadratic; zero product property; quadratic roots; line by line working; algebra; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

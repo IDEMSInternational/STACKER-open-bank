@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic in e^x, reject the negative root since e^x cannot be negative, and equate indices to find x.
-Kind of task: calculate
-What the course has taught: exponential functions; properties of e^x (always positive); factorising quadratics; equating indices for equal bases; solving exponential equations
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-1-15-(Quadratic-natural-exponential).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve (e^x − e^b)(e^x + c) = 0 for x, entering x as an algebraic expression.
-RANDOMIZATION (negotiable): - aa: integer 2..6
-- bb: integer 1..2
-- cc: integer 1..10
-- dd: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer bb
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an equation that is a quadratic in e^x, rejecting the root that would need e^x to be negative.
+DESCRIPTION: The student sees the expanded form of (e^x - e^b)(e^x + c) = 0 and enters the single solution x in a small algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: `bb` is 1 or 2 (the root e^x = e^bb), `cc` an integer from 1 to 10 (the rejected root e^x = -cc).
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = `bb` by algebraic equivalence for 1 mark.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution factorises the quadratic in e^x, rules out the negative root because an exponential is positive, and equates indices.
+KEYWORDS: quadratic in e^x, exponential equation, natural exponential, factorising, equating indices, positivity of exponentials, substitution, introductory mathematics, first-year university
 
-KEYWORDS: exponential functions; properties of e^x (always positive); factorising quadratics; equating indices for equal bases; solving exponential equations, quadratic in e^x; natural exponential; solve exponential equation; factorise; equate indices; reject negative root; STACK algebraic input
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate an exponential exp(a·v) with respect to v, where the rate a is randomised, and recognise the 1/a factor needed when the integral is found by inspection.
-Kind of task: calculate
-What the course has taught: indefinite integral; integration of exponential functions; integration by inspection (reverse chain rule); constant of integration; equivalence of algebraic expressions
-Source: Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: integrate the exponential exp(a·v) with respect to v, giving an expression plus a constant
-RANDOMIZATION (negotiable): - rdm: integer 2..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `rdm*p`, scores 0, hint: You have left out the factor 1/a: the constant should divide the exponential, not multiply it. Differentiate your answer with respect to v and check that you recover the original exponential exactly.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate exp(ax) for a whole number a by inspection, keeping the factor 1/a.
+DESCRIPTION: One part. The student integrates e^(ax) with respect to x and types an antiderivative with a constant c in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The multiple a (`rdm`) is drawn from 2 to 4.
+ANSWER TESTS: Node 0 uses the Int test against `ta1`, e^(ax)/a + c, with respect to x; any correct antiderivative with an arbitrary constant scores 1, while a missing constant fails.
+FEEDBACK: Node 1 checks whether the derivative of the answer is a e^(ax), meaning the exponential was left without the 1/a, and says so, for 0. The worked solution notes the derivative of e^(ax) and divides by a.
+KEYWORDS: indefinite integral, integral of exponential, e to the ax, integration by inspection, reverse chain rule, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral; integration of exponential functions; integration by inspection (reverse chain rule); constant of integration; equivalence of algebraic expressions, integrate exponential; indefinite integral; exp(ax); antiderivative; integration by inspection; reverse chain rule; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

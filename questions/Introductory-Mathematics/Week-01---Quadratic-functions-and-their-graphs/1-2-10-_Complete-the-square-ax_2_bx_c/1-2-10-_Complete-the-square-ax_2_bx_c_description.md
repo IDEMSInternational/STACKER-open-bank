@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rewrite a quadratic ax^2+bx+c in completed square form a(x+p)^2+q by factoring out the leading coefficient, completing the square inside the bracket, and compensating for the extra constant term.
-Kind of task: construct an example
-What the course has taught: quadratic functions; leading coefficient factoring; completing the square; expanding brackets; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-2-10-(Complete-the-square-ax^2+bx+c).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the given quadratic with a non-unit leading coefficient in completed square form a(x+p)^2+q, as one algebraic expression.
-RANDOMIZATION (negotiable): - c: one of -1, 1, 5, -5, 7, -7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: completed square; right answer a*(x+b/(2*a))^2+c-a*(b/(2*a))^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student completes the square for a quadratic whose leading coefficient is 2 or 3.
+DESCRIPTION: The student sees a x^2 + b x + c and types it in completed square form a(x + h)^2 + k in one algebraic box `ans1`. One part.
+STRUCTURE: One part, tree `prt1`.
+RANDOMIZATION: `a` is 2 or 3; `b` is `a` times an integer 1 to 3, so the half-coefficient is a whole or half number; `c` is drawn from -7, -5, -1, 1, 5, 7.
+ANSWER TESTS: `prt1` uses the CompSquare test in x against `quad`: the answer must be equivalent to the quadratic and have x in a single squared bracket. 1 mark.
+FEEDBACK: Only the test's own feedback; no named mistakes. The worked solution factors out a, completes the square inside the bracket and simplifies step by step.
+KEYWORDS: completing the square, vertex form, turning point form, quadratic, leading coefficient, algebra, introductory university mathematics
 
-KEYWORDS: quadratic functions; leading coefficient factoring; completing the square; expanding brackets; algebraic equivalence of expressions, complete the square; completing the square; quadratic; ax^2+bx+c; vertex form; completed square form; leading coefficient; algebra; Week 01; introductory mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

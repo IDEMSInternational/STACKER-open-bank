@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Decide which statements about splitting, reversing and shifting definite integrals are true, by checking each against the standard properties.
-Kind of task: classify
-What the course has taught: definite integral; additivity over intervals; reversing limits of integration; linearity of integrals; integral of a constant added to the integrand
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-31-(T-F-properties-of-integrals).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every true statement from a list of integral identities involving f(x), with limits L, M and R and a constant a.
-RANDOMIZATION (negotiable): - R: rand_with_prohib(M+1,M+3,[-L])
-- b: integer 2..5, not a
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide which statements about splitting intervals, reversing limits and adding a constant to the integrand are true for definite integrals.
+DESCRIPTION: A multiple-selection (checkbox) question: the student ticks every true identity among four, about the integral of f(x) with limits L, M = L + 1 and R and a constant. One part, one checkbox input `ans1`.
+STRUCTURE: A single part with one PRT `prt1` of three nodes.
+RANDOMIZATION: `L` from -2 to 1; `M` is `L`+1; `R` from `M`+1 to `M`+3, never -`L`; `a` from 2 to 5; `b` from 2 to 5, not `a`. Two true statements are drawn from four (splitting at M, splitting with a reversed piece, reversing limits, and adding `a` over an interval of length 1) and two false ones from three.
+ANSWER TESTS: Full marks when the ticked set equals the true set; a proper subset of the true set scores 0.5; anything containing a false statement scores 0.
+FEEDBACK: A partial selection is told which true statements were missed; a selection with a false one is told which. The general feedback just lists the true statements, without reasons. Penalty 0.1 on a wrong attempt.
+KEYWORDS: properties of definite integrals, additivity over intervals, reversing limits, integral of a constant, true or false, multiple selection, calculus, introductory university mathematics
 
-KEYWORDS: definite integral; additivity over intervals; reversing limits of integration; linearity of integrals; integral of a constant added to the integrand, definite integral, properties of integrals, true or false, additivity, reversing limits, constant added to integrand, checkbox, multiple select
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the fixed result of a reversal trick on three-digit numbers, then prove it holds for every such number.
-Kind of task: calculate
-What the course has taught: place value, digit reversal, subtraction with borrowing, adding a number to its reverse, testing examples versus general proof
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-4-9-(Remembering-a-pin).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter Stuart's four-digit PIN as a number.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 1089
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Discovering by trying examples that the reverse-subtract-reverse-add trick on a three-digit number always gives 1089.
+DESCRIPTION: A word puzzle: a three-digit house number that changes when reversed, minus its reverse, gives a three-digit number; that number plus its reverse is a four-digit PIN. The student types the PIN into one algebraic box (`ans1`); the answer is 1089.
+STRUCTURE: One part, one PRT (`prt1`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` equals 1089 by algebraic equivalence.
+FEEDBACK: No feedback for particular mistakes. The worked solution gives two examples ending in 1089 and invites the student to prove the general result; the question itself asks for no proof.
+KEYWORDS: 1089 trick, digit reversal, place value, number puzzle, conjecture from examples, three-digit numbers, reasoning, introductory university mathematics
 
-KEYWORDS: place value, digit reversal, subtraction with borrowing, adding a number to its reverse, testing examples versus general proof, PIN, reversal, three-digit number, house number, digits, difference with reverse, Introductory mathematics, Week 03, proof, reasoning
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

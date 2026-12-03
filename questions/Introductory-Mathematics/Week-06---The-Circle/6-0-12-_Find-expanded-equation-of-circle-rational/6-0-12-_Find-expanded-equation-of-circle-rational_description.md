@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether the learner can turn a centre and radius into a circle's algebraic form, then multiply out the squared terms and move everything to one side.
-Kind of task: calculate
-What the course has taught: equation of a circle from centre and radius; expanding squared binomials; collecting like terms; rearranging so one side is zero; rational coordinates
-Source: Introductory-Mathematics/Week-06---The-Circle/6-0-12-(Find-expanded-equation-of-circle-rational).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Multiply out the two squared brackets of the circle relation, subtract the squared radius, and give the result with zero on the right.
-RANDOMIZATION (negotiable): - xx: (1+rand(10))/(1+rand(10))
-- yy: (1+ rand(10))/(1+rand(10))
-- rr: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(eqn)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a circle with a rational centre and integer radius, and expand it to the form with zero on the right.
+DESCRIPTION: The student is given a centre with fractional coordinates and an integer radius and enters the circle's equation in expanded form. One part, one algebraic box `ans1` taking an equation.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `xx` and `yy` are each a quotient of two integers from 1 to 10 (so a fraction, sometimes a whole number); `rr` is an integer from 1 to 10.
+ANSWER TESTS: Right answer `ta1` = the expansion of (x - a)^2 + (y - b)^2 - r^2 = 0, with fractional coefficients and the constants combined into a single fraction. EqualComAss is used, so the student's equation must match term by term up to order.
+FEEDBACK: No answer-specific feedback. The worked solution writes the centre-radius equation, expands and rearranges to zero on the right. Penalty 0.1.
+KEYWORDS: equation of a circle, expanded form, general form, rational centre, fractions, expanding brackets, coordinate geometry, introductory university mathematics
 
-KEYWORDS: equation of a circle from centre and radius; expanding squared binomials; collecting like terms; rearranging so one side is zero; rational coordinates, circle equation, centre and radius, expanded form, expand brackets, general form, rational centre, STACK, analytic geometry, week 6
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

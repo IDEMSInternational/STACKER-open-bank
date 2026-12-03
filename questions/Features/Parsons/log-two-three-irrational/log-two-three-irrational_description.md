@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Put the lines of a proof that log base 2 of 3 is irrational into a correct order by dragging and dropping the given steps, with some wrong steps mixed in.
-Kind of task: justify
-What the course has taught: Proof by contradiction; rational numbers as ratios of integers; the fundamental theorem of arithmetic (unique prime factorisation); parity of integers and even/odd squares; logarithm laws relating log base 2 of 3 to a fraction of integers.
-Source: Features/Parsons/log-two-three-irrational.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Drag the statements needed to build a correct proof that log base 2 of 3 is irrational, in logical order; unneeded or incorrect strings should be removed.
-RANDOMIZATION (negotiable): - proof_steps: random_permutation(proof_steps)
-ANSWER TESTS (negotiable): parsons answer box; counts as right: any equivalent form; right answer [ta, proof_steps]
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Build a proof that log base 2 of 3 is irrational, leaving out wrong steps.
+DESCRIPTION: A demonstration of a Parsons proof question with distractors. The student sees the theorem `thm` and a shuffled pool of correct and incorrect steps, and drags only the needed ones into order; the proof appears to be by contradiction, from 2^p = 3^q.
+STRUCTURE: One part, one Parsons input (`ans1`), one PRT (`prt1`) with a single node.
+RANDOMIZATION: The pool, `proof_steps` joined with `wrong_steps`, is shuffled.
+ANSWER TESTS: The arrangement is assessed with the proof library against every alternative of `ta`; full marks only for a correct proof using the right steps.
+FEEDBACK: A wrong arrangement scores 0 and gets the proof library's comparison display. No worked solution.
+KEYWORDS: Parsons problem, proof by contradiction, irrational numbers, logarithm, log base 2 of 3, distractor steps, STACK feature demo, university, introduction to proof
 
-KEYWORDS: Proof by contradiction; rational numbers as ratios of integers; the fundamental theorem of arithmetic (unique prime factorisation); parity of integers and even/odd squares; logarithm laws relating log base 2 of 3 to a fraction of integers., irrational proof, log base 2 of 3, log2(3) irrational, proof by contradiction, Parsons problem, rearrange proof steps, drag and drop proof, prime factorisation, rational numbers, logarithm proof, proof ordering
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

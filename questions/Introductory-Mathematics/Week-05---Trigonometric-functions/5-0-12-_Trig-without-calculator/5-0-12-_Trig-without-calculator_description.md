@@ -1,25 +1,9 @@
-GOAL (non-negotiable): Evaluate sine, cosine and tangent of obtuse angles (120° and 150°) exactly, without a calculator, by reducing them to acute reference angles and applying the sign of each function in the second quadrant.
-Kind of task: calculate
-What the course has taught: Trigonometric ratios of special angles (30°, 60°); the supplementary angle identity sin(180°−θ) = sin θ; cos(180°−θ) = −cos θ; tan θ = sin θ / cos θ; signs of trig functions in the second quadrant; exact surds such as √3/2 and 1/√3.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-12-(Trig-without-calculator).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Give the exact value of sin 120°.
-(2) Give the exact value of sin 150°.
-(3) Give the exact value of cos 120°.
-(4) Give the exact value of cos 150°.
-(5) Give the exact value of tan 120°.
-(6) Give the exact value of tan 150°.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer sqrt(3)/2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 1/2
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer -1/2
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer -sqrt(3)/2
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer -sqrt(3)
-Part 6: algebraic answer box; counts as right: any equivalent form; right answer -1/sqrt(3)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Give the exact sine, cosine and tangent of 120 and 150 degrees without a calculator.
+DESCRIPTION: Six fixed values to write down exactly: sin, cos and tan of 120 degrees and of 150 degrees. Six algebraic boxes, one per value.
+STRUCTURE: Six independent parts (a) to (f), each with its own input (`ans1` to `ans6`) and PRT (`prt1` to `prt6`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Algebraic equivalence against sqrt(3)/2, 1/2, -1/2, -sqrt(3)/2, -sqrt(3) and -1/sqrt(3) respectively, so any equivalent exact form (for instance -sqrt(3)/3 for the last) is accepted. Full mark or 0 per part.
+FEEDBACK: No specific mistakes recognised. The worked solution reduces each angle to its reference angle using 180 minus the angle, applies the sign in the second quadrant, and gets tan as sin over cos. Penalty 0.1.
+KEYWORDS: exact trigonometric values, special angles, obtuse angles, second quadrant, reference angle, sine, cosine, tangent, surds, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: Trigonometric ratios of special angles (30°, 60°); the supplementary angle identity sin(180°−θ) = sin θ; cos(180°−θ) = −cos θ; tan θ = sin θ / cos θ; signs of trig functions in the second quadrant; exact surds such as √3/2 and 1/√3., trigonometry, special angles, obtuse angle, second quadrant, sine, cosine, tangent, exact values, without calculator, supplementary angle, surds, 120 degrees, 150 degrees
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

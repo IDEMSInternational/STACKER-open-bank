@@ -1,27 +1,9 @@
-GOAL (non-negotiable): Find the largest and smallest values of a linear objective over the region bounded by three linear constraints, by evaluating the objective at the corner points where the constraint boundaries meet.
-Kind of task: calculate
-What the course has taught: linear programming; feasible region and corner points; solving two linear equations simultaneously; substituting into an objective function; comparing values to find maximum and minimum
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-2-5-(Linear-programming-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the maximum value of z, entered as an algebraic expression
-(2) the minimum value of z, entered as an algebraic expression
-RANDOMIZATION (negotiable): - d1: integer 1..5
-- d2: integer 1..5
-- f1: integer 1..5
-- f2: integer 1..5
-- f3: integer 1..5
-- g1: integer 1..5
-- g2: integer 1..5
-- g3: integer 1..5
-- h1: integer 1..5
-- h2: integer 1..5
-- h3: integer 1..5
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ss[3]
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ss[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Finding the maximum and minimum of a linear objective subject to three linear inequality constraints, by evaluating it at the points where the boundary lines meet.
+DESCRIPTION: The student is shown z = d1 x + d2 y and three inequalities (one upper bound with a negative-slope boundary, one with >= and one with <=, numbers filled in) and types the maximum and the minimum in two algebraic boxes. Two parts. Its code is identical to 7.2.4.
+STRUCTURE: Two independent parts: `ans1` (maximum) with `prt1`, `ans2` (minimum) with `prt2`.
+RANDOMIZATION: All eleven coefficients `d1`, `d2`, `f1` to `f3`, `g1` to `g3`, `h1` to `h3` are integers from 1 to 5, independent, no condition.
+ANSWER TESTS: `prt1` and `prt2` compare with the largest and smallest objective value at the three pairwise intersections of the boundary lines, by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution lists the lines, the three intersections, the objective value at each and the maximum and minimum.
+KEYWORDS: linear programming, feasible region, corner points, vertices, objective function, linear inequalities, simultaneous equations, maximum and minimum, introductory university mathematics
 
-KEYWORDS: linear programming; feasible region and corner points; solving two linear equations simultaneously; substituting into an objective function; comparing values to find maximum and minimum, linear programming, feasible region, corner points, maximum, minimum, objective function, simultaneous equations, constraints, vertices
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

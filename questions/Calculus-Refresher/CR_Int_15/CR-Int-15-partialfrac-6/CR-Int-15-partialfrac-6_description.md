@@ -1,15 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: -1-rand(3)
-- rdm3: rdm2-rand(2)-1
-- rdm4: integer 1..2
-- rdm5: integer 1..3
-- rdm6: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a rational function with three distinct linear factors in the denominator by partial fractions.
+DESCRIPTION: The student sees one rational function in x, the factored combined form of a/(x+b) + c/(x+d) + e/(x+f), and is asked for its indefinite integral. One part with one algebraic box, `ans1`, for the antiderivative with the constant c.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 2 to 5, `rdm2` -1 to -3 and `rdm3` one or two below `rdm2` (the three shifts, always distinct); `rdm4` 1 or 2, `rdm5` and `rdm6` 1 to 3 (the numerators).
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution sets up A, B and C over the three factors, clears denominators, states A, B and C, and integrates to three logarithms.
+KEYWORDS: partial fractions, distinct linear factors, three linear factors, integration of rational functions, logarithmic integral, indefinite integral, calculus refresher, first-year university calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

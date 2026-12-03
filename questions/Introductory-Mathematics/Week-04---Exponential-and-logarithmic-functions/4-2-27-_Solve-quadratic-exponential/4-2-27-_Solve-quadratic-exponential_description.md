@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Solve an exponential equation that becomes a quadratic in e^x by factoring, then take logarithms to find both real roots.
-Kind of task: calculate
-What the course has taught: exponential laws (e^{2x} = (e^x)^2); expanding and factoring quadratics; natural logarithm as inverse of e^x; solving for x from e^x = k.
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-27-(Solve-quadratic-exponential).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give one value of x, written as a natural log of a positive integer.; Give the second value of x, the other natural log root, in the same form. (answer boxes: ans1, ans2)
-RANDOMIZATION (negotiable): - aa: integer 2..4
-- bb: integer 5..9
-ANSWER TESTS (negotiable): Box ans1: algebraic answer box; counts as right: any equivalent form; right answer log(aa)
-Box ans2: algebraic answer box; counts as right: any equivalent form; right answer log(bb)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an equation that is a quadratic in e^x with two positive roots, giving both solutions as natural logarithms.
+DESCRIPTION: The student sees the expanded form of (e^x - p)(e^x - q) = 0 and enters the two solutions, one per box, each as ln of an integer. Two algebraic boxes, marked together.
+STRUCTURE: One part with two inputs, `ans1` and `ans2`, marked together by `prt1`.
+RANDOMIZATION: `aa` from 2 to 4 and `bb` from 5 to 9, so the roots are always distinct.
+ANSWER TESTS: `prt1` compares the set of the two answers with the set {`ta1`, `ta2`} = {ln(aa), ln(bb)} by algebraic equivalence, so order does not matter; the same root twice is marked wrong; 1 mark for both, nothing for one.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution substitutes y = e^x, factorises and takes logs of each root.
+KEYWORDS: quadratic in e^x, exponential equation, substitution, factorising, natural logarithm, two solutions, introductory mathematics, first-year university
 
-KEYWORDS: exponential laws (e^{2x} = (e^x)^2); expanding and factoring quadratics; natural logarithm as inverse of e^x; solving for x from e^x = k., quadratic exponential; solve exponential equation; substitution y = e^x; factorise quadratic in e^x; natural logarithm; two solutions; log equation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

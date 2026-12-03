@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether a learner can evaluate an improper integral of a power of the variable with a fractional exponent between 0 and 1, and recognise when it converges.
-Kind of task: calculate
-What the course has taught: improper integrals; power rule for integration; evaluating definite integrals with fractional exponents; convergence of improper integrals at 0
-Source: Topics/Calculus/Integration/Int_Reciprocal_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the improper integral of one over v to a fractional power from 0 to a bound, or enter 99999 if it cannot be evaluated.
-RANDOMIZATION (negotiable): - n1: integer 2..4
-- n2: (rand(3)+2)^(n1+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer if abs(J)>99999 then 99999 else J
-FEEDBACK (negotiable): mistake `int(v,v,0,n2)`, scores 0, hint: You integrated the variable itself rather than the reciprocal power in the integrand. Go back to the original function and apply the power rule to it.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate an improper integral from 0 of x to a negative fractional power, which converges at 0.
+DESCRIPTION: The student evaluates the integral from 0 to n2 of 1/x^(n1/(n1+1)) and types the value in one algebraic box `ans1`, or 99999 if it cannot be evaluated. With these draws the integral always converges, to an integer.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `n1` is an integer from 2 to 4, `n3` = n1 + 1, and `n2` is m^(n1+1) with m an integer from 2 to 4, so the answer is (n1 + 1) m.
+ANSWER TESTS: Node 0 gives 1 for algebraic equivalence with `correctanswer`. Node 1 compares the answer with `derivlimits`: 0 either way.
+FEEDBACK: A match at node 1 is told it may have differentiated instead; other wrong answers get no message. The worked solution evaluates the antiderivative at the limits.
+KEYWORDS: improper integral, convergence, fractional power, power rule, definite integral, integrable singularity, calculus
 
-KEYWORDS: improper integrals; power rule for integration; evaluating definite integrals with fractional exponents; convergence of improper integrals at 0, improper integral, reciprocal power, fractional exponent, convergence, power rule, definite integral, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

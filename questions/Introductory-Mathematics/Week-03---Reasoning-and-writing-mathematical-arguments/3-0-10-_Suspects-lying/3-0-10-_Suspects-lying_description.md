@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find which of several self-referential statements can all be true or false together, by checking how many liars each statement claims, so that only one consistent truth-teller remains.
-Kind of task: classify
-What the course has taught: truth-teller and liar logic; counting statements; consistency of self-referential claims; sets as answer lists
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-0-10-(Suspects-lying).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) how many suspects the police should release, as a single number
-(2) which suspects the police should release, entered as a list of letters
-RANDOMIZATION (negotiable): - Cases: one suspect telling the truth (statement A), two, three, four, and all five lying; only the case with exactly one truth-teller is consistent
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer [D]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Reason about mutually exclusive self-referential statements to decide who is telling the truth.
+DESCRIPTION: A logic puzzle: five suspects each claim a different number of liars among them (one to five). The student enters how many should be released (`ans1`, algebraic) and which ones, as a list of letters (`ans2`, algebraic).
+STRUCTURE: Two parts with separate PRTs (`prt1`, `prt2`); the second names the people counted in the first.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Part 1: algebraic equivalence with 1. Part 2: the answer list, turned into a set, must equal the set containing D.
+FEEDBACK: No mistakes are recognised. The worked solution argues that the claims are mutually exclusive, so exactly one can be true, and only D's claim fits.
+KEYWORDS: logic puzzle, truth tellers and liars, self-reference, logical reasoning, consistency, mathematical reasoning, introductory university mathematics
 
-KEYWORDS: truth-teller and liar logic; counting statements; consistency of self-referential claims; sets as answer lists, suspects lying; truth tellers; liars; logic puzzle; self-referential statements; police; reasoning; consistency; counting liars
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

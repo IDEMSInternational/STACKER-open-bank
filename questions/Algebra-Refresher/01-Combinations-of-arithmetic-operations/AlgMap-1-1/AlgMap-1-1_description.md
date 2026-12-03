@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Evaluate a sum that includes a bracketed negative term by turning it into a subtraction, then give the result as one whole number.
-Kind of task: calculate
-What the course has taught: integer arithmetic; subtraction as adding an opposite; handling a negative inside brackets; reading a result that may be negative
-Source: Algebra-Refresher/01-Combinations-of-arithmetic-operations/AlgMap-1-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Work out a plus the negative of b, where a and b are whole numbers from 1 to 16, and type the value as one integer.
-RANDOMIZATION (negotiable): - a: ev(rand(16)+1,simp)
-- b: ev(rand(16)+1,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer p
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises adding a negative integer by rewriting it as a subtraction.
+DESCRIPTION: The student sees a sum of a positive integer and a bracketed negative integer, a + (-b), and types its value as a single integer in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` marked by one tree `prt1`.
+RANDOMIZATION: `a` and `b` are each drawn from the integers 1 to 16, independently, so the result `p` = a - b can be positive, zero or negative.
+ANSWER TESTS: The answer `ta` is the integer a - b. Node 0 uses EqualComAss with simplification off, so only the integer itself (up to order) earns full marks.
+FEEDBACK: An answer that is algebraically equal but still contains an operation, such as a-b typed literally, gets 0 and a message that a single integer is wanted. Any other wrong answer gets 0 with no message. The worked solution restates adding a negative as subtracting and shows the value. Penalty 0.1.
+KEYWORDS: integer arithmetic, adding a negative number, subtraction, sign rules, directed numbers, algebra refresher, secondary school, university bridging
 
-KEYWORDS: integer arithmetic; subtraction as adding an opposite; handling a negative inside brackets; reading a result that may be negative, bracketed negative, subtracting an integer, opposite of a number, whole-number result, arithmetic warm-up, sign handling, combined operations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

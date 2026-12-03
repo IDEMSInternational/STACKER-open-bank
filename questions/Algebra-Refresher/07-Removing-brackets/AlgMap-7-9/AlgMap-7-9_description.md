@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Multiply out a product of three two-term brackets in x, y and z so that no brackets remain.
-Kind of task: calculate
-What the course has taught: expanding brackets; distributive law; multiplying two binomials; collecting like terms; product of three factors; commutativity and ordering of terms; the rule of focusing on two brackets at a time
-Source: Algebra-Refresher/07-Removing-brackets/AlgMap-7-9.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Multiply out the product of the three brackets into one polynomial with no brackets left.
-RANDOMIZATION (negotiable): - a: integer 1..4
-- b: integer 1..4
-- c: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand((a*x-y)*(b*y-z)*(c*z-x))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of three two-term brackets in x, y and z.
+DESCRIPTION: The student sees (ax − y)(by − z)(cz − x) and enters the fully expanded polynomial in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `a`, `b`, `c` are drawn independently from 1 to 4.
+ANSWER TESTS: Node 0 compares `ans` with `ta`, the expanded polynomial, by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta`, catching an unexpanded answer. The word expand is forbidden.
+FEEDBACK: An equivalent but unexpanded answer scores 0 with a message to multiply out the brackets. The general feedback expands the last two brackets first, then multiplies by the first. Penalty 0.1.
+KEYWORDS: expanding brackets, product of three factors, distributive law, removing brackets, polynomials in several variables, algebra refresher, pre-university
 
-KEYWORDS: expanding brackets; distributive law; multiplying two binomials; collecting like terms; product of three factors; commutativity and ordering of terms; the rule of focusing on two brackets at a time, expand brackets; removing brackets; triple product of brackets; three binomials; multiply out three brackets; polynomial expansion; algebra refresher; cubic expansion; distributive law; like terms
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

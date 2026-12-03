@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Rewrite a monic quadratic x^2 + bx + c in completed square form, then use that form to find its roots.
-Kind of task: calculate
-What the course has taught: completing the square; expanding a squared bracket; halving the x coefficient; solving a quadratic by taking square roots; real and repeated roots
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-2-9-(Solve-by-completing-the-square-x^2-bx+c).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the quadratic in completed square form (x plus half the x coefficient, squared, plus a constant).
-(2) Using the completed square form, list all solutions of the quadratic as a set, entering a repeated root twice.
-RANDOMIZATION (negotiable): - bb: integer -19..-1 step 2
-- cc: integer -9..9, not 0
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: completed square; right answer (x+bb/2)^2+cc-(bb/2)^2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer solve(quad,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student completes the square for x^2 + b x + c with b odd and negative, then solves the equation.
+DESCRIPTION: The student writes the completed square form in `ans1`, then the solutions as a list of equations [x = ..., x = ...] in `ans2`. Two parts.
+STRUCTURE: Two parts, `prt1` and `prt2`, marked independently.
+RANDOMIZATION: `bb` is an odd integer from -19 to -1; `cc` an integer -9 to 9, not 0.
+ANSWER TESTS: `prt1`: CompSquare in x against `ta1` = (x + `bb`/2)^2 + `cc` - (`bb`/2)^2. `prt2`: set of `ans2` equal to set of `ta2` from solve. 1 mark each.
+FEEDBACK: Only the tests' own feedback. The worked solution completes the square but does not solve.
+KEYWORDS: completing the square, solving quadratic equations, fractional coefficients, surds, roots, algebra, introductory university mathematics
 
-KEYWORDS: completing the square; expanding a squared bracket; halving the x coefficient; solving a quadratic by taking square roots; real and repeated roots, completing the square, quadratic, complete the square, x squared plus bx plus c, solve quadratic, roots, vertex form, half the coefficient
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

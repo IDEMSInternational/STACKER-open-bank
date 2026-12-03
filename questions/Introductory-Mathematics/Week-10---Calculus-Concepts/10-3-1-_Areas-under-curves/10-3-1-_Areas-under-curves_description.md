@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Understand how left and right Riemann sums approximate the area under y = x² on [0, 6] and how these approximations change as the number of rectangles grows.
-Kind of task: interpret
-What the course has taught: Area under a curve; Riemann sums (left and right endpoints); rectangle width as interval length divided by n; convergence of approximations as n increases
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-1-(Areas-under-curves).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): (none)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Introduce the area under a curve and its approximation by left and right sums of rectangles, before integration is defined.
+DESCRIPTION: An expository page with nothing to answer. It explains that integration is linked to areas, shows a JSXGraph picture of the shaded area under y = x^2 from x = 0 to x = 6, defines left and right sums with n rectangles of width 6/n, and gives an interactive applet with a slider for n (3 to 100) that draws both sets of rectangles and prints the left and right sum values, with checkboxes to show or hide each.
+STRUCTURE: No inputs and no PRTs: a reading and exploration item, the first of a sequence (the following Riemann sum questions refer to its slider).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: None: there is nothing to submit.
+FEEDBACK: None; the general feedback is a single full stop, so there is no worked solution.
+KEYWORDS: area under a curve, Riemann sum, left sum, right sum, rectangles, approximation, introduction to integration, JSXGraph applet, calculus, introductory university mathematics
 
-KEYWORDS: Area under a curve; Riemann sums (left and right endpoints); rectangle width as interval length divided by n; convergence of approximations as n increases, area under curve, left sum, right sum, Riemann sum, rectangles, integration, x squared, approximation, limit of sums, calculus introduction
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

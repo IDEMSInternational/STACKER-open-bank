@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Given one term of an arithmetic sequence and its common difference, find a later term by adding the difference the right number of times.
-Kind of task: calculate
-What the course has taught: arithmetic sequences; the nth term formula u_n = a + (n-1)d; common difference; counting the steps between two term positions
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-9-(Write-arithmetic-sequence-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the term u_n, given u_m and the common difference d, as an expression in the given numbers
-RANDOMIZATION (negotiable): - aval: 2*rand(6)-5
-- mval: integer 3..4
-- d_magnitude: integer 1..7
-- d_sign: 2*rand(2)-1
-- nval: mval + rand(4) + 2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aval + nproductval
-FEEDBACK (negotiable): mistake `term_nval+dval`, scores 0, hint: Hint: this adds only one step of d. Count how many steps separate u_m from u_n, which is n minus m, not one more.; mistake `term_mval+(mval-nval)*dval`, scores 0, hint: Hint: the sign is reversed. Going from u_m forward to u_n means adding d, so the number of steps is n minus m, positive.; mistake `dval*nval`, scores 0, hint: Hint: this multiplies n by d and ignores the starting term entirely. Start from the known term u_m and add d for each step taken.; mistake `term_nval-dval`, scores 0, hint: Hint: this subtracts d, moving backwards by one step. The question asks for a term further along, so d should be added, and the count of steps is n minus m.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a later term of an arithmetic sequence from one given term and the common difference.
+DESCRIPTION: The student is given u_m and the common difference d and types the value of u_n, a number, in one algebraic box.
+STRUCTURE: One part: box `ans1`, tree `prt1` with five nodes.
+RANDOMIZATION: `aval` (the first term) is an odd integer from −5 to 5; `mval` is 3 or 4; `dval` is a nonzero integer from −7 to 7; `nval` is 2 to 5 more than `mval`.
+ANSWER TESTS: `term_nval` = aval + (nval − 1)·dval; algebraic equivalence gives full marks.
+FEEDBACK: Four recognised mistakes, each scoring 0 with an explanation: one difference too many, the steps counted backwards (m − n), n times d alone, and one difference too few. The worked solution counts the n − m steps and adds that many differences.
+KEYWORDS: arithmetic sequence, nth term, common difference, later term, counting steps, arithmetic progression, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; the nth term formula u_n = a + (n-1)d; common difference; counting the steps between two term positions, arithmetic sequence, nth term, common difference, later term, write arithmetic sequence, u_n, step count, linear sequence
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

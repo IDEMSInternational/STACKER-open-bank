@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Rewrite a quadratic ax^2+bx+c in completed square form, then use that form to find its roots, including a repeated root listed twice.
-Kind of task: calculate
-What the course has taught: completing the square; factoring out a leading coefficient; solving quadratics from vertex form; repeated roots; the quadratic formula as a check
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-2-11-(Solve-by-completing-the-square-ax^2+bx+c).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the quadratic in completed square form a(x+p)^2+q, entering the expression.
-(2) Using the completed square form, solve the quadratic for x and enter the solutions as a list.
-RANDOMIZATION (negotiable): - c: one of -1, 1, 5, -5, 7, -7
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: completed square; right answer a*(x+b/(2*a))^2+c-a*(b/(2*a))^2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer solve(quad,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student completes the square for a x^2 + b x + c and uses it to solve the equation.
+DESCRIPTION: The student writes the quadratic in completed square form in `ans1`, then enters its solutions as a list of equations [x = ..., x = ...] in `ans2`. Two parts.
+STRUCTURE: Two parts; the second uses the first's form but is marked independently by `prt2`.
+RANDOMIZATION: `a` is 2 or 3, `b` = `a` times 1 to 3, `c` from -7, -5, -1, 1, 5, 7. The roots `ta2` come from solve.
+ANSWER TESTS: `prt1`: CompSquare in x against `quad`. `prt2`: set of `ans2` equal to set of `ta2`, the equations x = root, by algebraic equivalence. 1 mark each.
+FEEDBACK: Only the test's own feedback. The worked solution covers completing the square only, not the solving.
+KEYWORDS: completing the square, solving quadratic equations, vertex form, surds, roots of a quadratic, algebra, introductory university mathematics
 
-KEYWORDS: completing the square; factoring out a leading coefficient; solving quadratics from vertex form; repeated roots; the quadratic formula as a check, completing the square; complete the square; vertex form; quadratic roots; solve quadratic; ax^2+bx+c; repeated root; STACK quadratic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

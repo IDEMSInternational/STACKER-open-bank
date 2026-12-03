@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find how many orderings exist for a list of n distinct attractions, by recognising the count as n factorial.
-Kind of task: calculate
-What the course has taught: permutations of distinct objects; factorial notation; the multiplication principle (n choices, then n-1, and so on down to 1); equivalent algebraic forms of n!.
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-6-(Tourist-itineraries-permutations).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of possible orderings of the n attractions as an algebraic expression, such as n!.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count the orderings of n distinct objects as n!.
+DESCRIPTION: A tourist has n different attractions to visit in Edinburgh and the student gives the number of possible visiting orders in one algebraic box `ans2`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `n` is drawn from 2 to 12; `ta2` = n!; `prod2` is the product n(n-1)...1 for the worked solution.
+ANSWER TESTS: `ans2` against `ta2` by algebraic equivalence; n!, the product or the number are all right.
+FEEDBACK: No specific mistakes are recognised. The worked solution counts n choices, then n-1, and so on, and shows n! as a product and as a number. Penalty 0.1.
+KEYWORDS: permutations, orderings, arrangements of distinct objects, factorial, multiplication principle, counting, introductory university mathematics
 
-KEYWORDS: permutations of distinct objects; factorial notation; the multiplication principle (n choices, then n-1, and so on down to 1); equivalent algebraic forms of n!., factorial; permutations; orderings; arrangements of distinct objects; tourist itinerary; attractions; n!; counting orders
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

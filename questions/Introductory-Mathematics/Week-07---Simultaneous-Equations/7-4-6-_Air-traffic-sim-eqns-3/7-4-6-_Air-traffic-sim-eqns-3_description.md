@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Find the intersection point of two straight-line paths by solving a pair of linear equations simultaneously, giving the answer as a list of x and y values.
-Kind of task: calculate
-What the course has taught: simultaneous linear equations; elimination and substitution; intersection of two lines; reading a point as x and y coordinates
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-4-6-(Air-traffic-sim-eqns-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the coordinates of the point where the two linear paths meet, written as a list [x=…, y=…].
-RANDOMIZATION (negotiable): - a1: integer 1..5
-- a2: integer 1..5
-- a3: integer 1..5
-- b1: integer 1..5
-- b2: integer 1..5
-- b3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve two linear equations simultaneously to find where two straight paths cross.
+DESCRIPTION: A word problem about two aircraft on straight-line paths a1 x - a2 y = a3 and b1 x + b2 y = b3; the student enters the crossing point as [x=..., y=...] in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: Six integer coefficients from 1 to 5; a unique solution in every draw.
+ANSWER TESTS: The set of equations from `ans1` against the set from `ta1`, algebraic equivalence; any order of the two equations, no decimals, must be a list.
+FEEDBACK: No mistakes are recognised. The worked solution states the system and the answer.
+KEYWORDS: simultaneous equations, linear equations, point of intersection, elimination, substitution, word problem, introductory algebra, Introductory Mathematics week 7
 
-KEYWORDS: simultaneous linear equations; elimination and substitution; intersection of two lines; reading a point as x and y coordinates, simultaneous equations, linear equations, intersection of lines, elimination, substitution, air traffic, aircraft paths, crash point, two unknowns, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

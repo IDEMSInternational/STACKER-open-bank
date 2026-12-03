@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise that removing a closed-end interval from a half-open interval leaves an open interval, and write the result as an inequality.
-Kind of task: interpret
-What the course has taught: set difference, interval notation, open and closed endpoints, converting interval notation to inequalities
-Source: Topics/Sets/Set_Interval_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the set (a, b] minus [c, 55) as an inequality in x, with the endpoint c excluded from the answer's upper bound.
-RANDOMIZATION (negotiable): - n1: integer 20..31 step 1
-- n2: integer 11..19 step 1
-- n3: integer 1..9 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer x>n3 and x<n2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the difference of two intervals as a pair of inequalities.
+DESCRIPTION: The student expresses (n3, n1] with [n2, 55) removed as inequalities in x, in the algebraic box `ans1`.
+STRUCTURE: One part, one box.
+RANDOMIZATION: `n3` from 1 to 9, `n2` from 11 to 19, `n1` from 20 to 31, so the result is always the open interval (n3, n2).
+ANSWER TESTS: AlgEquiv to x > n3 and x < n2; right or wrong.
+FEEDBACK: No mistake feedback. The worked solution explains which values remain and why n2 is excluded.
+KEYWORDS: intervals, set difference, open interval, half-open interval, inequalities, interval notation, sets, pre-calculus, first-year university
 
-KEYWORDS: set difference, interval notation, open and closed endpoints, converting interval notation to inequalities, set difference, interval notation, backslash, half-open interval, closed interval, express as interval, inequality, sets
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

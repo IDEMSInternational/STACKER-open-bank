@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Derive, from the addition formulas for cosine, the sum-to-product forms of cos C plus cos D and cos C minus cos D.
-Kind of task: justify
-What the course has taught: compound-angle formulas for cosine; adding and subtracting the expansions of cos(A+B) and cos(A−B); sum-to-product identities; substituting A and B in terms of C and D; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/PT-5-10-(Sum-of-cosines).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Turn the sum of two cosines into a product of two cosines, using the compound-angle formulas.
-(2) Turn the difference of two cosines into a product of two sines, using the compound-angle formulas.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 2*cos((C+D)/2)*cos((C-D)/2)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer -2*sin((C+D)/2)*sin((C-D)/2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Derive the sum-to-product formulas for cos C + cos D and cos C - cos D from the compound-angle formulas.
+DESCRIPTION: Using cos(A ± B), the student writes cos C + cos D as a product of cosines and cos C - cos D as a product of sines, in two algebraic boxes in C and D.
+STRUCTURE: Two independent parts, `prt1` and `prt2`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Each tree first checks equivalence with the key (2 cos((C+D)/2) cos((C-D)/2), and -2 sin((C+D)/2) sin((C-D)/2)) for no marks, then replaces the two half-angle factors by placeholders and requires the result to equal the placeholder product for full marks.
+FEEDBACK: An equivalent answer not in product form gets 0 and "Your answer can be simplified."; a non-equivalent answer gets 0 with no message. The worked solution adds and subtracts the two compound-angle expansions and substitutes C = A + B, D = A - B.
+KEYWORDS: sum-to-product identities, compound angle formulas, trigonometric identities, cosine, introductory mathematics
 
-KEYWORDS: compound-angle formulas for cosine; adding and subtracting the expansions of cos(A+B) and cos(A−B); sum-to-product identities; substituting A and B in terms of C and D; equivalent algebraic forms, sum of cosines; sum to product; product of cosines; product of sines; compound angle; cos(A+B); cos(A-B); trigonometric identity; half-angle substitution; trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

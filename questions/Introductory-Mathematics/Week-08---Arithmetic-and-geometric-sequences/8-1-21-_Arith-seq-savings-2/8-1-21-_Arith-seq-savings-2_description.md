@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Work out how many whole years a monthly saving that grows by a fixed amount each month takes to reach a target, by turning the yearly rises into monthly steps and finding the month in an arithmetic sequence.
-Kind of task: calculate
-What the course has taught: arithmetic sequences; nth term formula u_n = a + (n-1)d; converting yearly rates to monthly rates; rounding to the nearest whole number
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-21-(Arith-seq-savings-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Number of years, to the nearest whole year, until Alice's monthly saving reaches the target amount.
-RANDOMIZATION (negotiable): - earn1: 1000*(1+rand(20))
-- salincy: 100*(1+rand(15))
-- expy1: 1000*(1+rand(13))
-- expincy: 100*(1+rand(9))
-- save: 1000*(1+rand(20))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(months/12)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Model monthly savings that change steadily as an arithmetic sequence and find when they reach a target.
+DESCRIPTION: A word problem: Alice's first monthly salary, its yearly rise, her expenses and their yearly rise are given; the student types how many years, to the nearest year, until she saves a given amount per month, in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1`.
+RANDOMIZATION: Salary `earn1` 1000 to 20000, its rise `salincy` 100 to 1500 a year, expenses `expy1` 1000 to 13000, their rise `expincy` 100 to 900 a year, target `save` 1000 to 20000, all in round steps; no condition links them.
+ANSWER TESTS: The rounded number of years from the arithmetic sequence of monthly savings, equivalent value only.
+FEEDBACK: No specific feedback; the worked solution spreads the yearly rises over months, forms the savings sequence and solves for n.
+KEYWORDS: arithmetic sequence, word problem, savings, salary and expenses, nth term, rounding, sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; nth term formula u_n = a + (n-1)d; converting yearly rates to monthly rates; rounding to the nearest whole number, arithmetic sequence; savings; salary; expenses; monthly saving; nth term; years to save; rounding; word problem; Alice
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

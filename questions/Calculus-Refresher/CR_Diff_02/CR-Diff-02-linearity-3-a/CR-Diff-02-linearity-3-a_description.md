@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate the square root of a constant times a variable, using the rule that a constant factor passes through the derivative and that a square root is a power one half.
-Kind of task: calculate
-What the course has taught: linearity of differentiation; constant multiple rule; power rule for fractional exponents; index laws for square roots; chain rule on a power of a linear expression
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-3-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the square root of the product of a constant and v with respect to v, giving the answer as an expression in p and v
-RANDOMIZATION (negotiable): - rdm1: integer 2..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/(rdm1^(1/2))`, scores 0, hint: The derivative of a constant multiple: a factor a in front of f(x) stays in front after differentiating, so do not divide it out. Check whether the constant factor from the square root has been dropped.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate the square root of a constant times y by writing it as a constant times y^(1/2).
+DESCRIPTION: The student finds d/dy of sqrt(n·y) for a random integer n; one part, one algebraic box `ans1`. The text suggests expanding the power first. Typing diff is forbidden.
+STRUCTURE: One part with one input, marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is an integer from 2 to 7; the variable is always y.
+ANSWER TESTS: The Diff answer test (with respect to `v`) against diff(p,v), that is sqrt(n)/(2 sqrt(y)) in any equivalent form, scores 1.
+FEEDBACK: One mistake scores 0: the answer missing the factor sqrt(n), with a reminder that a constant factor stays in front. The worked solution rewrites the root as sqrt(n)·y^(1/2), then uses the power rule. Penalty 0.1.
+KEYWORDS: derivative of square root, constant multiple rule, linearity of differentiation, power rule, fractional index, laws of indices, calculus refresher
 
-KEYWORDS: linearity of differentiation; constant multiple rule; power rule for fractional exponents; index laws for square roots; chain rule on a power of a linear expression, derivative of square root; linearity; constant multiple rule; differentiate sqrt; power rule fractional index; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

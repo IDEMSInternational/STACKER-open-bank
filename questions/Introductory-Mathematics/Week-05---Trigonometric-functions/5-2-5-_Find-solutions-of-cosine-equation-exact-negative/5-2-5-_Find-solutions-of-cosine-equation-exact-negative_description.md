@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the two angles in a given range whose cosine equals a negative exact value, using the second and third quadrants.
-Kind of task: calculate
-What the course has taught: cosine of standard angles; reference angle; quadrant signs of cosine; reading solutions from a range 0 to 360 degrees
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-5-(Find-solutions-of-cosine-equation-exact-negative).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: list all solutions of cos x = a negative exact value with 0 < x < 360 degrees, entered as a list of x = values
-RANDOMIZATION (negotiable): - ang: one of -1/2, -1/sqrt(2), -sqrt(3)/2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [x=soln1,x=soln2]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve cos x = k for a standard negative exact value k, finding both solutions between 0° and 360°.
+DESCRIPTION: The student is shown an equation cos x = k with k negative and types all solutions in (0°, 360°) as a list such as [x=120, x=240] in one box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1`.
+RANDOMIZATION: `ang` is drawn from −1/2, −1/√2 and −√3/2, giving solution pairs 120 and 240, 135 and 225, or 150 and 210 degrees.
+ANSWER TESTS: The answer `ta1` is [x=soln1, x=soln2] with `soln1` = 180 − reference angle and `soln2` = 180 + reference angle; both lists are turned into sets and compared by algebraic equivalence, so order does not matter.
+FEEDBACK: No specific mistakes are recognised; a wrong list scores 0. Penalty 0.1. The worked solution finds the reference angle from the positive value and uses the second and third quadrants.
+KEYWORDS: trigonometric equations, solving cos x = k, negative cosine, exact values, reference angle, quadrants, 0 to 360 degrees, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: cosine of standard angles; reference angle; quadrant signs of cosine; reading solutions from a range 0 to 360 degrees, cosine equation, negative cosine, exact values, second and third quadrant, solutions in range, trigonometric equation, 360 degrees, reference angle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

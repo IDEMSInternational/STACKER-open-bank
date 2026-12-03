@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Add two cubic polynomials with random integer coefficients by collecting like terms and writing the sum in simplified form.
-Kind of task: calculate
-What the course has taught: polynomial terms and degrees; collecting like terms; adding coefficients of matching powers of x; constant terms; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-0-7-(Addition-of-Polynomials).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write P(x) + Q(x) as a single simplified polynomial in x, given P(x) and Q(x) as cubics.
-RANDOMIZATION (negotiable): - a0: integer 1..10
-- a1: integer 1..10
-- a2: integer 1..10
-- a3: integer 1..10
-- b0: integer 1..10
-- b1: integer 1..10
-- b2: integer 1..10
-- b3: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer px + qx
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Add two polynomials by collecting like terms.
+DESCRIPTION: The student sees two cubics P(x) and Q(x) with positive coefficients and types P(x)+Q(x) into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `a0` to `a3` and `b0` to `b3` are integers 1 to 10.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` = px+qx by AlgEquiv; any equivalent form scores.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution writes the sum and the collected result.
+KEYWORDS: adding polynomials, like terms, collecting terms, polynomials, algebra, introductory university mathematics
 
-KEYWORDS: polynomial terms and degrees; collecting like terms; adding coefficients of matching powers of x; constant terms; algebraic equivalence of expressions, polynomial addition; adding polynomials; like terms; collect like terms; cubic polynomial; P(x)+Q(x); algebra introduction; week 2 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

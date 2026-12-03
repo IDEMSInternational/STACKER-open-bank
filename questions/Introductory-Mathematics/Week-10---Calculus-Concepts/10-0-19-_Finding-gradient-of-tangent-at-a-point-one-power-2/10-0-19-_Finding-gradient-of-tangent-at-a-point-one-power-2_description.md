@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the gradient of a tangent to a power curve at a given point by taking the limit of the difference quotient.
-Kind of task: calculate
-What the course has taught: limit of a difference quotient; derivative as gradient of tangent; expanding polynomial powers (binomial expansion for squares and cubes); evaluating limits as h tends to 0.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-19-(Finding-gradient-of-tangent-at-a-point-one-power-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the gradient of the tangent to y = x to a power (2 or 3) at a stated point, as an algebraic expression.
-RANDOMIZATION (negotiable): - pp: one of 2, 3
-- xx: integer 1..20
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(lim2,h=0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the gradient of the tangent to y = x^2 or y = x^3 at a point by taking the limit of the difference quotient.
+DESCRIPTION: The student sees f(x) = x^pp and a point (xx, yy) on the curve and types the gradient of the tangent there into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `pp` is 2 or 3; `xx` is an integer from 1 to 20; `yy` is its function value.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1`, the expanded difference quotient `lim2` at h = 0, equal to pp times xx^(pp-1).
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution goes through the difference quotient step by step and lets h tend to 0.
+KEYWORDS: gradient of a tangent, derivative at a point, first principles, difference quotient, limit definition of the derivative, x squared, x cubed, calculus, introductory university mathematics
 
-KEYWORDS: limit of a difference quotient; derivative as gradient of tangent; expanding polynomial powers (binomial expansion for squares and cubes); evaluating limits as h tends to 0., tangent gradient, difference quotient, first principles, derivative at a point, power function, limit definition, x squared, x cubed, calculus introduction
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

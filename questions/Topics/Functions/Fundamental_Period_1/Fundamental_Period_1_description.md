@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the fundamental period of a cosine function whose argument is a multiple of pi times x, by reading off how the frequency scales the period.
-Kind of task: calculate
-What the course has taught: periodic functions; fundamental period; period of cos(kx); argument scaling; equivalent algebraic forms of a fraction
-Source: Topics/Functions/Fundamental_Period_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the fundamental period P of the function f(x) = n1 cos(n2 pi x), entered as an algebraic expression (any equivalent form is accepted).
-RANDOMIZATION (negotiable): - n1: integer -9..-2 step 1
-- n2: integer 3..9 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 2/n2
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the fundamental period of a cosine whose argument is a multiple of pi x.
+DESCRIPTION: The student sees f(x) = A cos(k pi x) and types its fundamental period in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one node.
+RANDOMIZATION: The amplitude `n1` is an integer from -9 to -2; the frequency `n2` is an integer from 3 to 9. The key is 2/`n2`.
+ANSWER TESTS: `ans1` is compared with 2/`n2` by algebraic equivalence; the answer must be in lowest terms and exact.
+FEEDBACK: No mistakes are recognised. The worked solution finds P from k pi (x + P) = k pi x + 2 pi.
+KEYWORDS: fundamental period, periodic function, cosine, period of cos(kx), trigonometric functions, pre-calculus, A-level
 
-KEYWORDS: periodic functions; fundamental period; period of cos(kx); argument scaling; equivalent algebraic forms of a fraction, fundamental period; periodic function; cosine; period of cos(bx); pi x; trigonometric period; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Compute the probability of exactly a given number of successes in a fixed number of independent trials, using the binomial formula, and give the result to two significant figures.
-Kind of task: calculate
-What the course has taught: binomial distribution; binomial coefficient (n choose r); probability of exactly r successes; independence of trials; significant figures
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-4-9-(Find-Binomial-probability-4).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the probability that the boxer wins exactly the stated number of matches out of the sample, as a decimal to two significant figures.
-RANDOMIZATION (negotiable): - perc: 0.01*(50+rand(50))
-- nn: integer 5..12
-- xx: integer 1..min(8, nn), never more than nn
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: rounded to 2 significant figures; right answer binomial(nn,xx)*perc^xx*(1-perc)^(nn-xx)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute a binomial probability P(X = k) for a boxer's wins and give it to two significant figures.
+DESCRIPTION: A boxer wins a given percentage of matches; over a sample of matches the student finds the probability of exactly a given number of wins, entered as a decimal to exactly two significant figures in `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `perc` is 0.50 to 0.99 in steps of 0.01; `nn` is an integer from 5 to 12; `xx` is from 1 to the smaller of 8 and `nn`.
+ANSWER TESTS: `prt1`: NumSigFigs with 2 significant figures against the exact `ta1`; full marks or none.
+FEEDBACK: Only the test's automatic messages. Penalty 0.1. The worked solution defines X as the number of wins, states X ~ B(n, p) and evaluates the formula.
+KEYWORDS: binomial distribution, binomial probability, probability mass function, exactly k successes, significant figures, introductory statistics, introductory university mathematics
 
-KEYWORDS: binomial distribution; binomial coefficient (n choose r); probability of exactly r successes; independence of trials; significant figures, binomial probability; exactly k successes; binomial distribution; nCr; win rate; significant figures; probability mass function; B(n,p)
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

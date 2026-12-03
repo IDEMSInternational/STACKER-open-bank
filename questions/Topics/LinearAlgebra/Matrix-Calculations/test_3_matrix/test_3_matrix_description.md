@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Multiply two 2×2 integer matrices using the row-by-column rule, and avoid confusing the product with the entrywise product or the sum.
-Kind of task: calculate
-What the course has taught: matrix multiplication; row-by-column scalar product; difference between matrix product and entrywise product; matrix addition
-Source: Topics/LinearAlgebra/Matrix-Calculations/test_3_matrix.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the product A.B as a matrix.
-RANDOMIZATION (negotiable): - A: ev(rand(matrix([5,5],[5,5]))+matrix([2,2],[2,2]),simp)
-- B: ev(rand(matrix([5,5],[5,5]))+matrix([2,2],[2,2]),simp)
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer ev(A.B,simp)
-FEEDBACK (negotiable): mistake `ev(A*B,simp)`, scores 0, hint: Entrywise multiplication is not matrix multiplication. Each entry of the product comes from combining a whole row with a whole column, not from two matching entries.; mistake `A+B`, scores 0, hint: You have given the sum instead of the product. Work out the product by taking row-by-column scalar products.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises multiplying two 2x2 matrices and not confusing the product with the entrywise product or the sum.
+DESCRIPTION: The student sees two 2x2 matrices A and B with entries from 2 to 6 and enters A.B in a 2x2 matrix input `ans1`.
+STRUCTURE: One part, one input, one PRT `prt1` with three nodes.
+RANDOMIZATION: Each entry of `A` and `B` is an integer from 2 to 6.
+ANSWER TESTS: AlgEquiv against `TA`, the matrix product.
+FEEDBACK: The entrywise product (`TB`) and the sum A + B are each recognised with a message; both score 0. Penalty 0.1. The worked solution recalls that entry (i,j) is the scalar product of row i of A and column j of B and shows the sums of products before simplifying.
+KEYWORDS: matrix multiplication, matrix product, row by column, entrywise product, Hadamard product, 2x2 matrices, linear algebra, first-year university
 
-KEYWORDS: matrix multiplication; row-by-column scalar product; difference between matrix product and entrywise product; matrix addition, matrix multiplication; matrix product; row by column; 2x2 matrices; entrywise product; matrix calculations; linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify a product of two sine expressions, using that sin(-t) = -sin t and the identity sin²t + cos²t = 1, to write it purely in cos t.
-Kind of task: interpret
-What the course has taught: odd and even trigonometric functions; the Pythagorean identity sin²t + cos²t = 1; expanding and factorising products; difference of two squares
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-11-(Product-of-1-plus-sine).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the product (1 + sin t)(1 + sin(-t)) as an expression in cos t alone.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer cos(t)^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify (1+sin t)(1+sin(−t)) to cos²t using that sine is odd and the Pythagorean identity.
+DESCRIPTION: The student rewrites the product (1+sin t)(1+sin(−t)) using only cos t and types one algebraic expression.
+STRUCTURE: One part, one box `ans1`, one tree `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ta1` is cos(t)^2. The first node checks algebraic equivalence; the second checks the form up to order (EqualComAss) and gives the mark.
+FEEDBACK: An equivalent but unreduced answer, such as (1+sin t)(1−sin t) or 1−sin²t, scores 0 with a message that it can be reduced; a non-equivalent answer scores 0 with no message. Penalty 0.1. The worked solution is a one-line chain of identities.
+KEYWORDS: trigonometric identities, odd function, sin(-t), Pythagorean identity, difference of two squares, simplify, cos squared, introductory mathematics, secondary school
 
-KEYWORDS: odd and even trigonometric functions; the Pythagorean identity sin²t + cos²t = 1; expanding and factorising products; difference of two squares, product of 1 plus sine; sin(-t) odd function; Pythagorean identity; rewrite in cos t; trigonometric simplification; difference of squares; Week 05 trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Solve an exponential equation in which the unknown appears in both the exponent and the base-linked exponent, by taking natural logarithms of both sides and then isolating x.
-Kind of task: calculate
-What the course has taught: laws of logarithms (power rule, ln of a power); expanding brackets and rearranging a linear equation in x; exponential equations; solving for x with ln of integer constants.
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-23-(Take-natural-logs).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give x as an exact expression in ln(2), ln(3) style terms, equivalent to the solution of the equation.
-RANDOMIZATION (negotiable): - a: integer 2..3
-- b: integer 2..3, not a
-- alp: integer 1..10
-- bet: integer 1..5
-- gam: integer 1..10
-- del: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (-del*ln(b) - bet*ln(a))/(alp*ln(a) - gam*(ln(b)))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an exponential equation with different bases by taking natural logarithms of both sides and solving the linear equation in x.
+DESCRIPTION: The student sees an equation of the form 2^(px + q) = 3^(rx - s) (or with bases swapped) and enters x exactly, in terms of ln(2) and ln(3), in one algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: `a` is 2 or 3 and `b` the other; `alp` and `gam` from 1 to 10, `bet` and `del` from 1 to 5. The denominator of the solution never vanishes because ln(2)/ln(3) is irrational.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` = (-del ln b - bet ln a)/(alp ln a - gam ln b) by algebraic equivalence for 1 mark.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution takes logs, applies the power law and rearranges to the answer.
+KEYWORDS: exponential equation, taking logarithms, natural logarithm, power law, different bases, linear equation, solve for x, introductory mathematics, first-year university
 
-KEYWORDS: laws of logarithms (power rule, ln of a power); expanding brackets and rearranging a linear equation in x; exponential equations; solving for x with ln of integer constants., exponential equation; logarithm; natural log; solve for x; take logs both sides; power rule; ln laws; linear in exponent; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

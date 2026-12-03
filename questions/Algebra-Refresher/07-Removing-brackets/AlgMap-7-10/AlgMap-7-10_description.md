@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Expand a product of two brackets that each contain a surd and an integer, collecting the surd terms and the whole-number terms into the form a + b√c.
-Kind of task: calculate
-What the course has taught: expanding double brackets; multiplying surds (√c × √c = c); collecting like terms; writing a surd expression in the form a + b√c
-Source: Algebra-Refresher/07-Removing-brackets/AlgMap-7-10.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand (√c − a)(√c + b) and give the result in the form a + b√c, with the brackets fully multiplied out.
-RANDOMIZATION (negotiable): - a: ev(rand(5)+1,simp)
-- b: ev(a+rand(5)+1,simp)
-- c: ev(rand([2,3,5,6,7,8,10,11,13]),simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(ta,simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of two brackets each holding a surd and a whole number, collecting into the form p + q√c.
+DESCRIPTION: The student sees (√c − a)(√c + b) and enters the expansion with the surd terms and the whole numbers collected in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `a` from 1 to 5, `b` is `a` plus 1 to 5 more so b > a, and `c` is one of 2, 3, 5, 6, 7, 8, 10, 11, 13.
+ANSWER TESTS: Node 0 compares `ans` with `ta` = (b−a)√c + (c − ab), fully simplified, by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta`, catching an answer left in brackets.
+FEEDBACK: An equivalent but unexpanded answer scores 0 with a message to multiply out the brackets. The general feedback recalls √x·√x = x and expands term by term. Penalty 0.1.
+KEYWORDS: surds, expanding brackets, removing brackets, multiplying surds, square roots, collecting like terms, algebra refresher, pre-university
 
-KEYWORDS: expanding double brackets; multiplying surds (√c × √c = c); collecting like terms; writing a surd expression in the form a + b√c, expanding brackets, removing brackets, surds, double bracket, multiply out, square root product, algebra refresher, a + root b form
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Decide whether two statements about numbers are logically equivalent, by checking whether each pair always has the same truth value.
-Kind of task: classify
-What the course has taught: logical equivalence of statements; product of numbers equal to zero; disjunction of conditions; parity of integers (even and odd); squares and parity
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-1-11-(Equivalence-of-statements).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Say whether "xyz = 0" and "x = 0 or y = 0 or z = 0" are equivalent (true/false).
-(2) Say whether "x is even" and "x^2 is even" are equivalent (true/false).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: boolean answer box; counts as right: the right option
-Part 2: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether pairs of statements are logically equivalent.
+DESCRIPTION: Two pairs: xyz = 0 against "x = 0 or y = 0 or z = 0", and "x is even" against "x^2 is even". The student answers true or false for each in two boolean inputs (`ans1`, `ans2`).
+STRUCTURE: Two independent parts, one PRT each (`prt1`, `prt2`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Exact match (CasEqual) with true for both.
+FEEDBACK: No mistakes are recognised. The worked solution explains the first pair; for the second it only states that it is true.
+KEYWORDS: logical equivalence, if and only if, zero product, parity, even numbers, logic, mathematical reasoning, introductory university mathematics
 
-KEYWORDS: logical equivalence of statements; product of numbers equal to zero; disjunction of conditions; parity of integers (even and odd); squares and parity, equivalence of statements, logical equivalence, product zero, xyz = 0, even numbers, parity, square even, necessary and sufficient, if and only if, true or false
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

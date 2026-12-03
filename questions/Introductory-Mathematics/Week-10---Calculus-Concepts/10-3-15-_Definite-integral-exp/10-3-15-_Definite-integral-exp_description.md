@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of an exponential function, a·e^(bx), between two numeric limits, and give the exact answer in terms of e.
-Kind of task: calculate
-What the course has taught: definite integrals; Fundamental Theorem of Calculus; antiderivative of exponential functions e^(kx); evaluating limits of integration; simplifying expressions involving e
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-15-(Definite-integral-exp).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the definite integral of a·e^(bx) with respect to x between the randomised lower and upper limits, leaving the answer in terms of e.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- ll: integer 0..1
-- uu: ll+(1+rand(8))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(pp,v,ll,uu)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of a e^(bx) exactly, giving the answer in terms of e.
+DESCRIPTION: The student evaluates the integral of a e^(bx) dx between two small non-negative integer limits and types the exact answer, in terms of e, into one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input and the PRT `Result`.
+RANDOMIZATION: `aa` and `bb` are integers from 1 to 10; the lower limit `ll` is 0 or 1; the upper limit `uu` is `ll` plus 1 to 8.
+ANSWER TESTS: The right answer `ta1` is (a/b)(e^(b u) - e^(b l)); any algebraically equivalent exact form is accepted; floats are forbidden and fractions must be in lowest terms.
+FEEDBACK: One node, right or wrong, with no tailored hints. The worked solution gives the antiderivative, evaluates it at both limits and subtracts. Penalty 0.1.
+KEYWORDS: definite integral, exponential function, antiderivative of e^(kx), Fundamental Theorem of Calculus, exact answers in terms of e, calculus, introductory university mathematics
 
-KEYWORDS: definite integrals; Fundamental Theorem of Calculus; antiderivative of exponential functions e^(kx); evaluating limits of integration; simplifying expressions involving e, definite integral, exponential function, fundamental theorem of calculus, antiderivative, evaluate integral, limits of integration, exact answer in terms of e, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

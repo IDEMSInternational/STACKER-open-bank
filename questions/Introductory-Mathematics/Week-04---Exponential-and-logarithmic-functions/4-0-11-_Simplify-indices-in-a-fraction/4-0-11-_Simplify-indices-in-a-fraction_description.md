@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Apply the first and second laws of indices (multiply powers with the same base, then divide by subtracting exponents) to simplify two fractions with a single base.
-Kind of task: calculate
-What the course has taught: laws of indices; multiplying powers of the same base; dividing powers of the same base (subtracting exponents); simplifying expressions with negative exponents
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-0-11-(Simplify-indices-in-a-fraction).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Simplify a^(a1) times a^(a2) divided by a^(a3) into a single power of a.
-(2) Simplify m^(b1) times m^(b2) divided by m^(b3) into a single power of m, where the denominator exponent is negative.
-RANDOMIZATION (negotiable): - a1: integer 8..10
-- a3: integer 3..5
-- b1: integer 8..10
-- b3: -1*(rand(3)+3)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a^a4
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer m^b4
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplifying a product of powers divided by a power of the same base, using the multiplication and division laws of indices.
+DESCRIPTION: Two fractions to write as a single power, each in an algebraic box: (a) a^p times a^(p-1) over a^q, into `ans1`; (b) m^r times m^s over m^t with negative s and t, into `ans2`. The boxes forbid +, -, * and /, so only a single power can be typed.
+STRUCTURE: Two independent parts, each with its own PRT (`prt1`, `prt2`).
+RANDOMIZATION: `a1` from 8 to 10, `a2` = `a1` - 1, `a3` from 3 to 5; `b1` from 8 to 10, `b3` from -3 to -5, `b2` = `b3` - 1. The answers are a^(2`a1`-1-`a3`) and m^(`b1`-1), always positive indices.
+ANSWER TESTS: `prt1`: `ans1` algebraically equivalent to `ta1`. `prt2`: `ans2` equivalent to `ta2`. Full marks or none; the forbidden operators make the single-power form the only one that can be entered.
+FEEDBACK: No feedback for particular mistakes. The worked solution adds the indices in the numerator, then subtracts the denominator's index, for both parts.
+KEYWORDS: laws of indices, index laws, dividing powers, multiplying powers, subtracting exponents, negative exponents, simplifying fractions, powers of the same base, introductory university mathematics, pre-calculus
 
-KEYWORDS: laws of indices; multiplying powers of the same base; dividing powers of the same base (subtracting exponents); simplifying expressions with negative exponents, laws of indices, index laws, powers, exponents, simplify fraction, multiply powers same base, divide powers, subtract exponents, algebra, week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

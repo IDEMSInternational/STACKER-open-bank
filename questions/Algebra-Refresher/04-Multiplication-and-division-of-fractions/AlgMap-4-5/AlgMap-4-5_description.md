@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Divide one fraction by another by multiplying by the reciprocal, then simplify the result to lowest terms as a single fraction.
-Kind of task: calculate
-What the course has taught: Multiplying fractions; dividing fractions via reciprocals; cancelling common factors; simplifying a single fraction to lowest terms.
-Source: Algebra-Refresher/04-Multiplication-and-division-of-fractions/AlgMap-4-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Divide the first fraction by the second and give the result as a single fraction in simplest form.
-RANDOMIZATION (negotiable): - a: ev(rand(7)+1,simp)
-- b: ev(a+rand(5)+1,simp)
-- c: ev(rand(7)+1,simp)
-- d: ev(c+rand(5)+1,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev((a/b)/(c/d),simp)
-FEEDBACK (negotiable): mistake `ev((a/b)*(c/d),simp)`, scores 0, hint: Hint: dividing is not multiplying. Keep the first fraction and flip the second one (its reciprocal) before multiplying.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide one fraction by another by multiplying by the reciprocal, giving a single fraction in lowest terms.
+DESCRIPTION: The student sees a/b ÷ c/d with proper fractions and enters the quotient as one simplified fraction in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a three-node tree.
+RANDOMIZATION: `a` and `c` from 1 to 7, `b` is `a` plus 1 to 5 more and `d` is `c` plus 1 to 5 more, so both fractions are proper. The displayed fractions are reduced first.
+ANSWER TESTS: Node 0 compares `ans` with `ta` = ad/(bc), reduced, by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `fa`, the product of the two fractions. Node 2 appears to test algebraic equivalence with `ta` for an unsimplified correct answer.
+FEEDBACK: Multiplying the fractions instead of dividing scores 0 with a message saying so. A correct but unsimplified answer scores 0 with a message about lowest terms. The general feedback multiplies by the reciprocal and gives the reduced result. Penalty 0.1.
+KEYWORDS: dividing fractions, reciprocal, multiply by the reciprocal, simplifying fractions, lowest terms, arithmetic of fractions, algebra refresher, pre-university
 
-KEYWORDS: Multiplying fractions; dividing fractions via reciprocals; cancelling common factors; simplifying a single fraction to lowest terms., dividing fractions; reciprocal; divide fractions; simplify fraction; multiply by reciprocal; algebra refresher; fraction division
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

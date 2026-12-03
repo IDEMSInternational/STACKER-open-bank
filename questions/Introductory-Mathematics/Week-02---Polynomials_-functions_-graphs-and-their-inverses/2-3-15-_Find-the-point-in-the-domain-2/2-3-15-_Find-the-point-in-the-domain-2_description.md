@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Decide which of several given numbers lie in the domain of a function that combines a square root with a rational expression, by requiring the radicand to be non-negative and the denominator to be non-zero.
-Kind of task: classify
-What the course has taught: domain of a function; square root of a linear expression; rational functions and excluded values where the denominator vanishes; solving linear inequalities; checking membership of specific numbers in a set.
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-3-15-(Find-the-point-in-the-domain-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Select every number from the listed candidates that belongs to the domain of f(x) = sqrt(ax − b)/(x² − c²).
-RANDOMIZATION (negotiable): - a: integer 2..4
-- k: integer 1..3
-- c: (b+1+rand(3))
-- corbase: [b/a,k+1,k+2+rand(10)]
-- Cases: The values balance the inequality boundary x = b/a (where the radicand is zero, so it is included) against the excluded points x = ±c, where the denominator vanishes; the wrong options include -b/a, 0, c and -c, which fail the square-root condition or the denominator condition.
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide which given numbers lie in the domain of a function combining a square root of a linear expression with a rational part.
+DESCRIPTION: A function f(x) = sqrt(ax - b)/(x^2 - c^2) is shown and a checkbox `ans1` lists five numbers; the student ticks every one in the domain.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `a` from 2 to 4, `k` from 1 to 3, `b` = k a, `c` from b+1 to b+3. Two correct options from `corbase` (k, k+1, k+2 plus a random 0 to 9) and three wrong ones from `wrongbase` (-k, 0, c, -c), shuffled and lettered.
+ANSWER TESTS: Exactly the correct set earns 1; only correct ones but one missing earns 0.5; any wrong tick earns 0.
+FEEDBACK: Names a missed option, or the wrongly selected ones. The worked solution gives x at least k from the square root, with x = c and x = -c excluded. Penalty 0.1 on a wrong answer.
+KEYWORDS: domain of a function, square root, rational function, excluded values, denominator zero, linear inequality, select all that apply, introductory university mathematics
 
-KEYWORDS: domain of a function; square root of a linear expression; rational functions and excluded values where the denominator vanishes; solving linear inequalities; checking membership of specific numbers in a set., domain, function domain, square root domain, rational function, excluded values, denominator zero, inequality, select all correct, checkbox, introductory mathematics, polynomials, week 02
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

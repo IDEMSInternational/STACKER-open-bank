@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether the student can differentiate a power of a scaled exponential by pulling out the constant factor (linearity) and then applying the chain rule to the exponential.
-Kind of task: calculate
-What the course has taught: linearity of differentiation; constant multiple rule; power rule with chain rule; derivative of the exponential function; expanding powers of products
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-3-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the power of the scaled exponential with respect to the variable, giving the full derivative
-RANDOMIZATION (negotiable): - rdm1: 1/(2+rand(2))
-- rdm2: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p/(rdm1rdm2),v)`, scores 0, hint: Hint: you have divided by the constant factor instead of keeping it as a multiplier. Check how a constant multiplies through the derivative.; mistake `rdm1rdm2*rdm2*exp(v)`, scores 0, hint: Hint: when differentiating an exponential raised to a power, the chain rule brings down the power in the exponent, but here the power has been applied incorrectly. Recheck the exponent's factor.; mistake `diff(p,v)/rdm2`, scores 0, hint: Hint: dividing by the power is wrong; the power rule multiplies by the exponent, it does not divide by it.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a power of a scaled exponential, (c·e^y)^m, by rewriting it as c^m·e^(my).
+DESCRIPTION: The student finds d/dy of (e^y/k)^m; one part, one algebraic box `ans1`. The text suggests expanding the power first. Typing diff is forbidden.
+STRUCTURE: One part with one input, marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is 1/2 or 1/3; `rdm2` (the power m) is an integer from 2 to 5. The variable is always y.
+ANSWER TESTS: The Diff answer test (with respect to `v`) against diff(p,v), that is m·c^m·e^(my), in any equivalent form, scores 1.
+FEEDBACK: Three mistakes score 0, each with a hint: the constant c^m dropped; the exponent's factor lost (m·c^m·e^y); and the factor m missing in front (c^m·e^(my)). The worked solution pulls out c^m and differentiates e^(my). Penalty 0.1.
+KEYWORDS: linearity of differentiation, constant multiple rule, exponential function, laws of indices, chain rule, derivative of e^(mx), calculus refresher
 
-KEYWORDS: linearity of differentiation; constant multiple rule; power rule with chain rule; derivative of the exponential function; expanding powers of products, linearity, differentiation, constant factor, power of exponential, chain rule, derivative of exp, constant multiple rule, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

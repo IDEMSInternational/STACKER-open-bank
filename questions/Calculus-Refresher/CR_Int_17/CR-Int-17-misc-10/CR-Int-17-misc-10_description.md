@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of sin³(v) over a random interval by reducing it with a substitution or integration by parts that uses the identity sin² = 1 − cos², then applying the limits.
-Kind of task: calculate
-What the course has taught: definite integration; integration by parts; trigonometric identities (Pythagorean identity); integrals of powers of sine and cosine; substitution with limits; evaluating antiderivatives at endpoints
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-10.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the definite integral of sin³(v) dv between the two randomised limits, entered as one algebraic expression.
-RANDOMIZATION (negotiable): - rdm1: one of 2*pi/3, 3*pi/4, 5*pi/6, 2*pi
-- rdm2: one of 0, pi/6, pi/4, pi/3, pi/2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm2,rdm1)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of sin^3(x) using a Pythagorean identity and integration by parts.
+DESCRIPTION: The student evaluates the integral of sin^3(x) between two limits drawn from standard angles and types the exact value into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node.
+RANDOMIZATION: The upper limit `rdm1` is one of 2pi/3, 3pi/4, 5pi/6, 2pi; the lower limit `rdm2` is one of 0, pi/6, pi/4, pi/3, pi/2, so the lower limit is always smaller.
+ANSWER TESTS: Algebraic equivalence with int(`p`,`v`,`rdm2`,`rdm1`), the exact value from cos^3(x)/3 - cos(x) at the limits; decimals are forbidden, so the answer must be exact (surds allowed).
+FEEDBACK: No answer-specific feedback. The worked solution writes sin^2 as 1 - cos^2, integrates by parts, solves 3 times the integral, then evaluates F at the two limits, with a link to the trigonometric-identities fact sheet.
+KEYWORDS: definite integral, sine cubed, powers of sine, Pythagorean identity, integration by parts, evaluating at limits, exact values, calculus refresher, first-year university
 
-KEYWORDS: definite integration; integration by parts; trigonometric identities (Pythagorean identity); integrals of powers of sine and cosine; substitution with limits; evaluating antiderivatives at endpoints, definite integral, sine cubed, sin^3, trigonometric integral, integration by parts, reduction formula, Pythagorean identity, Calculus refresher, integration, misc integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

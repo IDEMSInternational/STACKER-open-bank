@@ -1,26 +1,9 @@
-GOAL (non-negotiable): Solve three exponential equations by writing each side to a common base and equating the indices, including one where the index is a linear expression in x with a coefficient on the base.
-Kind of task: calculate
-What the course has taught: laws of indices; negative and fractional powers; equating indices for equal bases; solving linear equations; powers of powers
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-1-4-(Exponentials-algebraically-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) solve a^x = 1/a^p for x, rewriting the reciprocal as a negative power.
-(2) solve b^(x+d) = b^p for x, equating the indices and subtracting d.
-(3) solve (c^d)^(e−x) = 1/c^p for x, writing the base as a power of c, multiplying out the index d(e−x), and solving the resulting linear equation.
-RANDOMIZATION (negotiable): - p1: integer 1..10
-- p2: integer 5..14
-- p3: integer 1..3
-- aa: integer 1..5
-- bb: integer 1..5
-- cc: integer 1..5
-- dd: integer 1..3
-- ee: integer 1..5
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer -p1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer p2-dd
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer (dd*ee+p3)/dd
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve exponential equations by rewriting both sides to a common base (reciprocals as negative powers, powers of powers) and equating indices.
+DESCRIPTION: Three equations: a^x equal to the reciprocal of a power of a; b^(x+d) equal to a power of b; and (c^d)^(e-x) equal to the reciprocal of a power of c. The student enters x for each in its own algebraic box. Three independent parts.
+STRUCTURE: Three independent parts: `ans1` with `prt1`, `ans2` with `prt2`, `ans3` with `prt3`.
+RANDOMIZATION: `p1` 1 to 10, `p2` 5 to 14, `p3` 1 to 3, bases `aa`, `bb`, `cc` 1 to 5, `dd` 1 to 3, `ee` 1 to 5, with no condition.
+ANSWER TESTS: Algebraic equivalence with `ta1` = -`p1`, `ta2` = `p2` - `dd`, `ta3` = (`dd`*`ee` + `p3`)/`dd`, 1 mark each; part 3 may be a fraction.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution rewrites each side to a common base, equates indices and solves the linear equation.
+KEYWORDS: exponential equation, common base, negative index, reciprocal of a power, power of a power, equating indices, laws of indices, linear equation, introductory algebra, first-year university
 
-KEYWORDS: laws of indices; negative and fractional powers; equating indices for equal bases; solving linear equations; powers of powers, exponential equations; solve for x; equate indices; common base; negative index; reciprocal of a power; STACK; Week 04
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

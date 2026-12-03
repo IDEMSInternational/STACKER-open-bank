@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Decide whether a rational sequence with a nonzero limit forces its series to diverge, using the divergence test (limit of the terms must be zero for convergence).
-Kind of task: justify
-What the course has taught: divergence test; limits of rational functions at infinity; series convergence; sequences of terms versus partial sums
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-3-17-(Divergence-test).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: State whether the statement that the series converges by the divergence test is true or false, choosing one of three options.
-RANDOMIZATION (negotiable): - aa1: integer 1..10
-- aa2: integer 1..10
-- bb1: integer 1..10
-- bb2: integer 1..10
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Apply the divergence test to a series whose terms tend to a non-zero limit.
+DESCRIPTION: The student sees a_n as a ratio of two quadratics in n and must judge the statement that the series of a_n converges by the divergence test, choosing true, false or we cannot tell in the dropdown `ans1`. One part.
+STRUCTURE: One part, one dropdown input, one PRT `prt1` with a single node.
+RANDOMIZATION: The four coefficients `aa1`, `aa2`, `bb1`, `bb2` are each 1 to 10.
+ANSWER TESTS: The keyed option is B (false); only that choice scores 1.
+FEEDBACK: No feedback on the choice. The worked solution recalls the divergence test, divides through by n^2 to show the terms tend to aa1/bb1, not 0, and concludes the series diverges.
+KEYWORDS: divergence test, nth term test, convergence of series, limit of a rational sequence, true or false, dropdown, sequences and series, introductory university mathematics
 
-KEYWORDS: divergence test; limits of rational functions at infinity; series convergence; sequences of terms versus partial sums, divergence test, nth term test, series convergence, limit of rational sequence, leading coefficient, infinite series diverges, true or false, dropdown
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function whose denominator is a squared linear term, by substituting R = x + n1 so the integrand splits into powers of R and reciprocal powers.
-Kind of task: calculate
-What the course has taught: indefinite integration; substitution (u = v + constant); expanding and dividing polynomials; integrating powers and 1/R^2 terms; logarithm integral; constant of integration
-Source: Topics/Calculus/Integration/Int_Quotient_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: evaluate the indefinite integral of the quotient p(x)/(x+n1)^2 with respect to x, including the constant of integration
-RANDOMIZATION (negotiable): - n1: integer 1..3
-- n2: integer 1..2
-- p: v^3 + sum((-1)^n2*(rand(5)+1)*v^k,k,1,2)+(-1)^n2*(rand(5)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer expand(int(f,v))+c
-FEEDBACK (negotiable): mistake `p/q`, scores 0, hint: Hint: you have integrated the function back as it stands; the integral of a quotient is not the quotient itself, so rewrite it after substituting R = x + n1 and integrate term by term.; mistake `diff(f,v)`, scores 0, hint: Hint: differentiating the integrand gives its derivative, not an antiderivative; check your answer by differentiating it and confirming you recover the original function.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a cubic divided by a squared linear term by substituting R = x + n1 and integrating term by term.
+DESCRIPTION: The student evaluates the indefinite integral of `f` = `p`/(x + n1)^2, with `p` a monic cubic, and types the antiderivative with a constant in one algebraic box `ans1`. The answer contains a quadratic part, a multiple of ln(abs(x + n1)) and a multiple of 1/(x + n1).
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `n1` is an integer from 1 to 3; `n2` (1 or 2) sets one common sign for the lower coefficients of `p`, whose x^2, x and constant coefficients are each drawn from 1 to 5.
+ANSWER TESTS: Node 0 uses the Int test against `correctanswer` with respect to x: 1. Node 1 checks algebraic equivalence with `correctanswer2`, the same antiderivative written in powers of x + n1: 1. Node 2 (quiet) checks that the derivative of the answer equals `f`: 0. Node 3 checks whether the answer is the derivative of `f`: 0.
+FEEDBACK: An answer with the right derivative that fails the Int test (no constant, or ln without the absolute value) is asked whether it forgot the constant or mishandled the integral of 1/f(x). No other messages. The worked solution substitutes R, expands the numerator and integrates.
+KEYWORDS: indefinite integral, rational function, substitution, squared linear denominator, logarithm, constant of integration, calculus
 
-KEYWORDS: indefinite integration; substitution (u = v + constant); expanding and dividing polynomials; integrating powers and 1/R^2 terms; logarithm integral; constant of integration, integration, indefinite integral, rational function, quotient, squared linear denominator, substitution, polynomial division, logarithm, partial fractions, constant of integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

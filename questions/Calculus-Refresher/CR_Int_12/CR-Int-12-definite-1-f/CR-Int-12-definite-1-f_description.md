@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a reciprocal power of x by finding an antiderivative and substituting the two limits.
-Kind of task: calculate
-What the course has taught: antiderivative of a power function (power rule with a negative exponent), definite integral as F(b) − F(a), substituting numerical limits into an antiderivative
-Source: Calculus-Refresher/CR_Int_12/CR-Int-12-definite-1-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: evaluate the definite integral of 1 over x raised to a power, between two numeric limits, entered as an algebraic expression
-RANDOMIZATION (negotiable): - rdm1: integer 2..3
-- rdm2: integer 1..4
-- rdm3: integer 5..14
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm2,rdm3)
-FEEDBACK (negotiable): mistake `-int(p,v,rdm2,rdm3)`, scores 0, hint: The sign is reversed: check whether the upper and lower limits were swapped.; mistake `int(q,v,rdm2,rdm3)`, scores 0, hint: You integrated the antiderivative instead of the original function. Integrate the original power of x.; mistake `1/int(q,v,rdm2,rdm3)`, scores 0, hint: The integral is not the reciprocal of the antiderivative's integral. Rewrite the original function as a power of x with a negative exponent and integrate that.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of 1/x^n between two positive limits using the power rule with a negative exponent.
+DESCRIPTION: The student evaluates the integral of 1/x^n (n is 2 or 3) from a lower limit 1 to 4 up to an upper limit 5 to 14, and types the exact value into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is 2 or 3 (the power), `rdm2` from 1 to 4 (lower limit), `rdm3` from 5 to 14 (upper limit). The variable is x.
+ANSWER TESTS: The key is the exact value of the integral; the answer must be algebraically equivalent to it, and floats are rejected as invalid.
+FEEDBACK: Three mistakes score 0 with a hint: the negative of the answer (limits reversed); the integral of x^n instead of 1/x^n over the same limits, using the feedback variable `q`; and the reciprocal of that integral, told to rewrite the integrand as x to a negative power. The worked solution finds the antiderivative and subtracts its values at the limits.
+KEYWORDS: definite integral, power rule, negative exponents, reciprocal powers, antiderivative, limits of integration, fundamental theorem of calculus, calculus refresher, first-year calculus
 
-KEYWORDS: antiderivative of a power function (power rule with a negative exponent), definite integral as F(b) − F(a), substituting numerical limits into an antiderivative, definite integral, power rule, negative exponent, limits of integration, evaluate integral, antiderivative, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

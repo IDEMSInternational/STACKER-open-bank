@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the acceleration of a particle from a position function that mixes a power term, a second power term and a sine, by differentiating twice with respect to time.
-Kind of task: calculate
-What the course has taught: second derivative; power rule; derivative of sine; position, velocity and acceleration relationship; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-4-8-(Given-position-find-acceleration-trig-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give an expression for the acceleration a(t) as the second time derivative of the given position x(t), in any equivalent algebraic form.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 5..9
-- cc: integer 1..10
-- dd: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer acc
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a particle's acceleration by differentiating twice a position function that includes a sine term.
+DESCRIPTION: The student is given x(t) as a sum of a power of t, sin(t) and a lower power of t, and enters a(t) in one algebraic box `ans1`.
+STRUCTURE: One part, PRT `prt1` with a single node.
+RANDOMIZATION: Coefficient `aa` from 1 to 10, power `bb` from 5 to 9, coefficient `cc` from 1 to 10, power `dd` from 1 to 3.
+ANSWER TESTS: The Diff answer test of `ans1` against the second derivative `ta1`, with respect to t; any equivalent form is accepted.
+FEEDBACK: No feedback of its own beyond what the answer test gives. The worked solution finds the velocity, then the acceleration. Penalty 0.1.
+KEYWORDS: acceleration, position, velocity, second derivative, kinematics, power rule, derivative of sine, particle motion, first-year calculus, introductory university mathematics
 
-KEYWORDS: second derivative; power rule; derivative of sine; position, velocity and acceleration relationship; algebraic equivalence of expressions, acceleration, position function, second derivative, differentiate twice, kinematics, power rule, sine, velocity, particle motion, calculus
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

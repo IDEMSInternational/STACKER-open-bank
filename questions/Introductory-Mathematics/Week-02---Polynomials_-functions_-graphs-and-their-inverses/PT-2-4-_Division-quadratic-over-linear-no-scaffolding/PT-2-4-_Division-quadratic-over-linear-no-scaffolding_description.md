@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Divide a quadratic by a linear factor with a remainder, and write the result as a linear polynomial plus a proper fraction.
-Kind of task: calculate
-What the course has taught: polynomial long division; dividing a quadratic by a linear factor (x + d); writing a rational function as polynomial part plus remainder over divisor; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/PT-2-4-(Division-quadratic-over-linear-no-scaffolding).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Divide the quadratic numerator by (x + d) and give the result as a linear polynomial plus a remainder fraction over (x + d).
-RANDOMIZATION (negotiable): - d2: one of -1, -2, -3
-- b2: integer -5..5, not 0
-- c2: integer -3..3, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer unary_minus_sort(ev((a2*x+b2),simp)+c2/(x+d2))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a quadratic by a linear factor and write the result as a linear polynomial plus a remainder fraction.
+DESCRIPTION: The student sees a quadratic over x + d (here x - 1, x - 2 or x - 3) and types the result in one algebraic box (`ans4`), prefilled with a template of the form polynomial plus constant over (x - ?).
+STRUCTURE: One part, one PRT (`prt2`) with two nodes: value first, then form.
+RANDOMIZATION: `d2` is -1, -2 or -3; `b2` a nonzero integer from -5 to 5; `c2` a nonzero integer from -3 to 3; the numerator is (x+d2)(x+b2)+c2 expanded.
+ANSWER TESTS: Node 0: algebraic equivalence with `ta4` = x + b2 + c2/(x+d2), worth 0.5. Node 1: checks that the answer minus the remainder fraction is a polynomial, worth another 0.5, so retyping the original fraction earns only half.
+FEEDBACK: An answer of the right value but wrong form gets 0.5 and a note that it is not in the right form. The worked solution splits the numerator into the divisor times the quotient plus the remainder. Penalty 0.1.
+KEYWORDS: polynomial division, algebraic division, quotient and remainder, rational functions, improper algebraic fractions, introductory university mathematics, algebra
 
-KEYWORDS: polynomial long division; dividing a quadratic by a linear factor (x + d); writing a rational function as polynomial part plus remainder over divisor; equivalent algebraic forms, polynomial division, quadratic over linear, remainder, algebraic division, partial fractions introduction, rational function, long division, polynomial part
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

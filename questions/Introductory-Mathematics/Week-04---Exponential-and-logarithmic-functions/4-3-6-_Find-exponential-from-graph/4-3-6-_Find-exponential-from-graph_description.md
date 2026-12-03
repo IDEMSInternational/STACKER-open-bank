@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the equation of an exponential curve with a horizontal asymptote shifted below zero, using two labelled points on the graph.
-Kind of task: calculate
-What the course has taught: exponential functions a^x; horizontal asymptote as a vertical shift; y-intercept; solving a pair of simultaneous equations for the scale factor and base; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-3-6-(Find-exponential-from-graph).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the equation y = c·a^x + d of the plotted exponential curve, given that it passes through (1, -1) and (2, 5), as an algebraic expression.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 3^x-4
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student finds the equation of a shifted exponential curve from its graph and two labelled points.
+DESCRIPTION: One part. A picture shows an exponential curve with a horizontal asymptote below the axis; the points (1, -1) and (2, 5) lie on it. The student enters the equation y = ... in one algebraic box (`ans1`); the answer is 3^x - 4.
+STRUCTURE: A single box marked by `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` compares with `ta1` = 3^x - 4 using the default test (algebraic equivalence); any equivalent form scores 1.
+FEEDBACK: No feedback for wrong answers. The worked solution reads the intercept -3 and asymptote y = -4 from the graph, then solves c a = 3 and c a^2 = 9 to get c = 1, a = 3.
+KEYWORDS: exponential function, graph of an exponential, horizontal asymptote, vertical shift, finding an equation from a graph, simultaneous equations, introductory university mathematics
 
-KEYWORDS: exponential functions a^x; horizontal asymptote as a vertical shift; y-intercept; solving a pair of simultaneous equations for the scale factor and base; equivalent algebraic forms, exponential equation from graph; horizontal asymptote; vertical shift; find a and c; simultaneous equations exponential; y-intercept -3; points (1,-1) and (2,5)
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

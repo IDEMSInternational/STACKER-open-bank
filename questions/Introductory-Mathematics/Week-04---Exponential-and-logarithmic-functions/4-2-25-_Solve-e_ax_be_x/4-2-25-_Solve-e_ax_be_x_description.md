@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve an exponential equation of the form e^(2x) = b·e^x by dividing out e^x and taking logarithms, to find x = ln(b).
-Kind of task: calculate
-What the course has taught: exponent laws (e^(2x)/e^x = e^x), natural logarithm as inverse of exponential, solving for an unknown in an exponent, equivalent algebraic forms
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-25-(Solve-e^ax=be^x).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the value of x, as a natural logarithm of the constant on the right-hand side (any equivalent form accepted).
-RANDOMIZATION (negotiable): - n1: integer 10..49
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ln(n1)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve e^(2x) = n e^x by dividing by e^x and taking the natural logarithm.
+DESCRIPTION: The student sees the equation and enters the solution x in one unlabelled algebraic box; the answer is ln(n). One part.
+STRUCTURE: One part, one input `ans1`, one PRT `Result`.
+RANDOMIZATION: `n1` an integer from 10 to 49.
+ANSWER TESTS: `Result` compares `ans1` with `ta` = ln(n1) by algebraic equivalence for 1 mark; the right type is required.
+FEEDBACK: A wrong answer gets feedback substituting it into both sides of the equation to show they differ. The worked solution divides by e^x and takes logs.
+KEYWORDS: exponential equation, natural logarithm, ln, index laws, dividing exponentials, solve for x, introductory mathematics, first-year university
 
-KEYWORDS: exponent laws (e^(2x)/e^x = e^x), natural logarithm as inverse of exponential, solving for an unknown in an exponent, equivalent algebraic forms, exponential equation, solve e^(2x), natural logarithm, ln, divide by e^x, exponent laws, logarithms, STACK, introductory mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

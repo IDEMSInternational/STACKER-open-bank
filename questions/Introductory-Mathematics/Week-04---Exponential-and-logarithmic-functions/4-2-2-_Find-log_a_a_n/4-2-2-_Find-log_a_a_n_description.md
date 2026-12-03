@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Evaluate logarithms of powers of a fixed base, using the identity log_a(a^n) = n, with one positive and one negative integer exponent.
-Kind of task: calculate
-What the course has taught: logarithm definition, log of a power with the same base, laws of exponents for negative integer powers, reading a logarithm as an exponent
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-2-(Find-log_a(a^n)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Find the value of log to base aa of the power aa^np, a positive integer between 2 and 4 (entered as a number).
-(2) Find the value of log to base aa of the power aa^nn, a negative integer between -4 and -2 (entered as a number).
-RANDOMIZATION (negotiable): - aa: one of 2, 3, 4, 5, 10
-- np: integer 2..4
-- nn: -rand(3)-1
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer np
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer nn
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate logarithms of integer powers of the base, positive and negative, using log_a(a^n) = n.
+DESCRIPTION: Two logarithms in the same base: one of a positive power of the base, one of its reciprocal power (a fraction). The student enters each value in a small algebraic box. Two independent parts.
+STRUCTURE: Two independent parts: `ans1` with `prt1`, `ans2` with `prt2`.
+RANDOMIZATION: Base `aa` one of 2, 3, 4, 5, 10; positive exponent `np` from 2 to 4; negative exponent `nn` from -3 to -1.
+ANSWER TESTS: Algebraic equivalence with `np` and `nn` (the same values as `an1` and `an2`), 1 mark each; log, lg and basic algebra keywords are forbidden.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution writes each argument as a power of the base and reads off the exponent.
+KEYWORDS: logarithm of a power, definition of a logarithm, evaluating logarithms, negative exponent, logarithm base a, introductory mathematics, secondary school, first-year university
 
-KEYWORDS: logarithm definition, log of a power with the same base, laws of exponents for negative integer powers, reading a logarithm as an exponent, logarithm of a power, log base a of a^n, log of powers, evaluate logarithm, exponent definition of log, negative exponent logarithm, Week 04 exponential and logarithmic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

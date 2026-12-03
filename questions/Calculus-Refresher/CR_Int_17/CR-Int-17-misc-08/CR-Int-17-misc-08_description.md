@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function by splitting it into partial fractions with two linear denominators, then integrating each term to get a logarithm answer.
-Kind of task: calculate
-What the course has taught: partial fractions; integration of 1/(x+a); logarithms in integrals; factorising a rational expression; the constant of integration
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-08.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of the given rational function of x, entered as an algebraic expression plus a constant c
-RANDOMIZATION (negotiable): - rdm1: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a rational function by splitting it into two partial fractions with linear denominators.
+DESCRIPTION: The student finds the integral of 2x/((x + r)(x - r)), shown in factored form with r random, and types the logarithmic antiderivative with a constant into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node.
+RANDOMIZATION: `rdm1` (r) is an integer from 1 to 4; `rdm2` is its negative, so the two poles are always distinct.
+ANSWER TESTS: Int test with respect to `v` against int(`p`,`v`)+c, that is ln(x + r) + ln(x - r) plus a constant; any equivalent antiderivative with a constant is accepted.
+FEEDBACK: No answer-specific feedback beyond the Int test's messages. The worked solution writes the integrand as A/(x + r) + B/(x - r), clears denominators, states A = 1 and B = 1 and integrates term by term, with a link to the partial-fractions fact sheet.
+KEYWORDS: partial fractions, integration of rational functions, logarithm, natural log, linear factors, indefinite integral, constant of integration, calculus refresher, first-year university
 
-KEYWORDS: partial fractions; integration of 1/(x+a); logarithms in integrals; factorising a rational expression; the constant of integration, integration, indefinite integral, partial fractions, rational function, logarithm, natural log, ln, constant of integration, calculus refresher, miscellaneous integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

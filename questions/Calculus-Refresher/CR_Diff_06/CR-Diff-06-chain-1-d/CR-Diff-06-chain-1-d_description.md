@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate a power of a linear expression with respect to x, using the chain rule to get a square root result.
-Kind of task: calculate
-What the course has taught: chain rule; power rule; differentiating a linear function; square roots as fractional powers
-Source: Calculus-Refresher/CR_Diff_06/CR-Diff-06-chain-1-d.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the square root of a linear expression in x with respect to x
-RANDOMIZATION (negotiable): - rdm1: integer 2..8
-- rdm2: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/diff(pp,v)`, scores 0, hint: You need the chain rule: multiply by the derivative of the inner function, but you have divided by it instead of leaving the outer derivative alone; check whether you have left out the derivative of the inside.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate the square root of a linear expression with the chain rule.
+DESCRIPTION: The student differentiates sqrt(a + bx) with respect to x. One part, one algebraic box `ans1` for the derivative.
+STRUCTURE: A single part marked by the tree `Result`.
+RANDOMIZATION: `rdm1` from 2 to 8 and `rdm2` from 2 to 6 set the linear expression; the power `rdm3` is fixed at 1/2.
+ANSWER TESTS: The right answer is b/(2 sqrt(a + bx)); the Diff test with respect to `v` accepts any equivalent form, with roots or fractional powers.
+FEEDBACK: Leaving out the inner derivative b scores 0 with a reminder that the chain rule needs the dg/dx factor. A worked solution treats the root as a power 1/2 and multiplies the outer and inner derivatives.
+KEYWORDS: chain rule, differentiation, square root, fractional powers, composite functions, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; power rule; differentiating a linear function; square roots as fractional powers, chain rule, differentiation, power of linear function, square root derivative, calculus refresher, derivative of sqrt
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

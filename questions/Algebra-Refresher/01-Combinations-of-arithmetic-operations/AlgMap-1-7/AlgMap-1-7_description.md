@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Evaluate a nonzero integer raised to the power zero, using the rule that any nonzero base to the zeroth power equals 1.
-Kind of task: calculate
-What the course has taught: zero exponent rule; powers of integers; equivalent algebraic forms of a numeric answer
-Source: Algebra-Refresher/01-Combinations-of-arithmetic-operations/AlgMap-1-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the value of e^0, where e is a random integer from 1 to 1000, as an algebraic expression.
-RANDOMIZATION (negotiable): - e: integer 1..1000
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises the zero-exponent rule.
+DESCRIPTION: The student sees a positive integer raised to the power 0 and types its value in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1`.
+RANDOMIZATION: The base `e` is drawn from 1 to 1000.
+ANSWER TESTS: The answer is 1. The single node is AlgEquiv against 1.
+FEEDBACK: No specific mistakes are recognised: a wrong answer such as 0 or the base itself gets 0 with no message. The worked solution states that any nonzero number to the power 0 is 1. Penalty 0.1.
+KEYWORDS: zero exponent, index laws, powers, exponents, algebra refresher, secondary school, university bridging
 
-KEYWORDS: zero exponent rule; powers of integers; equivalent algebraic forms of a numeric answer, zero exponent, power of zero, x^0 = 1, exponent rules, algebra refresher, combinations of arithmetic operations, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

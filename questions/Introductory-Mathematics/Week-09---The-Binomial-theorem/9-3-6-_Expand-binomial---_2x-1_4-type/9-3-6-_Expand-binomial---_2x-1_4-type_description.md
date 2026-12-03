@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Expanding a binomial raised to a power, here (ax - 1)^n with n 4 to 6, by the binomial theorem, giving the full polynomial in x.
-Kind of task: extend
-What the course has taught: binomial theorem; binomial coefficients (Pascal's triangle); expanding powers of linear expressions; collecting like terms in a polynomial in x
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-3-6-(Expand-binomial---(2x-1)^4-type).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: expand the power (ax - 1)^n fully into a polynomial in x, typed as one expression
-RANDOMIZATION (negotiable): - n: one of 4, 5, 6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(p)
-FEEDBACK (negotiable): mistake `1`, scores 0, hint: Hint: the answer box expects the expanded polynomial, not the factored form. Use the binomial theorem term by term: each term is a binomial coefficient times a power of ax times a power of -1, and collect like powers of x.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand (ax-1)^n for n from 4 to 6 using the binomial theorem.
+DESCRIPTION: The student sees (ax-1)^n and types the full expansion as a polynomial in x into `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: a is an integer from 2 to 5; `n` is 4, 5 or 6; the constant term is fixed at -1.
+ANSWER TESTS: Node 0: EqualComAss against `ta`, the expanded polynomial, any term order; full marks. Node 1 counts mismatched coefficients (`nz1`) to separate an unexpanded but equivalent answer from a wrong one; both 0.
+FEEDBACK: No messages, only answer notes. Penalty 0.1. The worked solution states the theorem and the values to use without writing out the expansion.
+KEYWORDS: binomial theorem, binomial expansion, expanding brackets, binomial coefficients, Pascal's triangle, alternating signs, introductory university mathematics, first year
 
-KEYWORDS: binomial theorem; binomial coefficients (Pascal's triangle); expanding powers of linear expressions; collecting like terms in a polynomial in x, binomial theorem, binomial expansion, expand power, Pascal's triangle, binomial coefficients, polynomial expansion, (2x-1)^4, STACK introductory mathematics week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

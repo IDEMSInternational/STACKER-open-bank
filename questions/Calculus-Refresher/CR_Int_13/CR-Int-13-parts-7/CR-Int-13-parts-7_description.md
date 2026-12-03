@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate a product of a trigonometric and an exponential function using integration by parts applied twice, then solve for the original integral.
-Kind of task: calculate
-What the course has taught: Integration by parts; repeated application of integration by parts; antiderivatives of sin and exp; solving for the unknown integral; the constant of integration.
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of sin(t)·e^t with respect to t, including the constant of integration.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer ta+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate e^t sin(t) by applying integration by parts twice and solving for the original integral.
+DESCRIPTION: The student integrates sin(t) e^t with respect to t by parts and enters an antiderivative plus a constant in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, one single-node PRT `Result`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The Int answer test compares `ans1` with `ta`+c with respect to t, where `ta` is the CAS antiderivative e^t(sin t - cos t)/2; any constant is accepted.
+FEEDBACK: No authored feedback beyond the Int test's own messages. Penalty 0.1. The worked solution applies parts with u = sin(t), then with u = cos(t), gets the original integral back, and solves for it.
+KEYWORDS: integration by parts, repeated integration by parts, cyclic integral, exponential times sine, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: Integration by parts; repeated application of integration by parts; antiderivatives of sin and exp; solving for the unknown integral; the constant of integration., integration by parts; repeated integration by parts; integral of sine times exponential; cyclic integration; calculus refresher; antiderivative; indefinite integral
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

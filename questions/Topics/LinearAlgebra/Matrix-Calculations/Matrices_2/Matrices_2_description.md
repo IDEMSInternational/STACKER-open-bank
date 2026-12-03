@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Compute the determinant of a 3×3 matrix whose third column has a zero in the bottom entry, so expanding along that column gives a quick 2×2 calculation.
-Kind of task: calculate
-What the course has taught: determinant of a 3×3 matrix; cofactor expansion along a column; sign pattern (-1)^(i+j); determinant of a 2×2 matrix
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrices_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the determinant of the 3×3 matrix A as a single number.
-RANDOMIZATION (negotiable): - na: integer 2..4
-- ra1: [rand(5)+1,rand(4)+6,0]
-- ra2: [rand(10)+10,rand(10)+20,rand(10)+30]
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer determinant(amatrix)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute the determinant of a 3×3 matrix by expanding along a column with zeros.
+DESCRIPTION: The student sees a 3×3 integer matrix whose third column has zeros in rows 1 and 3, and enters det(A) in one algebraic box (`ans1`).
+STRUCTURE: One part, one response tree (`Result`).
+RANDOMIZATION: Row 1 is (a, b, 0) with a from 1 to 5 and b from 6 to 9; row 3 is (n·a+1, n·b+1, 0) with n from 2 to 4; row 2 has entries from 10 to 19, 20 to 29 and 30 to 39.
+ANSWER TESTS: Full marks when the answer equals the determinant by algebraic equivalence; the word determinant is forbidden.
+FEEDBACK: No specific feedback for wrong answers. The worked solution expands along the third column, with the sign (-1)^(2+3) and the 2×2 minor.
+KEYWORDS: determinant, 3x3 matrix, cofactor expansion, Laplace expansion along a column, linear algebra, first-year university
 
-KEYWORDS: determinant of a 3×3 matrix; cofactor expansion along a column; sign pattern (-1)^(i+j); determinant of a 2×2 matrix, determinant, 3x3 matrix, cofactor expansion, third column, zero entry, linear algebra, matrix calculation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

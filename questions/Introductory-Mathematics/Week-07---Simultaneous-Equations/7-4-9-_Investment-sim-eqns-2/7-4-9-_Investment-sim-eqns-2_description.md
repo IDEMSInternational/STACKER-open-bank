@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a two-equation system from a total amount split between two rates and the total interest it earns, to find how much is placed at each rate.
-Kind of task: calculate
-What the course has taught: Simultaneous linear equations in two unknowns; converting a percentage interest rate to a decimal; multiplying through to clear decimals; finding total interest from principal and rate.
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-4-9-(Investment-sim-eqns-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the two amounts (x and y) as a list of equations, such as [x=…, y=…], that satisfy the total and the interest conditions.
-RANDOMIZATION (negotiable): - inv: one of 10000, 20000, 30000, 40000, 50000, 60000, 70000, 80000, 90000
-- int: 2000+rand([100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500])
-- r1: 0.05+(1/100)*rand(5)
-- r2: 0.08+(1/100)*rand(20)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Set up and solve two simultaneous linear equations from a total investment and its total interest.
+DESCRIPTION: Money is split between two interest rates, with the total and the total interest given; the student enters the two amounts as [x=..., y=...] in the algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: `inv` a multiple of 10000 up to 90000; `int` from 2100 to 3500 in steps of 100; `r1` from 0.05 to 0.09 and `r2` from 0.08 to 0.27 in steps of 0.01; no condition between them.
+ANSWER TESTS: The set of equations from `ans1` against the set from `ta1` by algebraic equivalence; decimals forbidden.
+FEEDBACK: No mistakes are recognised. The worked solution names x and y, forms both equations, clears decimals by multiplying by 100 and gives the solution.
+KEYWORDS: simultaneous equations, investment problem, interest rates, total interest, word problem, linear system, introductory algebra, Introductory Mathematics week 7
 
-KEYWORDS: Simultaneous linear equations in two unknowns; converting a percentage interest rate to a decimal; multiplying through to clear decimals; finding total interest from principal and rate., simultaneous equations, investment, interest rates, two accounts, total interest, split principal, linear system, Week 07, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

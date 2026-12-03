@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise the derivative of sin(2x) among several candidate expressions by selecting every correct option in a checkbox list.
-Kind of task: calculate
-What the course has taught: differentiation of trigonometric functions; chain rule; distinguishing derivatives from antiderivatives and other expressions
-Source: Features/input-type-sample-questions/Checkbox.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: select the correct derivative of sin(2x) from the listed options, including a "None of these" option
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Pick the derivative of sin(2x) from a list of expressions.
+DESCRIPTION: A sample of the checkbox input with a "None of these" option. The student ticks the derivative of sin(2x) in a checkbox (`ans1`) offering 2cos(2x), sin(2x), its antiderivative, cos(2x) + c and "None of these".
+STRUCTURE: One part, one checkbox input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: None: the values are fixed and the options are not shuffled.
+ANSWER TESTS: Each ticked expression is checked against the derivative with STACK's differentiation answer test (`ansmod`); full marks only if every ticked option is a correct derivative, which here means ticking 2cos(2x) alone.
+FEEDBACK: None; no worked solution.
+KEYWORDS: checkbox, multiple response, differentiation, chain rule, derivative of sin(2x), none of these option, STACK input sample, STACK feature demo
 
-KEYWORDS: differentiation of trigonometric functions; chain rule; distinguishing derivatives from antiderivatives and other expressions, differentiate, sine, chain rule, derivative, checkbox, multiple choice, sin(2x), STACK sample
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

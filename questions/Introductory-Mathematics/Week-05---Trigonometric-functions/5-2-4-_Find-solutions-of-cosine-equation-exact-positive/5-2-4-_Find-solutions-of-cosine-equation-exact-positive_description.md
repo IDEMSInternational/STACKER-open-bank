@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find every angle strictly between 0° and 360° whose cosine equals a given exact value, by using the sign of cosine to pick the quadrants and the reference angle to find the solutions.
-Kind of task: calculate
-What the course has taught: cosine of special angles; cosine sign by quadrant; reference angle; symmetry of cosine about the x-axis; exact values such as 1/2, 1/√2, √3/2, (√6−√2)/4 and 0; solving a trigonometric equation over a stated interval
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-4-(Find-solutions-of-cosine-equation-exact-positive).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: List every value of x between 0° and 360° that satisfies the cosine equation, entered as a set of two equations in the form x = ….
-RANDOMIZATION (negotiable): - ang: one of 1/2, 1/sqrt(2), sqrt(3)/2, (sqrt(6)-sqrt(2))/4, 0
-- Cases: the parameter values 1/2, 1/√2, √3/2, (√6−√2)/4 and 0, which give reference angles of 60°, 45°, 30°, 15° and 90°; the boundary case 0 where both solutions sit at 90° and 270°
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [x=soln1,x=soln2]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve cos x = k for a standard exact value k ≥ 0, finding both solutions between 0° and 360°.
+DESCRIPTION: The student is shown an equation cos x = k and types all solutions in (0°, 360°) as a list such as [x=60, x=300] in one box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1`.
+RANDOMIZATION: `ang` is drawn from 1/2, 1/√2, √3/2, (√6−√2)/4 and 0, giving solution pairs 60 and 300, 45 and 315, 30 and 330, 15 and 345, or 90 and 270 degrees.
+ANSWER TESTS: The answer `ta1` is [x=soln1, x=soln2] with `soln2` = 360 − `soln1`; both lists are turned into sets and compared by algebraic equivalence, so order does not matter.
+FEEDBACK: No specific mistakes are recognised; a wrong list scores 0. Penalty 0.1. The worked solution uses the first and fourth quadrants.
+KEYWORDS: trigonometric equations, solving cos x = k, exact values, special angles, quadrants, 0 to 360 degrees, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: cosine of special angles; cosine sign by quadrant; reference angle; symmetry of cosine about the x-axis; exact values such as 1/2, 1/√2, √3/2, (√6−√2)/4 and 0; solving a trigonometric equation over a stated interval, cosine equation, trigonometric equation, solutions in a range, 0 to 360 degrees, first and fourth quadrant, exact values, reference angle, cos x, find all solutions, principal value, quadrant
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

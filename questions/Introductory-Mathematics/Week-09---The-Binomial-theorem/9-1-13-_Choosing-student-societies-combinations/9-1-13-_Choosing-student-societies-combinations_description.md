@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Count the ways to choose a small group of items from a larger set, where order does not matter, by evaluating a binomial coefficient.
-Kind of task: calculate
-What the course has taught: binomial coefficients; combinations (unordered selection); the formula C(n,k) = n!/(k!(n-k)!); the binomial theorem context
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-13-(Choosing-student-societies-combinations).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of ways to choose k of the N societies, as a single value or expression.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer binomial(N,k)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count unordered selections with a binomial coefficient in a word problem.
+DESCRIPTION: The student finds how many ways there are to choose 4 to 6 societies out of 100 to 120 at a fair, and enters the number in one algebraic box.
+STRUCTURE: A single part: input `ans1` marked by `prt1`.
+RANDOMIZATION: `N` is an integer from 100 to 120; `k` from 4 to 6.
+ANSWER TESTS: `prt1` has one node: `ans1` algebraically equivalent to `ta` = binomial(N, k) scores 1, otherwise 0. The input forbids ! and the word binom.
+FEEDBACK: Right or wrong only. The worked solution names the coefficient C(N, k) and its value.
+KEYWORDS: combinations, binomial coefficient, n choose k, unordered selection, counting, combinatorics word problem, binomial theorem, introductory university mathematics
 
-KEYWORDS: binomial coefficients; combinations (unordered selection); the formula C(n,k) = n!/(k!(n-k)!); the binomial theorem context, combinations; binomial coefficient; choosing societies; n choose k; counting; unordered selection; nCr; binomial theorem week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

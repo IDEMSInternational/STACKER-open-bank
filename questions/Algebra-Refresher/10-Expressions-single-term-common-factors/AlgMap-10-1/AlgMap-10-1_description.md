@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Factorise a two-term linear expression in one variable by pulling out the common numerical factor shared by both terms.
-Kind of task: calculate
-What the course has taught: common factor of integers; factorising a linear expression; distributive law; recognising a fully factorised form; equivalence of algebraic expressions
-Source: Algebra-Refresher/10-Expressions-single-term-common-factors/AlgMap-10-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the expression k1 − cf1·v as a product with all common factors taken outside a bracket.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- fac: integer 2..7
-- k1: (rand(6)+1)*fac
-- cf1: (rand(6)+1)*fac
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor(k1-cf1*v)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a two-term linear expression by taking out the highest common numerical factor.
+DESCRIPTION: The student sees an expression k1 - cf1 v, both coefficients multiples of a common number, and types its factorised form into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: `v` is one of x, y, z, t; `fac` is 2 to 7; `k1` and `cf1` are each `fac` times an integer from 1 to 6, so their common factor is at least `fac` and can be larger.
+ANSWER TESTS: `prt1` uses the factored-form test (FacForm, in the variable `v`) against `ta` = factor(k1 - cf1 v): the answer must be equivalent and fully factorised; the expanded expression is marked wrong.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution only states the factorised result. Penalty 0.1.
+KEYWORDS: factorising, common factors, highest common factor, linear expressions, distributive law, algebra refresher, pre-university algebra
 
-KEYWORDS: common factor of integers; factorising a linear expression; distributive law; recognising a fully factorised form; equivalence of algebraic expressions, factorise, factorize, common factor, single term, highest common factor, algebra refresher, expressions, distributive law, linear expression, bracket
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

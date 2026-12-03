@@ -1,20 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/PT-8-11-(Give-examples-with-properties).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-(3) 
-(4) 
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: has the property: constantp(theira) and constantp(theird); right answer n
-Part 2: algebraic answer box; counts as right: has the property: constantp(theira) and constantp(theird); right answer -n
-Part 3: algebraic answer box; counts as right: has the property: constantp(theira) and constantp(theird); right answer -n
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer none
-FEEDBACK (negotiable): Part 1: mistake `none`, scores 0
-Part 2: mistake `none`, scores 0
-Part 3: mistake `none`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Give examples of arithmetic sequences with stated properties, or recognise that none exists.
+DESCRIPTION: The student enters a general term u_n for an arithmetic sequence that is (a) increasing, (b) decreasing, (c) bounded above, (d) decreasing and bounded below, or none if impossible; four algebraic boxes `ans1` to `ans4`.
+STRUCTURE: Four independent parts, each with its own PRT (`prt1` to `prt4`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Parts (a) to (c) accept any answer of the right kind: the feedback variables take `theird`, the coefficient of n, and `theira`; the answer must have constant coefficients, then (a) needs d > 0, (b) d < 0, (c) d at most 0. Part (d) must be none.
+FEEDBACK: Entering none in (a) to (c) is told such a sequence is possible; an answer not of the form an + d is told so; a wrong sign of d is told the common difference and why it fails. The worked solution explains each case and why (d) is impossible.
+KEYWORDS: arithmetic sequence, increasing sequence, decreasing sequence, bounded sequence, common difference, give an example, sequences and series, introductory university mathematics
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Multiply out the product of two linear brackets, one in x with a constant term, and write the result as a single expanded polynomial in x.
-Kind of task: calculate
-What the course has taught: expanding brackets; multiplying binomials (FOIL / distributive law); collecting like terms; quadratic polynomials; equivalent algebraic expressions
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-0-15-(Expand-brackets-(AlgMap-7-7)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand the product of the two brackets (cf1*x+c) and (cf2*x+d) into a polynomial in x, with no brackets left in the answer.
-RANDOMIZATION (negotiable): - a: integer 1..10
-- b: integer 1..10
-- e: one of -1, 1
-- f: one of -1, 1
-- cf1: (rand(3)+2)*(-1)^rand([-1,1])
-- cf2: (rand(3)+2)*(-1)^rand([-1,1])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand((cf1*x+c)*(cf2*x+d))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expanding the product of two linear brackets into a quadratic polynomial.
+DESCRIPTION: The student expands (p x + c)(q x + d) with integer coefficients and types the expanded quadratic in one algebraic box (`ans`).
+STRUCTURE: One part, one PRT (`prt1`).
+RANDOMIZATION: `a`, `b` from 1 to 10; `e`, `f` each -1 or 1, giving constants `c` = `a` times `e` and `d` = `b` times `f`; `cf1` and `cf2` are the x-coefficients.
+ANSWER TESTS: `prt1` node 0 checks `ans` with EqualComAss against `ta`, the expanded polynomial: full marks. Node 1 recognises an equivalent answer not multiplied out and scores 0 with a message. The box forbids the word expand and requires lowest terms.
+FEEDBACK: Tells a student who leaves brackets that the answer is equivalent but must be multiplied out. The worked solution shows the four products and the collected result.
+KEYWORDS: expanding brackets, multiplying binomials, FOIL, distributive law, quadratic expansion, collecting like terms, polynomials, algebra, introductory university mathematics
 
-KEYWORDS: expanding brackets; multiplying binomials (FOIL / distributive law); collecting like terms; quadratic polynomials; equivalent algebraic expressions, expand brackets, multiply out, expand binomials, FOIL, distributive law, quadratic expansion, collect like terms, polynomial, algebra introduction
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

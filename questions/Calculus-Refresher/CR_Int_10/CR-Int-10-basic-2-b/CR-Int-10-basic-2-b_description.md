@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a sine of a scaled variable, sin(a·x), with respect to x, and see whether the student keeps the 1/a factor from the chain rule in reverse.
-Kind of task: calculate
-What the course has taught: indefinite integral; integral of sin(ax); reverse chain rule; checking an antiderivative by differentiating; constant of integration
-Source: Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the indefinite integral of sin(a·x) with respect to x, plus a constant c.
-RANDOMIZATION (negotiable): - rdm: integer 2..5
-- Cases: a = 2, 3, 4, 5 (the scale factor in the sine, drawn at random)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `rdm*p`, scores 0, hint: The integral of sin(ax) is -(1/a)cos(ax)+c; you have left out the 1/a factor in the denominator, so check the scale factor after integrating.; mistake `q`, scores 0, hint: The integrand is sin(ax) with the scale factor a; you have integrated sin(x) and lost the a factor, so keep the coefficient inside the sine.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate sin(ax) for a whole number a, keeping the factor 1/a, and add a constant.
+DESCRIPTION: One part. The student integrates sin(ax) with respect to x and types an antiderivative with a constant c in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The multiple a (`rdm`) is drawn from 2 to 5.
+ANSWER TESTS: Node 0 uses the Int test against -cos(ax)/a + c with respect to x; any correct antiderivative with an arbitrary constant scores 1, while a missing constant fails.
+FEEDBACK: Two nodes score 0 with a hint: an answer whose derivative is a sin(ax), meaning -cos(ax) without the 1/a; an answer whose derivative is sin x, held in `q` (the multiple a dropped). The worked solution recalls the integral of sin and divides by a.
+KEYWORDS: indefinite integral, integral of sine, sin(ax), linear substitution, reverse chain rule, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral; integral of sin(ax); reverse chain rule; checking an antiderivative by differentiating; constant of integration, integrate sine, indefinite integral, sin(ax), antiderivative, reverse chain rule, constant of integration, trig integral
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the limit of a quotient whose numerator and denominator both vanish at a point, where the denominator contains a difference of square roots, by rationalising the denominator.
-Kind of task: calculate
-What the course has taught: limits of functions; indeterminate form 0/0; rationalising with the conjugate of a difference of square roots; cancelling a common factor; limit laws and continuity after cancellation.
-Source: Topics/Limits/Limits_5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the limit as v tends to a constant a, where the numerator is a multiple of (v − a) and the denominator is a difference of two square roots; enter 1111 if the limit does not exist.
-RANDOMIZATION (negotiable): - av: integer 3..9 step 1
-- bv: integer 2..10 step 1
-- cv: integer 3..9 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer limit(fn/fd,v,av)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises evaluating a 0/0 limit with a difference of square roots in the denominator by multiplying by the conjugate.
+DESCRIPTION: The student sees the limit as x tends to a of b(x - a)/(sqrt(2x + c) - sqrt(x + a + c)) and types its value, an exact surd, in one algebraic box `ans1` (or 1111 if it does not exist). One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one node.
+RANDOMIZATION: `av` and `cv` are integers from 3 to 9, `bv` from 2 to 10; `dv` = `av` + `cv`. The key, computed by Maxima's limit, is 2 `bv` sqrt(2 `av` + `cv`).
+ANSWER TESTS: `ans1` is compared with `correctanswer` by algebraic equivalence; floats are forbidden.
+FEEDBACK: No mistakes are recognised by message. The worked solution multiplies by the conjugate, cancels x - a and evaluates.
+KEYWORDS: limits, indeterminate form 0/0, conjugate, rationalising the denominator, square roots, first-year calculus, A-level
 
-KEYWORDS: limits of functions; indeterminate form 0/0; rationalising with the conjugate of a difference of square roots; cancelling a common factor; limit laws and continuity after cancellation., limit, 0/0 indeterminate form, square root, conjugate, rationalise, rationalizing the denominator, cancel common factor, difference of square roots, limit does not exist
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

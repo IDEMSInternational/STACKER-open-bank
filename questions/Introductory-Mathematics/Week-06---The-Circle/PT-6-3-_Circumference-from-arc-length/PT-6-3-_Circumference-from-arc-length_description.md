@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the circumference of a circle from the arc length between two points and the central angle subtended by that arc, by first recovering the radius.
-Kind of task: calculate
-What the course has taught: arc length formula for a circle (arc = angle/360 × 2πr, or θπr/180 with θ in degrees); rearranging a formula to solve for radius; circumference formula C = 2πr; rounding to the nearest whole number.
-Source: Introductory-Mathematics/Week-06---The-Circle/PT-6-3-(Circumference-from-arc-length).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Given arc length a and central angle θ in degrees, compute the full circumference, rounded to the nearest whole number.
-RANDOMIZATION (negotiable): - theta: integer 50..79
-- aa: integer 3..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(2*pi*rr)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a circle's circumference from the length of an arc and the angle it subtends at the centre.
+DESCRIPTION: The student sees a diagram of an arc between points A and B, is given the arc length a and the angle θ (a number of degrees), and enters the circumference, rounded to the nearest whole number, in one algebraic box, `ans1`.
+STRUCTURE: One part, marked by `prt1`.
+RANDOMIZATION: θ is an integer from 50 to 79; the arc length `aa` an integer from 3 to 6.
+ANSWER TESTS: `prt1` checks ans1 is algebraically equivalent to round(2π·rr), where `rr` = 180·aa/(θπ); this equals round(360·aa/θ). 1 or 0. Decimals are allowed.
+FEEDBACK: No mistake is recognised and there is no feedback text. The worked solution rearranges a = θπr/180 for r, shows r exactly, then C = 2πr. Penalty 0.1.
+KEYWORDS: circle, arc length, circumference, central angle, degrees, radius, rearranging formulae, secondary school, introductory university mathematics
 
-KEYWORDS: arc length formula for a circle (arc = angle/360 × 2πr, or θπr/180 with θ in degrees); rearranging a formula to solve for radius; circumference formula C = 2πr; rounding to the nearest whole number., circle, circumference, arc length, central angle, radius, degrees, rearrange formula, sector, STACK, Week 06
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

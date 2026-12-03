@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the equation of a circle from its centre and a point on the circle, using the squared distance between them as the squared radius.
-Kind of task: calculate
-What the course has taught: equation of a circle in centre-radius form; distance between two points; squaring a distance to get the squared radius; expanding and comparing equivalent algebraic equations
-Source: Topics/Conics/Conics-1-find-circle-given-centre-and-a-point.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give the circle's equation for the given centre, where the squared radius is the squared distance from the centre to the given point.
-RANDOMIZATION (negotiable): - a: integer 2..3
-- b: -1-rand(3)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (x-a)^2+(x-b)^2=rs
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a circle from its centre and a point on it.
+DESCRIPTION: The student is given a centre (a, b) and a point (a + 3, b + 4) on the circle and enters the circle's equation in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `a` is 2 or 3; `b` is -1, -2 or -3; the point is always 3 right and 4 up, so the squared radius `rs` is always 25.
+ANSWER TESTS: `prt1` compares `ans1` with `ta` by algebraic equivalence.
+FEEDBACK: No feedback beyond right or wrong. The worked solution finds the radius as the distance between the two points and states the equation.
+KEYWORDS: circle, equation of a circle, centre and radius, distance formula, conic sections, coordinate geometry, secondary school
 
-KEYWORDS: equation of a circle in centre-radius form; distance between two points; squaring a distance to get the squared radius; expanding and comparing equivalent algebraic equations, circle equation, centre and point on circle, radius from two points, standard form circle, conics, distance formula, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

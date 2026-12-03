@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the equation of a parabola from its two roots and one further point on the curve, then expand it into standard form.
-Kind of task: calculate
-What the course has taught: roots of a quadratic as x-intercepts; factored form y = a(x - r1)(x - r2); finding the leading coefficient a from a known point; expanding brackets to standard form.
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-3-16-(Equation-from-graph-roots-given).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the equation y in expanded form, as a polynomial in x, using the graph's roots and its y-intercept.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer x^2+3*x-18
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the equation of a parabola from a picture showing its two roots and its y-intercept.
+DESCRIPTION: The student sees a static image of a parabola marked with its x-intercepts (x = -6 and x = 3) and its y-intercept (0, -18), and types the equation y = ... into one algebraic box (`ans1`). The expected answer is x^2+3x-18.
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = x^2+3*x-18 with AlgEquiv, so the factored form (x+6)(x-3) or any other equivalent form scores 1; anything else scores 0.
+FEEDBACK: No targeted feedback on mistakes. The worked solution reads the roots off the graph, writes y = a(x+6)(x-3), substitutes the y-intercept to get a = 1, and expands to x^2+3x-18.
+KEYWORDS: quadratic from graph, parabola, roots, x-intercepts, y-intercept, factored form, leading coefficient, expanding brackets, quadratic functions, introductory university mathematics
 
-KEYWORDS: roots of a quadratic as x-intercepts; factored form y = a(x - r1)(x - r2); finding the leading coefficient a from a known point; expanding brackets to standard form., quadratic equation from graph; parabola roots given; x-intercepts; factored form; find a from a point; expand brackets; STACK week 1 quadratic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

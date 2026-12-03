@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the common ratio of a geometric sequence whose terms are powers of a given negative reciprocal, and give it as a simplified fraction.
-Kind of task: calculate
-What the course has taught: geometric sequences; common ratio as the quotient of consecutive terms; powers of a rational number; simplifying fractions
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-13-(Find-the-common-ratio-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the common ratio r of the sequence a2, a3, a4, ..., as a simplified fraction.
-RANDOMIZATION (negotiable): - a: one of 3, 5, 7, 9, 11, 13, 15, 17, 19
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer -1/a
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the common ratio of a geometric sequence from consecutive terms.
+DESCRIPTION: Three terms of a geometric sequence, successive powers of a negative unit fraction, are shown; the student types the common ratio as a simplified fraction in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1`.
+RANDOMIZATION: `a` is an odd number from 3 to 19; the ratio `r` is -1/a and the terms are r^2, r^3, r^4.
+ANSWER TESTS: The answer must equal -1/a in form, up to order of terms; lowest terms are required at input.
+FEEDBACK: An equivalent but unsimplified answer scores 0 and is asked to simplify. The worked solution divides a term by the one before.
+KEYWORDS: geometric sequence, common ratio, consecutive terms, negative fraction, sequences, introductory university mathematics
 
-KEYWORDS: geometric sequences; common ratio as the quotient of consecutive terms; powers of a rational number; simplifying fractions, geometric sequence, common ratio, arithmetic and geometric sequences, ratio of consecutive terms, simplified fraction, powers of a fraction, negative reciprocal
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

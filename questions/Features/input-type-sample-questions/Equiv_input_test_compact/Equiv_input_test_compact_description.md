@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Tests whether a student can solve a simple linear equation in one variable and enter the answer in any equivalent form.
-Kind of task: calculate
-What the course has taught: linear equations in one variable; isolating the variable; rearranging with inverse operations; equivalent equations and expressions; fractions and negative numbers
-Source: Features/input-type-sample-questions/Equiv_input_test_compact.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve 3v + 7 = 4 for v, entering any equivalent form of the answer.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): equiv answer box; counts as right: any equivalent form; right answer [p,x=(4-7)/3,x=-1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve the linear equation 3x+7=4 line by line, as a demonstration of the equivalence-reasoning input.
+DESCRIPTION: A demonstration of the equiv input. The student is asked to solve 3x+7=4 and writes the steps one per line in a box pre-filled with the equation; the expected reasoning ends with x=-1. One box.
+STRUCTURE: One part, equiv input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Only the last line is checked: it must be algebraically equivalent to x=-1. The steps before it are not marked.
+FEEDBACK: No feedback text or worked solution; a wrong last line scores 0 with penalty 0.1.
+KEYWORDS: equivalence reasoning input, solving linear equations, line-by-line working, isolating the variable, algebra, school algebra, STACK input type demo
 
-KEYWORDS: linear equations in one variable; isolating the variable; rearranging with inverse operations; equivalent equations and expressions; fractions and negative numbers, solve linear equation; equivalent form; equation with fraction answer; STACK equiv input; algebra test; isolate variable; negative solution
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

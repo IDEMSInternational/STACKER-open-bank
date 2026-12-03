@@ -1,35 +1,9 @@
-GOAL (non-negotiable): Find two nonzero 2×2 matrices whose product is the zero matrix, then decide whether two rank-2 matrices can multiply to zero and justify the answer.
-Kind of task: construct an example
-What the course has taught: matrix multiplication; rank and nullity; dimension theorem; linear dependence of rows or columns; invertible matrices
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrix-Algebra-give-examples.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) give the first factor A of a nonzero pair whose product is the zero matrix.
-(2) give the second factor B of the same pair, nonzero, with A·B the zero matrix.
-(3) give the first factor C of a second nonzero pair, different from the first pair.
-(4) give the second factor D of that second pair, nonzero, with C·D the zero matrix.
-(5) give a 2×2 matrix E of rank 2 for the counterexample.
-(6) give a 2×2 matrix F of rank 2 so that E·F is the zero matrix.
-(7) select whether the statement that no two 2×2 rank-2 matrices have zero product is true or false.
-(8) write a proof of the statement if you chose true.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: matrix answer box; counts as right: any equivalent form; right answer matrix([1,1],[2,2])
-Part 2: matrix answer box; counts as right: any equivalent form; right answer matrix([2,2],[-2,-2])
-Part 3: matrix answer box; counts as right: any equivalent form; right answer matrix([1,1],[-1,-1])
-Part 4: matrix answer box; counts as right: any equivalent form; right answer matrix([1,1],[-1,-1])
-Part 5: matrix answer box; counts as right: any equivalent form; right answer matrix([null,null],[null,null])
-Part 6: matrix answer box; counts as right: any equivalent form; right answer matrix([null,null],[null,null])
-Part 7: boolean answer box; counts as right: the right option
-Part 8: notes answer box; counts as right: ; right answer null
-FEEDBACK (negotiable): Part 1: mistake `0`, scores 0, hint: Check the product A·B again; it has to come out as all zeros.; mistake `-1`, scores 0, hint: One of the two matrices is all zeros, so pick a nonzero matrix.
-Part 2: mistake `0`, scores 0, hint: The columns of B should sit inside the null space of A, so try again with that in mind.; mistake `-1`, scores 0, hint: One of the two matrices is all zeros, so pick a nonzero matrix.
-Part 3: mistake `0`, scores 0, hint: Recompute the product C·D; it does not yet give all zeros.; mistake `-1`, scores 0, hint: Both matrices have rank below 2, so their rows or columns must be dependent in a way that works.; mistake `-2`, scores 0, hint: This pair repeats the one from part 1, so choose a genuinely different pair.
-Part 4: mistake `0`, scores 0, hint: Recompute the product C·D; it does not yet give all zeros.; mistake `-1`, scores 0, hint: Both matrices have rank below 2, so their rows or columns must be dependent in a way that works.; mistake `-2`, scores 0, hint: This pair repeats the one from part 1, so choose a genuinely different pair.
-Part 5: mistake `0`, scores 0, hint: A product of two rank-2 matrices cannot be zero, so the check fails for this pair.; mistake `-1`, scores 0, hint: A rank-2 2×2 matrix is invertible, so both matrices need rank 2 here.
-Part 6: mistake `0`, scores 0, hint: Recompute E·F; it does not yet give all zeros.; mistake `-1`, scores 0, hint: A rank-2 2×2 matrix is invertible, so both matrices need rank 2 here.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises constructing non-zero 2x2 matrices whose product is zero and reasoning about whether two rank-2 matrices can do so.
+DESCRIPTION: Three tasks: give non-zero 2x2 matrices A and B with AB = 0 (inputs `a1A`, `a1B`); give a different pair C, D with CD = 0 (`a2A`, `a2B`); decide whether the statement that no two rank-2 2x2 matrices multiply to zero is true or false (boolean `a4`). Choosing true reveals a free-text proof box (`a4_true`, notes input); choosing false reveals two matrix boxes for a counterexample (`a3A`, `a3B`).
+STRUCTURE: Four PRTs: `prt1` for the first pair, `prt2` for the second pair (also checks it differs from the first), `prt3` for the counterexample boxes, `prt4` for the true/false choice. The reveal blocks depend on `a4`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` and `prt2` compute ranks in feedback variables: full marks when both matrices are non-zero and the product has rank 0. `prt2` gives 0 if either matrix repeats one from the first pair (including the swapped pair). `prt3` gives full marks when the counterexample boxes are left empty (matching a matrix of nulls), 0 otherwise. `prt4` expects true.
+FEEDBACK: A product that is not zero, a zero matrix entered, and a pair reused from part 1 each get a message and score 0. For a counterexample whose product is zero, `prt3` says both matrices have rank less than 2. Penalty 0.1. The worked solution covers only the first pair, arguing via rank and nullity that both factors must have rank 1.
+KEYWORDS: zero divisors, matrix product equal to zero, non-zero matrices, rank, nullity, rank-nullity theorem, invertible matrix, counterexample, 2x2 matrices, linear algebra, first-year university
 
-KEYWORDS: matrix multiplication; rank and nullity; dimension theorem; linear dependence of rows or columns; invertible matrices, zero product matrices, nonzero matrices multiply to zero, zero divisors, rank of matrix, nullity, dimension theorem, invertible matrix, 2x2 matrices
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

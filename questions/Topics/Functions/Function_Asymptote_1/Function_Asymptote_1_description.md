@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the oblique (slant) asymptote of a rational function whose numerator has degree one higher than its denominator, by dividing the numerator by the denominator and keeping the linear quotient.
-Kind of task: calculate
-What the course has taught: rational functions; degree of numerator and denominator; polynomial long division; oblique (slant) asymptotes; limits at infinity; linear equations
-Source: Topics/Functions/Function_Asymptote_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation y = ax + b of the oblique asymptote, entered as a linear expression in x.
-RANDOMIZATION (negotiable): - p2: rand_with_step(-5,-2,1)*v^3+rand_with_step(-6,6,1)*v+rand_with_step(-6,6,1)
-- p3: rand_with_step(2,5,1)*v+rand_with_step(-9,-1,1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer p3
-FEEDBACK (negotiable): mistake `p2`, scores 0, hint: Hint: you have given the denominator. The asymptote comes from dividing the numerator by the denominator, so look again at which polynomial is the numerator.; mistake `p4`, scores 0, hint: Hint: you have given the whole numerator. Divide it by the denominator and keep only the linear part of the quotient, ignoring the remainder.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the oblique (slant) asymptote of a rational function by dividing the numerator by the denominator.
+DESCRIPTION: The student sees f(x) as a quartic over a cubic and types the asymptote y = ax + b as a linear expression in x in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result`: a check against the linear key, then two checks for named wrong answers.
+RANDOMIZATION: The denominator `p2` is a cubic with leading coefficient from -5 to -2 and linear and constant coefficients from -6 to 6 (no x squared term). The linear key `p3` has slope 2 to 5 and intercept -9 to -1. The numerator `p4` is the expanded product of `p3` and `p2`.
+ANSWER TESTS: `ans1` is compared with `p3` by algebraic equivalence for full marks.
+FEEDBACK: Typing the denominator `p2` or the whole numerator `p4` is recognised (score 0) but no message is shown. The worked solution says to divide numerator by denominator and states the line.
+KEYWORDS: oblique asymptote, slant asymptote, rational function, polynomial long division, quartic over cubic, end behaviour, pre-calculus, first-year calculus
 
-KEYWORDS: rational functions; degree of numerator and denominator; polynomial long division; oblique (slant) asymptotes; limits at infinity; linear equations, oblique asymptote; slant asymptote; rational function; polynomial division; long division; linear asymptote; end behaviour; cubic over quadratic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

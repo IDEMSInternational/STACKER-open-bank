@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Inverting a rational function of the form (ax+b)/(cx+c-type constant denominator) by swapping variables and solving for x, then writing the result in terms of x.
-Kind of task: calculate
-What the course has taught: inverse functions; rearranging equations to make a variable the subject; rational functions with a linear numerator and constant denominator; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-3-27-(Find-inverse).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the inverse f⁻¹(x) as an algebraic expression in x, equivalent in form to the one obtained by solving y = f(x) for x.
-RANDOMIZATION (negotiable): - k: integer 1..4
-- l: integer 1..4
-- m: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(inv,y=x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the inverse of a linear function written as a fraction with a constant denominator, by making x the subject.
+DESCRIPTION: f(x) = (px + q)/r is shown with integer p, q, r; one algebraic box `ans1` takes the inverse as an expression in x.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `k` and `l` integers from 1 to 4 give the numerator 3k x - (3l+1) and denominator 3k+2; `m` is drawn but unused.
+ANSWER TESTS: AlgEquiv with `ta1` = ((3k+2)x + 3l+1)/(3k), any equivalent form.
+FEEDBACK: No mistake-specific feedback. The worked solution writes y = f(x), clears the denominator, isolates x and renames the variable. Penalty 0.1.
+KEYWORDS: inverse functions, linear functions, rearranging formulae, changing the subject, introductory university mathematics, pre-calculus
 
-KEYWORDS: inverse functions; rearranging equations to make a variable the subject; rational functions with a linear numerator and constant denominator; algebraic equivalence of expressions, inverse function, find inverse, rational function, linear over constant, change subject, swap x and y, algebraic equivalence, polynomials and graphs, week 2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate the reciprocal 1/x with respect to x, recognising it as the exceptional case of the power rule, which gives a logarithm of the absolute value.
-Kind of task: calculate
-What the course has taught: indefinite integrals; power rule for integration; the case n = -1; natural logarithm; absolute value inside a logarithm; arbitrary constant of integration
-Source: Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the indefinite integral of 1/x with respect to x, plus a constant.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate 1/x, the exception to the power rule, giving a logarithm of the absolute value plus a constant.
+DESCRIPTION: One part. The student integrates 1/x with respect to x and types an antiderivative in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result` of a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Node 0 uses the Int test against the integral of 1/x plus c. Its test cases show log(abs(x)) + c and log(abs(x)*c) accepted, and log(x) + c without the absolute value marked wrong.
+FEEDBACK: No mistake of its own is recognised beyond the Int test's built-in messages. The worked solution explains that 1/x does not fit the power rule and gives log(abs(x)) + c.
+KEYWORDS: integral of 1 over x, natural logarithm, absolute value, exception to the power rule, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integrals; power rule for integration; the case n = -1; natural logarithm; absolute value inside a logarithm; arbitrary constant of integration, integral of 1/x
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

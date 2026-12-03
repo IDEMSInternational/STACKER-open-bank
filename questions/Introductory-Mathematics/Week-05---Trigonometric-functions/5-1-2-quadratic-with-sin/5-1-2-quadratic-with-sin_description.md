@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic in sin(x) that factorises into two linear factors, then find every angle in the range -π/2 to π/2 that satisfies it, entered as a set.
-Kind of task: calculate
-What the course has taught: Factorising a quadratic in sin(x); solving sin(x) = k with the inverse sine; the principal range of arcsin; writing answers as a set.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-2-quadratic-with-sin.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the set of all x in -π/2 to π/2 that solve the equation, as a set such as {x1, x2}.
-RANDOMIZATION (negotiable): - a: one of -2, -1, 1, 2
-- b: one of -2, -1, 1, 2
-- c: one of -1, 1
-- d: one of -1, 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {xsol1,xsol2}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a quadratic equation in sin x by factorising and find all solutions between -pi/2 and pi/2.
+DESCRIPTION: A quadratic in sin(x) equal to 0 is shown; the student enters the set of all solutions with -pi/2 <= x <= pi/2 in one algebraic box, as a set. One part.
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `a` and `b` are drawn from -2, -1, 1, 2 and `c`, `d` from -1, 1; the equation is the expansion of (a sin x + c)(b sin x + d) = 0, so sin x is plus or minus 1 or plus or minus 1/2.
+ANSWER TESTS: Algebraic equivalence of sets with {asin(-c/a), asin(-d/b)} (`ta1`); order does not matter. Full mark or 0.
+FEEDBACK: No specific mistakes recognised, no partial credit for one correct root. The worked solution factorises, gives the two values of sin x and their inverse sines. Penalty 0.1.
+KEYWORDS: trigonometric equations, quadratic in sin x, factorising, inverse sine, arcsin, solution set, radians, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: Factorising a quadratic in sin(x); solving sin(x) = k with the inverse sine; the principal range of arcsin; writing answers as a set., trigonometric equation; quadratic in sin x; factorise; inverse sine; solution set; principal range; arcsin; STACK randomised
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

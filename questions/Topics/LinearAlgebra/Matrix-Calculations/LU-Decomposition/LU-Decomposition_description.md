@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Factor a given 3×3 matrix into a unit lower triangular matrix times an upper triangular matrix, using Gaussian elimination without row swaps.
-Kind of task: calculate
-What the course has taught: LU decomposition; unit lower triangular and upper triangular matrices; Gaussian elimination without pivoting; matrix multiplication; checking a factorisation by multiplying LU back to A.
-Source: Topics/LinearAlgebra/Matrix-Calculations/LU-Decomposition.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Give the lower triangular matrix L, with ones on its diagonal.
-(2) Give the upper triangular matrix U.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: matrix answer box; counts as right: any equivalent form; right answer setdiagmx(1,sol_L)
-Part 2: matrix answer box; counts as right: any equivalent form; right answer rand_triu(3,3,4)
-FEEDBACK (negotiable): Marking: penalty 0.5
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an LU decomposition of a 3×3 matrix without pivoting.
+DESCRIPTION: The student sees a 3×3 integer matrix A and enters a unit lower triangular L (`stu_L`) and an upper triangular U (`stu_U`) in 3×3 matrix boxes, with a hint on how to check by multiplying.
+STRUCTURE: The mark comes from one response tree, `prt_LU`, judging L and U together. Two more trees, `prt_L` and `prt_U`, have weight 0 and compare each matrix with the model one, with no feedback text.
+RANDOMIZATION: L and U are random triangular integer matrices from the rand_matrix library (L with ones on the diagonal), and A = LU.
+ANSWER TESTS: `prt_LU`: full marks when L is lower triangular, has ones on the diagonal, U is upper triangular and LU equals A; each failed property takes 1 off.
+FEEDBACK: Each failed property is named; when LU differs from A the student sees their product next to A. There is no worked solution.
+KEYWORDS: LU decomposition, LU factorisation, unit lower triangular matrix, upper triangular matrix, Gaussian elimination without pivoting, linear algebra, first-year university
 
-KEYWORDS: LU decomposition; unit lower triangular and upper triangular matrices; Gaussian elimination without pivoting; matrix multiplication; checking a factorisation by multiplying LU back to A., LU decomposition; LU factorisation; lower and upper triangular; unit lower triangular; Gaussian elimination; no pivoting; 3x3 matrix; linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

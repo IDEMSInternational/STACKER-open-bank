@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise the derivative of sin(2x) from a list of options, which tests the chain rule for a sine of a linear function.
-Kind of task: calculate
-What the course has taught: differentiation, chain rule, derivative of sine, distinguishing derivative from antiderivative
-Source: Features/input-type-sample-questions/Radio_compact.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: choose the option that equals the derivative of sin(2x) with respect to x, from a list of radio options including "None of these".
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): radio answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate sin(2x) by choosing the derivative from radio buttons, with compact validation display.
+DESCRIPTION: A demonstration of the radio input, the same as the plain radio sample but with the compact validation style. The student picks one of 2cos(2x), sin(2x), -cos(2x)/2, cos(2x)+c, or "None of these". One choice.
+STRUCTURE: One part, radio input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed and the options appear in a fixed order.
+ANSWER TESTS: The Diff test with respect to x compares the choice with 2cos(2x); only that option scores 1.
+FEEDBACK: No feedback text or worked solution; a wrong choice scores 0 with penalty 0.1.
+KEYWORDS: radio input, multiple choice, compact validation, derivative of sin(2x), chain rule, differentiation, STACK input type demo
 
-KEYWORDS: differentiation, chain rule, derivative of sine, distinguishing derivative from antiderivative, differentiate sin(2x), chain rule, derivative of sine, radio choice, multiple choice derivative, STACK sample
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

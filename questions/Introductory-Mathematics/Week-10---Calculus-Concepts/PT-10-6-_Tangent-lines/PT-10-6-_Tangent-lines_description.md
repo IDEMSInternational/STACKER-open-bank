@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the equation of a line tangent to a curve at a given point, using the slope from the derivative and the point's height to fix the intercept.
-Kind of task: calculate
-What the course has taught: tangent line; point-slope form; derivative as slope; linear equation y = mx + c; equation of a line through a point
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/PT-10-6-(Tangent-lines).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation y of the tangent line at x = aa, written in terms of x, given f(aa) and f'(aa).
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 2..15, not a
-- cc: integer -5..5, not 0, a, b
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer cc*x+AA
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a tangent line from the value of a function and of its derivative at a point.
+DESCRIPTION: The student is told f(aa) = bb and f'(aa) = cc and enters the tangent line at x = aa as y = ... in terms of x, in one algebraic box `ans1`.
+STRUCTURE: One part, PRT `prt1` with a single node.
+RANDOMIZATION: `aa` from 1 to 5, `bb` from 2 to 15, `cc` a nonzero integer from -5 to 5.
+ANSWER TESTS: AlgEquiv of `ans1` with cc x + (bb - cc aa).
+FEEDBACK: Right or wrong only. The worked solution takes the slope from the derivative and finds the intercept from the point. Penalty 0.1.
+KEYWORDS: tangent line, equation of a tangent, derivative as slope, point-slope form, straight line, first-year calculus, introductory university mathematics
 
-KEYWORDS: tangent line; point-slope form; derivative as slope; linear equation y = mx + c; equation of a line through a point, tangent line; tangent equation; derivative at a point; slope of tangent; point-slope form; linear equation; calculus concepts; week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

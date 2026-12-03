@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise which of six sketched graphs matches a given factored polynomial, by reading its roots and how the graph touches or crosses the axis at each.
-Kind of task: classify
-What the course has taught: factored polynomials; roots and their multiplicities; repeated roots (touch versus flat crossing); quadratic factors with negative discriminant; reading graphs of polynomials; end behaviour of even and odd degree polynomials
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-2-9-(Which-is-graph-of-factored-quartic-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: choose from the dropdown which of Graphs A to F is the graph of the displayed polynomial
-RANDOMIZATION (negotiable): - r4: integer -4..4, not r1, r2, r3, -r1, -r2, -r3
-- reordering: random_permutation([1,2,3,4,5,6])
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Match a factored quartic to its graph by reading its roots and how the curve meets the axis at each (crossing, touching or flat crossing).
+DESCRIPTION: An equation y = (factored quartic) is shown above six plotted graphs labelled A to F. A dropdown `ans1` takes the letter of the matching graph.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `r1` from -3, -2; `r2` from -1 to 1; `r3` from 2, 3; `r4` from -4 to 4 avoiding the other roots and their negatives; `c1` from 1 to 3. `qform` picks one of five forms (four distinct roots, a squared factor, a cubed factor, a fourth-power factor, two roots with an irreducible quadratic); a sixth graph with no real roots is always a distractor. The six graphs are shuffled.
+ANSWER TESTS: The chosen letter must equal `corr1`, all or nothing.
+FEEDBACK: No mistake-specific feedback. The worked solution names the feature of the expression (repeated root, flat crossing, flat turning point, no extra real roots) and gives the correct letter. Penalty 0.1 on a wrong answer.
+KEYWORDS: polynomial graphs, factored quartic, roots and multiplicity, repeated root, touching the axis, flat crossing, irreducible quadratic, match graph to equation, introductory university mathematics
 
-KEYWORDS: factored polynomials; roots and their multiplicities; repeated roots (touch versus flat crossing); quadratic factors with negative discriminant; reading graphs of polynomials; end behaviour of even and odd degree polynomials, factored polynomial graph; roots and multiplicity; repeated root touches axis; odd multiplicity flat crossing; quartic graph matching; which graph is y equals; polynomial graph recognition; dropdown graph choice; week 2 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

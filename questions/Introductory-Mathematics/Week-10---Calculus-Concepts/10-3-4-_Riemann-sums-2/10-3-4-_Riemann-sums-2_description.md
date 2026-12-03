@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Shows that Riemann sums for f(x)=x² on [0,6] approach a common value as the number of rectangles grows, while for f(x)=1/x the left and right sums do not settle on a finite limit, so the area is not defined there.
-Kind of task: interpret
-What the course has taught: Riemann sums, left and right endpoint rectangles, limits of sequences, convergence and divergence, area under a curve, improper behaviour of 1/x near 0
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-4-(Riemann-sums-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): (none)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: See, through two interactive pictures, that left and right Riemann sums for x squared on [0,6] approach a common value as n grows, while for 1/x they do not settle.
+DESCRIPTION: An information page, not an exercise. Two JSXGraph boards each have a slider for the number of rectangles n, the left and right rectangles, their sums shown as numbers, and checkboxes to show or hide each sum. The first uses y = x squared on [0,6], where both sums approach 72; the second uses y = 1/x on [0,6], where the left sum is infinite and the right sum keeps growing. Closing text names Riemann sums and links area to infinite sums and limits. There are no inputs.
+STRUCTURE: No parts: two independent graphs followed by explanatory text.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: None: the page has no inputs and no PRT.
+FEEDBACK: None; the general feedback is a single full stop.
+KEYWORDS: Riemann sums, left sum, right sum, area under a curve, limit, convergence, divergence, 1/x, x squared, JSXGraph, interactive demonstration, first-year calculus, introductory university mathematics
 
-KEYWORDS: Riemann sums, left and right endpoint rectangles, limits of sequences, convergence and divergence, area under a curve, improper behaviour of 1/x near 0, Riemann sums, left sum, right sum, limit, convergence, area under curve, x squared, one over x, divergence, rectangles, bigger n, calculus concepts, week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

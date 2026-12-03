@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise that a quadratic in x and y which factorises into two linear factors represents a pair of straight lines, and find the equation of each line.
-Kind of task: calculate
-What the course has taught: factorising a quadratic in two variables; straight line equations in general form ax + by + c = 0; expanding products of linear expressions; equivalence of equation sets
-Source: Topics/Conics/Straight_Line_Equations_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: From the expanded product of two linear expressions in x and y, give the equation of each line as a set.
-RANDOMIZATION (negotiable): - n1: integer 1..9
-- n2: -(rand(9)+1)
-- n4: integer 1..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {eq1,eq2}
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a quadratic in x and y into two linear factors and write the two straight lines it represents.
+DESCRIPTION: The student sees an expanded quadratic equation in x and y equal to 0 and enters the two line equations as a set {ax + by + c = 0, dx + ey + f = 0} in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`).
+RANDOMIZATION: The lines are x + n1·y + n2 = 0 and x + n1·y + n4 = 0, with `n1` and `n4` from 1 to 9 and `n2` from -1 to -9; they are always parallel.
+ANSWER TESTS: Full marks if the set `ans1` is algebraically equivalent to {eq1, eq2}.
+FEEDBACK: No feedback beyond right or wrong. The worked solution shows the factorisation.
+KEYWORDS: pair of straight lines, factorising a quadratic in two variables, parallel lines, equation of a line, degenerate conic, coordinate geometry, secondary school
 
-KEYWORDS: factorising a quadratic in two variables; straight line equations in general form ax + by + c = 0; expanding products of linear expressions; equivalence of equation sets, pair of straight lines, factorise quadratic, product of two linear factors, straight line equations, conics, general form, set of equations, algebraic equivalence
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

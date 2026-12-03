@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the intersection of two finite sets of integers, listing the elements common to both.
-Kind of task: calculate
-What the course has taught: set notation; intersection of sets; finite sets of integers; listing elements
-Source: Topics/Sets/Set_Intersection_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the set A ∩ B as a list of the elements common to both A and B.
-RANDOMIZATION (negotiable): - a: integer 5..10 step 1
-- b: integer 2..6 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer intersect(setA,setB)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the intersection of two finite sets of integers.
+DESCRIPTION: Two sets A and B of integers are listed; the student enters A intersect B as a set in the algebraic box `ans1`.
+STRUCTURE: One part, one box.
+RANDOMIZATION: `a` from 5 to 10 and `b` from 2 to 6; A is the integers from -1 to a - 2, B the even numbers from 0 to 2b - 2.
+ANSWER TESTS: AlgEquiv to the intersection of the two sets; right or wrong.
+FEEDBACK: None beyond right or wrong (quiet node). The worked solution states the definition of intersection and shows the result.
+KEYWORDS: intersection, sets, finite sets, set notation, common elements, set theory, discrete mathematics, secondary school, first-year university
 
-KEYWORDS: set notation; intersection of sets; finite sets of integers; listing elements, set intersection; intersection of sets; finite sets; common elements; set theory basics; A intersect B; STACK sets
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

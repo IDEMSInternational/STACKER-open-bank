@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve an absolute-value inequality with a fourth power, giving the answer as a union of two intervals.
-Kind of task: solve
-What the course has taught: absolute value inequalities, fourth powers and fourth roots, and writing solution sets with and/or
-Source: Topics/Inequalities/Inequality_6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: solve the absolute-value inequality for x as and/or inequalities
-RANDOMIZATION (negotiable): - n1: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer v>=-n1 and v<=-1 or v>= 1 and v<=n1
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises solving an absolute-value inequality involving a fourth power, giving a union of two intervals.
+DESCRIPTION: The student sees abs(1 + a^4 - 2x^4) <= a^4 - 1 and types the solution as and/or inequalities in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one quiet node.
+RANDOMIZATION: `n1` is an integer from 2 to 5. The key is (-`n1` <= x <= -1) or (1 <= x <= `n1`), written with and/or.
+ANSWER TESTS: `ans1` is compared with the key by algebraic equivalence, so any equivalent logical form is accepted.
+FEEDBACK: No mistakes are recognised by message. The worked solution reduces to 1 <= x^4 <= `n1`^4 and takes fourth roots.
+KEYWORDS: absolute value inequality, modulus, fourth power, fourth root, union of intervals, and/or, algebra, A-level
 
-KEYWORDS: absolute value inequalities, fourth powers and fourth roots, and writing solution sets with and/or, absolute value, inequality, fourth power, fourth root, interval, and/or, modulus, union of intervals
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

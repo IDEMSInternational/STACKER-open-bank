@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a constant (pp) with respect to x over an interval from a lower limit to an upper limit, applying the Fundamental Theorem of Calculus.
-Kind of task: calculate
-What the course has taught: definite integrals; integral of a constant; Fundamental Theorem of Calculus; evaluating an antiderivative at the limits; subtracting the lower-limit value from the upper-limit value.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-16-(Definite-integral-constant).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the definite integral of the constant pp with respect to the variable x, between the lower limit ll and the upper limit uu, giving a single algebraic value.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- ll: integer 0..1
-- uu: ll+(1+rand(8))
-- pp: integer 1..100
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(pp,v,ll,uu)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate the definite integral of a constant over an interval.
+DESCRIPTION: The student evaluates the integral of a positive integer constant dx between two small integer limits and types the value into one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input and the PRT `Result`.
+RANDOMIZATION: The constant `pp` is an integer from 1 to 100; the lower limit `ll` is 0 or 1; the upper limit `uu` is `ll` plus 1 to 8.
+ANSWER TESTS: The right answer `ta1` is the constant times the length of the interval; equivalent forms are accepted, floats are forbidden.
+FEEDBACK: Right or wrong only. The worked solution writes the antiderivative (the constant times x), evaluates it at the limits and subtracts. Penalty 0.1.
+KEYWORDS: definite integral, integral of a constant, area of a rectangle, Fundamental Theorem of Calculus, antiderivative, calculus, introductory university mathematics
 
-KEYWORDS: definite integrals; integral of a constant; Fundamental Theorem of Calculus; evaluating an antiderivative at the limits; subtracting the lower-limit value from the upper-limit value., definite integral; integral of a constant; Fundamental Theorem of Calculus; antiderivative; evaluate integral; limits of integration; calculus; Week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

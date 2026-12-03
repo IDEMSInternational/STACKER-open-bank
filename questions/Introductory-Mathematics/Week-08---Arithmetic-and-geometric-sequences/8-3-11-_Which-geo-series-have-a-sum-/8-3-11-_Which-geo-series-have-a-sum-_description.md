@@ -1,30 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-3-11-(Which-geo-series-have-a-sum-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-(3) 
-(4) 
-(5) 
-(6) 
-RANDOMIZATION (negotiable): - a1: one of 1, 2, 3, 4, 5
-- r1: if a1=1 then rand([2,3,4,5]) else 1/a1
-- a2: one of 3, 4, 5, 6, 7, 8, 9
-- r3: -rand([2,3,4,5])
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer if a1=1 then rand([2,3,4,5]) else 1/a1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 9/10
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer -rand([2,3,4,5])
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer a1/(1-r1)
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer a2/(1-tar2)
-Part 6: algebraic answer box; counts as right: any equivalent form; right answer none
-FEEDBACK (negotiable): Part 1: mistake `a1/(1-r1)`, scores 0.6
-Part 2: mistake `a2/(1-tar2)`, scores 0.6; mistake `a2/(1-tar2)`, scores 0.6
-Part 3: mistake `none`, scores 0.6
-Part 4: mistake `a1/(1-r1)`, scores 0.6
-Part 5: mistake `a2/(1-tar2)`, scores 0.6; mistake `a2/(1-tar2)`, scores 0.6
-Part 6: mistake `none`, scores 0.6
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the common ratio of geometric series and decide whether each has a sum to infinity, giving it when it exists.
+DESCRIPTION: A table lists three geometric series by their first three terms. For each the student enters the common ratio (`ratio1`, `ratio2`, `ratio3`) and the sum to infinity or the word none (`sum1`, `sum2`, `sum3`). Six algebraic boxes in three rows.
+STRUCTURE: Three independent rows, each marked by its own PRT (`prt1`, `prt2`, `prt3`): ratio 0.4, sum 0.6.
+RANDOMIZATION: Row 1: `a1` is 1 to 5 and `r1` is 1/a1, except when a1 = 1, when `r1` is 2 to 5. Row 2: `a2` is 3 to 9 with ratio 9/10. Row 3: first term 1 and `r3` is -2 to -5, so no sum.
+ANSWER TESTS: Each ratio and each sum is checked by algebraic equivalence with its key; row 3's sum must be none. In `prt2`, a ratio or sum that fails the exact test gets a second chance with a numerical test within 0.001.
+FEEDBACK: Short notes that the ratio or the sum is not correct; the worked solution gives a and r for each row, computes the two sums and explains that row 3 fails the condition that the absolute value of r is less than 1.
+KEYWORDS: geometric series, common ratio, sum to infinity, convergence condition, divergent series, absolute value of ratio, sequences and series, introductory university mathematics
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

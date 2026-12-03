@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Work out the slope of a polynomial curve at one marked point by taking the limit of the difference quotient as the step shrinks to zero.
-Kind of task: calculate
-What the course has taught: Slope of a curve as a limit of a difference quotient; first-principles differentiation of polynomials (powers of x, linear terms, constants); evaluating limits as h tends to 0; expanding brackets.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-21-(Finding-gradient-of-tangent-at-a-point-polyn).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the slope at the marked point as a number, found from the limit of the difference quotient.
-RANDOMIZATION (negotiable): - pp: one of 2, 3
-- qq: integer 1..10
-- rr: integer 1..10
-- xx: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(lim2,h=0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the gradient of the tangent to a polynomial x^p - r x + q at a point from first principles.
+DESCRIPTION: The student sees f(x) = x^pp - rr x + qq and a point (xx, yy) on it and types the gradient of the tangent there into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `pp` is 2 or 3; `qq`, `rr` and `xx` are integers from 1 to 10; `yy` is the function value and can be negative.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1`, the expanded difference quotient `lim2` at h = 0, that is pp times xx^(pp-1) minus rr.
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution goes through the difference quotient, expansion and the limit as h tends to 0.
+KEYWORDS: gradient of a tangent, derivative at a point, first principles, difference quotient, polynomials, limit definition of the derivative, calculus, introductory university mathematics
 
-KEYWORDS: Slope of a curve as a limit of a difference quotient; first-principles differentiation of polynomials (powers of x, linear terms, constants); evaluating limits as h tends to 0; expanding brackets., slope of curve, first principles, limit definition of derivative, difference quotient, polynomial curve, marked point, differentiation from first principles, calculus week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

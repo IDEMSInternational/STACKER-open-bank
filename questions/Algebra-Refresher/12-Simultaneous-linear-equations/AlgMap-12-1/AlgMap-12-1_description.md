@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve a 2×2 simultaneous linear system written in matrix form, where the coefficient matrix is given and the right-hand side is found by multiplying it by a known column vector, so the student recovers the unknown column (x, y).
-Kind of task: calculate
-What the course has taught: Matrix form of linear systems; matrix-vector multiplication; solving 2×2 simultaneous linear equations; inverting a 2×2 matrix or using elimination; checking equivalence of matrix answers
-Source: Algebra-Refresher/12-Simultaneous-linear-equations/AlgMap-12-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the column matrix (x, y) that satisfies the system; any equivalent form is accepted, and the answer is a 2×1 matrix with three-row box size.
-RANDOMIZATION (negotiable): - A: rand(matrix([1,2],[3,4]))+matrix([2,2],[2,2])
-- ta: rand(matrix([3],[3]))+matrix([1],[1])
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer rand(matrix([3],[3]))+matrix([1],[1])
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a pair of simultaneous linear equations in x and y and give the solution as a column vector.
+DESCRIPTION: The student sees two linear equations in x and y with small integer coefficients and types the solution into a 2 by 1 matrix input labelled with the column (x, y). One part.
+STRUCTURE: One part, one matrix input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: The coefficient matrix `A` has entries 2, 2 or 3, 2 to 4 and 2 to 5 (the top-left is always 2); the solution `ta` has x and y each from 1 to 3; the right-hand sides `sysr` are `A` times `ta`, and the left sides `sysl` are `A` times `B`. No condition keeps `A` invertible.
+ANSWER TESTS: `prt1` checks `ans` against the column `ta` by algebraic equivalence; that one vector scores 1.
+FEEDBACK: No specific mistakes are recognised, and there is no worked solution. Penalty 0.1.
+KEYWORDS: simultaneous linear equations, systems of equations, 2 by 2 systems, elimination, matrix form, matrix input, algebra refresher, pre-university algebra
 
-KEYWORDS: Matrix form of linear systems; matrix-vector multiplication; solving 2×2 simultaneous linear equations; inverting a 2×2 matrix or using elimination; checking equivalence of matrix answers, simultaneous equations; linear equations; 2x2 system; matrix form; matrix multiplication; solve for x and y; column vector; elimination; inverse matrix; STACK algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

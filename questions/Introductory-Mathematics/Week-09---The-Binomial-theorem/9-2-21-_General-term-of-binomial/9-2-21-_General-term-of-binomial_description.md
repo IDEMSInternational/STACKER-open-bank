@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the coefficient of a given power of x in the expansion of a binomial of the form (a + bx)^n, using the general term of the binomial theorem.
-Kind of task: calculate
-What the course has taught: binomial theorem; general term T(r+1) = C(n,r) x^(n-r) y^r; binomial coefficients; powers of constants; expanding (a+bx)^n
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-21-(General-term-of-binomial).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the coefficient of x^r in the expansion of (aa + bb·x)^nn, as an expression in binomial and power form.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 1..5
-- nn: integer 2..13
-- rr: integer 1..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer binomial(nn, rr)*aa^(nn-rr)*bb^rr
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficient of x^r in (a + bx)^n from the general term of the binomial theorem.
+DESCRIPTION: The student finds the coefficient of x^r in the expansion of an expression like (3 + 2x)^9, in one algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `aa` and `bb` from 1 to 5, `nn` from 2 to 13, `rr` from 1 to 6, with no condition linking `rr` and `nn`; `ta1` = C(nn,rr) aa^(nn-rr) bb^rr.
+ANSWER TESTS: `ans1` against `ta1` by algebraic equivalence; the number or a form using binomial(...) and powers are right.
+FEEDBACK: No specific mistakes are recognised. The worked solution recalls T(r+1) = C(n,r) x^(n-r) y^r, writes the term for this case and gives the coefficient. Penalty 0.1.
+KEYWORDS: binomial theorem, general term, coefficient of x^r, binomial expansion, binomial coefficient, (a+bx)^n, introductory university mathematics
 
-KEYWORDS: binomial theorem; general term T(r+1) = C(n,r) x^(n-r) y^r; binomial coefficients; powers of constants; expanding (a+bx)^n, binomial theorem, general term, coefficient of x^r, binomial expansion, nth term, binomial coefficient, expansion of (a+bx)^n, STACK week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

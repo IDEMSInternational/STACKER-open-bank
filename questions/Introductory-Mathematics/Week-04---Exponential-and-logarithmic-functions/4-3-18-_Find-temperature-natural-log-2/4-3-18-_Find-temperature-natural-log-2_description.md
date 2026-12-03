@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the time at which an exponentially growing temperature reaches a given value, by solving for t with natural logarithms and rounding to the nearest second.
-Kind of task: calculate
-What the course has taught: exponential growth models; natural logarithm; solving exponential equations; rearranging formulas; rounding to a stated precision
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-3-18-(Find-temperature-natural-log-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the time t in seconds, to the nearest second, at which the temperature reaches the target value.
-RANDOMIZATION (negotiable): - aa: integer 70..89
-- b1: integer 2..6
-- cc: integer 140..159
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(log(cc/aa)/b2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student solves an exponential growth model T = a e^(bt) for the time at which a given temperature is reached, using natural logarithms.
+DESCRIPTION: One part. A reaction's temperature follows T = a e^(bt) with b a small fraction (b1/100); the student gives the time, to the nearest second, at which T reaches a target value, in one algebraic box (`ans1`). Decimals are refused.
+STRUCTURE: A single box marked by `prt1`.
+RANDOMIZATION: `aa` is an integer 70 to 89, `b1` an integer 2 to 6 with `b2` = `b1`/100, `cc` an integer 140 to 159. The key `ta` is round(ln(cc/aa)/b2).
+ANSWER TESTS: `prt1` compares with `ta` using the default test (algebraic equivalence); only the correctly rounded whole number scores 1.
+FEEDBACK: No feedback for wrong answers. The worked solution rearranges, takes logs, shows the unrounded time `fl` and the rounded answer.
+KEYWORDS: exponential growth, natural logarithm, solving exponential equations, modelling, temperature, rounding, introductory university mathematics, pre-calculus
 
-KEYWORDS: exponential growth models; natural logarithm; solving exponential equations; rearranging formulas; rounding to a stated precision, exponential growth, natural logarithm, temperature reaction, solve for time, ln, rounding to nearest second, exponential model, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

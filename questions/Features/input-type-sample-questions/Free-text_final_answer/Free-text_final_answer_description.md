@@ -1,13 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Features/input-type-sample-questions/Free-text_final_answer.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: freetext answer box; counts as right: any equivalent form; right answer "Let `u=x^2+1 => (du)/(dx) = 4x`. Then ` f(x) = int (8x)/sqrt(2x^2+1) dx = int 2/sqrt(u) du. = 4sqrt(u)+c = 4sqrt(2x^2+1)+c ` Using the given values `5 = 4sqrt(1)+c => c=1`, we have ` f(x) = 4sqrt(2x^2+1)+1 `"
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer f(x)=ta2
-FEEDBACK (negotiable): Part 2: mistake `8*x/sqrt(2*x^2+1)`, scores 0.5
-Marking: penalty 0.1; partial credit for named mistakes
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find f(x) from f'(x)=8x/sqrt(2x^2+1) and f(0)=5, writing the working as free text whose last line is the answer.
+DESCRIPTION: A demonstration of the free-text input with an extracted final answer. The student integrates 8x/sqrt(2x^2+1) by substitution, uses f(0)=5 to fix the constant, and writes the working line by line in a large monospaced box, ending with a line f(x)=... . That last line is copied into a hidden algebraic input. The expected answer is f(x)=4sqrt(2x^2+1)+1.
+STRUCTURE: One visible free-text box `ans1`; a hidden algebraic input `ans2` filled from the last line of `ans1`. Two PRTs: `prt1` (weight 3) for the working, `prt2` (weight 1) for the final answer.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` is a placeholder for the marks for working, apparently left to manual grading. `prt2` gives 0.5 if the answer evaluated at x=0 equals 5, and 0.5 if its derivative equals 8x/sqrt(2x^2+1); an equation f(x)=... is reduced to its right-hand side first.
+FEEDBACK: `prt2` tells the student the value of their f(0) and the derivative of their answer, saying whether each matches. The model working in `ta1` is shown as the teacher's answer; there is no general feedback.
+KEYWORDS: integration by substitution, antiderivative, initial condition, constant of integration, free-text input, extracted final answer, calculus, first-year university, STACK input type demo
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

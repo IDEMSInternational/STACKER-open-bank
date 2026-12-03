@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise that the statement "All generalizations are false" is self-referential, so deciding whether it is true or false leads to a paradox.
-Kind of task: classify
-What the course has taught: truth values of statements; generalizations and quantifiers; self-reference and the liar-type paradox; boolean logic
-Source: Features/input-type-sample-questions/TrueORfalse.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Choose true or false for the statement "All generalizations are false."
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Choose true or false for a self-referential statement, as a light-hearted demonstration of the boolean input.
+DESCRIPTION: A demonstration of the boolean (true/false) input. The student is shown the statement that all generalizations are false and picks true or false from a dropdown. One input.
+STRUCTURE: One part, boolean input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The choice is compared with false, but both outcomes score 0.5.
+FEEDBACK: Either choice gets the same joking reply that nobody knows. No worked solution.
+KEYWORDS: true or false, boolean input, self-reference, liar paradox, logic, STACK input type demo
 
-KEYWORDS: truth values of statements; generalizations and quantifiers; self-reference and the liar-type paradox; boolean logic, true or false, boolean, generalization, self-reference, liar paradox, paradox, truth value, quantifier, logic, sample question
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Expanding a binomial of the form (ax + b) raised to the power 4 or 5 using the binomial theorem, giving the full polynomial in x with every coefficient.
-Kind of task: calculate
-What the course has taught: binomial theorem; binomial coefficients (Pascal's triangle); powers of a linear expression; collecting like terms in x; expanding brackets
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-3-5-(Expand-binomial---(2x+3)^4-type).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand the power of the binomial (ax + b) to the fourth or fifth power, entering the full expanded polynomial in x.
-RANDOMIZATION (negotiable): - n: one of 4, 5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(p)
-FEEDBACK (negotiable): mistake `1`, scores 0, hint: Hint: leaving the power unexpanded, or typing the bracketed form itself, scores nothing. Write each term as a binomial coefficient times a power of the x-term times a power of the constant, then add the terms and collect them by powers of x.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand (ax+b)^4 or (ax+b)^5 fully using the binomial theorem.
+DESCRIPTION: The student sees (ax+b)^n and types the fully expanded polynomial in x into `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: The pair a, b is one of seven fixed coprime pairs from 2 to 5 (pairs giving very large numbers, and the worked-example pair [2,3], are left out); `n` is 4 or 5.
+ANSWER TESTS: Node 0: EqualComAss against `ta`, the expanded polynomial, full marks. Node 1: counts the powers of x whose coefficient differs from the key (`nz1`), separating an equivalent unexpanded answer from one with wrong coefficients; both score 0.
+FEEDBACK: No messages on either branch of node 1, only answer notes. Penalty 0.1. The worked solution states the binomial theorem and the values of n and the two terms, but stops before writing the expansion.
+KEYWORDS: binomial theorem, binomial expansion, expanding brackets, binomial coefficients, Pascal's triangle, powers of a binomial, introductory university mathematics, first year
 
-KEYWORDS: binomial theorem; binomial coefficients (Pascal's triangle); powers of a linear expression; collecting like terms in x; expanding brackets, binomial theorem, binomial expansion, expand brackets, Pascal's triangle, binomial coefficients, power of a binomial, polynomial expansion, week 9, introductory mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

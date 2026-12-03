@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Identify the set of values a shifted logarithm function can take, recognising that its range is all real numbers regardless of the argument's transformation.
-Kind of task: classify
-What the course has taught: logarithm functions; domain and range; effect of horizontal and vertical shifts and scaling on a log graph; the argument of a log must be positive
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-3-12-(Find-range-of-log).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Choose the option that correctly describes the range of the shifted logarithm, from a dropdown of statements about x and y.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- cc: integer 1..5
-- dd: integer 1..10
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student recognises that a shifted and scaled logarithm, log base b of (ax - c) plus d, takes every real value, so its range is all real numbers.
+DESCRIPTION: One part. The student sees y = log_b(ax - c) + d with random a, b, c, d and completes the set {y: ...} by choosing one statement from a dropdown (`ans1`): x is an integer, x is rational, x is real, x is positive, x is negative, y is positive. The intended choice is C, "x is real".
+STRUCTURE: A single dropdown marked by one PRT (`prt1`).
+RANDOMIZATION: `aa`, `bb` and `dd` are integers 1 to 10, `cc` an integer 1 to 5; they only change the displayed function, never the answer (always C). No condition is placed on the base `bb`.
+ANSWER TESTS: `prt1` compares the chosen option with C using the default test (algebraic equivalence); C scores 1, anything else 0.
+FEEDBACK: No feedback for wrong choices. The worked solution states that a log function's output can be any real number, so option C is right.
+KEYWORDS: range of a logarithmic function, logarithm, transformations of functions, domain and range, real numbers, dropdown, introductory university mathematics, foundation year
 
-KEYWORDS: logarithm functions; domain and range; effect of horizontal and vertical shifts and scaling on a log graph; the argument of a log must be positive, range of logarithm; logarithmic function range; log function codomain; real numbers; vertical shift log; dropdown classification
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

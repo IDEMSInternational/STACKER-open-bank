@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Find the centre and radius of a circle given in expanded general form by completing the square in x and y.
-Kind of task: calculate
-What the course has taught: equation of a circle in standard form; completing the square; centre and radius of a circle
-Source: Topics/Conics/Conics-1-Centre-and-radius-of-circle-.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the x-coordinate of the centre, entered as a single value.
-(2) the y-coordinate of the centre, entered as a single value.
-(3) the radius of the circle, entered as a single value.
-RANDOMIZATION (negotiable): - a: integer 2..3
-- b: a+rand(2)+1
-- r: integer 3..4
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer rand(2)+3
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer rand(2)+2
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer a+rand(2)+1
-FEEDBACK (negotiable): Part 2: mistake `a+rand(2)+1`, scores 0.5, hint: Hint: the y-coordinate is the value that completes the square in y, so check the sign and the half of the y-coefficient; you have likely given the value used for b in a different place, so recheck which coordinate goes where.
-Part 3: mistake `a+rand(2)+1`, scores 0.5, hint: Hint: the radius is the square root of the constant left after completing both squares, not the constant itself; you have likely entered the centre's coordinate instead of the radius.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the centre and radius of a circle from its expanded equation by completing the square.
+DESCRIPTION: The student sees an expanded circle equation equal to 0 and enters the centre's coordinates in two boxes (`ansx`, `ansy`) and the radius in a third (`ans1`), all algebraic.
+STRUCTURE: Two PRTs: `prt1` marks the centre (half per coordinate), `prt2` marks the radius.
+RANDOMIZATION: `a` is 2 or 3; `b` is a + 1 or a + 2 (kept different from a so a swapped centre is detectable); the radius `r` is 3 or 4.
+ANSWER TESTS: `prt1`: `ansx` equivalent to a and `ansy` to b, 0.5 each. `prt2`: `ans1` equivalent to r.
+FEEDBACK: Each coordinate and the radius are reported correct or incorrect. The worked solution completes the square in x and y and reads off the centre and radius.
+KEYWORDS: circle, centre and radius, completing the square, equation of a circle, conic sections, coordinate geometry, secondary school
 
-KEYWORDS: equation of a circle in standard form; completing the square; centre and radius of a circle, circle, centre, radius, completing the square, conics, standard form, expanded equation, coordinates
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

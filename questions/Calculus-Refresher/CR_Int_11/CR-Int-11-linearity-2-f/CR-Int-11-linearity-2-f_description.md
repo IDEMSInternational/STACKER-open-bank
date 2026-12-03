@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a sum of two scaled sine terms with respect to x, using linearity so that the constant coefficients come outside each integral and the result is the antiderivative plus a constant.
-Kind of task: calculate
-What the course has taught: linearity of integration; constant multiples pulled outside the integral; antiderivative of sin(ax); the constant of integration; checking an antiderivative by differentiation
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-2-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the indefinite integral in x of the given sum of sine terms with coefficients, entered as an expression plus c
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `-p`, scores 0, hint: Hint: the integral of sin(ax) is -cos(ax)/a, not its negative. Check the sign of your antiderivative by differentiating it.; mistake `q`, scores 0, hint: Hint: each coefficient multiplies its own sine term, so the coefficients must stay in front of the integrals. Do not drop them.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a sum of two sine terms, each with its own constant coefficient, using linearity.
+DESCRIPTION: The student integrates a·sin((a+1)x) + (a+1)·sin(a·x) with respect to x (a from 2 to 5) and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is an integer from 2 to 5 and `rdm2` is `rdm1` + 1. The variable is x.
+ANSWER TESTS: The key is −a·cos((a+1)x)/(a+1) − (a+1)·cos(a·x)/a + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1.
+FEEDBACK: Two mistakes score 0 with a hint: an answer whose derivative is minus the integrand, reminded that the integral of sin is −cos; and one whose derivative is the sum of the two sines without coefficients (the feedback variable `q`), told both coefficients were dropped. The worked solution takes each constant out and integrates each sine.
+KEYWORDS: integration, linearity of integration, sum rule, constant multiple rule, integral of sine, trigonometric integrals, indefinite integral, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: linearity of integration; constant multiples pulled outside the integral; antiderivative of sin(ax); the constant of integration; checking an antiderivative by differentiation, integration, indefinite integral, linearity, sum rule, constant multiple, sine, antiderivative, constant of integration, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

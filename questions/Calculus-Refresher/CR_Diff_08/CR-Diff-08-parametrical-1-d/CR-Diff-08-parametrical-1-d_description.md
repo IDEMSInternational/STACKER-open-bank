@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find dx/dy as a function of the parameter t when x and y are given parametrically by a log-plus-t and a t-minus-log pair.
-Kind of task: calculate
-What the course has taught: parametric differentiation; chain rule for dx/dy from parametric form; differentiating logarithms; simplifying rational expressions in t
-Source: Calculus-Refresher/CR_Diff_08/CR-Diff-08-parametrical-1-d.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the derivative dx/dy written as a function of t, from x = log(t)+t and y = t-log(t)
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(x,v)/diff(y,v)
-FEEDBACK (negotiable): mistake `-(diff(x,v)/diff(y,v))`, scores 0, hint: Your answer is the negative of the correct value. Check the sign when you divide the two derivatives.; mistake `(diff(y,v)/diff(x,v))`, scores 0, hint: You have found dy/dx, the reciprocal. Recall that dx/dy is dx/dt divided by dy/dt.; mistake `diff(y,v)`, scores 0, hint: You have found dy/dt only. Dividing by dy/dt is part of the method, but you still need dx/dt divided by it.; mistake `diff(x,v)`, scores 0, hint: You have found dx/dt only. You still need to divide by dy/dt to get dx/dy.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find dx/dy for a curve given by parametric equations with logarithms.
+DESCRIPTION: Given x = ln t + t and y = t - ln t, the student gives dx/dy in terms of t in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with five nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer (1/t + 1)/(1 - 1/t), which simplifies to (t + 1)/(t - 1), is checked with the Diff answer test (variable t); any equivalent form is accepted.
+FEEDBACK: Four mistakes score 0 with a message: the negative of the answer, dy/dx (the reciprocal), dy/dt alone and dx/dt alone. Other wrong answers score 0 silently. The worked solution divides dx/dt by dy/dt and simplifies. Penalty 0.1.
+KEYWORDS: parametric differentiation, parametric equations, dx/dy, derivative of ln, calculus refresher, first-year university calculus
 
-KEYWORDS: parametric differentiation; chain rule for dx/dy from parametric form; differentiating logarithms; simplifying rational expressions in t, parametric differentiation; parametric equations; dx/dy; derivative of log; parameter t; chain rule; log(t)+t; t-log(t)
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

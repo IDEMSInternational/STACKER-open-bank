@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the circumference of a circle from a given arc length and the central angle it subtends, by first finding the radius and then doubling pi times it.
-Kind of task: calculate
-What the course has taught: arc length formula for a sector (arc = angle/360 × 2πr); rearranging to solve for radius; circumference formula C = 2πr; rounding to the nearest whole number.
-Source: Introductory-Mathematics/Week-06---The-Circle/6-2-8-(Circumference-from-arc-length-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the circumference of the circle, rounded to the nearest whole number, from the arc length and the angle at the centre.
-RANDOMIZATION (negotiable): - theta: integer 50..79
-- aa: 3.53+rand(4)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(2*pi*rr)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a circle's circumference from an arc length and its central angle, by first finding the radius.
+DESCRIPTION: With a diagram of arc AB subtending theta at the centre, the student is given a decimal arc length and theta and types the circumference to the nearest whole number in one box.
+STRUCTURE: One part, one box (`ans1`), marked by `prt1`.
+RANDOMIZATION: `theta` is an integer from 50 to 79 and `aa` is 3.53, 4.53, 5.53 or 6.53; `rr` = aa*180/(theta pi); answer round(2pi rr).
+ANSWER TESTS: `ans1` against the rounded circumference by algebraic equivalence.
+FEEDBACK: No named mistakes. The worked solution rearranges the arc-length formula for r and then uses C = 2pi r.
+KEYWORDS: circumference, arc length, central angle, degrees, radius, rearranging formulas, rounding, mensuration, secondary school, introductory mathematics
 
-KEYWORDS: arc length formula for a sector (arc = angle/360 × 2πr); rearranging to solve for radius; circumference formula C = 2πr; rounding to the nearest whole number., circumference, arc length, central angle, radius, circle, sector, degrees, rearrange formula, Week 06 circle, nearest whole number
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether a learner can find the single missing term in a left or right Riemann sum of g(x) = x^2 + 1 on [0,1], by evaluating the function at the grid point the sum leaves out.
-Kind of task: calculate
-What the course has taught: Riemann sums; left and right endpoint sums; evaluating a function at a grid point; partition of [0,1] into n equal subintervals; summation notation.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-3-(Understanding-Riemann-sums-(x^2+1-on-[0,1])).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the value of the missing term g(i) for the omitted index i, as a number (e.g. the value of x^2+1 at that grid point).
-RANDOMIZATION (negotiable): - n: one of 6, 7, 8
-- ver: one of 1, 2
-- missingterm: rand(makelist(i,i,imin+1,imax-1))
-ANSWER TESTS (negotiable): numerical answer box; counts as right: exactly as written, up to order; right answer ev(f(i*Rend/n), i=missingterm)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Build a left or right Riemann sum for g(x) = x^2 + 1 on [0, 1] by supplying one missing term.
+DESCRIPTION: Continuing 10.3.2, the student is shown the sigma form of a left or right sum with n rectangles, then the width 1/n times a sum of function values with one value missing, followed by the claimed total. The student types the missing value of g (a fraction) into one numerical box `ans1`. One part.
+STRUCTURE: A single part with one input and one PRT `prt1`; it continues the sequence started in 10.3.1.
+RANDOMIZATION: `n` is 6, 7 or 8; a left or right sum is chosen at random; `missingterm` is an interior index.
+ANSWER TESTS: The right answer `ta1` is g(i/n) = (i/n)^2 + 1 as a single fraction. The test is EqualComAss, so a form such as 1 + 9/49 appears not to match 58/49.
+FEEDBACK: No tailored hints. The worked solution names the missing index and states the missing value. Penalty 0.1.
+KEYWORDS: Riemann sum, left sum, right sum, sigma notation, area under a curve, approximating integrals, partition of an interval, calculus, introductory university mathematics
 
-KEYWORDS: Riemann sums; left and right endpoint sums; evaluating a function at a grid point; partition of [0,1] into n equal subintervals; summation notation., Riemann sum; left sum; right sum; area under curve; x^2+1; missing term; summation notation; partition; numerical integration; endpoint approximation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Subtract 1 from a single algebraic fraction and write the result as one fraction in lowest terms.
-Kind of task: calculate
-What the course has taught: Algebraic fractions; common denominators; rewriting an integer as a fraction; subtracting fractions; simplifying to lowest terms.
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-12.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write u/v minus 1 as a single fraction in lowest terms, with the variables x or t over y or z.
-RANDOMIZATION (negotiable): - u: one of x, t
-- v: one of y, z
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (u-v)/v
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Subtract 1 from a simple algebraic fraction and write the result as one fraction in lowest terms.
+DESCRIPTION: The student sees a fraction of two single letters minus 1 (for example x/y - 1) and must give one fraction in lowest terms. One part, one algebraic box `ans` for an expression such as (x-y)/y.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `u` is x or t and `v` is y or z, giving four variants; no numbers are drawn.
+ANSWER TESTS: The answer `ta` is (u-v)/v. Node 0 of `prt1` uses EqualComAss against `ta`, so full marks need that single fraction, up to the order of terms and factors.
+FEEDBACK: An answer equivalent to `ta` but in another form (for example the difference left unsimplified) scores 0 with a message that it is correct but not simplified. Any other answer scores 0 with no hint. The worked solution writes 1 as v/v and subtracts the numerators. Penalty 0.1.
+KEYWORDS: algebraic fractions, subtracting fractions, writing 1 as a fraction, single fraction, lowest terms, common denominator, rational expressions, algebra refresher, secondary school algebra
 
-KEYWORDS: Algebraic fractions; common denominators; rewriting an integer as a fraction; subtracting fractions; simplifying to lowest terms., algebraic fractions, subtract 1, single fraction, lowest terms, common denominator, rational expressions, simplify fraction
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

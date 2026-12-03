@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Subtract two fractions with a common numerator of 1 whose denominators differ by a whole-number multiple, writing the result as one fraction in lowest terms.
-Kind of task: calculate
-What the course has taught: equivalent fractions; lowest common multiple of denominators; subtracting fractions; simplifying fractions to lowest terms
-Source: Algebra-Refresher/03-Addition-and-subtraction-of-fractions/AlgMap-3-8.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: express a/b minus c/d as one fraction in lowest terms
-RANDOMIZATION (negotiable): - f: integer 2..4
-- b: one of 2, 3, 5, 7
-- Cases: b=2, d=4; b=3, d=6; b=5, d=10; b=7, d=14 (the second denominator is always a multiple of the first, so the LCM is the larger denominator)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (a/b)-(c/d)
-FEEDBACK (negotiable): mistake `(a-c)/(b-d)`, scores 0, hint: Subtracting numerators and denominators directly is not how fractions are subtracted; first rewrite both fractions over a common denominator.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises subtracting two fractions where one denominator is a multiple of the other.
+DESCRIPTION: The student sees (b-1)/b - 1/d, where `d` is a multiple of `b`, and types the difference as a single fraction in lowest terms in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1` of three nodes: exact form, then equal value, then the naive difference.
+RANDOMIZATION: `b` is 2, 3, 5 or 7 and `f` is 2 to 4, with `d` = f times b, `a` = b - 1 and `c` = 1. The result is always positive.
+ANSWER TESTS: The answer `ta` is the simplified difference. Node 0 uses EqualComAss with simplification off.
+FEEDBACK: An equal but unsimplified answer gets 0 and a request to simplify. The naive (a-c)/(b-d) gets 0 and a reminder to make the denominators equal first. Other wrong answers get 0 silently. The worked solution notes that the larger denominator is the LCM, scales only the first fraction and subtracts. Penalty 0.1.
+KEYWORDS: subtracting fractions, unlike denominators, multiple denominators, lowest common multiple, equivalent fractions, lowest terms, algebra refresher, secondary school, university bridging
 
-KEYWORDS: equivalent fractions; lowest common multiple of denominators; subtracting fractions; simplifying fractions to lowest terms, subtract fractions, addition and subtraction of fractions, common denominator, lowest common multiple, LCM, single fraction, lowest terms, algebraic fractions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the value of a parameter k that makes a given first-order differential equation exact, by equating the mixed partial derivatives of its two coefficient functions.
-Kind of task: calculate
-What the course has taught: exact differential equations; partial derivatives; equality of mixed partials; testing M dx + N dy = 0 for exactness; solving a linear equation for a parameter
-Source: Topics/Calculus/First-Order-ODE/Differential_Equation_11.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of k (a single number, in any equivalent form) that makes the equation exact.
-RANDOMIZATION (negotiable): - nk: integer 2..7
-- PO: x^2 + expand(y*((rand(9)+1)*x+(rand(9)+1)*y+ rand(9)+1))
-- P1: y + expand((rand(9)+1)*x + rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer nk
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the value of a parameter k that makes a first-order ODE N dy/dx + M = 0 exact.
+DESCRIPTION: The student sees an ODE (N) dy/dx + M = 0 whose coefficients contain k and random integers, and types the value of k in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `nk`, the answer, is an integer from 2 to 7; `PO` and `P1` get random integer coefficients from 1 to 9, drawn inline; `Mk` and `Nk` are derived from them.
+ANSWER TESTS: Algebraic equivalence with `correctanswer` (equal to `nk`): 1 or 0.
+FEEDBACK: No node feedback. The worked solution states the exactness condition, equates `diffNk` and `diffMk`, and gives k.
+KEYWORDS: exact differential equation, exactness condition, partial derivatives, mixed partials, parameter value, first order ODE, university calculus
 
-KEYWORDS: exact differential equations; partial derivatives; equality of mixed partials; testing M dx + N dy = 0 for exactness; solving a linear equation for a parameter, exact differential equation; exactness condition; find k; partial derivative test; mixed partials; first order ODE; integrating condition; parameter value
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

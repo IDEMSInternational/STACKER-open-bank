@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Evaluate an indefinite integral of a quotient whose denominator is a quadratic in v plus a constant, by substituting u equal to that quadratic, so the numerator v becomes a constant multiple of du/u.
-Kind of task: calculate
-What the course has taught: integration by substitution; differentiating polynomials; the antiderivative of 1/u giving a natural logarithm; indefinite integrals with an added constant; simplifying logarithmic and rational expressions
-Source: Calculus-Refresher/CR_Int_14/CR-Int-14-substitution-6-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of v divided by (v squared plus a whole number from 2 to 13) with respect to v, using substitution, entering the answer with the constant c.
-RANDOMIZATION (negotiable): - rdm1: integer 1..12
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate x/(x^2 + c) by the substitution u = x^2 + c.
+DESCRIPTION: The student finds, by substitution, the integral of x/(x^2 + c) with respect to x and enters an antiderivative plus a constant in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, one single-node PRT `Result`.
+RANDOMIZATION: c (`rdm1`) is an integer 1..12.
+ANSWER TESTS: The Int answer test compares `ans1` with int(p,v)+c with respect to x: log(x^2 + c)/2 plus any constant earns full marks.
+FEEDBACK: No authored feedback beyond the Int test's own messages. Penalty 0.1. The worked solution writes du = 2x dx, pulls out the factor 1/2 and integrates 1/u.
+KEYWORDS: integration by substitution, logarithmic integral, x over x squared plus c, constant multiple of f'/f, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by substitution; differentiating polynomials; the antiderivative of 1/u giving a natural logarithm; indefinite integrals with an added constant; simplifying logarithmic and rational expressions, integration by substitution; indefinite integral; logarithm; quotient of linear over quadratic; u-substitution; calculus refresher; antiderivative; constant of integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

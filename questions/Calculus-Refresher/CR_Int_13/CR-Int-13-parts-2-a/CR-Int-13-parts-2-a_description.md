@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of x times cosine of a multiple of x over [0, a multiple of π] by integration by parts, giving an exact value.
-Kind of task: calculate
-What the course has taught: definite integrals; integration by parts; antiderivative of cosine of a linear multiple; evaluating antiderivatives at limits; exact values with π
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-2-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: evaluate the definite integral of x·cos(kx) dx from 0 to a multiple of π, as an exact number
-RANDOMIZATION (negotiable): - rdm2: -2-rand(2)
-- rdm3: one of pi/(4*rdm2), pi/(2*rdm2), pi/(2*rdm2), pi/(rdm2), 2*pi/(4*rdm2)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm4,rdm3)
-FEEDBACK (negotiable): mistake `ppp1*ppp2`, scores 0, hint: You have written the integrand back without integrating it. The answer must be a number, so apply integration by parts to the integral, then substitute the upper and lower limits.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of x·cos(k·x) from 0 to a multiple of pi, using integration by parts.
+DESCRIPTION: The student evaluates the integral of x·cos(k·x) from 0 to an upper limit that is a fraction of pi divided by k, and types the exact value into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm2` (k) is −2 or −3; the upper limit `rdm3` is drawn from pi/(4k), pi/(2k) (listed twice), pi/k and 2pi/(4k), so it is always negative; the lower limit `rdm4` is 0. The variable is x.
+ANSWER TESTS: The key is the exact value of the integral; the answer must be algebraically equivalent to it. The word int is forbidden.
+FEEDBACK: If the answer's derivative is the integrand (the antiderivative was given instead of a number), the student is told the answer should be a number (score 0). The worked solution integrates by parts with u = x and dv = cos(kx) dx, then evaluates F at the limits.
+KEYWORDS: integration by parts, definite integral, trigonometric integrals, x cos x, exact values, pi, limits of integration, calculus refresher, first-year calculus
 
-KEYWORDS: definite integrals; integration by parts; antiderivative of cosine of a linear multiple; evaluating antiderivatives at limits; exact values with π, integration by parts; definite integral; x cos(kx); cosine; Calculus refresher; exact value; pi limits
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the area of an isosceles triangle from its two equal sides and the apex angle, using the sine of the apex angle.
-Kind of task: calculate
-What the course has taught: area of a triangle as half product of two sides and sine of included angle; splitting an isosceles triangle into two right-angled triangles; right-triangle trigonometry with half-angles; double-angle identity sin θ = 2 sin(θ/2) cos(θ/2)
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-5-(Isosceles-triangle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the area A in terms of x and sin θ, with the answer simplified (an equivalent form is accepted; an unsimplified form gets a hint to simplify).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer x^2*sin(theta)/2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Derive the area of an isosceles triangle as half the square of the equal side times the sine of the apex angle.
+DESCRIPTION: The student is asked for the area A of an isosceles triangle with equal sides x and apex angle θ, written in x and sin θ, and types one algebraic expression; a diagram with the bisector from the apex is given as a hint.
+STRUCTURE: One part, one box `ans1`, one tree `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is `ta1` = x^2 sin(θ)/2. The first node checks algebraic equivalence (no marks on its own); the second replaces sin(theta) in the answer by a placeholder and compares with `ta1_aa`, so full marks need the answer written with sin θ itself, not a half-angle form.
+FEEDBACK: An equivalent answer not written in sin θ (for example with sin(θ/2)cos(θ/2)) scores 0 with a message that it can be simplified; a non-equivalent answer scores 0 with no message. Penalty 0.1. The worked solution splits the triangle into two right-angled halves and uses the double-angle identity.
+KEYWORDS: area of a triangle, isosceles triangle, half ab sin C, apex angle, double-angle formula, sine, right-angled triangle, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: area of a triangle as half product of two sides and sine of included angle; splitting an isosceles triangle into two right-angled triangles; right-triangle trigonometry with half-angles; double-angle identity sin θ = 2 sin(θ/2) cos(θ/2), isosceles triangle area; apex angle; area from two sides and included angle; sine of apex angle; half-angle right triangle; trigonometry area formula
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

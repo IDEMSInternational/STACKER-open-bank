@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Recognise which dot product rule justifies each line of a vector proof of the law of cosines
-Kind of task: justify
-What the course has taught: dot product; vector norm; distributive and symmetric properties of the dot product; law of cosines; vector subtraction in R^n
-Source: Topics/LinearAlgebra/Proof/Proof-dot-product.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Name the theorem applied to the triangle formed by u, v and u minus v (dropdown)
-(2) Which rule turns the squared norm of u minus v into the dot product of u minus v with itself; Which rule expands (u minus v) dot (u minus v) into a difference of two dot products; Which rule swaps the order in (u minus v) dot u to get u dot (u minus v); Which rule expands the dot products with v into a sum of four terms; Which rule swaps v dot u to u dot v; Which rule turns u dot u and v dot v into squared norms (answer boxes: ans31, ans32, ans33, ans34, ans35, ans36)
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2, box ans31: numerical answer box; counts as right: any equivalent form; right answer 5
-Part 2, box ans32: numerical answer box; counts as right: any equivalent form; right answer 2
-Part 2, box ans33: numerical answer box; counts as right: any equivalent form; right answer 1
-Part 2, box ans34: numerical answer box; counts as right: any equivalent form; right answer 2
-Part 2, box ans35: numerical answer box; counts as right: any equivalent form; right answer 1
-Part 2, box ans36: numerical answer box; counts as right: any equivalent form; right answer 5
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises justifying each step of the vector proof that u.v equals the product of the norms times cos(theta), by naming the law used and the dot product rule for each line.
+DESCRIPTION: Five dot product rules are listed and a diagram shows u and v with the angle between them. The student picks from a dropdown (`ans1`) the theorem applied to the triangle (law of cosines), then enters a rule number from 1 to 5 in each of six numerical inputs (`ans31` to `ans36`), one for each line of the expansion of the squared norm of u - v.
+STRUCTURE: Seven independent PRTs, one per input (`prt1`, `prt31` to `prt36`), each with one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: AlgEquiv against the fixed keys: law of cosines, then rules 5, 2, 1, 2, 1, 5.
+FEEDBACK: No specific mistakes are recognised; feedback is quiet and compact. Penalty 0.1. The general feedback says only that step 1 applies the law of cosines.
+KEYWORDS: dot product, law of cosines, vector norm, symmetry of the dot product, distributive law, proof justification, angle between vectors, linear algebra, first-year university
 
-KEYWORDS: dot product; vector norm; distributive and symmetric properties of the dot product; law of cosines; vector subtraction in R^n, dot product proof; law of cosines vector proof; dot product rules; vector norm squared; justify each step; symmetry of dot product; distributive law
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

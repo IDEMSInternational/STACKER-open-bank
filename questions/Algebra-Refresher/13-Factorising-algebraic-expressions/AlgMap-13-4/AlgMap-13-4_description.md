@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Factorise a monic quadratic in one variable (x squared coefficient 1) by finding two integers whose sum is the x coefficient and whose product is the constant term, then writing the product of two binomial factors.
-Kind of task: factor
-What the course has taught: expanding a product of two binomials; factorising a monic quadratic; finding integer pairs with a given sum and product; the link between the factored form and the expanded form; equivalence of algebraic expressions
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the expanded quadratic in factored form as a product of two linear binomials in the variable v, with the constant term sign-determined by the chosen integers.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: (rand(9)+1)
-- b: -(rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a monic quadratic with a negative constant term.
+DESCRIPTION: The student sees an expanded quadratic whose constant term is negative (one positive and one negative root) and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: `v` is one of x, y, z, t; `a` is an integer from 1 to 9 and `b` from −1 to −9, drawn independently; `cf1` and `cf2` are fixed at 1.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of (v + a)(v + b). FacForm with variable `v` gives 1 to an equivalent factored answer and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution explains the sum and product method and gives the factored form. Penalty 0.1.
+KEYWORDS: factorising quadratics, monic quadratic, sum and product method, negative constant term, algebra refresher, secondary school algebra
 
-KEYWORDS: expanding a product of two binomials; factorising a monic quadratic; finding integer pairs with a given sum and product; the link between the factored form and the expanded form; equivalence of algebraic expressions, factorise, factorising, quadratic, monic quadratic, binomial factors, expand, sum and product, algebra refresher, trinomial, x squared coefficient 1
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

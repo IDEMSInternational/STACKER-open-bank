@@ -1,19 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-3-13-(Partial-fractions-repeated-linear-factors-(complete-final-two-steps)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-(3) 
-RANDOMIZATION (negotiable): - a: integer -5..5, not 0, 1
-- A: integer -5..5, not 0
-- B: integer -5..5, not 0, A, -A
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: partial fractions; right answer partialFractions
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer rand_with_prohib(-5,5,[0])
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer rand_with_prohib(-5,5,[0,A,-A])
-FEEDBACK (negotiable): Part 2: mistake `rand_with_prohib(-5,5,[0,A,-A])`, scores 0.5
-Part 3: mistake `rand_with_prohib(-5,5,[0,A,-A])`, scores 0.5
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Finish a partial fractions decomposition over a repeated linear factor (x-a)^2 by finding the two constants and writing the decomposition.
+DESCRIPTION: The student sees a linear numerator over (x-a)^2, the form A/(x-a)+B/(x-a)^2 and its common-denominator version (A(x-a)+B)/(x-a)^2. Boxes `ansA` and `ansB` take the numbers A and B; `ans1` takes the full decomposition.
+STRUCTURE: Two marked parts: `prtCoeffs` (weight 2) marks the two constants; `prt1` marks the final decomposition. The decomposition uses the constants but is marked independently.
+RANDOMIZATION: a is an integer from -5 to 5, not 0 or 1. A is a non-zero integer from -5 to 5; B is a non-zero integer from -5 to 5, not A or -A. The numerator `ratFnNum` is the numerator of the combined fraction.
+ANSWER TESTS: `prtCoeffs`: `ansA` against A and `ansB` against B by algebraic equivalence, 0.5 each. `prt1` node 0: PartFrac in x against `ta1`, full marks if right; node 1 then runs SingleFrac on the same answer.
+FEEDBACK: Node 1 of `prt1` carries a message that an equivalent answer in the wrong form must be written as terms with constant numerators. Otherwise only PartFrac's automatic message. Penalty 0.1. The worked solution compares the coefficient of x (giving A) and the constant term (giving B - aA) in the numerator, then substitutes.
+KEYWORDS: partial fractions, partial fraction decomposition, repeated linear factor, repeated root, comparing coefficients, rational functions, algebraic fractions, introductory university mathematics, first year
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

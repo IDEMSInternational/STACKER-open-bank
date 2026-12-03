@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Expand a product of two binomials that differ only in sign, recognising the difference of two squares.
-Kind of task: calculate
-What the course has taught: expanding brackets; difference of two squares; collecting like terms; squares of numbers and letters; equivalence of algebraic expressions
-Source: Algebra-Refresher/07-Removing-brackets/AlgMap-7-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand the product (x minus a) times (x plus a), entering the result as a single algebraic expression.
-RANDOMIZATION (negotiable): - a: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer x^2-a^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand (x − a)(x + a) and recognise the difference of two squares.
+DESCRIPTION: The student sees (x − a)(x + a) with a a whole number and enters the expansion in one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input and `prt1`, a single node.
+RANDOMIZATION: `a` is a whole number from 1 to 10.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` = x² − a² by EqualComAss. The word expand is forbidden.
+FEEDBACK: No specific feedback: the factored form or any other answer scores 0 silently. The general feedback states the difference of two squares identity and applies it. Penalty 0.1.
+KEYWORDS: expanding brackets, difference of two squares, removing brackets, multiplying binomials, algebra refresher, pre-university
 
-KEYWORDS: expanding brackets; difference of two squares; collecting like terms; squares of numbers and letters; equivalence of algebraic expressions, expand brackets, difference of two squares, algebra refresher, removing brackets, expanding binomials, x squared minus a squared
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

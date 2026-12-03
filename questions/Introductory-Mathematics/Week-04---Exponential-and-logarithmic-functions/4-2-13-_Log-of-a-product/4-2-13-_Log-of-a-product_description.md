@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise that the logarithm of a product equals the sum of the logarithms, by writing log_a(bc) in terms of log_a b and log_a c.
-Kind of task: justify
-What the course has taught: laws of logarithms; log of a product; index laws (a^m × a^n = a^(m+n)); definition of a logarithm as an exponent; equivalent algebraic expressions
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-13-(Log-of-a-product).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter log_a(bc) as an expression in the two given logarithm values (the sum of them, in any equivalent form).
-RANDOMIZATION (negotiable): - N: one of x, y, z
-- M: one of u, v, w
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer N+M
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise that the logarithm of a product is the sum of the logarithms.
+DESCRIPTION: Given that log_a b and log_a c equal two letters, the student writes log_a(bc) in terms of those letters in a small algebraic box; log, lg and ln are forbidden. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: `N` is one of the letters x, y, z and `M` one of u, v, w.
+ANSWER TESTS: `prt1` compares `ans1` with `ta` = N + M by algebraic equivalence for 1 mark.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution proves the product law from the index law a^N a^M = a^(N+M).
+KEYWORDS: logarithm of a product, product rule for logarithms, laws of logarithms, index laws, definition of a logarithm, introductory mathematics, secondary school, first-year university
 
-KEYWORDS: laws of logarithms; log of a product; index laws (a^m × a^n = a^(m+n)); definition of a logarithm as an exponent; equivalent algebraic expressions, logarithm of a product, log product rule, log_a(bc), sum of logarithms, laws of logs, index laws, exponential and logarithmic functions, week 4, algebraic answer box
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

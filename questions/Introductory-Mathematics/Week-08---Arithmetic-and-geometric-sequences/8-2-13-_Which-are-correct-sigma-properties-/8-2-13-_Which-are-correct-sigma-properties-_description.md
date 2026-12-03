@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise which sigma-notation identities for sums are valid (linearity, splitting a sum at an index, renaming the index) and which are fabricated by wrongly moving a factor, product, root or limit inside or outside the sum.
-Kind of task: classify
-What the course has taught: Sigma notation; summation index as a dummy variable; linearity of finite sums; splitting a sum into two ranges; products and square roots do not distribute over sums; arithmetic and geometric sequences
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-13-(Which-are-correct-sigma-properties-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every expression in the list that is a correct sigma-notation identity; the box accepts several options, and the correct ones are the properties that hold for any terms a_k, b_k.
-RANDOMIZATION (negotiable): - lower: integer 0..6
-- upper: lower+4+rand(4)
-- expr: rand([rand([1,2,3,4])*n,n-1,n^2,(n-1)^2])
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which identities about sigma notation are valid and which are false.
+DESCRIPTION: Six identities about finite sums of terms a_k, b_k are listed; the student ticks every correct one in a checkbox input.
+STRUCTURE: One checkbox part: box `ans1`, tree `prt1`.
+RANDOMIZATION: Three of four true identities (a constant factor out of a sum, the sum of a sum, splitting the range at j, renaming the index) and three of four false ones (taking k out of the sum, the sum of a product as a product of sums, splitting with j counted twice, the root of a sum) are drawn and shuffled by `multiselqnalpha`; the constant `n1` is an integer from 2 to 5.
+ANSWER TESTS: `prt1` compares the set of ticked options with the set of correct ones (`corr1`); exactly the three true identities must be ticked for full marks.
+FEEDBACK: No feedback per option and no worked solution: the general feedback is empty.
+KEYWORDS: sigma notation, summation properties, linearity of sums, splitting a sum, dummy index, finite sums, checkbox, multiple response, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: Sigma notation; summation index as a dummy variable; linearity of finite sums; splitting a sum into two ranges; products and square roots do not distribute over sums; arithmetic and geometric sequences, sigma notation, summation, sum properties, dummy index, linearity of sums, splitting a sum, finite sums, checkbox, multiple select, sequences, Σ
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

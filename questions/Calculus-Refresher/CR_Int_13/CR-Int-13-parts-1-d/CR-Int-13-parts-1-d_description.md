@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate by parts a product of a polynomial in x and a trigonometric function of cos(kx), with the integer k chosen at random.
-Kind of task: calculate
-What the course has taught: integration by parts; standard integrals of cosine; differentiation of a polynomial; the constant of integration; algebraic equivalence of expressions
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-1-d.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of the product p with respect to v, typed as an algebraic expression plus c, with no "int" allowed in the answer.
-RANDOMIZATION (negotiable): - rdm: integer 2..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate x times cos(k·x) by parts.
+DESCRIPTION: The student integrates x·cos(k·x) with respect to x (k from 2 to 4) and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm` (k) is an integer from 2 to 4. The variable is x.
+ANSWER TESTS: The key `ta1` is x·sin(kx)/k + cos(kx)/k^2 + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1; the word int is forbidden.
+FEEDBACK: No specific mistakes are recognised beyond the Int test's own messages. The worked solution sets u = x and dv = cos(kx) dx and applies the parts formula.
+KEYWORDS: integration by parts, trigonometric integrals, x cos x, product of x and cosine, indefinite integral, antiderivative, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: integration by parts; standard integrals of cosine; differentiation of a polynomial; the constant of integration; algebraic equivalence of expressions, integration by parts; integrate product; polynomial times cosine; cos(kx); indefinite integral; calculus refresher; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

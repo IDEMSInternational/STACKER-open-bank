@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Identify the shared inner dimension needed for a matrix product to be defined, and state the outer dimensions of the result.
-Kind of task: calculate
-What the course has taught: matrix multiplication; compatibility of matrix sizes; size of the product
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-3-16-(Matrix-multiplication-defined).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the shared inner dimension n that makes the product defined
-(2) the number of rows of the product
-(3) the number of columns of the product
-RANDOMIZATION (negotiable): - m1: integer 1..10
-- n1: integer 1..10
-- p2: integer 1..20
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer n1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer m1
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer p2
-FEEDBACK (negotiable): Part 2: mistake `p2`, scores 0.5, hint: The rows of the product come from the first matrix, not the second. Look again at which matrix supplies the rows.
-Part 3: mistake `p2`, scores 0.5, hint: This is correct for the columns of the product, so check whether you have mixed up the two parts and entered the rows value here.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Knowing when a matrix product is defined and what size it has.
+DESCRIPTION: The student is told A is m by n1 and B is n by p (numbers filled in), types the value n must take in one box, and the size of the product as rows and columns in two further boxes. Three boxes, two marked parts.
+STRUCTURE: `prt1` marks `ans1` (the inner dimension); `prt2` marks `ans21` (rows) and `ans22` (columns) together. The parts are independent.
+RANDOMIZATION: `m1` and `n1` are integers from 1 to 10; `p2` is an integer from 1 to 20.
+ANSWER TESTS: `prt1`: `ans1` equal to `n1`. `prt2`: 0.5 for `ans21` equal to `m1` and 0.5 for `ans22` equal to `p2`, by algebraic equivalence.
+FEEDBACK: No mistakes recognised by name; the size earns half marks per dimension. The worked solution states the columns-equal-rows rule and that m by n times n by p gives m by p.
+KEYWORDS: matrix multiplication, compatible dimensions, size of a matrix product, inner dimension, rows and columns, linear algebra, introductory university mathematics
 
-KEYWORDS: matrix multiplication; compatibility of matrix sizes; size of the product, matrix multiplication; defined product; inner dimension; resulting matrix size; compatible sizes
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Counting ordered arrangements: how many distinct words of a given length can be formed from the letters of MATHEMATICS, where letters are not repeated within a word beyond their available copies.
-Kind of task: calculate
-What the course has taught: permutations P(n,r); factorial notation; counting arrangements without repetition; multiset letter supply (repeated letters in MATHEMATICS)
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-8-(Permutations-of-mathematics).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of words of the stated length (1 to 9 letters) formed from the 11 letters, as an algebraic expression equivalent to 11!/(11−r)!.
-RANDOMIZATION (negotiable): - rr: integer 1..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 11!/(11-rr)!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count words of a given length formed from the letters of MATHEMATICS, using P(n,r) = n!/(n-r)!.
+DESCRIPTION: The student gives the number of r-letter words that can be made from the letters of "MATHEMATICS", in one algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `rr` is drawn from 1 to 9; `ta1` = 11!/(11-rr)!.
+ANSWER TESTS: `ans1` against `ta1` by algebraic equivalence; any expression equal to 11!/(11-r)! is right.
+FEEDBACK: No specific mistakes are recognised. The worked solution applies P(11, r) = 11!/(11-r)! and gives the number. Penalty 0.1.
+KEYWORDS: permutations, P(n,r), arrangements, words from letters, repeated letters, factorial, combinatorics, introductory university mathematics
 
-KEYWORDS: permutations P(n,r); factorial notation; counting arrangements without repetition; multiset letter supply (repeated letters in MATHEMATICS), permutations, arrangements, words, letters, MATHEMATICS, factorial, P(n,r), counting, ordered selection, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

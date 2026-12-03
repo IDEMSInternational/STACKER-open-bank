@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Factorise a cubic polynomial whose terms share a common factor x, then factorise the remaining quadratic into two linear factors.
-Kind of task: calculate
-What the course has taught: common factor extraction; factorising monic quadratics into linear factors; expanding products of brackets; polynomial roots; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-0-15-(Factorise-cubic-like-quadratic-positive).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the fully factorised form of the given cubic as a product of x and two linear brackets.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer cube
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Fully factorise a cubic with no constant term by taking out x and factorising the remaining quadratic.
+DESCRIPTION: The student sees an expanded cubic x^3+px^2+qx with positive coefficients and types its full factorisation, x(x+m)(x+n), into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: `aa` is an integer 1 to 5 and `bb` an integer 1 to 10; the cubic is x(x+aa)(x+bb).
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` = x*(x+aa)*(x+bb) by EqualComAss, so the factors may be in any order but the answer must be written in this factored form.
+FEEDBACK: No feedback beyond right or wrong; penalty 0.1. The worked solution takes out x, factorises the quadratic, and writes the full factorisation.
+KEYWORDS: factorising a cubic, common factor, factorising quadratics, full factorisation, polynomials, algebra, introductory university mathematics
 
-KEYWORDS: common factor extraction; factorising monic quadratics into linear factors; expanding products of brackets; polynomial roots; algebraic equivalence of expressions, factorise cubic; fully factorise; common factor x; quadratic factorisation; polynomial factorisation; introductory algebra; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

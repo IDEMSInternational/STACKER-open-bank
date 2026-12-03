@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the total area between a quadratic curve and the x-axis over an interval where the curve crosses the axis, by splitting the integral at the root and adding the absolute values of the two parts.
-Kind of task: calculate
-What the course has taught: definite integrals; areas between a curve and the x-axis; roots of a quadratic; splitting an integral at a sign change; absolute value
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-37-(Area-enclosed-(quadratic)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the total enclosed area, entered as the sum of the absolute values of the two separate integrals
-RANDOMIZATION (negotiable): - Cases: the curve crosses the x-axis inside the interval, so the signed integral cancels and the pieces must be taken as absolute values
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer abs(int1)+abs(int2)
-FEEDBACK (negotiable): mistake `integrate(poly,x,ax,bx)`, scores 0, hint: Hint: this single integral lets areas above and below the x-axis cancel. Split it at the root where the curve crosses the axis and take the absolute value of each part before adding.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the total area enclosed between a quadratic and the x-axis over an interval where the curve crosses the axis, by splitting the integral at the root.
+DESCRIPTION: The student is given y as an expanded quadratic with roots r1 (negative) and r2 (inside the interval) and the limits x = ax and x = bx, and enters the enclosed area in one algebraic box `ans1`. The words int and integrate are forbidden in the answer.
+STRUCTURE: One part; PRT `prt1` with two nodes.
+RANDOMIZATION: r1 is an integer from -4 to -1; [ax, r2, bx] is one of the 20 increasing triples of distinct integers from 0 to 5, so the root r2 always lies strictly between the limits.
+ANSWER TESTS: AlgEquiv of `ans1` with `ta1`, the sum of the absolute values of the integrals over [ax, r2] and [r2, bx]. Floats are forbidden.
+FEEDBACK: An answer equal to the signed integral over the whole interval (`wa1`) is told that areas above and below the axis must be found separately (score 0). The worked solution factorises, splits at r2, evaluates both integrals and adds their absolute values. Penalty 0.1.
+KEYWORDS: area between curve and x-axis, enclosed area, definite integral, quadratic, sign change, splitting the integral at a root, absolute value, first-year calculus, introductory university mathematics
 
-KEYWORDS: definite integrals; areas between a curve and the x-axis; roots of a quadratic; splitting an integral at a sign change; absolute value, area enclosed, area between curve and x-axis, definite integral, quadratic, sign change, split integral, absolute value, roots, calculus
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate the root of 1 minus v squared with respect to v by the trigonometric substitution v = sin(x), reducing it to a standard integral of cos squared.
-Kind of task: calculate
-What the course has taught: Integration by substitution; trigonometric substitution; reduction of cos squared using the double-angle identity; converting an integral back to the original variable; the arbitrary constant of integration.
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-11.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of the square root of 1 minus v squared with respect to v, using the given substitution, entered as an algebraic expression plus a constant.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate sqrt(1 - x^2) with the trigonometric substitution x = sin(u).
+DESCRIPTION: The student is told to use the substitution x = sin(u) to find the integral of sqrt(1 - x^2) with respect to x, and types the antiderivative in x with a constant into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Int test with respect to x against int(`p`,`v`)+c, that is arcsin(x)/2 + x sqrt(1 - x^2)/2 plus a constant; any form differing by a constant is accepted.
+FEEDBACK: No answer-specific feedback beyond the Int test's messages. The worked solution substitutes, reduces the integrand to cos^2(u), uses the double-angle identity to integrate, and then substitutes back to x.
+KEYWORDS: trigonometric substitution, integration by substitution, square root of 1 minus x squared, cos squared, double-angle identity, arcsin, indefinite integral, calculus refresher, first-year university
 
-KEYWORDS: Integration by substitution; trigonometric substitution; reduction of cos squared using the double-angle identity; converting an integral back to the original variable; the arbitrary constant of integration., integration by substitution, trigonometric substitution, sin substitution, square root of 1 minus x squared, cos squared integral, double angle identity, indefinite integral, arcsin, calculus refresher, miscellaneous integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Add two fractions with different denominators by rewriting them over their lowest common denominator, then give the sum in lowest terms.
-Kind of task: calculate
-What the course has taught: adding fractions; lowest common multiple; equivalent fractions; simplifying fractions to lowest terms; algebraic fractions with numeric denominators
-Source: Algebra-Refresher/03-Addition-and-subtraction-of-fractions/AlgMap-3-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the sum of the two fractions as one fraction in lowest terms.
-RANDOMIZATION (negotiable): - a: one of 1, 2, 4, 5, 7, 8, 10
-- c: one of 1, 2, 3, 4, 5, 6, 8, 9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (a/b)+(c/d)
-FEEDBACK (negotiable): mistake `(a+c)/(b+d)`, scores 0, hint: Hint: you cannot add fractions by adding the tops and the bottoms; first make the denominators equal, then add the numerators.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises adding fractions with denominators 3 and 7.
+DESCRIPTION: The student sees a/3 + c/7 and types the sum as a single fraction in lowest terms in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1` of three nodes: exact form, then equal value, then the naive sum.
+RANDOMIZATION: `b` = 3 and `d` = 7 are fixed. `a` is drawn from the numbers 1 to 10 that are not multiples of 3, and `c` from 1 to 9 excluding 7. The sum always has denominator 21 and is already in lowest terms.
+ANSWER TESTS: The answer `ta` is (7a + 3c)/21. Node 0 uses EqualComAss with simplification off.
+FEEDBACK: An equal but unsimplified answer gets 0 and a request to simplify. The naive (a+c)/(b+d) gets 0 and a reminder to make the denominators equal. Other wrong answers get 0 silently. The worked solution scales both fractions to 21 and adds. Penalty 0.1.
+KEYWORDS: adding fractions, unlike denominators, common denominator, equivalent fractions, lowest terms, algebra refresher, secondary school, university bridging
 
-KEYWORDS: adding fractions; lowest common multiple; equivalent fractions; simplifying fractions to lowest terms; algebraic fractions with numeric denominators, adding fractions; fractions with different denominators; lowest common denominator; LCM; equivalent fractions; simplify fraction; lowest terms; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

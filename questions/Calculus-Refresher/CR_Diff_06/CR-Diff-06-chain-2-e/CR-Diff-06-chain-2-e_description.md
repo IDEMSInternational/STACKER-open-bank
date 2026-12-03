@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate a power of a cosine of a scaled variable by applying the chain rule twice: once for the outer power, once for the inner cosine.
-Kind of task: calculate
-What the course has taught: chain rule; differentiating powers; differentiating cosine; composite functions
-Source: Calculus-Refresher/CR_Diff_06/CR-Diff-06-chain-2-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the derivative with respect to v of the power of cosine(k·v), as one expression
-RANDOMIZATION (negotiable): - rdm1: integer 2..8
-- rdm3: integer 2..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/diff(pp,v)`, scores 0, hint: Your answer leaves out the derivative of the inner function. Multiply the outer derivative by the derivative of the inner cosine term, rather than dividing by it.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a power of cos(a x) with the chain rule.
+DESCRIPTION: The student differentiates cos(a x)^n with respect to x and types the derivative in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result`.
+RANDOMIZATION: The coefficient a = `rdm1` and the power n = `rdm3` are integers from 2 to 8.
+ANSWER TESTS: The answer -a n cos(a x)^(n-1) sin(a x) is checked with the Diff answer test (variable x); any equivalent form is accepted.
+FEEDBACK: The answer n cos(a x)^(n-1), the outer derivative without the inner derivative, scores 0 with a chain-rule reminder that the dg/dx term is missing; other wrong answers score 0 silently. The worked solution sets g = cos(a x), differentiates g^n and multiplies by dg/dx. Penalty 0.1.
+KEYWORDS: chain rule, power of cosine, composite function, derivative of cos, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; differentiating powers; differentiating cosine; composite functions, chain rule, composite function, power of cosine, differentiate with respect to x, nested chain rule, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

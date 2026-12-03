@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic in one variable whose leading coefficient is not 1, by finding the two linear factors whose product expands to the given expression.
-Kind of task: factorise
-What the course has taught: expanding a product of two binomials; matching coefficients of a general quadratic; factorising out common constants; checking equivalence of algebraic expressions
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the given quadratic (expanded form of a product of two linear brackets) into a product of two linear factors, entered as an algebraic expression.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 2..3
-- cf2: integer 3..3
-- a: (rand(9)+1)
-- b: (rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a quadratic whose leading coefficient is not 1, with positive coefficients.
+DESCRIPTION: The student sees an expanded quadratic from (c·v + a)(3v + b) (for example 6x² + 17x + 5) and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: `v` is one of x, y, z, t; `cf1` is 2 or 3; `cf2` is always 3 (rand(1) can only give 0); `a` and `b` are integers from 1 to 9 drawn independently.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the product, with any common constant taken out in front. FacForm with variable `v` gives 1 to an equivalent factored answer and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution sets up (cx + a)(dx + b) = cdx² + (da + cb)x + ab, matches coefficients, names the four values and gives the factored form. Penalty 0.1.
+KEYWORDS: factorising quadratics, non-monic quadratic, leading coefficient not 1, matching coefficients, algebra refresher, secondary school algebra
 
-KEYWORDS: expanding a product of two binomials; matching coefficients of a general quadratic; factorising out common constants; checking equivalence of algebraic expressions, factorise quadratic, non-monic quadratic, leading coefficient not 1, double bracket factorising, algebra refresher, factorising algebraic expressions, expand and factorise
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

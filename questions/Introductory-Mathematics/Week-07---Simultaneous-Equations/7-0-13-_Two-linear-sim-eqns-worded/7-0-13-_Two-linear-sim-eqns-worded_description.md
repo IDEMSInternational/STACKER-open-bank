@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Form two linear equations from a word problem about practice times and solve the pair to find the length of each of two pieces.
-Kind of task: calculate
-What the course has taught: simultaneous linear equations; translating word problems into equations; substitution or elimination; solving a 2x2 system
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-13-(Two-linear-sim-eqns-worded).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) write the first equation from day one's practice total, using x for the waltz and y for the sonatina
-(2) write the second equation from day two's practice total, using the same variables
-(3) give the solution pair as a list of equations for x and y
-RANDOMIZATION (negotiable): - ww1: integer 1..5
-- ww2: integer 1..5
-- ss1: integer 1..5
-- ss2: integer 1..5
-- tt1: integer 30..39
-- tt2: integer 20..29
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ww1*x+ss1*y = tt1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ww2*x+ss2*y=tt2
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Form two linear equations from a word problem about practice times and solve them for the length of each piece.
+DESCRIPTION: A violinist plays a waltz and a sonatina given numbers of times on two days with given totals in minutes; with x the waltz length and y the sonatina length, the student writes each day's equation in two algebraic boxes (`ans1`, `ans2`) and gives the solution as a list [x=..,y=..] in a third box (`ans3`).
+STRUCTURE: Three parts with their own trees (`prt1`, `prt2`, `prt3`); the two equations may be entered in either order; the solution part is marked on its own.
+RANDOMIZATION: `ww1`, `ww2`, `ss1`, `ss2` are integers from 1 to 5, `tt1` from 30 to 39, `tt2` from 20 to 29; no condition keeps the system solvable or the lengths positive.
+ANSWER TESTS: Each equation box gets 1 if equivalent to either `eqn1` or `eqn2`; the solution box compares the set of equations with that of `ta3` by algebraic equivalence.
+FEEDBACK: Right or wrong only. The worked solution states the two equations and describes substitution, then the answer. Penalty 0.1.
+KEYWORDS: simultaneous equations, forming equations, word problem, linear equations, two unknowns, modelling, introductory algebra
 
-KEYWORDS: simultaneous linear equations; translating word problems into equations; substitution or elimination; solving a 2x2 system, simultaneous equations, linear equations, word problem, violin practice, waltz, sonatina, two unknowns, substitution, elimination, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

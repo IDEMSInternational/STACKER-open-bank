@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Find the range of a scaled inverse trigonometric function, either a·arcsin(x) or a·arccos(x), by applying the scale factor to the endpoints of the principal range.
-Kind of task: calculate
-What the course has taught: inverse trigonometric functions; principal ranges of arcsin and arccos; multiplying a function by a constant scales its range; degrees versus radians
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-3-20-(Arctrig-range-based-on-MNS-L3-2-Q2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) lower bound of the range of the given function (a multiple of -90 degrees, or 0)
-(2) upper bound of the range of the given function (a multiple of 90 or 180 degrees)
-RANDOMIZATION (negotiable): - a: integer 2..11
-- in: integer 1..2
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer talist1[in]
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer talist2[in]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the range of a multiple of arcsin or arccos, in degrees.
+DESCRIPTION: The student sees a·arcsin(x) or a·arccos(x) and types the lower and upper ends of its range into two algebraic boxes around "≤ y ≤".
+STRUCTURE: One part with two boxes, marked by one tree checking the lower then the upper bound.
+RANDOMIZATION: a is an integer 2..11; `in` picks arcsin (1) or arccos (2), and the keys are read from lists by the same index.
+ANSWER TESTS: `ans1` against -90a for arcsin or 0 for arccos; `ans2` against the second list entry, which is 90a in both cases; algebraic equivalence.
+FEEDBACK: No specific feedback. The worked solution recalls the ranges of arcsin (-90 to 90 degrees) and arccos (0 to 180 degrees) and scales them by a, giving 180a as the arccos upper bound.
+KEYWORDS: inverse trigonometric functions, arcsin, arccos, range, principal values, scaling, degrees, introductory mathematics
 
-KEYWORDS: inverse trigonometric functions; principal ranges of arcsin and arccos; multiplying a function by a constant scales its range; degrees versus radians, range, arcsin, arccos, inverse trigonometric, principal value, scaling, codomain, Week 05, trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

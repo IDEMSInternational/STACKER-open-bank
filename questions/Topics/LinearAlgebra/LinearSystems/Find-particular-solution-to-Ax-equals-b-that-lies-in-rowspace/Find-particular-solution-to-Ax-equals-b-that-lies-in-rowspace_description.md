@@ -1,14 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Topics/LinearAlgebra/LinearSystems/Find-particular-solution-to-Ax-equals-b-that-lies-in-rowspace.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer sol_xr + t*apply(c,list_matrix_entries(first(nullspace(AA))))
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer apply(c,list_matrix_entries(radcan(Ap) . BB))
-FEEDBACK (negotiable): Part 1: mistake `1`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the general solution of an underdetermined system Ax = b and the unique solution that lies in the row space of A.
+DESCRIPTION: The student sees a 2×3 matrix A and a vector b. Part (a) asks for the general solution as a parametric vector expression (algebraic box `stu_x`, using c(1,2,3) or column-matrix notation); part (b) asks for the unique solution in the row space of A (algebraic box `stu_xr`). A hint suggests checking by substitution and by writing the answer as a combination of the rows.
+STRUCTURE: Two response trees, `prt_x` for part (a) and `prt_xr` for part (b); they are marked independently.
+RANDOMIZATION: A and b come from a reduced augmented matrix with rows (1,0,1,·) and (0,1,1,·), whose last entries are nonzero multiples of 3 up to ±9, mixed by two row operations with random nonzero multipliers up to ±2. A always has rank 2, so the solution set is a line.
+ANSWER TESTS: `prt_x`: the answer is split into a point and direction vectors; full marks when there is exactly one direction, it is parallel to the null space of A, and the point solves the system, so any valid parametrisation counts. `prt_xr`: the vector must equal A⁺b (the pseudoinverse solution).
+FEEDBACK: Part (a) names the problem: an unexpected form, the wrong number of directions, a wrong direction, or a point that is not a solution. Part (b) is right or wrong only. The worked solution row-reduces the augmented matrix, back-substitutes with x3 = t, then finds the value of t making x a combination of the rows of the RREF, and mentions the pseudoinverse shortcut.
+KEYWORDS: general solution, particular solution, row space, null space, underdetermined linear system, pseudoinverse, minimum norm solution, parametric vector form, linear algebra, university
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

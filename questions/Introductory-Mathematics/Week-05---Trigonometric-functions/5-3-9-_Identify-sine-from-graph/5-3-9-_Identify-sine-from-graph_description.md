@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Identify the equation y = a sin(bx) + d of a sine wave from its graph, reading amplitude, vertical shift and period.
-Kind of task: interpret
-What the course has taught: sine function; amplitude; vertical shift (principal axis); period; transformations of sin(x); reading graphs
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-3-9-(Identify-sine-from-graph).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the equation of the plotted sine wave as y = ... in terms of sin(x).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 2*sin(3*x)+1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a sine wave from its graph by reading amplitude, midline and period.
+DESCRIPTION: The student looks at a picture of a sine wave and types y as a function of x in one algebraic box; the intended answer is 2 sin(3x) + 1.
+STRUCTURE: One part, one box.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans1` against 2*sin(3*x)+1 by algebraic equivalence.
+FEEDBACK: No specific feedback. The worked solution reads off the range -1 to 3, amplitude 2, axis y = 1 and three cycles in 360 degrees, giving b = 3.
+KEYWORDS: sine graph, amplitude, period, vertical shift, principal axis, transformations, introductory mathematics
 
-KEYWORDS: sine function; amplitude; vertical shift (principal axis); period; transformations of sin(x); reading graphs, sine graph; identify sine function; amplitude; period; vertical shift; principal axis; trigonometric graph; trig functions week 5
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

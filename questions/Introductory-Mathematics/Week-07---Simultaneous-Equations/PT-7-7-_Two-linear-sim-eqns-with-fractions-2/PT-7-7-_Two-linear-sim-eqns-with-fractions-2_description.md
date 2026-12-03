@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Solve a pair of two-variable linear simultaneous equations by elimination or substitution, giving x and y as a list of equations.
-Kind of task: calculate
-What the course has taught: linear simultaneous equations; elimination; substitution; solving linear equations in two unknowns; sign handling with negative coefficients; answer as a list of equations
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/PT-7-7-(Two-linear-sim-eqns-with-fractions-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve both equations together for x and y, entering the answer as a list such as [x=2,y=3].
-RANDOMIZATION (negotiable): - a1: integer 1..5
-- a2: integer 1..5
-- a3: integer 1..5
-- b1: integer 1..5
-- b2: integer 1..5
-- b3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve two linear simultaneous equations with integer coefficients and fractional solutions.
+DESCRIPTION: The student sees a1 x + a2 y = a3 and -b1 x + b2 y = b3 and enters the solution as [x=..., y=...] in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: Six integer coefficients from 1 to 5; the determinant is always positive, so there is one solution, usually with fractions.
+ANSWER TESTS: The set of equations from `ans1` against the set from `ta1`, algebraic equivalence; any order, decimals forbidden, must be a list.
+FEEDBACK: No mistakes are recognised. The worked solution describes substitution in general and gives the answer.
+KEYWORDS: simultaneous equations, linear equations in two unknowns, elimination, substitution, fractional solutions, introductory algebra, Introductory Mathematics week 7
 
-KEYWORDS: linear simultaneous equations; elimination; substitution; solving linear equations in two unknowns; sign handling with negative coefficients; answer as a list of equations, simultaneous equations; two linear equations; solve for x and y; elimination; substitution; linear system; introductory algebra; week 7
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Find the tangent and normal lines to a circle at a given point on it, using the perpendicularity of radius and tangent.
-Kind of task: calculate
-What the course has taught: equation of a circle; tangent to a circle at a point; gradient of a perpendicular line; equation of a straight line; normal to a curve
-Source: Topics/Conics/Conics-1-tangents-and-normals-random.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Give the equation of the tangent to the circle at the given point.
-(2) Give the equation of the normal to the circle at the same point.
-RANDOMIZATION (negotiable): - ac: integer -2..2
-- bc: integer -2..2
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (x-ac)*(ap-ac)+(y-bc)*(bp-bc)=rs
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer y=-1/pm*(x-ap)+bp
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the tangent and the normal to a circle at a given point on it.
+DESCRIPTION: The student sees a circle's expanded equation and a point on it, and enters the tangent's equation in `ans1` and the normal's equation in `ans2`, both algebraic.
+STRUCTURE: Two independent parts, each with its own PRT (`prt1` tangent, `prt2` normal).
+RANDOMIZATION: The centre (`ac`, `bc`) has integer coordinates from -2 to 2; the point is always the centre shifted by (3, 4), so the radius is always 5.
+ANSWER TESTS: `prt1`: `ans1` algebraically equivalent to the tangent `ta1`. `prt2`: `ans2` equivalent to the normal `ta2`.
+FEEDBACK: Each equation is reported correct or incorrect. The worked solution uses the tangent formula for an ellipse specialised to the circle, then the perpendicular gradient for the normal.
+KEYWORDS: circle, tangent, normal, perpendicular gradient, equation of a line, conic sections, coordinate geometry, secondary school
 
-KEYWORDS: equation of a circle; tangent to a circle at a point; gradient of a perpendicular line; equation of a straight line; normal to a curve, circle, tangent, normal, perpendicular gradient, point on circle, conics, straight line equation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

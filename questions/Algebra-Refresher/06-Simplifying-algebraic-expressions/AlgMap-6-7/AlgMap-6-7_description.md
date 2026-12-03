@@ -1,13 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Algebra-Refresher/06-Simplifying-algebraic-expressions/AlgMap-6-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: integer 2..8
-- b: one of 2, 3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand((a*v)^b)
-FEEDBACK (negotiable): mistake `a*v^b`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Remove brackets from a power of a product of a number and a variable, raising both factors to the power.
+DESCRIPTION: The student sees (a·v)^b, for example (3x)^2, and writes it without brackets in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `v` is one of x, y, z, t, `a` is a whole number from 2 to 8 and `b` is 2 or 3.
+ANSWER TESTS: Node 0 compares `ans` with `ta`, the expanded a^b·v^b, by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with a·v^b, the answer that forgets to raise the number.
+FEEDBACK: Forgetting to raise the constant to the power scores 0 with a reminder to apply the power to the number too. An answer left in brackets scores 0 with no message. The general feedback states (ab)^n = a^n b^n and applies it. Penalty 0.1.
+KEYWORDS: laws of indices, power of a product, index laws, removing brackets, exponents, algebra refresher, pre-university
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

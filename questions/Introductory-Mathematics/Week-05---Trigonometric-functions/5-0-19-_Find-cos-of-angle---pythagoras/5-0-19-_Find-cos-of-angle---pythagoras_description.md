@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Use the Pythagorean identity to find the cosine of an acute angle from a given sine, then pick the positive root because the angle lies in the first quadrant.
-Kind of task: calculate
-What the course has taught: Pythagorean identity sin²θ + cos²θ = 1; square roots of rational numbers; sign of cosine in the first quadrant; exact (surd) form of answers.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-19-(Find-cos-of-angle---pythagoras).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the exact value of cos θ, a surd built from one minus the square of the given sine, for an acute angle.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 10..24
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer sqrt(frac2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the exact cosine of an acute angle from its sine with the Pythagorean identity.
+DESCRIPTION: Given sin theta as a fraction and 0 < theta < 90 degrees, the student enters the exact value of cos theta in one algebraic box. One part.
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `aa` is an integer from 1 to 10 and `bb` from 10 to 24; sin theta is `frac` = `aa`/`bb`.
+ANSWER TESTS: Algebraic equivalence with sqrt(1 - frac^2) (`ta1`); full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution solves cos^2 theta from the identity and takes the positive root because theta is acute. Penalty 0.1.
+KEYWORDS: Pythagorean identity, cosine from sine, exact values, surds, acute angle, first quadrant, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: Pythagorean identity sin²θ + cos²θ = 1; square roots of rational numbers; sign of cosine in the first quadrant; exact (surd) form of answers., cosine from sine, Pythagorean identity, trigonometry exact value, acute angle, first quadrant, positive root, surd, sin cos relationship, Week 5 trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

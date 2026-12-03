@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Add two algebraic fractions with different denominators by finding a common denominator, then give the sum in lowest terms as one single fraction.
-Kind of task: calculate
-What the course has taught: adding algebraic fractions; common denominator (LCM of denominators); simplifying a rational expression to lowest terms; expanding and collecting like terms in a numerator; treating a variable as a common factor
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-7.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Add the two fractions a·v/c and b·v/d, giving one fraction in lowest terms.
-RANDOMIZATION (negotiable): - v: ev(rand([x,y,z,t]),simp)
-- a: ev(rand(3)+1,simp)
-- b: ev(a+rand(3)+1,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(ratsimp((a*v)/c+(b*v)/d),simp)
-FEEDBACK (negotiable): mistake `(a*v+b*v)/(c+d)`, scores 0, hint: Hint: you cannot add fractions by adding numerators and denominators separately. Find a common denominator first, then add the numerators.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Add two algebraic fractions with different numeric denominators and simplify to lowest terms.
+DESCRIPTION: The student sees a sum such as 2x/3 + 4x/5 and must give one fraction in lowest terms, here 22x/15. One part, one algebraic box `ans`.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t; `a` is 1 to 3, `b` is `a` plus 1 to 3, `c` is `a`+1 and `d` is `b`+1, so the denominators always differ.
+ANSWER TESTS: The answer `ta` is ratsimp((a v)/c + (b v)/d). Node 0 of `prt1` uses EqualComAss against `ta` with simplification off, so the reduced single fraction is needed, up to order.
+FEEDBACK: An equivalent answer in another form scores 0 with a message that it is correct but not simplified. Adding numerators and denominators separately, (av+bv)/(c+d), scores 0 with a reminder of the rule for different denominators. Other answers score 0 with no hint. The worked solution gives the general rule and then rewrites both fractions over the lowest common multiple. Penalty 0.1.
+KEYWORDS: algebraic fractions, adding fractions, different denominators, lowest common multiple, common denominator, lowest terms, algebra refresher, secondary school algebra
 
-KEYWORDS: adding algebraic fractions; common denominator (LCM of denominators); simplifying a rational expression to lowest terms; expanding and collecting like terms in a numerator; treating a variable as a common factor, algebraic fractions; add fractions; single fraction; lowest terms; common denominator; LCM; rational expression; simplify; adding fractions with variables
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

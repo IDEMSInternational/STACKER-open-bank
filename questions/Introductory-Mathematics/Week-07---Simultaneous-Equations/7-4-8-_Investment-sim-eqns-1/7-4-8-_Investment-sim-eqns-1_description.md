@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Split a fixed sum of money between two investments paying different interest rates, using a pair of simultaneous linear equations derived from the total amount and the total interest.
-Kind of task: calculate
-What the course has taught: simultaneous linear equations in two unknowns; forming equations from a word problem; percentage interest as a rate times amount; clearing decimals by multiplying through; solving by substitution or elimination.
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-4-8-(Investment-sim-eqns-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the amounts invested at the two rates as a list of equations in x and y, in the form [x=…, y=…].
-RANDOMIZATION (negotiable): - inv: one of 10000, 20000, 30000, 40000, 50000, 60000, 70000, 80000, 90000
-- int: 2000+rand([100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500])
-- r1: 0.05+(1/100)*rand(5)
-- r2: 0.08+(1/100)*rand(20)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Set up and solve two simultaneous linear equations from a total investment and its total interest.
+DESCRIPTION: A sum of money is split between two rates and the total interest is given; the student finds how much was invested at each rate and enters it as [x=..., y=...] in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: The total `inv` is a multiple of 10000 from 10000 to 90000; the interest `int` is 2100 to 3500 in steps of 100; `r1` is 0.05 to 0.09 and `r2` is 0.08 to 0.27, in steps of 0.01. No condition links them.
+ANSWER TESTS: The set of equations from `ans1` against the set from `ta1`, the solution of x + y = `inv` and `r1` x + `r2` y = `int`, by algebraic equivalence; decimals forbidden.
+FEEDBACK: No mistakes are recognised. The worked solution defines x and y, writes both equations, multiplies the interest equation by 100 and states the solution.
+KEYWORDS: simultaneous equations, investment problem, interest rates, total interest, word problem, linear equations in two unknowns, introductory algebra, Introductory Mathematics week 7
 
-KEYWORDS: simultaneous linear equations in two unknowns; forming equations from a word problem; percentage interest as a rate times amount; clearing decimals by multiplying through; solving by substitution or elimination., investment, simultaneous equations, interest rates, two rates, total interest, split investment, Carmen, week 07, linear equations, word problem
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

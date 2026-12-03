@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Use the change-of-base rule and the power law to rewrite a logarithm of a power in terms of natural logarithms, given the value of ln(a).
-Kind of task: calculate
-What the course has taught: change of base formula; power law of logarithms; natural logarithm; substituting a given value of ln(a)
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-18-(Change-of-base-to-e).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: express log base a of x to the power n as a multiple of ln(x), using ln(a) given
-RANDOMIZATION (negotiable): - a: integer 2..9
-- n: integer 2..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(n*ln(x)/a)
-FEEDBACK (negotiable): mistake `ev(n*a/ln(x))`, scores 0, hint: Hint: the base goes in the denominator of the change of base, so the ln(x) term belongs on top. Check the Log Laws.; mistake `n*a*ln(x)`, scores 0, hint: Hint: dividing by ln(a) is not the same as multiplying by it. Check the Log Laws.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the power law and the change-of-base rule to write a logarithm in base a of x^n as a multiple of ln(x), given the value of ln(a).
+DESCRIPTION: Given that ln(a) equals an integer, the student writes log_a(x^n) as a single multiple of a natural logarithm in an algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with three nodes.
+RANDOMIZATION: `a` (the value of ln(a)) from 2 to 9, `n` from 2 to 9.
+ANSWER TESTS: Node 0 compares `ans1` with `correctanswer` = n ln(x)/a by algebraic equivalence for 1 mark; lowest terms and the right type are required.
+FEEDBACK: Two recognised mistakes, each 0 marks with the hint to check the log laws: `wronganswer1` (n a over ln(x), the fraction upside down) and `wronganswer2` (multiplying by the value of ln(a) instead of dividing). The worked solution lists the log laws and the change-of-base formula and applies them.
+KEYWORDS: change of base, logarithm of a power, power law, natural logarithm, ln, laws of logarithms, introductory mathematics, first-year university
 
-KEYWORDS: change of base formula; power law of logarithms; natural logarithm; substituting a given value of ln(a), change of base, log to natural log, log of a power, ln, logarithm laws, express as single multiple, exponential and logarithmic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

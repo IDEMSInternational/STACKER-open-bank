@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the area of a circle when only its circumference is given, by first recovering the radius from C = 2πr and then applying A = πr².
-Kind of task: calculate
-What the course has taught: circumference of a circle; radius from circumference; area of a circle; rounding to the nearest whole number
-Source: Introductory-Mathematics/Week-06---The-Circle/6-2-18-(Area-from-circumference).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the area of the circle, rounded to the nearest whole number, as a single numerical value.
-RANDOMIZATION (negotiable): - cc: (1+rand(60))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(pi*rr^2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a circle's area, to the nearest whole number, from its circumference.
+DESCRIPTION: The student is given a whole-number circumference and types the area rounded to the nearest whole number in one box.
+STRUCTURE: One part, one box (`ans1`), marked by `prt1`.
+RANDOMIZATION: The circumference `cc` is an integer from 1 to 60; `rr` = cc/(2pi) and the answer is round(pi rr^2), that is round(cc^2/(4pi)).
+ANSWER TESTS: `ans1` against the rounded area by algebraic equivalence, so only the exact integer counts.
+FEEDBACK: No named mistakes. The worked solution rearranges C = 2pi r, shows the radius rounded to a whole number, then gives the area from the exact radius.
+KEYWORDS: area of a circle, circumference, radius from circumference, pi r squared, rounding to the nearest whole number, mensuration, secondary school, introductory mathematics
 
-KEYWORDS: circumference of a circle; radius from circumference; area of a circle; rounding to the nearest whole number, circle area from circumference; radius from circumference; area of circle; circumference to area; rounding to nearest whole number; week 6 circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

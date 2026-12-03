@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Work out the tangent ratio at the turning points of a sine-cosine combination by setting its slope to zero and rearranging.
-Kind of task: calculate
-What the course has taught: differentiating sine and cosine; turning points (slope equal to zero); solving a trigonometric equation; dividing by cos(x) and noting that cos(x) = 0 gives no solutions; rearranging to find the tangent ratio.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-23-(Trig-stationary-points-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the tangent ratio at the turning points, as a fraction or equivalent algebraic expression in the given constants.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 2..10, not a
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer -aa/bb
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find tan(x) at the stationary points of a·sin(x) - b·cos(x) by setting the derivative to zero.
+DESCRIPTION: The student sees f(x) = a·sin(x) - b·cos(x) and enters the value of tan(x) at its stationary points in one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `aa` is an integer 1 to 10 and `bb` an integer 2 to 10.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = -aa/bb with AlgEquiv; any equivalent value scores 1.
+FEEDBACK: No specific mistakes are recognised. The worked solution differentiates, notes cos(x) cannot be 0 at a stationary point, divides by cos(x) and solves for tan(x).
+KEYWORDS: stationary points, trigonometric derivatives, derivative of sine and cosine, tangent, trigonometric equation, introductory calculus, first-year university
 
-KEYWORDS: differentiating sine and cosine; turning points (slope equal to zero); solving a trigonometric equation; dividing by cos(x) and noting that cos(x) = 0 gives no solutions; rearranging to find the tangent ratio., turning points; trigonometric derivative; tangent ratio; sin and cos; differentiate a sin x minus b cos x; stationary points; calculus week 10; trig stationary points
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

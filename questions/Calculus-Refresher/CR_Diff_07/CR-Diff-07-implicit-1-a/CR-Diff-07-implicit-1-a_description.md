@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find dy/dx for an implicit relation x = y − y³ by inverting the derivative of x with respect to y, using the chain rule and keeping the sign correct.
-Kind of task: calculate
-What the course has taught: implicit differentiation; chain rule; inverse derivative relation dy/dx = 1/(dx/dy); differentiating polynomials; reciprocal of a derivative
-Source: Calculus-Refresher/CR_Diff_07/CR-Diff-07-implicit-1-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give dy/dx in terms of y, given x = y − y³
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 1/diff(p,v)
-FEEDBACK (negotiable): mistake `-1/diff(p,v)`, scores 0, hint: Your answer is the negative of the correct one. Check the signs when you take the reciprocal of dx/dy.; mistake `diff(p,v)`, scores 0, hint: This is dx/dy, not dy/dx. Apply the chain rule: dy/dx is the reciprocal of dx/dy.; mistake `1/diff(q,v)`, scores 0, hint: You used the wrong expression, y + y³ instead of y − y³. The method is right, but take care with the signs in the original relation.
-Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find dy/dx in terms of y when x is given as a function of y.
+DESCRIPTION: Given x = y - y^3, the student gives dy/dx as an expression in y in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with four nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer 1/(1 - 3y^2), the reciprocal of dx/dy, is checked with the Diff answer test (variable y); any equivalent form is accepted.
+FEEDBACK: Three mistakes score 0 with a message: the negative of the answer (a sign slip), 1 - 3y^2 itself (dx/dy instead of dy/dx), and 1/(1 + 3y^2) (working from y + y^3, built in the feedback variable `q`). Other wrong answers score 0 silently. There is no worked solution. Penalty 0.1.
+KEYWORDS: implicit differentiation, inverse function derivative, dy/dx as reciprocal of dx/dy, chain rule, calculus refresher, first-year university calculus
 
-KEYWORDS: implicit differentiation; chain rule; inverse derivative relation dy/dx = 1/(dx/dy); differentiating polynomials; reciprocal of a derivative, implicit differentiation; chain rule; inverse function derivative; dy/dx; dx/dy reciprocal; differentiate x equals polynomial in y; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

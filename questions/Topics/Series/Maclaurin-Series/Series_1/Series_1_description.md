@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise a Maclaurin series of cosine with a scaled argument and evaluate its sum at a given point.
-Kind of task: recall
-What the course has taught: Maclaurin series of cos x; substituting a value into a power series; scaling the variable inside a series; equivalence of algebraic expressions.
-Source: Topics/Series/Maclaurin-Series/Series_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the sum of the alternating series starting with n1, whose terms involve even powers of n2·π, as a single expression in cos.
-RANDOMIZATION (negotiable): - n1: -(rand(4)+2)
-- n2: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n1*cos(n2*pi)
-FEEDBACK (negotiable): mistake `-correctanswer`, scores 0, hint: Hint: the sign of the whole series is the sign of n1, not its opposite; check the first term, which is n1 itself.; mistake `n1*sin(n2*pi)`, scores 0, hint: Hint: this series contains only even powers, so it is the cosine expansion, not the sine expansion; sine would need odd powers.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise an alternating series of even powers as a multiple of the cosine Maclaurin series and give its sum.
+DESCRIPTION: The student is shown a series whose first term is a negative integer n1, followed by terms in even powers of n2 pi over factorials with alternating signs, and enters its sum in the algebraic box `ans1`.
+STRUCTURE: One part, one box.
+RANDOMIZATION: `n1` from -2 to -5, `n2` from 2 to 6.
+ANSWER TESTS: AlgEquiv to n1 cos(n2 pi), which is n1 or -n1; right or wrong.
+FEEDBACK: Nodes recognise the sign-flipped answer and n1 sin(n2 pi), that is 0, each scoring 0 with no message. The worked solution factors out n1 and recognises the cosine series at n2 pi.
+KEYWORDS: Maclaurin series, Taylor series, cosine series, power series, sum of a series, first-year university, A-level further maths
 
-KEYWORDS: Maclaurin series of cos x; substituting a value into a power series; scaling the variable inside a series; equivalence of algebraic expressions., Maclaurin series, cosine series, cos x expansion, power series sum, alternating series, evaluate series, factorial terms, Taylor series
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

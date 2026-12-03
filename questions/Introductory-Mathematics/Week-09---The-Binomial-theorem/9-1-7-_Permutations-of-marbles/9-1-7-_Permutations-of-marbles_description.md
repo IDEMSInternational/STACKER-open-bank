@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Counting the distinct arrangements of a multiset of coloured marbles, where marbles of the same colour are indistinguishable, by dividing the total arrangements by the factorials of each colour count.
-Kind of task: calculate
-What the course has taught: permutations of a multiset; factorials; the multinomial coefficient; the binomial theorem context of counting arrangements
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-7-(Permutations-of-marbles).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of distinct orderings of the blue, red and green marbles, as a factorial expression or a number.
-RANDOMIZATION (negotiable): - bb: integer 1..10
-- rr: integer 3..12
-- gg: integer 6..15
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (bb+rr+gg)!/(bb!*rr!*gg!)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count the arrangements of a multiset, dividing the total orderings by the factorials of the repeated counts.
+DESCRIPTION: The student finds the number of ways to order a given number of blue, red and green marbles when marbles of the same colour are indistinguishable, and may leave the answer in factorials. One algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `bb` (blue) from 1 to 10, `rr` (red) from 3 to 12, `gg` (green) from 6 to 15; `ta1` = (bb+rr+gg)!/(bb! rr! gg!).
+ANSWER TESTS: `ans1` against `ta1` by algebraic equivalence; the factorial quotient or its value are right.
+FEEDBACK: No specific mistakes are recognised. The worked solution counts all orderings of the marbles, divides by the orderings within each colour, and gives the multinomial coefficient as a quotient and as a number. Penalty 0.1.
+KEYWORDS: permutations of a multiset, indistinguishable objects, multinomial coefficient, arrangements with repetition, factorial, combinatorics, introductory university mathematics
 
-KEYWORDS: permutations of a multiset; factorials; the multinomial coefficient; the binomial theorem context of counting arrangements, permutations, marbles, indistinguishable objects, multiset permutations, factorial, multinomial coefficient, arranging coloured balls, counting arrangements
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

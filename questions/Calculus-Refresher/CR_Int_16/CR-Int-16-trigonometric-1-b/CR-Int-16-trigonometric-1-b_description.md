@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate cos(nx) with respect to x for a randomly chosen integer n, recognising the antiderivative as sin(nx)/n plus a constant.
-Kind of task: calculate
-What the course has taught: indefinite integration; standard integral of cosine of a linear function; chain rule in reverse (substitution); the constant of integration
-Source: Calculus-Refresher/CR_Int_16/CR-Int-16-trigonometric-1-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the indefinite integral of cos(nx) with respect to x, including the constant of integration.
-RANDOMIZATION (negotiable): - rdm: integer 4..13
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate cos(nx) for an integer n, giving sin(nx)/n plus a constant.
+DESCRIPTION: The student sees the integral of cos(nx) with respect to x and enters its antiderivative with the constant c. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm` 4 to 13, the multiple n.
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution only states the answer.
+KEYWORDS: indefinite integral, integral of cosine, trigonometric integral, linear substitution, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integration; standard integral of cosine of a linear function; chain rule in reverse (substitution); the constant of integration, indefinite integral, cosine, integration by substitution, constant of integration, trigonometric integral, antiderivative, chain rule reversed, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

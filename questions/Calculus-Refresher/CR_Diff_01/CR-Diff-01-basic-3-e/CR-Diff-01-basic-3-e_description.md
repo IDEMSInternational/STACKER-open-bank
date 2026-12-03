@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate an exponential e^(mx) with respect to x, where the exponent has a constant coefficient m, and see that the chain-rule factor m must appear in the result.
-Kind of task: calculate
-What the course has taught: derivative of the exponential function; chain rule for an exponent that is a linear function of x; equivalent algebraic forms of an expression
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-3-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the exponential e^(mx) with respect to x and give the result, in any equivalent form
-RANDOMIZATION (negotiable): - rdm1: (rand(6)+2)/pi
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm1`, scores 0, hint: Dividing by the constant m is wrong: the chain rule multiplies by m, so the answer is m times e^(mx), not e^(mx) divided by m.; mistake `-diff(p,v)`, scores 0, hint: The exponential's derivative keeps its sign: the derivative of e^(mx) is positive m times itself, so a minus sign does not belong here.; mistake `rdm1*exp(v)`, scores 0, hint: The exponent must stay as mx inside the exponential; dropping the x from the exponent and writing m times e^x loses the chain-rule structure.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate e^(kx), with k a whole number over pi, keeping the chain-rule factor.
+DESCRIPTION: A one-part calculus refresher exercise. The student sees d/dx of e^(nx/pi), n from 2 to 7, and types the result into one algebraic box `ans1`; the expected answer is (n/pi)e^(nx/pi).
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with four nodes.
+RANDOMIZATION: `rdm1` = (rand(6)+2)/pi; `v` is fixed as x.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Score 0 with feedback for: the factor missing (node 1); the negated derivative (node 2); the factor kept but the exponent reduced to x (node 3). The worked solution writes the factor times the function. Penalty 0.1.
+KEYWORDS: differentiation, exponential function, chain rule, constant involving pi, calculus refresher, first-year university calculus
 
-KEYWORDS: derivative of the exponential function; chain rule for an exponent that is a linear function of x; equivalent algebraic forms of an expression, derivative, exponential, e^x, chain rule, differentiate exp, basic derivatives, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

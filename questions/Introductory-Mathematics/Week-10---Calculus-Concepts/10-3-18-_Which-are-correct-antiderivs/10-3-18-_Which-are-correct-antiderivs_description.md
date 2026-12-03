@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise which expressions differentiate back to x^n, using the power rule for antiderivatives and the fact that any constant may be added.
-Kind of task: classify
-What the course has taught: antiderivatives; power rule for integration; differentiating to check; arbitrary constant of integration; derivative of x^n
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-18-(Which-are-correct-antiderivs).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every expression, from a list of six, whose derivative equals x^n for a symbolic exponent n chosen from 3, 4, 5, 6.
-RANDOMIZATION (negotiable): - n: one of 3, 4, 5, 6
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which expressions are antiderivatives of x^n, including those differing by any constant.
+DESCRIPTION: A multiple-selection (checkbox) question: the student ticks every expression in a list of six that is an antiderivative of x^n. The list mixes x^(n+1)/(n+1) plus various constants with distractors such as n x^(n-1), x^(n+1) and x^n/(n+1). One part, one checkbox input `ans1`.
+STRUCTURE: A single part with one PRT `prt1` of three nodes.
+RANDOMIZATION: `n` is 3, 4, 5 or 6. Three right options are drawn from four (the plain antiderivative, and it plus n, plus 1 or plus C) and three wrong from four, presented with letter labels.
+ANSWER TESTS: Full marks when the set of ticked options equals the set of right ones (`corr1`). A selection that is a proper subset of the right ones scores 0.5. Any selection containing a wrong option scores 0.
+FEEDBACK: A partial selection is told which right options were missed; a selection with a wrong option is told which ones it selected incorrectly. The general feedback says to check each option by differentiating. Penalty 0.1 on a wrong attempt.
+KEYWORDS: antiderivative, indefinite integral, constant of integration, power rule for integration, checking by differentiation, multiple selection, calculus, introductory university mathematics
 
-KEYWORDS: antiderivatives; power rule for integration; differentiating to check; arbitrary constant of integration; derivative of x^n, antiderivative; indefinite integral; power rule; arbitrary constant; check by differentiating; multiple select; x^n; calculus concepts
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

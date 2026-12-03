@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise that the cosine factor vanishes at every integer n, so the sequence is identically zero and its limit is zero despite the growing coefficient.
-Kind of task: calculate
-What the course has taught: limits of sequences; cosine at odd multiples of pi/2; zeros of cosine; limit of a constant sequence
-Source: Topics/Limits/Limits_4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the limit as n tends to infinity of a constant multiple of cosine((2n-1)pi/2), entering 11111 if no limit exists
-RANDOMIZATION (negotiable): - n1: integer 2..9 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 0
-FEEDBACK (negotiable): mistake `11111`, scores 0, hint: Check whether the cosine factor is zero for every integer n before deciding that no limit exists.; mistake `n1`, scores 0, hint: Evaluate cos((2n-1)pi/2) for a few values of n; the sequence does not grow to the coefficient, so reconsider the value of the cosine factor.; mistake `-n1`, scores 0, hint: The sign of the coefficient does not matter here; check what the cosine factor equals at each term.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises seeing that c cos((2n - 1) pi/2) is zero for every integer n, so the sequence has limit 0.
+DESCRIPTION: The student sees a_n = c cos((2n - 1) pi/2) and types its limit as n tends to infinity, or 11111 if none exists, in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result`: the key, then three named wrong values.
+RANDOMIZATION: `n1` is an integer from 2 to 9, a constant coefficient. The key is always 0.
+ANSWER TESTS: `ans1` is compared with 0 by algebraic equivalence.
+FEEDBACK: The answers 11111, `n1` and -`n1` are recognised (score 0) but no message is shown. The worked solution notes every term is 0.
+KEYWORDS: limit of a sequence, cosine at odd multiples of pi/2, zero sequence, sequences, first-year calculus
 
-KEYWORDS: limits of sequences; cosine at odd multiples of pi/2; zeros of cosine; limit of a constant sequence, limit of sequence, cosine at odd multiples of pi over two, constant zero sequence, limit exists, limit equals zero, trigonometric sequence
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

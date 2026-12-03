@@ -1,13 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-32-(Definite-integral-wrt-y-(quadratic)-CR-Int-12-definite-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm1: integer 2..6
-- rdm2: -3-rand(8)
-- rdm3: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm4,rdm3)
-FEEDBACK (negotiable): mistake `-int(p,v,rdm4,rdm3)`, scores 0; mistake `int(p,v,rdm4,rdm3)+c`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of a quadratic in y over a symmetric interval with the Fundamental Theorem of Calculus.
+DESCRIPTION: The student evaluates the integral of (p y^2 + q y) dy from -r to r, with q negative, and types the exact value into one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input and the PRT `Result` of three nodes.
+RANDOMIZATION: `rdm1` from 2 to 6; `rdm2` from -10 to -3; the upper limit `rdm3` from 1 to 3, and the lower limit `rdm4` its negative.
+ANSWER TESTS: The right answer is 2 p r^3 / 3, since the linear term vanishes over the symmetric interval; equivalent exact forms in lowest terms are accepted, floats are not.
+FEEDBACK: The negative of the answer scores 0 with a hint about reversed limits; the answer plus a constant c scores 0 with the remark that definite integrals have no constant. The worked solution substitutes both limits into the antiderivative and subtracts. Penalty 0.1.
+KEYWORDS: definite integral, polynomial, quadratic, integration with respect to y, Fundamental Theorem of Calculus, limits of integration, calculus, introductory university mathematics
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

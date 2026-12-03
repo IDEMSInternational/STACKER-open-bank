@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether the learner can write a circle's equation in centre-radius form by inserting a given centre and radius into the standard template.
-Kind of task: construct an example
-What the course has taught: equation of a circle; centre-radius form; squaring; handling signs of the centre coordinates inside the brackets
-Source: Introductory-Mathematics/Week-06---The-Circle/6-0-6-(Find-equation-of-circle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the single equation of the circle with the stated centre and radius, written in centre-radius form.
-RANDOMIZATION (negotiable): - xx: integer 1..10
-- yy: integer 1..10
-- rr: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (x - xx)^2 + (y - yy)^2 = rr^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the centre-radius equation of a circle from a given integer centre and radius.
+DESCRIPTION: The student is given a centre (a, b) and radius r, all positive integers, and enters (x - a)^2 + (y - b)^2 = r^2. One part, one algebraic box `ans1` taking an equation.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `xx`, `yy` and `rr` are integers from 1 to 10.
+ANSWER TESTS: Right answer `ta1` = (x - xx)^2 + (y - yy)^2 = rr^2, with the right side evaluated to a number. A single EqualComAss node: the equation must match as written, up to order.
+FEEDBACK: No answer-specific feedback. The worked solution recalls the centre-radius formula and substitutes. Penalty 0.1.
+KEYWORDS: equation of a circle, centre-radius form, standard form of a circle, centre and radius, coordinate geometry, introductory university mathematics, secondary school
 
-KEYWORDS: equation of a circle; centre-radius form; squaring; handling signs of the centre coordinates inside the brackets, circle equation, centre radius form, find equation of circle, circle centre, circle radius, squared distance template, STACK introductory mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

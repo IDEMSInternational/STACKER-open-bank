@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Solve a pair of simultaneous equations, one linear-type in y and one quadratic in x, by rearranging for y, equating the two expressions and factorising the resulting quadratic.
-Kind of task: calculate
-What the course has taught: simultaneous equations; rearranging to make y the subject; expanding brackets; solving quadratics by factorising; substituting back to find the paired value of y
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-18-(One-lin-one-quad-sim-eqns-rearrange-and-factorise-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: list the pairs (x, y) that satisfy both equations, as a list of lists
-RANDOMIZATION (negotiable): - aa: integer 1..15
-- bb: integer 1..15
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a linear and a quadratic equation simultaneously by making y the subject, equating and factorising the quadratic in x.
+DESCRIPTION: The student sees y = x^2 + aa x + aa bb/2 and y + bb x + aa bb/2 = 0 and enters all solution pairs as a list of lists in one algebraic box `ans1`.
+STRUCTURE: Single part, single box, one-node tree `prt1`.
+RANDOMIZATION: `aa` and `bb` are integers from 1 to 15; the quadratic factorises as (x + aa)(x + bb).
+ANSWER TESTS: The set of the student's pairs against the set from `ta1` by algebraic equivalence; pair order does not matter; a list is required.
+FEEDBACK: Right or wrong only. The worked solution shows the rearranged line, the quadratic and its factorised form, then the answer. Penalty 0.1.
+KEYWORDS: simultaneous equations, one linear one quadratic, substitution, factorising quadratics, intersection of line and parabola, introductory algebra
 
-KEYWORDS: simultaneous equations; rearranging to make y the subject; expanding brackets; solving quadratics by factorising; substituting back to find the paired value of y, simultaneous equations; linear and quadratic; eliminate y; factorise quadratic; rearrange; substitution; solve for x and y; parabola and line
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Raise a complex number given in modulus-argument form to a integer power, then give the modulus and the principal argument of the result.
-Kind of task: calculate
-What the course has taught: modulus and argument of a complex number; De Moivre's theorem for powers; principal argument (range -π to π); reducing an angle into the principal range.
-Source: Topics/Complex-Numbers/Complex_Evaluate_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the modulus and the principal argument of z^n, in that order, as the list [r, θ].
-RANDOMIZATION (negotiable): - n1: integer 2..3
-- n2: integer 1..6
-- n4: integer 3..5
-- arg1: ((-1)^rand(2)) * zset1[n2]
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [solmod,principaltheta]
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the modulus and principal argument of a power of a complex number using de Moivre's theorem.
+DESCRIPTION: The student is given z in Cartesian form with exact values and asked for the modulus and the principal argument of z^n4, typed as the list [r, theta] in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `n1` (the modulus of z) is 2 or 3; `n2` picks the argument from pi/6, pi/4, pi/3, 2pi/3, 3pi/4, 5pi/6, with a random sign (`arg1`); `n4` (the power) is an integer from 3 to 5.
+ANSWER TESTS: Algebraic equivalence of the list with [`solmod`, `principaltheta`], the modulus n1^n4 and n4 times the argument reduced to (-pi, pi]: 1 or 0.
+FEEDBACK: No node feedback. The worked solution finds the modulus and argument of z, multiplies the argument by the power and reduces it to the principal value.
+KEYWORDS: complex numbers, de Moivre's theorem, powers of complex numbers, modulus, principal argument, polar form
 
-KEYWORDS: modulus and argument of a complex number; De Moivre's theorem for powers; principal argument (range -π to π); reducing an angle into the principal range., complex number, modulus, argument, principal value, De Moivre, powers, polar form, z^n, Argand diagram
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

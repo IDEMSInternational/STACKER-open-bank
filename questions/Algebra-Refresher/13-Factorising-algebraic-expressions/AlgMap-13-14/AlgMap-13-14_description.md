@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Factorise an expanded quadratic in x and y that is a difference of two squares, recognising (cf·x + a·y)(cf·x − a·y) as the product to write back.
-Kind of task: factorise
-What the course has taught: difference of two squares; expanding products of binomials; factorising quadratics in two variables; recognising a² − b² = (a − b)(a + b); collecting like terms
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-14.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: factorise the expanded expression (a difference of two squares in x and y) into a product of two linear factors
-RANDOMIZATION (negotiable): - cf1: integer 3..4
-- a: (rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*x+a*y)*(cf2*x+b*y))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a difference of two squares in two variables, x and y.
+DESCRIPTION: The student sees an expression of the form c²x² − a²y² (for example 16x² − 49y²) and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: `cf1` is 3 or 4 and `cf2` equals it; `a` is an integer from 1 to 9 and `b` is −a, so the expression is (cf1·x + a·y)(cf1·x − a·y) expanded.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the product. FacForm with variable x gives 1 to an equivalent factored answer and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution applies a² − b² = (a − b)(a + b) with the two square roots found and gives the factored form. Penalty 0.1.
+KEYWORDS: factorising, difference of two squares, two variables, binomial product, algebra refresher, secondary school algebra
 
-KEYWORDS: difference of two squares; expanding products of binomials; factorising quadratics in two variables; recognising a² − b² = (a − b)(a + b); collecting like terms, factorise, factorising, difference of two squares, binomial product, two variables, algebra refresher, quadratic in x and y, expand and factor
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

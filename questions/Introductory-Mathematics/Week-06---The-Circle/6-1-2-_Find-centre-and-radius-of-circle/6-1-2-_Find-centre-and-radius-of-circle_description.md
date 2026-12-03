@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Reading the centre and radius of a circle directly from its standard-form equation.
-Kind of task: recall
-What the course has taught: standard equation of a circle; reading the centre from the shifts inside the brackets; taking the radius as the positive square root of the constant on the right-hand side.
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-2-(Find-centre-and-radius-of-circle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the x-coordinate of the centre.
-(2) the y-coordinate of the centre.
-(3) the radius.
-RANDOMIZATION (negotiable): - xx: integer 1..10
-- yy: integer 1..10
-- rr: integer 1..10
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: exactly as written, up to order; right answer xx
-Part 2: algebraic answer box; counts as right: exactly as written, up to order; right answer yy
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer rr
-FEEDBACK (negotiable): Part 1: mistake `yy`, scores 0.5, hint: Hint: you have given the y-coordinate of the centre instead of the x-coordinate; check which number is subtracted from x inside the first bracket.
-Part 2: mistake `yy`, scores 0.5, hint: Hint: you have given the x-coordinate of the centre instead of the y-coordinate; check which number is subtracted from y inside the second bracket.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read the centre and radius of a circle from its centre-radius equation.
+DESCRIPTION: The student sees (x - a)^2 + (y - b)^2 = N with integer centre and N a perfect square, and enters the centre's coordinates and the radius. Three algebraic boxes: `ans11`, `ans12` for the centre, `ans2` for the radius.
+STRUCTURE: Two independent parts: centre (`prt1`, over both coordinate boxes) and radius (`prt2`).
+RANDOMIZATION: `xx`, `yy` and `rr` are integers from 1 to 10.
+ANSWER TESTS: Centre (`xx`, `yy`): `prt1` gives 0.5 if `ans11` matches `xx` by EqualComAss and adds 0.5 if `ans12` matches `yy` by algebraic equivalence. Radius `rr` by algebraic equivalence.
+FEEDBACK: No answer-specific feedback; half marks per correct centre coordinate. The worked solution recalls the formula and states the centre and radius. Penalty 0.1.
+KEYWORDS: equation of a circle, centre and radius, centre-radius form, standard form of a circle, coordinate geometry, introductory university mathematics, secondary school
 
-KEYWORDS: standard equation of a circle; reading the centre from the shifts inside the brackets; taking the radius as the positive square root of the constant on the right-hand side., circle, centre, radius, standard form, equation of a circle, read off centre and radius
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

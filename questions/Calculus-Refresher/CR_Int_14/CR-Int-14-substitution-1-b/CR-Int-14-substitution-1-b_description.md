@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a sine of a linear function by the substitution u = ax + b, recognising that the derivative of the inner function must be divided out.
-Kind of task: calculate
-What the course has taught: indefinite integral; integration by substitution; chain rule; derivative of a linear function; antiderivative of sine; constant of integration
-Source: Calculus-Refresher/CR_Int_14/CR-Int-14-substitution-1-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: integrate sin(ax+b) with respect to x using the given substitution u = ax+b, giving an antiderivative plus a constant
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 1..10
-- rdm3: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate the sine of a linear function by the substitution u = ax + b.
+DESCRIPTION: The student integrates sin(ax + b) with respect to x using the stated substitution and enters an antiderivative plus a constant in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, one single-node PRT `Result`.
+RANDOMIZATION: The coefficient a (`rdm1`) is an integer 2..5 and the constant b (`rdm2`) an integer 1..10; `rdm3` is drawn (2..5) but never used.
+ANSWER TESTS: The Int answer test compares `ans1` with int(p,v)+c with respect to x: -cos(ax+b)/a plus any constant earns full marks.
+FEEDBACK: No authored feedback beyond the Int test's own messages. Penalty 0.1. The worked solution writes du = a dx, rewrites the integral in u, integrates and substitutes back.
+KEYWORDS: integration by substitution, u-substitution, sine of a linear function, chain rule in reverse, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral; integration by substitution; chain rule; derivative of a linear function; antiderivative of sine; constant of integration, integration by substitution, indefinite integral, sine of linear function, chain rule, antiderivative, change of variable, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

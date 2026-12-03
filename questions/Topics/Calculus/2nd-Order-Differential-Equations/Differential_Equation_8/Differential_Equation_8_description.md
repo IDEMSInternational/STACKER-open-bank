@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a second-order linear homogeneous ODE with constant coefficients whose characteristic roots are purely imaginary, then fit the two constants to the initial values y(0) and y'(0).
-Kind of task: calculate
-What the course has taught: second-order linear homogeneous ODEs with constant coefficients; auxiliary (characteristic) equation; complex roots a±bi giving sine and cosine solutions; applying initial conditions y(0) and y'(0); Euler's formula.
-Source: Topics/Calculus/2nd-Order-Differential-Equations/Differential_Equation_8.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the particular solution y(x) of the given ODE that meets both initial conditions, written as a real expression in x.
-RANDOMIZATION (negotiable): - n1: integer 2..9
-- n4: integer 1..3
-- n6: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n4*cos(bvar*x)+(n6/bvar)*sin(bvar*x)
-FEEDBACK (negotiable): mistake `0`, scores 0.34, hint: Your answer does not satisfy the ODE. Find the characteristic roots from the equation with the second derivative replaced by m squared; they are purely imaginary, so the solution has no exponential factor and only cosine and sine terms.; mistake `rand(3)+1`, scores 0.33, hint: Your answer does not match the initial conditions. Set x=0 to fix the cosine coefficient, then differentiate and set x=0 to fix the sine coefficient, remembering to divide that coefficient by the frequency b.; mistake `rand(3)+1`, scores 0.33, hint: Your answer does not match the initial conditions. Set x=0 to fix the cosine coefficient, then differentiate and set x=0 to find the sine coefficient, remembering to divide that coefficient by the frequency b.
-Marking: penalty 0; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an undamped second-order ODE with purely imaginary auxiliary roots subject to initial values y(0) and y'(0).
+DESCRIPTION: The student solves n1 y'' + cc y = 0 with y(0) = n4 and y'(0) = n6, and enters the particular solution y(x) in one algebraic box `ans1`. One part. The answer is n4 cos(n2 x) + (n6/n2) sin(n2 x).
+STRUCTURE: One part, one PRT `Result` with six nodes.
+RANDOMIZATION: `n1` from 2 to 9, `n2` odd from 1 to 7, `n4` and `n6` from 1 to 3; `cc` = n1 n2^2.
+ANSWER TESTS: Algebraically equivalent to `correctanswer` scores 1.
+FEEDBACK: Otherwise partial credit with messages: 0.34 for satisfying the ODE, 0.33 for y(0), 0.33 for y'(0), each failure showing the student's value. The complex exponential form `wronganswer4` gets 0.8 with a request to simplify to a real expression; any other answer containing i gets the same request. Penalty 0. Worked solution: auxiliary equation, A cos + B sin form, A and B from the initial values.
+KEYWORDS: second-order differential equations, simple harmonic motion, complex roots, initial value problem, particular solution, sine and cosine, Euler's formula, university calculus
 
-KEYWORDS: second-order linear homogeneous ODEs with constant coefficients; auxiliary (characteristic) equation; complex roots a±bi giving sine and cosine solutions; applying initial conditions y(0) and y'(0); Euler's formula., second order differential equation; initial conditions; characteristic equation; complex roots; oscillation; cosine and sine solution; simple harmonic; y(0); y'(0)
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

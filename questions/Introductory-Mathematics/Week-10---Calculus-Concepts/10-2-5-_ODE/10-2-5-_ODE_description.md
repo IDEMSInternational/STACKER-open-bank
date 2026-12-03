@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Find the coefficients of a quadratic so that a given second-order linear differential expression in it equals a given quadratic polynomial identically.
-Kind of task: calculate
-What the course has taught: second and first derivatives of polynomials; equating coefficients of like powers; solving a small linear system for unknown coefficients; checking an answer by substitution
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-5-(ODE).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the leading coefficient a of the quadratic
-(2) the linear coefficient b of the quadratic
-(3) the constant term c of the quadratic
-RANDOMIZATION (negotiable): - a: integer -3..3, not 0
-- b: integer 1..3
-- c: integer 1..5, not b
-- alpha: integer -5..5, not 0
-- beta: integer 2..5, not 0, -a
-- gamma: integer 2..4, not 0, -beta, -2*(a+b)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer b
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficients of a quadratic that satisfies a given Euler-type differential equation by equating coefficients.
+DESCRIPTION: The student finds a, b, c so that f(x) = ax^2 + bx + c satisfies α·x^2·f'' + β·x·f' + γ·f = (a given quadratic) for all x, entering them in three algebraic boxes (`ans1`, `ans2`, `ans3`). Three parts.
+STRUCTURE: Three independent parts with their own trees (`prt1` to `prt3`), all from the same coefficient comparison.
+RANDOMIZATION: `a` is a nonzero integer -3 to 3; `b` 1 to 3; `c` 1 to 5, not b; `alpha` a nonzero integer -5 to 5; `beta` 2 to 5; `gamma` 2 to 4; the right side is built from them.
+ANSWER TESTS: Each box is compared by AlgEquiv with `ta1` = a, `ta2` = b, `ta3` = c; 1 or 0 each. The inputs forbid the * sign, so a plain number is expected.
+FEEDBACK: No specific mistakes are recognised. The worked solution substitutes f, f', f'', collects powers of x and divides each coefficient by its factor (2α + 2β + γ, β + γ, γ).
+KEYWORDS: differential equations, Euler equation, equating coefficients, polynomial solution, second derivative, introductory calculus, first-year university
 
-KEYWORDS: second and first derivatives of polynomials; equating coefficients of like powers; solving a small linear system for unknown coefficients; checking an answer by substitution, differential equation; quadratic polynomial; equating coefficients; x^2 f''; Euler-type equation; find a b c; derivatives of polynomial; Week 10 calculus
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

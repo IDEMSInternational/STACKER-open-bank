@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Convert a length and a width given in centimetres into an area in square metres, and state the answer with correct units.
-Kind of task: calculate
-What the course has taught: unit conversion between cm and m; area of a rectangle; squaring a unit; dimensional analysis for area; entering units in an answer box
-Source: Features/Scientific-units.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the area of the pool in square metres, entering the value with its units.
-RANDOMIZATION (negotiable): - len: integer 2000..4999
-- width: integer 500..899
-ANSWER TESTS (negotiable): units answer box; counts as right: with units; right answer stackunits(len*width/10000,m^2)
-FEEDBACK (negotiable): mistake `stackunits((len*width)/100,m^2)`, scores 0, hint: Dividing by 100 only once is too small a correction. Each centimetre-to-metre step divides by 100, and an area involves two such steps, so the total divisor is 10000.
-Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an area in square metres from a length and width given in centimetres.
+DESCRIPTION: A demonstration of the units input and the units answer tests. The student finds the area of a pool whose length and width are given in centimetres and enters the area with its units in one units box (`ans1`).
+STRUCTURE: One part, one units input, one PRT (`prt1`) with three nodes.
+RANDOMIZATION: `len` is an integer from 2000 to 4999 cm and `width` from 500 to 899 cm.
+ANSWER TESTS: Node 0 uses the strict units test with absolute tolerance 0.1 against `ta1`, the area len times width over 10000 in m^2, for full marks. Otherwise node 1 accepts the right quantity in other compatible units (such as cm^2) for 0.5. Otherwise node 2 checks the area divided by 100 only (`uw2`).
+FEEDBACK: The right area in wrong units gets 0.5 and is told the units are wrong; dividing by 100 only once gets 0 and a reminder to convert carefully for areas. No worked solution.
+KEYWORDS: scientific units, unit conversion, area, square metres, centimetres to metres, rectangle area, units input, STACK feature demo, secondary school
 
-KEYWORDS: unit conversion between cm and m; area of a rectangle; squaring a unit; dimensional analysis for area; entering units in an answer box, scientific units; area conversion; cm to m squared; rectangle area; pool area; unit conversion; square metres; units input
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

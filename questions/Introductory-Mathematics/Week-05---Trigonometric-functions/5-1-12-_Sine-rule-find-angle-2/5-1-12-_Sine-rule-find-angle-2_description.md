@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Use the sine rule to find an unknown angle in a triangle from two sides and one non-included angle, then round to the nearest whole degree.
-Kind of task: calculate
-What the course has taught: sine rule; inverse sine; rounding to whole degrees; labelling sides opposite angles in a triangle
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-12-(Sine-rule-find-angle-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the size of angle A in degrees, to the nearest whole degree.
-RANDOMIZATION (negotiable): - BC: integer 5..9
-- AC: integer 10..14
-- bb: integer 30..49
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(aa)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an angle of a triangle with the sine rule from two sides and a non-included angle, to the nearest degree.
+DESCRIPTION: With a triangle figure, BC, AC and angle B are given; the student finds angle A to the nearest whole degree. One algebraic box (an integer).
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `BC` is an integer from 5 to 9, `AC` from 10 to 14, `bb` from 30 to 49; since BC < AC the angle A is acute and unique.
+ANSWER TESTS: Algebraic equivalence with `ta1`, the inverse sine of BC sin B / AC in degrees, rounded; full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution states the sine rule, isolates sin A and gives the rounded angle A. Penalty 0.1.
+KEYWORDS: sine rule, law of sines, finding an angle, inverse sine, solving triangles, rounding to the nearest degree, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: sine rule; inverse sine; rounding to whole degrees; labelling sides opposite angles in a triangle, sine rule, find angle, triangle, inverse sine, trigonometry, nearest degree, STACK, sides and angles
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

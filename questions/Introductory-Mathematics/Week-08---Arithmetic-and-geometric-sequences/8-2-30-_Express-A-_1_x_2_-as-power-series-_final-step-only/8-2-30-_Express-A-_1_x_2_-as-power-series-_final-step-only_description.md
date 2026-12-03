@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Rewrite a scaled rational function as a geometric power series and find the x-interval where it converges.
-Kind of task: calculate
-What the course has taught: geometric series sum; convergence condition that the absolute value of the ratio is less than one; solving absolute-value inequalities; interval of convergence of a power series
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-30-(Express-A-(1+x^2)-as-power-series-(final-step-only)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the lower endpoint of the convergence interval
-(2) the upper endpoint of the convergence interval
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer -1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 1
-FEEDBACK (negotiable): Part 1: mistake `1`, scores 0.5, hint: Convergence needs the absolute value of r to be less than one, with r = -x^2. Solve that inequality and check the sign of the lower bound.
-Part 2: mistake `1`, scores 0.5, hint: Convergence needs the absolute value of r to be less than one, with r = -x^2. Solve that inequality and check the sign of the upper bound.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the interval of convergence of the geometric power series for A/(1+x^2).
+DESCRIPTION: The text works through the rewriting of A/(1+x^2) as a geometric series with a = A and r = -x^2 and gives the series; the student only fills in the two endpoints of the interval where it converges, in boxes `ans4` and `ans5` (lower and upper), each an algebraic number.
+STRUCTURE: One part with two inputs marked together by one PRT `prtC` (lower endpoint then upper endpoint).
+RANDOMIZATION: `A` is an integer from 2 to 9 and only changes the displayed function; the endpoints are always -1 and 1.
+ANSWER TESTS: `ans4` must be algebraically equivalent to -1 and `ans5` to 1; each is worth half the mark.
+FEEDBACK: A wrong lower endpoint gets a short note that it is not correct, and likewise for the upper endpoint; each correct endpoint keeps its 0.5. The worked solution solves the absolute value of -x^2 less than 1 to get -1 < x < 1.
+KEYWORDS: geometric series, power series, interval of convergence, radius of convergence, 1/(1+x^2), absolute value inequality, sequences and series, introductory university mathematics
 
-KEYWORDS: geometric series sum; convergence condition that the absolute value of the ratio is less than one; solving absolute-value inequalities; interval of convergence of a power series, geometric series, power series, interval of convergence, radius of convergence, 1/(1+x^2), ratio test, convergence condition, absolute value inequality
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

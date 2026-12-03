@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic equation with randomised coefficients by applying the quadratic formula and giving both roots as a set.
-Kind of task: calculate
-What the course has taught: quadratic formula; discriminant; solving quadratic equations; sets of solutions; simplifying surds and fractions
-Source: Algebra-Refresher/15-Quadratic-equations/AlgMap-15-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the set of both solutions of the quadratic equation in the variable v, using the quadratic formula.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: (rand(2)+2)*rand([-1,1])
-- b: (rand(5)+8)*rand([-1,1])
-- c: (rand(3)+1)*rand([-1,1])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {ta1,ta2}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student solves a quadratic equation with coefficients of either sign using the quadratic formula, giving both roots as a set.
+DESCRIPTION: One part. For a·v^2 + b·v + c = 0, where any coefficient may be negative, the student types the set of the two roots into one algebraic box `ans`.
+STRUCTURE: A single part marked by one tree, `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t. `a` is ±2 or ±3, `b` is ± an integer from 8 to 12, `c` is ± an integer from 1 to 3. The discriminant is always positive since b^2 is at least 64 and 4ac at most 36.
+ANSWER TESTS: `prt1` compares the set with {ta1, ta2} by algebraic equivalence, for a mark of 1.
+FEEDBACK: No messages: a wrong answer scores 0. The worked solution states and derives the formula, then substitutes the values.
+KEYWORDS: quadratic formula, quadratic equations, discriminant, roots, solution set, negative coefficients, algebra refresher, secondary school, first-year university
 
-KEYWORDS: quadratic formula; discriminant; solving quadratic equations; sets of solutions; simplifying surds and fractions, quadratic formula; quadratic equation; solve quadratic; roots; solution set; discriminant; algebra refresher; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

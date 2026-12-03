@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Count the orderings of n distinct attractions visited one after another, by recognising the answer as n factorial.
-Kind of task: calculate
-What the course has taught: permutations of distinct objects; factorial notation; the product rule of counting (choices fall by one at each position)
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/PT-9-6-(Tourist-itineraries-permutations).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the number of possible orderings of the n attractions, as n! or an equivalent expression.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count the orderings of n distinct objects as n factorial.
+DESCRIPTION: A tourist has n different attractions to visit and the student gives how many visiting orders are possible, in one algebraic box `ans2`: the number, n! with the number filled in, or the product. One part.
+STRUCTURE: One part, PRT `prt1` with a single node (numbered 1).
+RANDOMIZATION: `n` is an integer from 2 to 12.
+ANSWER TESTS: `ans2` algebraically equivalent to `ta2` = n!; the factorial notation and the written-out product are both accepted.
+FEEDBACK: No particular mistake is recognised. The wrong branch sets penalty 0, so wrong attempts cost nothing despite the question penalty of 0.1. The worked solution explains that the choices fall by one at each position and shows n! as the product down to 1 and its value.
+KEYWORDS: permutations, factorial, arrangements, orderings, counting, product rule, combinatorics, introductory university mathematics
 
-KEYWORDS: permutations of distinct objects; factorial notation; the product rule of counting (choices fall by one at each position), permutations; factorial; ordering; arrangements of distinct objects; tourist itinerary; counting orders; n factorial; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Recognise a parabola from its roots and one point on the graph, write its equation in factored form, then find the constant k so that a given line is tangent to it by setting the discriminant to zero.
-Kind of task: calculate
-What the course has taught: roots of a quadratic and factored form; substituting a point to find the leading coefficient; expanding brackets; intersecting a line with a parabola; the discriminant b^2 - 4ac = 0 for a tangent (one repeated root)
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-12-(Line-tangent-to-parabola,-from-graph).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Read the two x-axis roots and the labelled point from the graph, then give the equation of the parabola in any equivalent form.
-(2) Set the parabola equal to the given line, rearrange into a quadratic, and find the value of k that makes its discriminant zero.
-RANDOMIZATION (negotiable): - tx: integer -3..3, not 1, -1
-- cx: integer -1..1, not 0
-- cy: integer -2..2, not 0
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer quad
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer k_val
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a parabola's equation from a graph showing its roots and y-intercept, then find the k that makes a given line tangent to it.
+DESCRIPTION: A JSXGraph plot shows a parabola with its two roots labelled on the x-axis and its y-intercept marked. (a) The student types y = ... into an algebraic box (`ans1`). (b) Given a line y = (slope) x + k tangent to that parabola, the student types k (`ans2`).
+STRUCTURE: Two parts, each with its own PRT (`prt1`, `prt2`); part (b) uses the parabola of part (a), but each is marked against its own key.
+RANDOMIZATION: A base problem (y = -(x-1)(x+1) with tangent y = -4x + 5 at (2, -3)) is transformed by the map `T`: shift `tx` from -3..3 excluding 1 and -1 (which would put the y-intercept at the origin), horizontal scale `cx` = 1 or -1, vertical scale `cy` in -2..2 other than 0. The parabola `quad`, line `line`, roots `A`, `B`, y-intercept `C` and bounding box `BB` follow from it.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = `quad` with AlgEquiv; `prt2` checks `ans2` against `ta2` = `k_val`, the transformed line's constant term, with AlgEquiv.
+FEEDBACK: No targeted feedback. The worked solution writes y = c(x - A)(x - B), finds c from the y-intercept, then sets the parabola equal to the line and solves discriminant = 0 for k, quoting the coefficients `da`, `db`, `dc`.
+KEYWORDS: parabola from graph, roots, y-intercept, factored form, tangent line, discriminant, JSXGraph, quadratic functions, introductory university mathematics
 
-KEYWORDS: roots of a quadratic and factored form; substituting a point to find the leading coefficient; expanding brackets; intersecting a line with a parabola; the discriminant b^2 - 4ac = 0 for a tangent (one repeated root), parabola equation from graph; factored form quadratic; roots and y-intercept; tangent line to parabola; discriminant zero; find k tangent; quadratic graph reading; line tangent to parabola
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

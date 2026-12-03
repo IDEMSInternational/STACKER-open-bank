@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Tests whether a learner can find which given numbers lie in the domain of a function that combines a square root with a rational expression, by requiring a non-negative radicand and a non-zero denominator.
-Kind of task: classify
-What the course has taught: domain of a function; square roots and non-negative radicands; rational functions and excluded values from zero denominators; solving linear inequalities; checking candidate values by substitution
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-3-14-(Find-the-point-in-the-domain-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Select every number from the list that lies in the domain of f(x).
-RANDOMIZATION (negotiable): - a: integer 2..4
-- k: integer 1..3
-- c: (b+1+rand(3))
-- corbase: [b/a,k+1,k+2+rand(10)]
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide which given numbers lie in the domain of a function combining a square root of a linear expression with a rational part.
+DESCRIPTION: A function f(x) = sqrt(ax - b)/(x^2 - c^2) is shown and a checkbox `ans1` lists five numbers; the student ticks every one in the domain.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `a` from 2 to 4, `k` from 1 to 3, `b` = k a, `c` from b+1 to b+3. Two correct options are drawn from `corbase` (k, k+1, and k+2 plus a random 0 to 9) and three wrong ones from `wrongbase` (-k, 0, c, -c); options are shuffled and lettered.
+ANSWER TESTS: Ticking exactly the correct set earns 1; ticking only correct ones but missing one earns 0.5; ticking any wrong option earns 0.
+FEEDBACK: Missing one names the missed option; a wrong tick names the wrongly selected options. The worked solution: the radicand must be non-negative, so x is at least k, and x = c and x = -c are excluded. Penalty 0.1 on a wrong answer.
+KEYWORDS: domain of a function, square root, rational function, excluded values, denominator zero, linear inequality, select all that apply, introductory university mathematics
 
-KEYWORDS: domain of a function; square roots and non-negative radicands; rational functions and excluded values from zero denominators; solving linear inequalities; checking candidate values by substitution, domain of a function; square root domain; rational function domain; excluded values; select all that apply; checkbox; find the point in the domain; polynomials; inverse functions; week 2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

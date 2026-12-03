@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Turn two short word statements about the costs of plates and bowls into two linear equations in two unknowns.
-Kind of task: construct an example
-What the course has taught: forming linear equations from word problems; defining variables for unknown quantities; simultaneous linear equations in two unknowns; equivalent forms of a linear equation
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-5-(Encoding-info-in-simultaneous-equations-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the equation for the first statement, where the cost of a plate and the cost of a bowl are the unknowns x and y.
-(2) Write the equation for the second statement, using the same unknowns x and y.
-RANDOMIZATION (negotiable): - ww1: integer 1..5
-- ww2: integer 1..5
-- ss1: integer 1..5
-- ss2: integer 1..5
-- tt1: integer 30..39
-- tt2: integer 20..29
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ww1*x+ss1*y = tt1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ww2*x+ss2*y=tt2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Translate two statements about the cost of plates and bowls into two linear equations in two unknowns.
+DESCRIPTION: Given numbers of plates and bowls cost given totals in pounds on two occasions; the student writes one equation per statement in two algebraic boxes (`ans1`, `ans2`); nothing is solved.
+STRUCTURE: Two parts with their own trees (`prt1`, `prt2`); the equations may be entered in either order.
+RANDOMIZATION: `ww1`, `ww2`, `ss1`, `ss2` are integers from 1 to 5, `tt1` from 30 to 39, `tt2` from 20 to 29.
+ANSWER TESTS: Each box gets 1 if it matches `ta1` or `ta2` up to renaming of variables (substitution equivalence).
+FEEDBACK: Right or wrong only. The worked solution lets x be the price of a plate and y of a bowl and states both equations. Penalty 0.1.
+KEYWORDS: simultaneous equations, forming equations, word problem, cost, linear equations, two unknowns, introductory algebra
 
-KEYWORDS: forming linear equations from word problems; defining variables for unknown quantities; simultaneous linear equations in two unknowns; equivalent forms of a linear equation, simultaneous equations; linear equations; encoding information; word problem; plates and bowls; cost; two unknowns; set up equations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

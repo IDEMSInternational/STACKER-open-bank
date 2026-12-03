@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find dy/dx by implicit differentiation of a trigonometric constraint, then rewrite it as a function of x alone using a trig identity.
-Kind of task: calculate
-What the course has taught: implicit differentiation; chain rule; derivatives of cos and tan with composed arguments; trig identity sec²(w) = tan²(w) + 1; rearranging for dy/dx
-Source: Calculus-Refresher/CR_Diff_07/CR-Diff-07-implicit-2-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the derivative dy/dx, as an expression in x and y, for the curve cos(2x) − tan(2y) = 0
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer rhs(ta[1])
-FEEDBACK (negotiable): mistake `-ans`, scores 0, hint: Have you mislaid a sign?
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find dy/dx by implicit differentiation of a relation between cos(2x) and tan(2y).
+DESCRIPTION: For the curve cos(2x) - tan(2y) = 0 the student finds dy/dx by implicit differentiation and types it in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with three nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The CAS works out `ans`, equivalent to -sin(2x) cos^2(2y), by substituting a function for y, differentiating and solving; it is checked with the Diff answer test. A form in x alone, -sin(2x)/(cos^2(2x) + 1) (`tans1`, using the relation itself), also earns full marks.
+FEEDBACK: The negative of `ans` scores 0 with a sign hint; other wrong answers score 0 silently. The worked solution differentiates implicitly, rearranges, then uses sec^2 = tan^2 + 1 and the relation to write the derivative in x only. Penalty 0.1.
+KEYWORDS: implicit differentiation, chain rule, derivative of tan, trigonometric identity sec^2 = 1 + tan^2, dy/dx, calculus refresher, first-year university calculus
 
-KEYWORDS: implicit differentiation; chain rule; derivatives of cos and tan with composed arguments; trig identity sec²(w) = tan²(w) + 1; rearranging for dy/dx, implicit differentiation; chain rule; trigonometric constraint; tan and cos; dy/dx; sec squared identity; Pythagorean trig identity; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Recognise and derive the reciprocal Pythagorean identities by dividing sin²θ + cos²θ = 1 by sin²θ or cos²θ, giving cosec²θ and sec²θ in terms of cot θ and tan θ.
-Kind of task: derive
-What the course has taught: Pythagorean identity sin²θ + cos²θ = 1; reciprocal trigonometric functions (cosec, sec, cot); dividing identities through by a trigonometric term; algebraic simplification of fractions with squared trig terms.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-24-(Identities-for-sec,-csc,-cot).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write cosec²θ in terms of cot θ, by dividing sin²θ + cos²θ = 1 by sin²θ.
-(2) Write sec²θ in terms of tan θ, by dividing sin²θ + cos²θ = 1 by cos²θ.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: exactly as written, up to order; right answer 1 + cot(theta)^2
-Part 2: algebraic answer box; counts as right: exactly as written, up to order; right answer 1 + tan(theta)^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Derive cosec^2 = 1 + cot^2 and sec^2 = 1 + tan^2 from the Pythagorean identity.
+DESCRIPTION: The student divides sin^2 + cos^2 = 1 by sin^2 and by cos^2 and writes cosec^2 theta in terms of cot theta and sec^2 theta in terms of tan theta. Two algebraic boxes.
+STRUCTURE: Two independent parts, inputs `ans1` and `ans2`, PRTs `prt1` and `prt2`, each with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Node 0 checks algebraic equivalence with 1 + cot(theta)^2 (or 1 + tan(theta)^2); an inequivalent answer scores 0. An equivalent answer goes to node 1, EqualComAss against the same key: full mark up to order, otherwise 0.
+FEEDBACK: An equivalent answer in another form (for example 1/sin(theta)^2) scores 0 with a note that it is correct but a simpler identity exists. The worked solution divides each term of the identity through and reads off the result. Penalty 0.1.
+KEYWORDS: Pythagorean identities, cosecant, secant, cotangent, reciprocal trigonometric functions, deriving identities, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: Pythagorean identity sin²θ + cos²θ = 1; reciprocal trigonometric functions (cosec, sec, cot); dividing identities through by a trigonometric term; algebraic simplification of fractions with squared trig terms., cosec squared, sec squared, cot squared, tan squared, reciprocal identity, Pythagorean identity, dividing sin squared plus cos squared, trigonometric identities, week 5 trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

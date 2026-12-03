@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise which expressions have derivative (n+1)·xⁿ by differentiating each candidate and comparing the result.
-Kind of task: classify
-What the course has taught: antiderivatives, indefinite integrals, power rule for differentiation, constant of integration, differentiating powers with a symbolic exponent
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-9-(Which-are-correct-antiderivs).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every option whose derivative matches the target power expression, from six options in a checkbox list.
-RANDOMIZATION (negotiable): - n: one of 3, 4, 5, 6
-- Cases: three correct forms, each differing from the base power by an allowed constant, against three wrong forms whose derivatives differ from (n+1)·xⁿ
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which expressions are antiderivatives of (n+1)x^n, by differentiating each candidate.
+DESCRIPTION: A checkbox question (`ans1`) with six options: three drawn from four correct ones (x^(n+1) plus nothing, n, 1 or a constant C) and three drawn from four wrong ones (the derivative of the target with or without an extra x, (n+1)x^(n+1), x^n). The student ticks every antiderivative.
+STRUCTURE: One part; PRT `prt1` with three nodes.
+RANDOMIZATION: n is one of 3, 4, 5, 6; multiselqnalpha picks three correct and three wrong options, appears to shuffle them and label them with letters.
+ANSWER TESTS: Node 0: the set of ticked options equals the set of correct ones (full marks). Node 1: if only correct options were ticked but some missed, 0.5. Node 2: otherwise score 0. The PRT runs without simplification.
+FEEDBACK: Partial selections are told which correct options were missed; wrong ticks are listed. The worked solution says to differentiate each option and compare. Penalty 0.1.
+KEYWORDS: antiderivative, indefinite integral, power rule, constant of integration, checking by differentiation, multiple response, checkbox, first-year calculus, introductory university mathematics
 
-KEYWORDS: antiderivatives, indefinite integrals, power rule for differentiation, constant of integration, differentiating powers with a symbolic exponent, antiderivative, indefinite integral, power rule, constant of integration, check by differentiating, multiple selection, calculus, week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

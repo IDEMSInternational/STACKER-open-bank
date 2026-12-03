@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Typing a list of the first eight square numbers as an algebraic expression, checked for equivalence after simplification.
-Kind of task: construct an example
-What the course has taught: squares of integers; lists and makelist in a computer algebra system; algebraic equivalence; simplifying expressions before comparison
-Source: Features/input-type-sample-questions/Algebraic_input_with_simplification.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Type the list of the squares 1², 2², …, 8² (any equivalent form accepted).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer makelist(k^2,k,1,8)
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Enter the list of the first eight square numbers, possibly as a CAS command.
+DESCRIPTION: A sample of an algebraic input with the simp option. The student types the list [1, 4, 9, ..., 64] into one algebraic box (`ans1`); a hint suggests typing a makelist command instead.
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is simplified (`sa`) and compared by algebraic equivalence with `ta`, so both the typed list and the makelist command score full marks; a list missing 64 is marked wrong.
+FEEDBACK: None; no worked solution.
+KEYWORDS: algebraic input, simplification, simp option, makelist, lists, square numbers, STACK input sample, STACK feature demo
 
-KEYWORDS: squares of integers; lists and makelist in a computer algebra system; algebraic equivalence; simplifying expressions before comparison, algebraic input; makelist; square numbers; list; equivalence; simplification; STACK sample; first eight squares
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

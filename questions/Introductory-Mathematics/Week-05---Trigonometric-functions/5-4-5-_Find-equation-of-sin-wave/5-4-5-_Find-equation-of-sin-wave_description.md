@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise that a sine wave's period is the reciprocal of its frequency, and convert a musical note's frequency into the coefficient inside a sine function written in degrees.
-Kind of task: construct an example
-What the course has taught: sine function and its graph; period and frequency; reciprocal relationship; degree-based angle scaling in y = sin(bx); rearranging a equation for b
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-4-5-(Find-equation-of-sin-wave).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the equation y = sin(bx) of the sine wave modelling a note of the given frequency, with b in degrees per unit of x.
-RANDOMIZATION (negotiable): - freq: integer 5..24
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer sin(bb*x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Model a musical note as y = sin(bx), using period = 1/frequency.
+DESCRIPTION: The student is given a frequency in Hz and types the equation of the modelling sine wave, y as a function of x, in one algebraic box.
+STRUCTURE: One part, one box.
+RANDOMIZATION: The frequency is an integer 5..24 Hz.
+ANSWER TESTS: `ans1` against sin(360·freq·x), with the coefficient in degrees, by algebraic equivalence.
+FEEDBACK: No specific feedback. The worked solution sets 1/frequency equal to 360/b and solves for b.
+KEYWORDS: sine wave, frequency, period, modelling sound, musical note, degrees, introductory mathematics
 
-KEYWORDS: sine function and its graph; period and frequency; reciprocal relationship; degree-based angle scaling in y = sin(bx); rearranging a equation for b, sine wave, musical note, frequency, period, reciprocal, amplitude-free sine, degrees, y = sin bx, trigonometric modelling, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

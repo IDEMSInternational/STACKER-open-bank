@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Gather the like terms of a linear expression in three variables plus constants, combining coefficients of x, y and z and the constant terms.
-Kind of task: calculate
-What the course has taught: like terms; collecting coefficients; combining constants; factorising out a common variable; equivalence of algebraic expressions; simplifying with negative coefficients
-Source: Algebra-Refresher/06-Simplifying-algebraic-expressions/AlgMap-6-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the expression with the like terms gathered, so that each variable x, y, z appears once and the constants are combined into one number.
-RANDOMIZATION (negotiable): - e: ev(rand(16)+2,simp)
-- f: ev(rand(16)+2,simp)
-- h: ev(rand(16)+2,simp)
-- i: ev(rand(16)+2,simp)
-- j: ev(rand(16)+2,simp)
-- k: ev(rand(16)+2,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev((e+i)*x-(f+j)*y+(h+k)*z-7,simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Gather like terms, including constants, in a linear expression in x, y and z.
+DESCRIPTION: The student sees an eight-term expression with x, y, z terms and two constants (−4 and −3) and enters the expression with each variable once and the constants combined, in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: The six coefficients `e`, `f`, `h`, `i`, `j`, `k` are drawn independently from 2 to 17. The constants are fixed, always giving −7.
+ANSWER TESTS: Node 0 compares `ans` with `ta` = (e+i)x − (f+j)y + (h+k)z − 7 by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta` for an ungathered answer. The word ratsimp is forbidden.
+FEEDBACK: An equivalent answer with terms not all gathered scores 0 with a message saying so. The general feedback factors out each variable and reminds that constants are like terms too. Penalty 0.1.
+KEYWORDS: collecting like terms, simplifying algebraic expressions, linear expressions, coefficients, constants, algebra refresher, pre-university
 
-KEYWORDS: like terms; collecting coefficients; combining constants; factorising out a common variable; equivalence of algebraic expressions; simplifying with negative coefficients, like terms; gather; simplify algebraic expression; collect terms; linear expression; coefficients; constants; x y z; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

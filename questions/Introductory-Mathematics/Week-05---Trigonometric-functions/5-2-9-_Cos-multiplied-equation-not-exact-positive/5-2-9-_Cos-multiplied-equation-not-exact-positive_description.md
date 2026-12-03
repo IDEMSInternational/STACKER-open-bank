@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Solve a cosine equation of the form cos(3x) = k, with k positive, for angles strictly between 0 and 180 degrees, and list every solution to the nearest degree.
-Kind of task: calculate
-What the course has taught: inverse cosine; periodicity of cosine (adding multiples of 360 degrees); sign of cosine by quadrant (first and fourth quadrants when positive); dividing angles by a multiplier to recover x; rounding to the nearest degree.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-9-(Cos-multiplied-equation-not-exact-positive).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: List all values of x with 0 < x < 180 degrees satisfying the cosine equation, rounded to the nearest degree, entered as a list of x = values.
-RANDOMIZATION (negotiable): - aa: integer 7..16
-- bb: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [x=soln1,x=soln2,x=soln3]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve cos(3x) = k for a positive k between 0° and 180°, using periodicity to find all three solutions to the nearest degree.
+DESCRIPTION: The student is shown an equation cos(3x) = b/a and types all solutions in (0°, 180°), rounded to the nearest degree, as a list such as [x=20, x=100, x=140] in one box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1`.
+RANDOMIZATION: `aa` is an integer from 7 to 16 and `bb` from 1 to 5; `ang` = bb/aa is between 1/16 and 5/7; the multiplier `cc` is fixed at 3.
+ANSWER TESTS: The answer `ta1` is the list of the three solutions `soln1`, `soln2` and `soln3` (from 3x = α, 360 − α, 360 + α); both lists are turned into sets and compared by algebraic equivalence, so order does not matter.
+FEEDBACK: No specific mistakes are recognised; a list with a missing or wrong solution scores 0. Penalty 0.1. The worked solution finds 3x in the first and fourth quadrants, adds 360° and divides by 3.
+KEYWORDS: trigonometric equations, multiple angles, cos 3x, periodicity, inverse cosine, quadrants, list of solutions, rounding to nearest degree, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: inverse cosine; periodicity of cosine (adding multiples of 360 degrees); sign of cosine by quadrant (first and fourth quadrants when positive); dividing angles by a multiplier to recover x; rounding to the nearest degree., cosine equation; cos 3x; trigonometric equation; solutions in range; first and fourth quadrants; inverse cosine; list of solutions; periodicity; multiple angle; degrees
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

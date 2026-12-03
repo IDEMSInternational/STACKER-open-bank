@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Multiply two randomly chosen matrices, or recognise that the product is undefined and answer "none".
-Kind of task: calculate
-What the course has taught: matrix multiplication; compatibility of dimensions (columns of the first matrix must equal rows of the second); entering a matrix as a row-by-row answer
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-3-18-(Multiplying-matrices).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the product of the two generated matrices, or type "none" if the product cannot be formed.
-RANDOMIZATION (negotiable): - mat1: one of aa, bb, cc, dd, ee, ff, gg, hh, ii, jj
-- mat2: one of aa, bb, cc, dd, ee, ff, gg, hh, ii, jj
-ANSWER TESTS (negotiable): varmatrix answer box; counts as right: any equivalent form; right answer mat1.mat2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Multiplying two matrices of various sizes, or recognising that their product is not defined.
+DESCRIPTION: The student sees the product of two matrices picked from a list of ten fixed matrices of sizes from 1 by 3 to 3 by 6, and enters the result in a variable-size matrix box (rows on lines, entries separated by spaces), or types none if the product cannot be formed. One part.
+STRUCTURE: A single part: varmatrix input `ans1`, tree `prt1`.
+RANDOMIZATION: `mat1` and `mat2` are each drawn independently from the ten matrices `aa` to `jj`; only 27 of the 100 ordered pairs have compatible sizes.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = `mat1`.`mat2` by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution only shows the product.
+KEYWORDS: matrix multiplication, matrix product, compatible dimensions, undefined product, non-square matrices, linear algebra, introductory university mathematics
 
-KEYWORDS: matrix multiplication; compatibility of dimensions (columns of the first matrix must equal rows of the second); entering a matrix as a row-by-row answer, matrix multiplication, matrix product, dimensions, compatible matrices, undefined product, row by row entry, linear algebra, simultaneous equations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

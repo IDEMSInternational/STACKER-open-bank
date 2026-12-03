@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Differentiate a polynomial f(v) and use that result to evaluate a definite integral of a related polynomial g(v) between limits a and b, via the Evaluation Theorem.
-Kind of task: calculate
-What the course has taught: Differentiation of polynomials; antiderivatives; the Evaluation Theorem (definite integral as difference of an antiderivative at the limits); scaling of antiderivatives by a constant.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-33-(Differentiate-hence-integrate).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Differentiate f with respect to v; enter the derivative as an expression in v.
-(2) Hence evaluate the definite integral of g from a to b; enter the numerical value.
-RANDOMIZATION (negotiable): - a: integer -3..2, not 0
-- b: rand_with_prohib(a+1,4,[0])
-- n: integer 1..4, not m, 4*(m-1)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer fdash
-Part 2: numerical answer box; counts as right: any equivalent form; right answer int(g,v,a,b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a polynomial and use the result to evaluate a related definite integral.
+DESCRIPTION: (a) The student differentiates a polynomial f(t) and types the derivative into an algebraic box `ans1`. (b) Hence the student evaluates the integral of g(t), a polynomial whose multiple c g is the derivative from (a), between two integer limits, entering a number into a numerical box `ans2`. Two parts.
+STRUCTURE: Two parts with their own PRTs `prt1` and `prt2`; part (b) uses the result of (a) as its route, but is marked independently. Part (b) is weighted 3, part (a) 1.
+RANDOMIZATION: Lower limit `a` from -3 to 2, not 0; upper limit `b` from `a`+1 to 4, not 0; coefficients `m` from 1 to 4 and `n` from 1 to 4, not `m` and not 4(`m`-1); the two powers are one of five pairs such as (3, 2) or (4, 1); the scale factor `c` is 2 or 3.
+ANSWER TESTS: (a) the derivative, by the Diff test with respect to t, any equivalent form; (b) the exact value of the definite integral, by AlgEquiv.
+FEEDBACK: Right or wrong per part, no tailored hints. The worked solution gives the derivative, notes that g is 1/c times it, so f/c is an antiderivative of g, and evaluates it at both limits. Penalty 0.1.
+KEYWORDS: differentiation, antiderivative, definite integral, Fundamental Theorem of Calculus, polynomial, differentiate hence integrate, calculus, introductory university mathematics
 
-KEYWORDS: Differentiation of polynomials; antiderivatives; the Evaluation Theorem (definite integral as difference of an antiderivative at the limits); scaling of antiderivatives by a constant., differentiate, antiderivative, definite integral, evaluation theorem, polynomial, fundamental theorem of calculus, integrate, hence, STACK, Week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

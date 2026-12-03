@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find a parametric pair x(t), y(t) that traces a given ellipse, by scaling the sine and cosine identity so the parameters meet the standard form.
-Kind of task: construct an example
-What the course has taught: parametric equations; equation of an ellipse; the identity cos²t + sin²t = 1; scaling of coordinates
-Source: Introductory-Mathematics/Week-06---The-Circle/6-3-13-(Parametric-ellipse-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give x(t) as a multiple of cos t, with the factor set by a and r; give y(t) as a multiple of sin t, with the factor set by b and r (answer boxes: ans1, ans2)
-RANDOMIZATION (negotiable): - a: integer 2..5
-- b: integer 2..5, not a
-- r: integer 2..10, not p, q
-ANSWER TESTS (negotiable): Box ans1: algebraic answer box; counts as right: any equivalent form; right answer x
-Box ans2: algebraic answer box; counts as right: any equivalent form; right answer y
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a parametrisation x(t), y(t) of an ellipse given as x^2/a^2 + y^2/b^2 = r^2.
+DESCRIPTION: The student sees the equation x^2/a^2 + y^2/b^2 = r^2 with numbers for a, b and r, and a hint to think about what f(t)/a and g(t)/b satisfy. Two algebraic boxes, `ans1` for x(t) and `ans2` for y(t), both in terms of t. One part.
+STRUCTURE: A single part; the two boxes are marked together by one tree, `prt1`.
+RANDOMIZATION: a is an integer from 2 to 5; b an integer from 2 to 5 other than a; r an integer from 2 to 10 avoiding `p` and `q`, which are drawn from -10 to 10 and used only for that exclusion.
+ANSWER TESTS: `prt1` substitutes the answers into the left side (`dist` = ans1^2/a^2 + ans2^2/b^2) and checks it is algebraically equivalent to r^2: full marks if so, 0 otherwise. The model answer is x = a·r·cos(t), y = b·r·sin(t) (`ta1`, `ta2`); other valid parametrisations (swapped sine and cosine, changed signs) are also accepted.
+FEEDBACK: No mistake is recognised and there is no feedback text; a wrong pair scores 0. The worked solution substitutes the model pair and uses cos^2 t + sin^2 t = 1 to show it satisfies the equation, noting the curve is an ellipse. Penalty 0.1.
+KEYWORDS: parametric equations, ellipse, parametrisation of a conic, cosine and sine, Pythagorean identity, conic sections, introductory university mathematics, foundation year
 
-KEYWORDS: parametric equations; equation of an ellipse; the identity cos²t + sin²t = 1; scaling of coordinates, parametric ellipse; parametric representation; ellipse; trigonometric parametrisation; cos and sin; x squared over a squared; circle scaling; Pythagorean identity
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

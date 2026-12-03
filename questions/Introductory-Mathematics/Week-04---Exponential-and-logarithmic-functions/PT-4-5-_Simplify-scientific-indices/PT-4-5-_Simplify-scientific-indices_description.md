@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify a product of two numbers written in scientific notation by multiplying the coefficients and adding the powers of ten, then giving the result in standard a×10^m form.
-Kind of task: calculate
-What the course has taught: multiplying powers of ten (adding indices); rewriting a number in scientific notation with a coefficient between 1 and 10; multiplying decimals; simplifying expressions with negative indices
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/PT-4-5-(Simplify-scientific-indices).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: simplify the product 6×10^24×1.3×10^-16 into the form a×10^m
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): string answer box; counts as right: other: the same text; right answer string(7.8*10^8)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student multiplies two numbers in scientific notation and writes the product in standard form.
+DESCRIPTION: One part. The student simplifies 6 x 10^24 times 1.3 x 10^-16 and types the result, 7.8 x 10^8, in a string box (`ans1`) with the hint a*10^m.
+STRUCTURE: A single box marked by `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Node 0: String test, an exact text match with `ta1` = string(7.8*10^8), scores 1. Node 1, reached on a mismatch, applies the default test to the same two strings and is meant to give 0 with a "right value, wrong format" message.
+FEEDBACK: The intended message for a correct value in the wrong format; the worked solution only states the result.
+KEYWORDS: scientific notation, standard form, powers of ten, laws of indices, multiplying numbers, introductory university mathematics, foundation year
 
-KEYWORDS: multiplying powers of ten (adding indices); rewriting a number in scientific notation with a coefficient between 1 and 10; multiplying decimals; simplifying expressions with negative indices, scientific notation, standard form, indices, powers of ten, simplify, multiply, index laws, a×10^m, product of powers
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

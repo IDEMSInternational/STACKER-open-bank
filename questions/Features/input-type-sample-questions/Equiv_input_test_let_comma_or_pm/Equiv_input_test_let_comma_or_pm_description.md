@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Tests whether a student can solve a quadratic equation written in squared form with a substitution a = 1, giving the answer as an equivalent set of roots, and checks that the answer box accepts several equivalent layouts of the same solution.
-Kind of task: calculate
-What the course has taught: solving quadratic equations; taking square roots with plus-or-minus; equivalent forms of solution sets; substitution of a given constant; interval or set notation for roots
-Source: Features/input-type-sample-questions/Equiv_input_test_let_comma_or_pm.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve the equation (x-a)^2=4 for x, with a=1, and enter the solutions in the box.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): equiv answer box; counts as right: any equivalent form; right answer [(x-a)^2=4,x-a= #pm#2,x=a#pm#2,x=a+2 nounor x=a-2,stacklet(a,1),x=3 nounor x=-1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve (x-a)^2=4 with a=1 line by line, as a test that the equivalence input handles "let", "or" and plus-or-minus.
+DESCRIPTION: A demonstration of the equiv input. The student solves (x-a)^2=4, given a=1, writing the steps in a box that starts with the equation. The model working takes square roots with a plus-or-minus, splits into x=a+2 or x=a-2, uses a "let a=1" line, and ends with x=3 or x=-1. One box.
+STRUCTURE: One part, equiv input `ans1`, one PRT `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Node 0 uses EquivFirst: the working must start from the given equation and every step must be equivalent; that gives full marks. Node 1 then compares the last line with x=3 or x=-1 using EqualComAss but adds or takes away 0, so it only records a note.
+FEEDBACK: No feedback text or worked solution; a broken argument scores 0 with penalty 0.1.
+KEYWORDS: equivalence reasoning input, quadratic equation, square root, plus or minus, let substitution, solving equations, algebra, STACK input type demo
 
-KEYWORDS: solving quadratic equations; taking square roots with plus-or-minus; equivalent forms of solution sets; substitution of a given constant; interval or set notation for roots, quadratic equation; square root; plus minus; let a; equivalent answer; STACK input test; solve equation; roots
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise which standard integration techniques can be applied to a product of sine and cosine, and tick every method that works.
-Kind of task: classify
-What the course has taught: integration by parts; integration by substitution; product-to-sum trigonometric identities; complex exponential form of sine and cosine; indefinite integrals
-Source: Features/input-type-sample-questions/Checkbox_Show_teachers_answer.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick all the methods that can be used to find the integral of sin(x)cos(x) dx.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Choose which methods can integrate sin(x)cos(x).
+DESCRIPTION: A test of how the teacher's answer is displayed for a checkbox with text options. The student ticks, in a checkbox (`ans1`), the methods that work for the integral of sin(x)cos(x): integration by parts, substitution, a trig product formula, complex exponentials, or "None of the other options".
+STRUCTURE: One part, one checkbox input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Algebraic equivalence of the ticked values with the list A, B, C, D; full marks only for ticking all four methods and not the last option.
+FEEDBACK: No answer-specific feedback; the general feedback says all four methods work.
+KEYWORDS: checkbox, multiple response, integration methods, integration by parts, substitution, trigonometric identities, sin x cos x, teacher's answer display, STACK feature demo
 
-KEYWORDS: integration by parts; integration by substitution; product-to-sum trigonometric identities; complex exponential form of sine and cosine; indefinite integrals, checkbox, multiple choice, integration methods, sin x cos x, indefinite integral, teacher's answer display, trigonometric integral, substitution, integration by parts
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

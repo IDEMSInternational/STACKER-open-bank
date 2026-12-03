@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Decompose a rational function with a repeated linear denominator (x + l) squared into partial fractions, after first removing a linear polynomial part from a cubic over a quadratic.
-Kind of task: calculate
-What the course has taught: polynomial long division; repeated linear factors in partial fractions; matching coefficients; equating polynomials; expanding squared binomials
-Source: Algebra-Refresher/Partial-Fractions/Diagnostic_ALG-IPF_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the cubic-over-squared-linear rational expression as a sum of partial fractions, with the polynomial quotient plus terms over (x + l) and (x + l) squared.
-RANDOMIZATION (negotiable): - mag_l: integer 2..5
-- sign_l: 2*rand(2)-1
-- gval: integer 2..9
-- mag_h: integer 2..5
-- sign_h: 2*rand(2)-1
-- mval: integer 2..9
-- mag_n: integer 2..5
-- sign_n: 2*rand(2)-1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer partfrac(f,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student writes an improper rational function with a repeated linear denominator as a polynomial plus partial fractions.
+DESCRIPTION: One part. The student sees a cubic over (x + l)^2 and types it as g·x + h + A/(x + l) + B/(x + l)^2 into one algebraic box `ans1`. The word divide is forbidden.
+STRUCTURE: A single part marked by one tree, `Result`.
+RANDOMIZATION: `l` and `hval` and `nval` are each ± an integer from 2 to 5. `gval` and `mval` are integers from 2 to 9. The numerator is built as (x + l)^2(gval·x + hval) + mval·x + nval.
+ANSWER TESTS: The key `answer` is partfrac(f, x). `Result` uses EqualComAss, so the answer must match the key up to the order of terms and factors, for a mark of 1.
+FEEDBACK: No messages: a wrong answer scores 0. The worked solution includes STACK's partial-fractions fact sheet, divides to get the linear quotient and linear remainder by matching coefficients, then finds A by matching and B by setting x = −l.
+KEYWORDS: partial fractions, improper fractions, polynomial division, repeated linear factor, matching coefficients, rational functions, algebra refresher, diagnostic, first-year university
 
-KEYWORDS: polynomial long division; repeated linear factors in partial fractions; matching coefficients; equating polynomials; expanding squared binomials, partial fractions; repeated linear factor; improper rational function; cubic over squared linear; polynomial division; matching coefficients; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

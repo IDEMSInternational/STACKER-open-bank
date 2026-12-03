@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether the student can recognise a singular matrix from its rows and answer with the zero matrix when no inverse exists.
-Kind of task: classify
-What the course has taught: determinant of a matrix; singular and invertible matrices; linear dependence of rows; inverse of a matrix
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrices_Inverse_4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give the inverse if it exists, otherwise enter the 3x3 zero matrix
-RANDOMIZATION (negotiable): - matrixb: matrix([1,rand(7)+1,rand(7)+1],[0,0,rand(7)+1],[0,0,1])
-- Cases: singular case: the second row is a multiple of the first, so the determinant is zero and the answer is the zero matrix
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer zeromatrix(3,3)
-FEEDBACK (negotiable): mistake `matrixa`, scores 0, hint: Returning the original matrix is not an inverse; first test whether the rows are proportional, which makes the determinant zero.; mistake `ident(3)`, scores 0, hint: The identity matrix is only the inverse of itself; this matrix is singular, so no inverse exists and the zero matrix is the answer.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises recognising a singular 3x3 matrix and answering with the zero matrix instead of an inverse.
+DESCRIPTION: The student sees a 3x3 integer matrix A and is asked for its inverse, or the 3x3 zero matrix if A is not invertible. One matrix input `ans1` (3x3 grid of cells).
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: A is built as the product of the transpose of `matrixb` with `matrixb`, where `matrixb` has rows (1, p, q), (0, 0, r), (0, 0, 1) with p, q, r integers 1 to 8. Because `matrixb` is singular, A is singular in every variant, and its second row is p times its first.
+ANSWER TESTS: AlgEquiv against `correctanswer`, the 3x3 zero matrix; full marks only for the zero matrix.
+FEEDBACK: Node 1 recognises the original matrix A (score 0, told it must invert, if possible); node 2 recognises the identity matrix (score 0, told it entered the identity). The worked solution notes that row 2 is a multiple of row 1, so the determinant is zero and A has no inverse.
+KEYWORDS: inverse matrix, singular matrix, non-invertible matrix, determinant zero, linearly dependent rows, zero matrix, 3x3 matrix, linear algebra, first-year university
 
-KEYWORDS: determinant of a matrix; singular and invertible matrices; linear dependence of rows; inverse of a matrix, singular matrix, non-invertible matrix, inverse matrix, determinant zero, proportional rows, zero matrix, 3x3 matrix
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

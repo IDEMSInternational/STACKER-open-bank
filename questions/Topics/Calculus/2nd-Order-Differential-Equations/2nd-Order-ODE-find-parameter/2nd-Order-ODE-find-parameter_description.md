@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Tests whether a second-order linear ODE with a given damping coefficient oscillates, by finding the range of the spring-like parameter k where the characteristic roots are complex.
-Kind of task: interpret
-What the course has taught: characteristic equation; discriminant; complex roots and damped oscillation; critical damping at the boundary
-Source: Topics/Calculus/2nd-Order-Differential-Equations/2nd-Order-ODE-find-parameter.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: for which k > 0 the solution has the oscillating shape shown; give the answer as an inequality in k
-RANDOMIZATION (negotiable): - n1: 1/(2*(rand(4)+2)^2)
-- Cases: k = n1/2 (critical damping, where the roots coincide and the solution does not oscillate, so it is the boundary and is excluded)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer k>n1/2
-FEEDBACK (negotiable): mistake `k>=sqrt(n1/2)`, scores 0.5, hint: Hint: the boundary is where the roots coincide, and the threshold is not a square root of the damping coefficient here. Recheck the discriminant and whether equality should be included.; mistake `k<sqrt(n1/2)`, scores 0, hint: Hint: this is the wrong side. Oscillation needs the discriminant to be negative, so the k values that work are the large ones, not the small ones.; mistake `k<sqrt(n1/2)`, scores 0, hint: Hint: this is the wrong side. Oscillation needs the discriminant to be negative, so the k values that work are the large ones, not the small ones.; mistake `k^2>n1/2`, scores 0.5, hint: Hint: the condition is correct in substance, but it is not in simplest form. Solve for k itself, keeping in mind that k is positive.; mistake `k>sqrt(n1/2) or k<-sqrt(n1/2)`, scores 0.5, hint: Hint: you have the right idea, but the negative branch is excluded by the condition that k is positive. Remove it and simplify the remaining bound.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the values of k for which a damped second-order ODE has oscillating solutions, from the sign of the auxiliary equation's discriminant.
+DESCRIPTION: The student sees y'' + n1 y' + k^2 y = 0 and a plot of an oscillating solution, and must give the k > 0 for which solutions look qualitatively like it, as inequalities in k (with examples of typing intervals using and/or). One algebraic box `ans1`. One part.
+STRUCTURE: One part, one PRT `prt1` with six nodes.
+RANDOMIZATION: `n1` = 1/(2 s^2) with s from 2 to 5 (1/8, 1/18, 1/32 or 1/50). The plotted solution uses a fixed k^2 = sqrt(n1/2) + 2, which oscillates.
+ANSWER TESTS: The answer must be algebraically equivalent to k > n1/2, from the discriminant n1^2 - 4k^2 < 0; this scores 1.
+FEEDBACK: Partial credit of 0.5 for k >= sqrt(n1/2), for k^2 > n1/2 (message that it is basically correct but unsimplified) and for k > sqrt(n1/2) or k < -sqrt(n1/2) (message to discard negative k); 0 for k < sqrt(n1/2). Penalty 0.1. Worked solution: substitute e^(mt), roots -n1/2 plus or minus sqrt(n1^2/4 - k^2), complex when k > n1/2.
+KEYWORDS: second-order differential equations, damped oscillation, discriminant, complex roots, auxiliary equation, characteristic equation, qualitative behaviour, inequalities, parameter range, university calculus
 
-KEYWORDS: characteristic equation; discriminant; complex roots and damped oscillation; critical damping at the boundary, second order ODE, characteristic equation, discriminant, damped oscillation, complex roots, critical damping, qualitative solution, range of k
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

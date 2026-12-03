@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Find where a line through the origin meets a circle centred at the origin, by substituting the line into the circle's equation and solving the resulting quadratic.
-Kind of task: calculate
-What the course has taught: equation of a circle; substitution of a linear equation into a quadratic; solving a quadratic with a square root; points of intersection of a line and a circle
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-14-(Find-intersection-points-of-circle-and-line).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Enter the x-coordinate of the first intersection point (the positive root).
-(2) Enter the y-coordinate paired with that first x-value.
-(3) Enter the x-coordinate of the second intersection point (the negative root).
-(4) Enter the y-coordinate paired with that second x-value.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer sqrt(2)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 3*sqrt(2)
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer -sqrt(2)
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer -3*sqrt(2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the intersection points of a line through the origin and a circle centred at the origin by substitution.
+DESCRIPTION: The student finds where y = 3x meets x^2 + y^2 = 20, entering two points as coordinate pairs, and is told to enter a single point twice if there is only one. Four algebraic boxes: `ans11`, `ans12` for the first point and `ans21`, `ans22` for the second.
+STRUCTURE: Four independent PRTs, one per coordinate box (`prt11`, `prt12`, `prt21`, `prt22`), each worth 1.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The points are (sqrt(2), 3 sqrt(2)) and (-sqrt(2), -3 sqrt(2)). Each x box accepts either sqrt(2) or -sqrt(2), and each y box either 3 sqrt(2) or -3 sqrt(2), by algebraic equivalence, so the two points may be given in either order.
+FEEDBACK: No answer-specific feedback. The worked solution substitutes to get 10x^2 = 20, so x = plus or minus sqrt(2), then finds y. Penalty 0.1.
+KEYWORDS: intersection of a line and a circle, simultaneous equations, substitution, quadratic equations, surds, coordinate geometry, introductory university mathematics, A-level
 
-KEYWORDS: equation of a circle; substitution of a linear equation into a quadratic; solving a quadratic with a square root; points of intersection of a line and a circle, circle, line, intersection points, substitution, quadratic, square root, coordinates, Week 6
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

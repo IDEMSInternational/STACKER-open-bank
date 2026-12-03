@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise which listed expression is the derivative of sin(2x) when the answer is chosen from a set of checkbox options, with no mathematics in the question body.
-Kind of task: classify
-What the course has taught: derivative of a trigonometric function; chain rule; antiderivative versus derivative; reading checkbox options
-Source: Features/input-type-sample-questions/Checkbox_no_body_LaTeX.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick the option that equals the derivative of sin(2x) with respect to x.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: A test fixture for the checkbox input: it checks that LaTeX appearing only in the options (and nowhere in the question body) is displayed properly.
+DESCRIPTION: A demonstration of the checkbox input. The body holds only a sentence saying it has no LaTeX, then one checkbox list. The options are 2cos(2x), sin(2x), its antiderivative -cos(2x)/2, cos(2x)+c, and a text option "Something random". The student ticks options; there is one box.
+STRUCTURE: One part, one checkbox input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` compares the ticked list with [diff(p,x), null] by algebraic equivalence: full marks only for ticking the derivative 2cos(2x) together with the "Something random" option (whose value is null and which `tao` marks as correct). Anything else scores 0.
+FEEDBACK: No feedback text and no worked solution; a wrong selection simply scores 0, with penalty 0.1.
+KEYWORDS: checkbox input, multiple response, LaTeX in options, derivative of sin(2x), chain rule, STACK input type demo, STACK test question
 
-KEYWORDS: derivative of a trigonometric function; chain rule; antiderivative versus derivative; reading checkbox options, checkbox, derivative, sin(2x), chain rule, input type, STACK sample, multiple choice, LaTeX display
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

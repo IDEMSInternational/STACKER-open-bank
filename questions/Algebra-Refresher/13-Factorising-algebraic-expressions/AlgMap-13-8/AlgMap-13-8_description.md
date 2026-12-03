@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic whose x² coefficient is not 1 by spotting the two linear factors, where the leading coefficients multiply to the given value and the constant terms multiply to the product of the two negative constants.
-Kind of task: factorise
-What the course has taught: expanding two binomials; factorising a quadratic with a non-unit leading coefficient; factor pairs of integers; common factors and sign handling with negative constants; checking a factorisation by re-expanding
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-8.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the expanded quadratic (a product of two linear brackets with integer coefficients) given in the question, typed as an algebraic expression.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 2..3
-- cf2: integer 3..3
-- a: -(rand(9)+1)
-- b: -(rand(9)+1)
-- Cases: leading coefficient split as 2×3 versus 3×2 (cf1 = 2 or 3 with cf2 = 3); constant term split between the two negative values a and b, including the swap of which factor gets which constant; sign cases where both constants are negative
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a quadratic whose leading coefficient is not 1, where both roots are positive.
+DESCRIPTION: The student sees an expanded quadratic from (c·v + a)(3v + b) with a and b negative (a negative middle term, positive constant) and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: `v` is one of x, y, z, t; `cf1` is 2 or 3; `cf2` is always 3; `a` and `b` are drawn independently from −1 to −9.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the product, with any common constant taken out. FacForm with variable `v` gives 1 to an equivalent factored answer and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution matches coefficients with (cx + a)(dx + b), names the four values and gives the factored form. Penalty 0.1.
+KEYWORDS: factorising quadratics, non-monic quadratic, leading coefficient not 1, negative coefficients, matching coefficients, algebra refresher, secondary school algebra
 
-KEYWORDS: expanding two binomials; factorising a quadratic with a non-unit leading coefficient; factor pairs of integers; common factors and sign handling with negative constants; checking a factorisation by re-expanding, factorise, factorising quadratic, non-unit leading coefficient, binomial product, expand and factorise, two brackets, integer factor pairs, negative constant term, algebra refresher, AlgMap
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

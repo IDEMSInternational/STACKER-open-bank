@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Evaluate a finite sum of a given expression over a randomly chosen index running from a lower to an upper integer bound, by adding the terms or applying summation rules.
-Kind of task: calculate
-What the course has taught: summation notation (sigma); index of summation and bounds; evaluating an expression at each integer value; adding a finite list of terms; linear and quadratic expressions in the index
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-6-(Evaluate-sum-(random-letters)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter the numerical value of the sum from the lower bound to the upper bound of the given expression, as one algebraic answer
-RANDOMIZATION (negotiable): - lower: integer 0..6
-- upper: lower+4+rand(3)
-- expr1: rand([rand([1,2,3,4])*letter,letter-1,letter^2,(letter-1)^2])
-- letter: one of j, k, n, m
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer sum(expr1,letter,lower,upper)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a short finite sum written in sigma notation with a randomly named index.
+DESCRIPTION: The student sees a sigma sum of a simple expression in an index (one of j, k, n, m) between two integer limits and enters its numerical value in `ans1`. One part, one number.
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: `lower` is 0 to 6; `upper` is `lower` plus 4 to 6; the summand `expr1` is one of c times the index (c from 1 to 4), index minus 1, index squared, or (index minus 1) squared; the index name `letter` is one of j, k, n, m.
+ANSWER TESTS: `prt1` uses EqualComAss against `ta`, the evaluated sum, so the student must give the number itself, not an unevaluated expression. The input forbids the words sum and +.
+FEEDBACK: No mistake-specific feedback. The worked solution lists every term added up and the total.
+KEYWORDS: sigma notation, summation, finite sum, index of summation, evaluate a sum, sum of squares, sequences and series, introductory university mathematics
 
-KEYWORDS: summation notation (sigma); index of summation and bounds; evaluating an expression at each integer value; adding a finite list of terms; linear and quadratic expressions in the index, sum, summation, sigma notation, finite sum, evaluate sum, index of summation, arithmetic sequence sum, random letters, algebraic input
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Find the range of an exponential function of the form c·a^x + b by recognising the horizontal asymptote and stating which side of it the range lies on.
-Kind of task: classify, calculate
-What the course has taught: exponential functions; horizontal asymptotes; limits of a^x as x goes to minus infinity; range of a transformed exponential; inequality notation for sets
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-3-5-(Find-range-of-exponential).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) choose whether the range is greater than, less than, or equal to the horizontal asymptote (dropdown)
-(2) enter the value that the range strictly exceeds, i.e. the horizontal asymptote's y-value
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- cc: integer 1..5
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer bb
-FEEDBACK (negotiable): Part 2: mistake `bb`, scores 0.5, hint: Hint: the asymptote is the constant added to the exponential term, not the coefficient or a point on the curve. Check where c·a^x goes as x tends to minus infinity, then add the constant back.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student finds the range of c a^x + b by recognising the horizontal asymptote y = b and that the function stays above it.
+DESCRIPTION: One part with two boxes completing {y: y ... }: a dropdown (`ans1`) choosing "is greater than", "x is less than" or "is equal to", and an algebraic box (`ans2`) for the bound, which is b.
+STRUCTURE: One PRT (`prt1`) with two nodes: the first checks the dropdown, the second the bound; each earns half the mark independently.
+RANDOMIZATION: `aa` and `bb` are integers 1 to 10, `cc` an integer 1 to 5; the bound `ta2` is `bb`. No condition excludes `aa` = 1.
+ANSWER TESTS: Node 0: `ans1` equals A (greater than) for 0.5. Node 1: `ans2` algebraically equivalent to `bb` for a further 0.5.
+FEEDBACK: No feedback text. The worked solution notes that c a^x tends to 0 as x goes to minus infinity, so the range is y > b.
+KEYWORDS: range of a function, exponential function, horizontal asymptote, transformations, inequalities, set notation, introductory university mathematics, pre-calculus
 
-KEYWORDS: exponential functions; horizontal asymptotes; limits of a^x as x goes to minus infinity; range of a transformed exponential; inequality notation for sets, range, exponential function, horizontal asymptote, vertical shift, inequality, interval notation, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

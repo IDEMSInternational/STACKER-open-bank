@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a product of a logarithm and a linear term by parts, giving the antiderivative plus a constant.
-Kind of task: calculate
-What the course has taught: integration by parts; natural logarithm and its derivative; integrating and differentiating linear functions; adding the constant of integration
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-1-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the indefinite integral of the product of a log term and a linear term with respect to the variable, plus a constant
-RANDOMIZATION (negotiable): - rdm1: integer 2..4
-- rdm2: integer 2..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a multiple of x times log(k·x) by parts, taking the logarithm as the part to differentiate.
+DESCRIPTION: The student integrates log(k·x)·a·x with respect to x (k from 2 to 4, a from 2 to 8) and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` (k) is from 2 to 4 and `rdm2` (a) from 2 to 8. The variable is x.
+ANSWER TESTS: The key is a·x^2·log(kx)/2 − a·x^2/4 + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant (including log(k) + log(x) forms) scores 1; the word int is forbidden.
+FEEDBACK: No specific mistakes are recognised beyond the Int test's own messages. The worked solution sets u = log(kx) and dv = a·x dx and applies the parts formula.
+KEYWORDS: integration by parts, natural logarithm, x ln x, product of logarithm and polynomial, indefinite integral, antiderivative, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: integration by parts; natural logarithm and its derivative; integrating and differentiating linear functions; adding the constant of integration, integration by parts; integrate log times linear; antiderivative of x ln x; indefinite integral; constant of integration; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

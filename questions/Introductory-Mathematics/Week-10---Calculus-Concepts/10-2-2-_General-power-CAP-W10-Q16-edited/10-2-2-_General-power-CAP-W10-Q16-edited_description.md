@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the k-th derivative of a power x^n for a whole number n larger than k, and see the falling-factorial pattern that gives it.
-Kind of task: calculate
-What the course has taught: repeated differentiation; the power rule; falling factorials (product of n(n-1)...(n-k+1)); simplifying x to a power after differentiating k times
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-2-(General-power-CAP-W10-Q16-edited).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the k-th derivative of x raised to the power n, with k and n given as random whole numbers (n > k), written in simplified form
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer nval!/(nval-kval)!*x^(nval-kval)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the k-th derivative of x^n by repeated use of the power rule.
+DESCRIPTION: The student is asked for the k-th derivative of x^n and enters it in one algebraic box `ans1`. The answer is n!/(n-k)!·x^(n-k). One part.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `kval` is 2, 3 or 4; `nval` = kval + 1 + an integer 4 to 12, so n is always larger than k.
+ANSWER TESTS: `prt1` checks `ans1` against `ta` = n!/(n-k)!·x^(n-k) with AlgEquiv; any equivalent form, such as an unevaluated product of factors, scores 1.
+FEEDBACK: No specific mistakes are recognised. The worked solution differentiates once, twice, then shows the general falling-factorial product.
+KEYWORDS: higher-order derivatives, k-th derivative, power rule, falling factorial, repeated differentiation, introductory calculus, first-year university
 
-KEYWORDS: repeated differentiation; the power rule; falling factorials (product of n(n-1)...(n-k+1)); simplifying x to a power after differentiating k times, higher-order derivative; nth derivative of a power; power rule repeated; falling factorial; differentiate x to the n k times; calculus week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

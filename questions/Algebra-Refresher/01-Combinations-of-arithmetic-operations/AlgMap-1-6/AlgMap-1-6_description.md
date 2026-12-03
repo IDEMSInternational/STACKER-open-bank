@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Apply the power-of-a-power rule to rewrite a nested exponent as a single exponent on the same base, then give the combined exponent.
-Kind of task: calculate
-What the course has taught: power of a power rule; multiplying exponents; exponent laws for integer powers; equivalent algebraic forms
-Source: Algebra-Refresher/01-Combinations-of-arithmetic-operations/AlgMap-1-6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the single exponent x so that the nested power equals c raised to x.
-RANDOMIZATION (negotiable): - a: integer 2..4
-- b: integer 2..4
-- c: integer 2..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (a*b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises the power-of-a-power rule by finding the single exponent of a nested power.
+DESCRIPTION: The student sees (c^a)^b with small numbers, is told it equals c^x, and types the value of x in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1`.
+RANDOMIZATION: `a` and `b` are drawn from 2 to 4 and `c` from 2 to 3.
+ANSWER TESTS: The answer `ta` is a times b. The single node is AlgEquiv, so the product typed unevaluated (for example 3*4) is also accepted.
+FEEDBACK: No specific mistakes are recognised: any wrong exponent, including the sum a + b, gets 0 with no message. The worked solution states the rule and multiplies the exponents. Penalty 0.1.
+KEYWORDS: laws of indices, power of a power, multiplying exponents, exponents, algebra refresher, secondary school, university bridging
 
-KEYWORDS: power of a power rule; multiplying exponents; exponent laws for integer powers; equivalent algebraic forms, power of a power; nested exponents; exponent laws; multiply exponents; index laws; simplify powers; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

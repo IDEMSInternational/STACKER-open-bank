@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve a system of one quadratic and one linear equation in two variables by substitution, and give the intersection points as a set of pairs.
-Kind of task: calculate
-What the course has taught: substitution method for simultaneous equations; rearranging a linear equation to express one variable in terms of the other; expanding and solving a quadratic equation; back-substitution to find the paired value; writing solutions as a set of ordered pairs.
-Source: Algebra-Refresher/15-Quadratic-equations/AlgMap-15-6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the set of ordered pairs [x,y] satisfying both equations, written as a set such as {[x,y],...}; any equivalent form is accepted.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {[3,-1],[-1,3]}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student solves a system of one quadratic and one linear equation in x and y by substitution.
+DESCRIPTION: One part. The system is x^2 + y^2 = 10 and x + y = 2. The student enters the set of solution pairs, {[3, −1], [−1, 3]}, into one algebraic box `ans`, whose initial text shows the format {[x,y],...}.
+STRUCTURE: A single part marked by one tree, `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` compares the set of pairs with `ta` by algebraic equivalence, for a mark of 1. The order inside each pair matters, the order of the pairs does not.
+FEEDBACK: No messages: a wrong answer scores 0. The worked solution rearranges the linear equation, substitutes, solves x^2 − 2x − 3 = 0 and finds the matching values of y.
+KEYWORDS: simultaneous equations, quadratic and linear system, substitution, intersection of line and circle, solution set, ordered pairs, algebra refresher, secondary school, first-year university
 
-KEYWORDS: substitution method for simultaneous equations; rearranging a linear equation to express one variable in terms of the other; expanding and solving a quadratic equation; back-substitution to find the paired value; writing solutions as a set of ordered pairs., simultaneous equations, quadratic and linear, substitution, intersection points, ordered pairs, solution set, quadratic equation, algebra refresher, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

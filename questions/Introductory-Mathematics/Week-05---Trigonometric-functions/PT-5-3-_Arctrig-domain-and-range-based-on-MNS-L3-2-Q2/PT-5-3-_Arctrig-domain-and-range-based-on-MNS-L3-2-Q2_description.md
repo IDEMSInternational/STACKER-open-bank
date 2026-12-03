@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Find the domain and range of an scaled inverse sine or inverse cosine function, where the argument is multiplied by a constant and the output is multiplied by a constant, giving answers in degrees.
-Kind of task: calculate
-What the course has taught: inverse trigonometric functions (arcsin, arccos); domain restrictions from the argument lying in [-1, 1]; range of arcsin and arccos in degrees; solving linear inequalities; scaling of domain and range by a constant.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/PT-5-3-(Arctrig-domain-and-range-based-on-MNS-L3-2-Q2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Lower bound of the domain: the value of x where the argument b x equals minus one, written as an expression in b.
-(2) Upper bound of the domain: the value of x where the argument b x equals one, written as an expression in b.
-(3) Lower bound of the range in degrees: the minimum output of the given function, which depends on whether it is arcsin-type or arccos-type.
-(4) Upper bound of the range in degrees: the maximum output of the given function, which depends on whether it is arcsin-type or arccos-type.
-RANDOMIZATION (negotiable): - a: integer 2..5
-- b: integer 2..5, not a
-- in: integer 1..2
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer -1/b
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 1/b
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer talist3[in]
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer talist4[in]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the domain and range, in degrees, of a·arcsin(bx) or a·arccos(bx).
+DESCRIPTION: The student types the two ends of the domain and the two ends of the range into four algebraic boxes.
+STRUCTURE: Two marked parts: `prt1` for the domain bounds, `prt2` for the range bounds.
+RANDOMIZATION: a is an integer 2..5, b an integer 2..5 different from a; `in` picks arcsin or arccos.
+ANSWER TESTS: `ans1` against -1/b, `ans2` against 1/b, `ans3` against -90a for arcsin or 0 for arccos, `ans4` against the second entry of `talist4`, which is 90a in both cases; algebraic equivalence.
+FEEDBACK: No specific feedback. The worked solution solves -1 ≤ bx ≤ 1 for the domain and scales the ranges of arcsin and arccos by a, giving 180a as the arccos upper bound.
+KEYWORDS: inverse trigonometric functions, arcsin, arccos, domain, range, degrees, introductory mathematics
 
-KEYWORDS: inverse trigonometric functions (arcsin, arccos); domain restrictions from the argument lying in [-1, 1]; range of arcsin and arccos in degrees; solving linear inequalities; scaling of domain and range by a constant., arcsin, arccos, domain, range, inverse trig, transformation, degrees, scaled arctrig, PT5.3
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

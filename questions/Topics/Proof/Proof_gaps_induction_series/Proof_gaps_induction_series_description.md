@@ -1,21 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Topics/Proof/Proof_gaps_induction_series.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-(3) 
-(4) 
-(5) 
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: numerical answer box; counts as right: exactly as written, up to order; right answer ev(ak,k=1,simp)
-Part 2: numerical answer box; counts as right: exactly as written, up to order; right answer ev(rh0,n=1,simp)
-Part 3: algebraic answer box; counts as right: has the property: elementp('sum(ak,k,1,n),A3); right answer 'sum(ak,k,1,n)+ev(ak,k=n+1)
-Part 4: dropdown answer box; counts as right: the right option
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer rh1
-FEEDBACK (negotiable): Part 1: mistake `ev(rh0,n=1,simp)`, scores 0
-Part 2: mistake `ev(rh0,n=1,simp)`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Complete a proof by induction that the sum of (2k-1)^3 for k from 1 to n equals n^2(2n^2 - 1).
+DESCRIPTION: A proof with gaps is shown. For the base case the student enters the values of both sides at n = 1 (numerical boxes `ans1` and `ans2`). In the induction step they rewrite the sum to n+1 as the sum to n plus the next term (`ans3`, algebraic, with a syntax hint), choose the justification of the next line from a dropdown (`ans4`), and write the final expression as the right-hand side of P(n+1) (`ans5`).
+STRUCTURE: Base case, then induction step; four trees: `prtbase` for the two base-case boxes (worth 2), `prtind` (worth 3), `prtindjustify` and `prtind2`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans1` and `ans2` must each be 1, by EqualComAss, for half of `prtbase`; `ans3` must contain the unevaluated sum to n as a summand (0.5) and then match the model by EqualComAss (1), or by AlgEquiv with a comment (1); `ans4` the option B, by the induction hypothesis; `ans5` AlgEquiv to (n+1)^2 (2(n+1)^2 - 1), with simplification off.
+FEEDBACK: Asks for unsimplified base-case values to be simplified to a single number; says the sum to n must appear explicitly so the hypothesis can be applied; comments when an equivalent but over-simplified form is given; asks for the last line to be written in n+1. The worked solution gives the complete proof and general advice on induction proofs for sums.
+KEYWORDS: proof by induction, mathematical induction, sum of cubes, series, sigma notation, base case, induction hypothesis, introduction to proof, first-year university, A-level further maths
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

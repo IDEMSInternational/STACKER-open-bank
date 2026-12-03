@@ -1,31 +1,9 @@
-GOAL (non-negotiable): Multiply two randomly generated 3 by 3 matrices, entry by entry, to obtain their product.
-Kind of task: calculate
-What the course has taught: matrix multiplication; dot product of rows and columns; 3 by 3 matrices; entries of a product matrix
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/PT-7-9-(Multiplying-square-matrices-3-by-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the 3 by 3 matrix that is the product of the first matrix times the second, with each entry found as a row-by-column dot product.
-RANDOMIZATION (negotiable): - a11: integer 0..9
-- a12: 1-rand(10)
-- a13: integer 0..9
-- a21: 1-rand(10)
-- a22: integer 0..9
-- a23: 1-rand(10)
-- a31: 1-rand(10)
-- a32: integer 0..9
-- a33: integer 0..9
-- b11: 1- rand(10)
-- b12: integer 0..9
-- b13: integer 0..9
-- b21: 1-rand(10)
-- b22: integer 0..9
-- b23: integer 0..9
-- b31: integer 0..9
-- b32: 1- rand(10)
-- b33: 1-rand(10)
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer aa.bb
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Multiply two 3 by 3 matrices.
+DESCRIPTION: The student sees the product of two 3 by 3 integer matrices and enters the result in a 3 by 3 matrix input `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: Each of the 18 entries is drawn independently, from 0 to 9 or from -8 to 1.
+ANSWER TESTS: `ans1` against `ta1` = `aa`.`bb` (the matrix product) by algebraic equivalence; full marks or none.
+FEEDBACK: No mistakes are recognised. The worked solution recalls the row by column rule and shows the product.
+KEYWORDS: matrix multiplication, product of matrices, row by column, 3 by 3 matrix, introductory linear algebra, Introductory Mathematics week 7
 
-KEYWORDS: matrix multiplication; dot product of rows and columns; 3 by 3 matrices; entries of a product matrix, matrix multiplication; 3 by 3 matrices; dot product; row times column; matrix product; linear algebra; simultaneous equations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

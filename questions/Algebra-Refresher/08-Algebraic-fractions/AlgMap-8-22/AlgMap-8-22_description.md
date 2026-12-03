@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify a nested algebraic fraction, combining the inner sum into one fraction and then dividing, to a single fraction in lowest terms.
-Kind of task: calculate
-What the course has taught: adding algebraic fractions; dividing by an algebraic expression; simplifying a compound fraction; factorising and cancelling common factors; equivalence of algebraic expressions
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-22.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the expression (b+1)/a + 1, all divided by b, as one fraction in simplest form.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ratsimp(((b+1)/a+1)/b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify a compound fraction, a fraction plus 1 all over b, into one fraction in lowest terms.
+DESCRIPTION: The student sees ((b+1)/a + 1)/b with fixed letters a and b and must write it as one fraction in simplest form, (a+b+1)/(ab). One part, one algebraic box `ans`.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ta` is ratsimp of the expression, (a+b+1)/(ab). Node 0 of `prt1` uses EqualComAss against `ta` with simplification off, so full marks need that single fraction, up to order.
+FEEDBACK: An equivalent answer in another form scores 0 with a message that it is correct but not simplified. Other answers score 0 with no hint. The worked solution divides each term by b, then puts both over ab and adds. Penalty 0.1.
+KEYWORDS: algebraic fractions, compound fraction, nested fraction, complex fraction, common denominator, single fraction, lowest terms, algebra refresher, secondary school algebra
 
-KEYWORDS: adding algebraic fractions; dividing by an algebraic expression; simplifying a compound fraction; factorising and cancelling common factors; equivalence of algebraic expressions, algebraic fractions; nested fraction; compound fraction; simplify; single fraction; lowest terms; combining fractions; division of fractions; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find a missing term in an arithmetic sequence by using the common difference between neighbouring given terms.
-Kind of task: calculate
-What the course has taught: arithmetic sequences; common difference; nth-term reasoning from neighbouring terms; algebraic expressions in a parameter
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-4-(Arithmetic-seq-find-missing-value).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of x, the term between the second and fourth given terms, as an expression in a and d.
-RANDOMIZATION (negotiable): - a: integer -19..19 step 2
-- d: integer 4..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a+2*d
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a missing term of an arithmetic sequence from its neighbouring terms.
+DESCRIPTION: The student sees five consecutive terms of an arithmetic sequence with the middle one replaced by x and types the value of x, a number, in one algebraic box.
+STRUCTURE: One part: box `ans1`, tree `prt1`.
+RANDOMIZATION: `a` is an odd integer from −19 to 19; the difference `d` is an integer from 4 to 8.
+ANSWER TESTS: `ta1` = a + 2d; algebraic equivalence, full marks or nothing.
+FEEDBACK: No specific mistake is recognised. The worked solution finds the difference from two neighbouring terms and adds it to the second term.
+KEYWORDS: arithmetic sequence, missing term, common difference, arithmetic progression, number patterns, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; common difference; nth-term reasoning from neighbouring terms; algebraic expressions in a parameter, arithmetic sequence; common difference; missing term; find x; sequence gap; linear pattern; algebraic answer
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

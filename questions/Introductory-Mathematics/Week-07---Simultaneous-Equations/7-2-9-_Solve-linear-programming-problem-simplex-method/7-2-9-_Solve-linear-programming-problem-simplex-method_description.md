@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve a three-variable linear programming problem by the simplex method and report the maximum value of the objective.
-Kind of task: calculate
-What the course has taught: linear programming in standard form; slack variables; simplex tableau; pivot operations; ratio test for choosing the pivot row; optimality test on the indicator row
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-2-9-(Solve-linear-programming-problem-simplex-method).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the maximum value of z, a single number (here 15).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 15
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solving a three-variable linear programming problem with the simplex method and reporting the optimal value.
+DESCRIPTION: The student is asked to maximise z = 2x1 - x2 + 2x3 subject to three <= constraints and non-negativity, and types the maximum value of z in one algebraic box; the answer is 15 (at x1 = 5, x2 = 0, x3 = 5/2). One part.
+STRUCTURE: A single part: input `ans1`, tree `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` = 15 by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution adds slack variables, writes the initial tableau, pivots on the third column then the first, and reads off the maximum 15 from the final tableau.
+KEYWORDS: simplex method, simplex tableau, linear programming, slack variables, pivot, optimal value, three variables, introductory university mathematics, operational research
 
-KEYWORDS: linear programming in standard form; slack variables; simplex tableau; pivot operations; ratio test for choosing the pivot row; optimality test on the indicator row, linear programming; simplex method; simplex tableau; slack variables; maximise objective; pivot; optimal value; standard form; three variables
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

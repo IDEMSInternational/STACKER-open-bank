@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function whose numerator has higher degree than its denominator, by first doing polynomial long division and then splitting the proper remainder into partial fractions.
-Kind of task: calculate
-What the course has taught: polynomial long division; partial fraction decomposition with distinct linear factors; integrating rational functions to logarithms; linear polynomial integrals; adding an arbitrary constant of integration.
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-8.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of the given rational function with respect to x, plus a constant c.
-RANDOMIZATION (negotiable): - rdm1: integer 1..3
-- rdm3: -rand(8)-1
-- rdm4: integer 2..11
-- rdm5: -1-rand(2)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate an improper rational function by long division followed by partial fractions with two consecutive linear factors.
+DESCRIPTION: The student sees one rational function in x whose numerator has degree 3 and denominator degree 2 (the combined form of a/(x+b) + c/(x+b+1) + x + d), with a note that the numerator's degree is higher, and is asked for its indefinite integral. One part with one algebraic box, `ans1`, for the antiderivative with the constant c.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 1 to 3 and `rdm2` = `rdm1` + 1 (the two factors), `rdm3` -1 to -8 (constant in the polynomial part x+`rdm3`), `rdm4` 2 to 11 and `rdm5` -1 or -2 (the numerators).
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution does the division, sets the remainder equal to A/(x+b) + B/(x+b+1), clears denominators, states A and B, and integrates to two logarithms plus a quadratic.
+KEYWORDS: partial fractions, improper rational function, polynomial long division, integration of rational functions, logarithmic integral, indefinite integral, calculus refresher, first-year university calculus
 
-KEYWORDS: polynomial long division; partial fraction decomposition with distinct linear factors; integrating rational functions to logarithms; linear polynomial integrals; adding an arbitrary constant of integration., integration, partial fractions, improper rational function, long division, logarithm integral, linear factors, indefinite integral, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

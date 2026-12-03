@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Add two algebraic fractions whose denominators are linear expressions in one variable, and write the result as a single fraction in lowest terms.
-Kind of task: calculate
-What the course has taught: adding algebraic fractions; finding a common denominator; collecting like terms in a linear expression; multiplying linear expressions; cancelling common factors; factorising a quadratic numerator to check for common factors.
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-14.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Add the two fractions a/c and b/d and give one fraction in lowest terms, with the denominator as a product of the two linear factors.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: (rand(5)+1)
-- b: (rand(5)+1)
-- c: (rand(4)+1)*v+rand(6)
-- d: (rand(4)+1)*v-rand(6)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: other: STACK's SingleFrac test; right answer ratsimp(a/c+b/d)
-FEEDBACK (negotiable): mistake `(a+b)/(c+d)`, scores 0, hint: You cannot add fractions by adding numerators and denominators. Find a common denominator, for example c×d, so that a/c + b/d = (ad+bc)/(cd).
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Add two fractions whose denominators are linear expressions in one variable, giving one fraction in lowest terms.
+DESCRIPTION: The student sees a sum such as 3/(2x+1) + 4/(x-2), with whole-number numerators and linear denominators, and must give a single fraction in lowest terms. One part, one algebraic box `ans`; a factored or expanded denominator is accepted.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t. `a` and `b` are 1 to 5. `c` is (1 to 4) times `v` plus 0 to 5; `d` is (1 to 4) times `v` minus 0 to 5.
+ANSWER TESTS: The answer `ta` is ratsimp(a/c+b/d); `fta` is its factored form. Node 0 of `prt1` uses STACK's SingleFrac test against `fta`: any single fraction equivalent to the answer earns full marks, whether the denominator is expanded or left as a product. Nothing checks lowest terms, so an unreduced single fraction also earns full marks.
+FEEDBACK: Adding numerators and denominators separately, (a+b)/(c+d), scores 0 with a reminder of the rule a/c + b/d = (ad+bc)/(cd). Other answers score 0 with the automatic feedback of the SingleFrac test. The worked solution uses the product of the denominators as common denominator and shows the factored result. Penalty 0.1.
+KEYWORDS: algebraic fractions, adding fractions, linear denominators, common denominator, cross multiplication, single fraction, lowest terms, rational expressions, algebra refresher, secondary school algebra
 
-KEYWORDS: adding algebraic fractions; finding a common denominator; collecting like terms in a linear expression; multiplying linear expressions; cancelling common factors; factorising a quadratic numerator to check for common factors., algebraic fractions; adding fractions; common denominator; single fraction; lowest terms; linear denominators; cross multiplication; simplify rational expression
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise that a value makes a factored cubic zero by reading off a root from one of its linear factors.
-Kind of task: calculate
-What the course has taught: zeros of a polynomial; factored form of a cubic; root of a linear factor; substituting a value into a polynomial
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-0-13-(Identifying-zero-of-cubic).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give one zero of the factored cubic, entered as an algebraic expression.
-RANDOMIZATION (negotiable): - aa: one of -3, -2, -1, 1, 2, 3
-- bb: one of -3, -2, -1, 1, 2, 3
-- cc: one of -3, -2, -1, 1, 2, 3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer -1*aa
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a zero of a cubic by inspection, by trying small integer values.
+DESCRIPTION: The student sees an expanded monic cubic whose three roots are small nonzero integers and types any one zero into an algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`) that accepts any of the three roots.
+RANDOMIZATION: `aa`, `bb`, `cc` are each drawn from -3, -2, -1, 1, 2, 3; the cubic is (x+aa)(x+bb)(x+cc) shown expanded. Repeats are allowed, giving a repeated root.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1`, then `ta2`, then `ta3` (the negatives of `aa`, `bb`, `cc`) by AlgEquiv; matching any of them gives full marks.
+FEEDBACK: No message for a wrong answer; it scores 0, penalty 0.1. The worked solution recalls that a is a zero when P(a)=0 and lists the three roots.
+KEYWORDS: zeros of a polynomial, roots, cubic, factor theorem, finding a root by inspection, algebra, introductory university mathematics
 
-KEYWORDS: zeros of a polynomial; factored form of a cubic; root of a linear factor; substituting a value into a polynomial, zero of polynomial; cubic; factorised polynomial; by inspection; root; identify zero; factor theorem; algebraic input
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

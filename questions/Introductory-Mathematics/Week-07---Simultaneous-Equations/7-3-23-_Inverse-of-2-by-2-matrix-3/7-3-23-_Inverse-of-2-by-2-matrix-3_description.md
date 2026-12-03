@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the inverse of a randomly generated 2 by 2 matrix by applying the adjugate-over-determinant formula.
-Kind of task: calculate
-What the course has taught: inverse of a 2 by 2 matrix; determinant ad minus bc; swapping diagonal entries and negating off-diagonal entries; nonzero determinant condition for invertibility
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-3-23-(Inverse-of-2-by-2-matrix-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the inverse of the given 2 by 2 matrix as a matrix expression.
-RANDOMIZATION (negotiable): - bb: integer 1..10
-- cc: integer 1..10
-- dd: integer 1..10
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer invert(aa)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Finding the inverse of a 2 by 2 matrix with the determinant formula.
+DESCRIPTION: The student sees a 2 by 2 matrix with positive integer entries and fills in its inverse in a 2 by 2 matrix input grid. One part. Its code is identical to 7.3.21.
+STRUCTURE: A single part: matrix input `ans1`, tree `prt1`.
+RANDOMIZATION: The four entries (`aa`, `bb`, `cc`, `dd`) are integers from 1 to 10, independent, with no non-zero determinant check.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = invert(`aa`) by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution gives the general 2 by 2 inverse formula only.
+KEYWORDS: inverse matrix, 2 by 2 matrix, determinant, adjugate, matrix inverse formula, linear algebra, introductory university mathematics
 
-KEYWORDS: inverse of a 2 by 2 matrix; determinant ad minus bc; swapping diagonal entries and negating off-diagonal entries; nonzero determinant condition for invertibility, inverse matrix, 2 by 2 matrix, invert matrix, determinant, adjugate, matrix inverse calculation, linear algebra, simultaneous equations, Week 07
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

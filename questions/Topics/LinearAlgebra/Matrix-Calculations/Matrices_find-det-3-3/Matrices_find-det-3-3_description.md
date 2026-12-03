@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Compute the determinant of a 3×3 lower-triangular-looking matrix by cofactor expansion along the first row, where the zero entries reduce the work.
-Kind of task: calculate
-What the course has taught: determinant of a square matrix; cofactor expansion along a row; sign pattern (-1)^(i+j); determinant of a 2×2 matrix; triangular matrices and their determinants
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrices_find-det-3-3.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of det(A) as a single number, in any equivalent form.
-RANDOMIZATION (negotiable): - na: integer 2..4
-- ra1: [rand(5)+1,0,0]
-- ra2: [rand(20)+1,rand(20)+1,0]
-- ra3: [rand(20)+1,rand(20)+1,rand(5)+1]
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer determinant(amatrix)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises evaluating the determinant of a 3x3 lower triangular matrix.
+DESCRIPTION: The student sees a 3x3 integer matrix A with zeros above the diagonal and types det(A) in an algebraic input `ans1`.
+STRUCTURE: One part, one input, one PRT `Result` with a single node, worth 2 marks.
+RANDOMIZATION: Diagonal entries are from 1 to 5 (first and last) and 1 to 20 (middle); entries below the diagonal are from 1 to 20. `na` is drawn but never used.
+ANSWER TESTS: AlgEquiv against `correctanswer`, the determinant (the product of the diagonal entries).
+FEEDBACK: No specific mistakes are recognised. Penalty 0.1. The worked solution expands along the first row, reducing it to the first entry times a 2x2 determinant.
+KEYWORDS: determinant, 3x3 matrix, cofactor expansion, triangular matrix, product of diagonal entries, linear algebra, first-year university
 
-KEYWORDS: determinant of a square matrix; cofactor expansion along a row; sign pattern (-1)^(i+j); determinant of a 2×2 matrix; triangular matrices and their determinants, determinant, 3x3 matrix, 3 by 3, cofactor expansion, first row expansion, lower triangular, zero entries, matrix calculation, linear algebra, det(A)
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

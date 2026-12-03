@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise that a radius perpendicular to a chord bisects it, and use this to halve a given chord length.
-Kind of task: calculate
-What the course has taught: perpendicular from centre to chord bisects the chord; half of a given length; circle geometry basics
-Source: Introductory-Mathematics/Week-06---The-Circle/6-2-10-(Find-length-of-half-a-chord).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the length of AF, where AF is half of the chord EF, with EF given as a number.
-RANDOMIZATION (negotiable): - EF: integer 12..61
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 1/2*EF
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the fact that a radius perpendicular to a chord bisects it to find half a chord's length.
+DESCRIPTION: A diagram shows a circle with a radius CB perpendicular to a chord EF, meeting it at A. The student is given the length of EF and types the length of AF in one box taking a number or expression.
+STRUCTURE: One part, one box (`ans1`), marked by `prt1`.
+RANDOMIZATION: `EF` is an integer from 12 to 61.
+ANSWER TESTS: `ans1` against EF/2 by algebraic equivalence.
+FEEDBACK: No named mistakes. The worked solution states that a radius perpendicular to a chord divides it into two equal parts, so AF is half EF.
+KEYWORDS: circle, chord, perpendicular bisector of a chord, radius, bisect, half chord, circle theorems, circle geometry, secondary school, introductory mathematics
 
-KEYWORDS: perpendicular from centre to chord bisects the chord; half of a given length; circle geometry basics, circle, chord, radius, perpendicular bisector, half a chord, bisect, length, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

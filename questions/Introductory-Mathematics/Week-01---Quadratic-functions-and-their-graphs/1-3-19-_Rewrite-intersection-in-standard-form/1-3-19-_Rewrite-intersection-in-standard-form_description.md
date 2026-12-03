@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rearranging a linear equation set equal to a quadratic into standard form ax^2 + bx + c = 0, and identifying how the coefficients shift when a linear term is moved across.
-Kind of task: calculate
-What the course has taught: standard form of a quadratic; moving terms across an equals sign; collecting like terms; coefficients of a polynomial in x
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-3-19-(Rewrite-intersection-in-standard-form).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Rewrite the given equation, with all terms moved to the left, as a quadratic in x equal to zero (type the left-hand side only).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer a*x^2 + (b-m)*x + (c - k)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rearrange the equation of a line set equal to a quadratic, both with letter coefficients, into the standard form of a quadratic equal to zero.
+DESCRIPTION: The student is shown the symbolic equation m x + k = a x^2 + b x + c and types the left-hand side of the standard form (ending in "= 0") into one algebraic box (`ans1`). The expected answer is a x^2 + (b-m)x + (c-k).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: None: the values are fixed (all coefficients are letters).
+ANSWER TESTS: `prt1` uses EqualComAss against `ta1` = a*x^2 + (b-m)*x + (c-k): the coefficients must be collected (the order of terms is free), so the uncollected a x^2 + b x + c - m x - k scores 0, as the second test case confirms.
+FEEDBACK: No feedback on the PRT. The worked solution moves everything to the right-hand side and collects the x terms and the constants.
+KEYWORDS: standard form of a quadratic, rearranging equations, collecting like terms, intersection of line and parabola, coefficients, quadratic functions, introductory university mathematics
 
-KEYWORDS: standard form of a quadratic; moving terms across an equals sign; collecting like terms; coefficients of a polynomial in x, standard form quadratic; rewrite equation; move terms to one side; collect coefficients; quadratic equals zero; intersection of line and parabola; algebraic rearrangement
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,25 +1,9 @@
-GOAL (non-negotiable): Row-reduce a 4-by-4 linear system with a parameter k to upper triangular form, then find the values of k giving no solutions and infinitely many solutions, and solve the infinite case.
-Kind of task: calculate
-What the course has taught: Gaussian elimination (row operations), upper triangular form, consistency of linear systems, rank and parameter-dependent solution sets, parametric solutions, back substitution
-Source: Topics/LinearAlgebra/LinearSystems/Linear-system.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Row-reduce the augmented matrix of the system to an equivalent upper triangular augmented matrix.
-(2) Give the set of values of k for which the system has no solutions.
-(3) Give the value of k for which the system has infinitely many solutions. (may use the answer of part 1: follow-through)
-(4) Solve the system at that value of k, using one parameter, and give x as a column vector. (may use the answer of part 3: follow-through)
-RANDOMIZATION (negotiable): - k1: integer 3..4
-- k2: k1+1+rand(2)
-- ta: transpose(matrix([-2-rand(2),1,k1,k2]))
-- Cases: k = k1 (inconsistent, no solutions); k = k2 (infinitely many solutions)
-ANSWER TESTS (negotiable): Part 1: matrix answer box; counts as right: any equivalent form; right answer aug(TAM1)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer {k1}
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer k2
-Part 4: matrix answer box; counts as right: any equivalent form; right answer transpose(matrix([ta41,ta42,ta43,ta44]))
-FEEDBACK (negotiable): Part 4: mistake `submatrix(QAM,1,2,3,4)`, scores 0.7, hint: You used the right-hand side of the original augmented matrix instead of the transformed one. Row operations change the right-hand side, so compare your answer with the reduced right-hand side from your part 1 matrix.; mistake `submatrix(AM1,1,2,3,4)`, scores 0.7, hint: You used the right-hand side from your part 1 matrix, which is correct for the reduced system, but the substitution check failed. Redo back substitution from the last row, with the free parameter in the final coordinate, and check each row.
-Marking: penalty 0.1; partial credit for named mistakes; follow-through
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Row-reduce a 4×4 linear system with a parameter k, find the k giving no solutions and infinitely many solutions, and solve the infinite case.
+DESCRIPTION: The student sees A x = b where some entries of A involve k. They enter (1) an equivalent upper triangular augmented matrix (4×5 matrix box `ans1`), (2) the set of k with no solutions (`ans2`, a set in braces), (3) the k with infinitely many solutions (`ans3`), and (4) the solution x at that k as a column vector with one parameter (`ans4`).
+STRUCTURE: Four response trees, one per part. Parts 3 and 4 have follow-through: they are rechecked against the student's own reduced matrix from part 1 when the direct check fails.
+RANDOMIZATION: k1 is 3 or 4 and k2 is k1 plus 1 or 2; the system is built so that k = k1 is inconsistent and k = k2 gives a row of zeros, then hidden by three fixed row operations. The known solution has first entry -2 or -3.
+ANSWER TESTS: Part 1: 0.2 when every entry below the diagonal is zero, full marks when the matrix also has the same RREF as the model reduction. Part 2: the set {k1} (set test). Part 3: k2, or any k at which the student's own coefficient matrix is singular. Part 4: 0.3 for exactly one parameter, plus 0.7 when the vector solves the original system at the student's k, or else the student's reduced system.
+FEEDBACK: Part 1 explains upper triangular form and flags a matrix not equivalent to the original. Parts 3 and 4 explain when follow-through marks were given and show the substitution that fails otherwise. The worked solution lists every row operation, reads off k1 and k2 from rows 3 and 4, back-substitutes with a parameter t and checks the result.
+KEYWORDS: linear system with a parameter, Gaussian elimination, row reduction, upper triangular form, augmented matrix, consistency, no solutions, infinitely many solutions, back substitution, linear algebra, first-year university
 
-KEYWORDS: Gaussian elimination (row operations), upper triangular form, consistency of linear systems, rank and parameter-dependent solution sets, parametric solutions, back substitution, linear system, augmented matrix, row reduction, upper triangular form, parameter k, no solutions, infinite solutions, inconsistent, back substitution, parametric solution, row operations, Gaussian elimination
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate by parts a product of a power of v and a logarithm of v, where the power's exponent is randomised between 2 and 6.
-Kind of task: calculate
-What the course has taught: integration by parts; antiderivative of a power function; derivative and antiderivative of the natural logarithm; simplifying the resulting integral of a polynomial times 1/v; adding a constant of integration.
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-03.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of v^n times ln(v) with respect to v, the exponent n being the randomised value, including the constant of integration.
-RANDOMIZATION (negotiable): - rdm: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate t^n ln(t) by parts.
+DESCRIPTION: The student sees the integral of t^n log(t) with respect to t and enters its antiderivative with the constant c. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm` 2 to 6, the power n.
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c, that is t^(n+1) ln(t)/(n+1) - t^(n+1)/(n+1)^2 + c: any correct antiderivative with a constant; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution takes the logarithm as u and the power as dv, and applies the parts formula.
+KEYWORDS: integration by parts, power times logarithm, natural logarithm, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by parts; antiderivative of a power function; derivative and antiderivative of the natural logarithm; simplifying the resulting integral of a polynomial times 1/v; adding a constant of integration., integration by parts; indefinite integral; power times logarithm; log times polynomial; antiderivative of v^n ln v; calculus refresher; miscellaneous integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

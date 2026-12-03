@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Decide whether each of three "only if" and "if...then" statements about a quadratic's root is true or false, by checking whether the condition forces the conclusion.
-Kind of task: classify
-What the course has taught: Truth of conditional statements; necessary and sufficient conditions ("only if"); quadratic factorisation and roots; counterexamples to implications.
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-0-11-(Truth-of-Statements).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Is it true that n = 3 forces n² − 2n − 3 = 0? Answer true or false.
-(2) Is it true that n² − 2n − 3 = 0 forces n = 3? Answer true or false.
-(3) Is it true that n² − 2n − 3 = 0 implies n = 3? Answer true or false.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: boolean answer box; counts as right: the right option
-Part 2: boolean answer box; counts as right: the right option
-Part 3: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Interpret "only if" and "if ... then" statements and decide whether each is true.
+DESCRIPTION: Three statements link n = 3 and n^2 - 2n - 3 = 0 with "only if" or "if ... then"; the student answers true or false for each in three boolean inputs (`ans1`, `ans2`, `ans3`).
+STRUCTURE: Three independent parts, one PRT each (`prt1`, `prt2`, `prt3`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Exact match (CasEqual) with true, false, false.
+FEEDBACK: No mistakes are recognised. The worked solution reads each statement as a question, substitutes n = 3, and uses the factorisation (n - 3)(n + 1) to give n = -1 as a counterexample.
+KEYWORDS: implication, only if, necessary condition, sufficient condition, conditional statements, counterexample, logic, mathematical reasoning, introductory university mathematics
 
-KEYWORDS: Truth of conditional statements; necessary and sufficient conditions ("only if"); quadratic factorisation and roots; counterexamples to implications., truth value, implication, converse, only if, necessary condition, sufficient condition, quadratic roots, counterexample, factorising, n squared minus 2n minus 3, reasoning, true or false
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

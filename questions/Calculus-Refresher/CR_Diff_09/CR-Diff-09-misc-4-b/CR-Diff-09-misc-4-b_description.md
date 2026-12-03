@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate an exponential whose exponent is a power of a difference, with respect to the variable, by applying the chain rule twice.
-Kind of task: calculate
-What the course has taught: chain rule; differentiating exponential functions; differentiating powers of a function; nested (repeated) chain rule
-Source: Calculus-Refresher/CR_Diff_09/CR-Diff-09-misc-4-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the exponential-of-power expression with respect to the variable, giving one algebraic answer
-RANDOMIZATION (negotiable): - rdm1: integer 2..3
-- rdm2: 1/(2+rand(5))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `-diff(p,v)`, scores 0, hint: Your answer has the opposite sign to the correct derivative; check the sign carried through the calculation.; mistake `diff(q,v)`, scores 0, hint: The inner expression has been differentiated with a sign error; recheck the derivative of the difference inside the power.; mistake `diff(p,v)/diff(pp,v)`, scores 0, hint: Dividing by the derivative of the exponent is wrong; multiply by it instead, as the chain rule requires.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate an exponential whose exponent is a root of a polynomial, applying the chain rule twice.
+DESCRIPTION: One part. The student differentiates exp((x - x^m)^(1/k)) with respect to x and types the derivative in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The power m (`rdm1`) is 2 or 3; the root exponent `rdm2` is 1/k with k from 2 to 6.
+ANSWER TESTS: Node 0 uses the Diff test against the derivative of `p`; any equivalent form scores 1.
+FEEDBACK: Three nodes score 0 with a hint: the negative of the derivative (lost minus sign); the derivative of the same function with x + x^m inside, built from `q` (sign slip inside the root); the derivative divided by the derivative of the exponent, that is the exponential alone (chain rule not applied). The worked solution sets the exponent and the inner polynomial as two functions and chains the derivatives.
+KEYWORDS: chain rule, repeated chain rule, derivative of exponential, derivative of a root, composite function, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; differentiating exponential functions; differentiating powers of a function; nested (repeated) chain rule, chain rule; nested composition; exponential of a power; differentiate exp; repeated chain rule; calculus refresher; miscellaneous differentiation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

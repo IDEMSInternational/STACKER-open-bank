@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise the linear factors of a polynomial that is a product of a quadratic and linear factors, including a repeated linear factor, and list them.
-Kind of task: classify
-What the course has taught: factorising polynomials; linear factors of the form x minus a; repeated factors; the factor theorem; roots of a polynomial; equivalence of algebraic expressions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-2-(Identifying-Linear-Factors).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: List the linear factors of the given polynomial, entered as a list, with a repeated factor counted as one entry.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- cc: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [(x-bb),(x+cc)]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Pick out the linear factors of a polynomial given in partly factored form, including a repeated one.
+DESCRIPTION: The student sees a product of a quadratic x^2+ax-2, a factor x-b and a squared factor (x+c)^2, and types the distinct linear factors as a list into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `aa`, `bb`, `cc` are integers 1 to 10; the polynomial is (x^2+aa x-2)(x-bb)(x+cc)^2 shown in that form.
+ANSWER TESTS: `prt1` compares setify(`ans1`) with setify(`ta1`), where `ta1` = [x-bb, x+cc], by AlgEquiv; order and repeats in the list do not matter.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution names the linear factors and points out the repeated one.
+KEYWORDS: linear factors, repeated factors, factorised polynomials, factor theorem, polynomials, algebra, introductory university mathematics
 
-KEYWORDS: factorising polynomials; linear factors of the form x minus a; repeated factors; the factor theorem; roots of a polynomial; equivalence of algebraic expressions, linear factors; factorise polynomial; repeated factor; factor theorem; roots of polynomial; identify factors; algebra; Week 02 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

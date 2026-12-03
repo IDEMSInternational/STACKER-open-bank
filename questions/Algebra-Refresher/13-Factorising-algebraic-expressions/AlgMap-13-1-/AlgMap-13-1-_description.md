@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic written as the expansion of two linear factors, recovering the original brackets from the expanded form.
-Kind of task: calculate
-What the course has taught: expanding a product of two binomials; factorising a quadratic trinomial by matching coefficients; factorising out common constants; recognising equivalent algebraic forms
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-1-.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the expanded quadratic in the variable v into a product of two linear brackets, with the constant factors taken out.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 1..4
-- cf2: (rand(4)+1)*rand([1,-1])
-- a: (rand(9)+1)*rand([1,-1])
-- b: (rand(9)+1)*rand([1,-1])
-- Cases: the two linear factors are determined by the pairs (cf1, a) and (cf2, b), where signs of a and b and the sign of cf2 vary; the constant term ab and the x coefficient cf2*a + cf1*b must be matched together
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a quadratic into two linear factors by matching coefficients.
+DESCRIPTION: The student sees an expanded quadratic in v, built from two random linear brackets, and types its factorised form into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: `v` is one of x, y, z, t; `cf1` is 1 to 4; `cf2` is plus or minus 1 to 4; `a` and `b` are plus or minus 1 to 9.
+ANSWER TESTS: `prt1` uses FacForm in `v` against `ta` = factor((cf1 v + a)(cf2 v + b)); an equivalent, fully factorised answer scores 1, the expanded form scores 0. Common numerical factors must be taken out.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution expands a general product (cx + a)(dx + b), matches coefficients, gives the values of the four constants and states the factorised form. Penalty 0.1.
+KEYWORDS: factorising quadratics, quadratic trinomials, linear factors, matching coefficients, expanding brackets, algebra refresher, pre-university algebra
 
-KEYWORDS: expanding a product of two binomials; factorising a quadratic trinomial by matching coefficients; factorising out common constants; recognising equivalent algebraic forms, factorise quadratic, factorising trinomial, expand brackets, binomial product, coefficient matching, algebra refresher, linear factors
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the tangent and the normal to a circle at a given point on it, using the perpendicularity of radius and tangent.
-Kind of task: calculate
-What the course has taught: equation of a circle, gradient of a line, perpendicular gradients, point-slope form of a line, tangent to a circle
-Source: Topics/Conics/Conics-1-tangents-and-normals.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the equation of the tangent to the circle at the given point
-(2) the equation of the normal to the circle at the same point
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (x-ac)*(ap-ac)+(y-bc)*(bp-bc)=rs
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer y=-1/pm*(x-ap)+bp
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the tangent and the normal to a circle at a given point on it.
+DESCRIPTION: The student is given the circle x² + y² = 25 (in expanded form) and the point (3, 4), and enters the tangent's equation in `ans1` and the normal's equation in `ans2`, both algebraic.
+STRUCTURE: Two independent parts, each with its own PRT (`prt1` tangent, `prt2` normal).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1`: `ans1` algebraically equivalent to 3x + 4y = 25. `prt2`: `ans2` equivalent to the line through (3, 4) with gradient 4/3.
+FEEDBACK: Each equation is reported correct or incorrect. The worked solution uses the tangent formula for an ellipse centred at a point, specialised to the circle, then the perpendicular gradient -1/m for the normal.
+KEYWORDS: circle, tangent, normal, perpendicular gradient, equation of a line, conic sections, coordinate geometry, secondary school
 
-KEYWORDS: equation of a circle, gradient of a line, perpendicular gradients, point-slope form of a line, tangent to a circle, tangent, normal, circle, perpendicular gradient, point on circle, conics, coordinate geometry
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

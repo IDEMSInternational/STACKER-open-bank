@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise a drawn graph of five vertices joined in a single cycle and name it with the standard symbol for cycles.
-Kind of task: recall
-What the course has taught: cycle graphs; vertices and edges; regular graphs; standard graph notation (C_n); plotting points on a circle
-Source: Topics/Graph-theory/plot-Discrete_mathematics_graph_theory-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Name the graph shown, which is a pentagon of five points joined in a loop, using symbolic notation such as C_5.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer C_5
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises recognising and naming a cycle graph, here C5, from a drawing.
+DESCRIPTION: A demonstration of drawing a graph with STACK's plot command: a regular pentagon of points joined in a loop is shown and the student types its symbolic name in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed. `nk` = 5 sets the number of vertices, and a comment says changing it draws any cycle.
+ANSWER TESTS: Node 0 accepts `ta1` (C_5); node 1 also gives full marks for `ta1b` (C5), which Maxima treats as a different atom but displays the same.
+FEEDBACK: No feedback for wrong answers and no worked solution.
+KEYWORDS: cycle graph, C5, pentagon, graph notation, plot, drawing graphs, discrete mathematics, graph theory, first-year university
 
-KEYWORDS: cycle graphs; vertices and edges; regular graphs; standard graph notation (C_n); plotting points on a circle, cycle graph, C5, pentagon graph, regular polygon graph, graph name, symbolic name, graph theory, discrete mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

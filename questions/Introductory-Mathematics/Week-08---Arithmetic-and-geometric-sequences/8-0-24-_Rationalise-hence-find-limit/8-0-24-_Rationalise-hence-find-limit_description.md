@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Rewrite a rational expression in linear-over-linear form as a constant plus a proper fraction, then use that split to find the limit as n tends to infinity.
-Kind of task: interpret
-What the course has taught: polynomial division of linear by linear expressions; rational functions; limits of sequences at infinity; proper versus improper fractions; rationalising to find limits
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-24-(Rationalise-hence-find-limit).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the given fraction as a constant plus a proper fraction in n, entering the full expression.
-(2) Using the split from part (a), state the limit as n tends to infinity of the same fraction.
-RANDOMIZATION (negotiable): - a: one of 2, 3, 4, 5, 6
-- b: one of -4, -3, -2, -1, 1, 2, 3, 4
-- k: one of 0, 1, 2, 3, 4
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer unary_minus_sort(ev((1/a),simp)+ev((-b/a+k),simp)/(a*n+b))
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer limit(ta1,n,inf)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Split a linear-over-linear fraction into a constant plus a proper fraction and use it to find the limit as n tends to infinity.
+DESCRIPTION: The fraction (n+k)/(an+b) is shown with numbers. (a) In `ans2` the student writes it as a number plus a proper rational function; (b) in `ans3` the limit as n tends to infinity.
+STRUCTURE: Two parts: (b) uses the split from (a); each has its own tree, `prt2` and `prt3`.
+RANDOMIZATION: `a` from 2 to 6, `b` from -4 to 4 without 0, `k` from 0 to 4; the numerator is n+k.
+ANSWER TESTS: (a) Any equivalent expression gets 0.5; the other 0.5 needs the answer minus the expected proper fraction `fracpart` to be a constant (the right form). Answer 1/a + (k-b/a)/(an+b). (b) The limit 1/a, any equivalent form.
+FEEDBACK: An equivalent answer not in split form gets 0.5 and a note that the form is wrong; no other feedback. The worked solution does the split step by step and notes the fraction part tends to 0.
+KEYWORDS: limit at infinity, rational function, proper fraction, polynomial division, limit of a sequence, linear over linear, sequences, introductory university mathematics
 
-KEYWORDS: polynomial division of linear by linear expressions; rational functions; limits of sequences at infinity; proper versus improper fractions; rationalising to find limits, limit at infinity, rational function, partial split, polynomial division, proper fraction, sequence limit, algebraic manipulation, constant plus remainder
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

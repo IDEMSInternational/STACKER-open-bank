@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find dy/dx for a curve given parametrically in t, by dividing the derivative of y by the derivative of x with respect to the parameter.
-Kind of task: calculate
-What the course has taught: parametric differentiation; chain rule for dy/dx; differentiating exponential and power functions; factorising the result
-Source: Calculus-Refresher/CR_Diff_08/CR-Diff-08-parametrical-1-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the derivative dy/dx of the parametric curve, written in terms of the parameter t
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(y,v)/diff(x,v)
-FEEDBACK (negotiable): mistake `-tn1`, scores 0, hint: Hint: the sign has flipped. Check the order of the two derivatives in the quotient.; mistake `factor(diff(x,v)/diff(y,v))`, scores 0, hint: Hint: this is dx/dy, the reciprocal. Put dy on top and dx on the bottom.; mistake `diff(y,v)`, scores 0, hint: Hint: you have given dy/dt alone. You still need to divide by dx/dt.; mistake `diff(x,v)`, scores 0, hint: Hint: you have given dx/dt alone. You need dy/dt divided by dx/dt.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find dy/dx for a curve given by parametric equations mixing exponentials and powers.
+DESCRIPTION: Given x = e^(k t) + t and y = e^t + t^k, the student gives dy/dx in terms of t in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with five nodes.
+RANDOMIZATION: k = `rdm1` is an integer from 2 to 5.
+ANSWER TESTS: The answer (e^t + k t^(k-1))/(k e^(k t) + 1) is checked against its factored form `tn1` with the Diff answer test (variable t); any equivalent form is accepted.
+FEEDBACK: Four mistakes score 0 with a message: the negative of the answer, dx/dy (`tn2`), dy/dt alone and dx/dt alone. Other wrong answers score 0 silently. The worked solution divides dy/dt by dx/dt and factorises. Penalty 0.1.
+KEYWORDS: parametric differentiation, parametric equations, dy/dx, exponential function, power rule, calculus refresher, first-year university calculus
 
-KEYWORDS: parametric differentiation; chain rule for dy/dx; differentiating exponential and power functions; factorising the result, parametric differentiation; parametric equations; dy/dx; chain rule; exponential; power function; parameter t; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

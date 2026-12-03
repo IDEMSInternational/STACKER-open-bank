@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the equation of the tangent to a circle at a given point on it, using the perpendicularity of the tangent and the radius.
-Kind of task: calculate
-What the course has taught: completing the square to find centre and radius; gradient of a radius; perpendicular gradients; equation of a line through a point with given gradient; rearranging to ax + by + c = 0
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-16-(Find-equation-of-tangent).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the tangent's equation in the form ax + by + c = 0, entered as an algebraic expression set equal to zero.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (-1)*expand(tang)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the tangent to a circle at a point on it, using the fact that the tangent is perpendicular to the radius.
+DESCRIPTION: The student is given the expanded equation x^2 + y^2 - 2x - 10y + 1 = 0 and the point P(-3, 2) and enters the tangent as an expression ax + by + c, the box being followed by "= 0". One part, one algebraic box `ans1`.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: None: the values are fixed (centre (1, 5), radius 5).
+ANSWER TESTS: Right answer `ta1` = 4x + 3y + 6. Node 0 checks algebraic equivalence with `ta1`; if that fails, node 1 accepts the negated expression -4x - 3y - 6 (`tang` expanded). Either earns full marks.
+FEEDBACK: No answer-specific feedback. The worked solution completes the square to find the centre, finds the radius gradient 3/4 and the tangent gradient -4/3, then uses the point-gradient form. Penalty 0.1.
+KEYWORDS: tangent to a circle, perpendicular gradients, completing the square, equation of a straight line, coordinate geometry, introductory university mathematics, A-level
 
-KEYWORDS: completing the square to find centre and radius; gradient of a radius; perpendicular gradients; equation of a line through a point with given gradient; rearranging to ax + by + c = 0, tangent to circle; equation of tangent; circle centre radius; perpendicular to radius; point on circle; completing the square; straight line equation; gradient; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

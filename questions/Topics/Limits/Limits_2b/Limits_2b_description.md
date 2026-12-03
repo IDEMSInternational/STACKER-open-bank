@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the limit of a rational function as the variable tends to positive or negative infinity, by comparing the highest-power terms of numerator and denominator.
-Kind of task: calculate
-What the course has taught: limits at infinity; rational functions; leading terms of polynomials; degree comparison of numerator and denominator; dividing through by the highest power
-Source: Topics/Limits/Limits_2b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the limit of the quotient of two polynomials in x as x tends to infinity or minus infinity, giving a single value (or 1111 if it does not exist).
-RANDOMIZATION (negotiable): - degr1: integer 3..9 step 1
-- p1: block(for i:1 while i<=degr1-1 do (q:q+v^i*(-(rand(9)+1))),return(q))
-- p2: block(for i:1 while i<=degr1 do (q1:q1+v^i*(rand(9)+1)),return(q1))
-- ind1: integer 1..2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer limit(p1/p2,v,set1[ind1])
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the limit at infinity of a rational function whose denominator has higher degree than its numerator.
+DESCRIPTION: The student sees the limit at infinity or minus infinity of a quotient of polynomials, denominator one degree higher, and types the value (0) in one algebraic box `ans1`, or 1111 if it does not exist. One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one node.
+RANDOMIZATION: `degr1` is from 3 to 9; `p1` has degree `degr1` - 1 with negative coefficients, `p2` degree `degr1` with positive ones. `ind1` picks infinity or minus infinity. The key, computed by Maxima's limit, is always 0.
+ANSWER TESTS: `ans1` is compared with `correctanswer` by algebraic equivalence.
+FEEDBACK: No mistakes are recognised by message. The worked solution divides through by the highest power of the denominator.
+KEYWORDS: limit at infinity, rational function, degree comparison, limit zero, horizontal asymptote, first-year calculus, A-level
 
-KEYWORDS: limits at infinity; rational functions; leading terms of polynomials; degree comparison of numerator and denominator; dividing through by the highest power, limit at infinity; rational function; leading term; highest power; degree of polynomial; limit of quotient of polynomials; end behaviour
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

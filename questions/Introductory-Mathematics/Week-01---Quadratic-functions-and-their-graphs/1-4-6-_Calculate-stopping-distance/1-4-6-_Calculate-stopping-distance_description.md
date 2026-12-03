@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the distance a decelerating car travels before stopping, given its stopping time and deceleration, by substituting into a constant-acceleration formula.
-Kind of task: calculate
-What the course has taught: constant acceleration; uniform deceleration; velocity-time relation; displacement formula s = ut - ½at² and s = u²/(2a); substitution into formulas; quadratic expressions in a single variable
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-4-6-(Calculate-stopping-distance).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the distance travelled before stopping, as an algebraic expression that is checked for equivalence.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- tt: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer uu^2/(2*aa)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a braking car's stopping distance from its initial speed and constant deceleration, using a constant-acceleration formula.
+DESCRIPTION: The student is told a car stops in tt seconds from a speed of uu m/s with deceleration aa m/s^2, and types the distance in metres into one algebraic box (`ans1`). The answer is u^2/(2a).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `aa` and `tt` are integers in 1..10, and `uu` = aa*tt, so the three given values are consistent.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = uu^2/(2*aa) with AlgEquiv; the equivalent value u t - a t^2/2 is also accepted (second test case).
+FEEDBACK: No targeted feedback. The worked solution substitutes u and a into s = u^2/(2a).
+KEYWORDS: stopping distance, braking, constant deceleration, equations of motion, suvat, kinematics, substitution into formulas, introductory university mathematics
 
-KEYWORDS: constant acceleration; uniform deceleration; velocity-time relation; displacement formula s = ut - ½at² and s = u²/(2a); substitution into formulas; quadratic expressions in a single variable, stopping distance; deceleration; braking car; constant acceleration; displacement; suvat; equations of motion; metres per second
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

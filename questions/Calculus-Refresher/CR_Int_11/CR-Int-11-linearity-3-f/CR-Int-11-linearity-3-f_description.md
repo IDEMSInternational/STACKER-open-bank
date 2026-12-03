@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a difference of two exponential fractions after splitting the fraction term by term, using linearity of the integral.
-Kind of task: calculate
-What the course has taught: linearity of integration; splitting a fraction over a common denominator; laws of exponents (dividing exponentials); integrating exponential functions; constant of integration
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-3-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Simplify the integrand into a single exponential difference, then give its indefinite integral plus c.
-RANDOMIZATION (negotiable): - rdm1: integer 3..7
-- rdm3: integer 1..2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Split a quotient of exponentials into a difference of single exponentials using the index laws, then integrate it.
+DESCRIPTION: The student is asked to simplify and integrate (e^(a·x) − e^((a−1)x))/e^(r·x) with respect to x (a from 3 to 7, r is 1 or 2), and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is an integer from 3 to 7, `rdm2` is `rdm1` − 1, and `rdm3` is 1 or 2. The variable is x.
+ANSWER TESTS: The key is the antiderivative of e^((a−r)x) − e^((a−1−r)x) plus c (one term becomes x when a − 1 = r). Node 0 compares the answer with the key plus c by algebraic equivalence.
+FEEDBACK: No mistakes are recognised: any other answer scores 0 without a hint. The worked solution divides each term by the denominator, simplifies with the index laws, splits the integral and integrates.
+KEYWORDS: integration, linearity of integration, exponential functions, index laws, laws of exponents, dividing exponentials, indefinite integral, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: linearity of integration; splitting a fraction over a common denominator; laws of exponents (dividing exponentials); integrating exponential functions; constant of integration, linearity of integration; integral of a sum; splitting fraction; exponential integral; indefinite integral; exponent laws; integrate with respect to x; constant of integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

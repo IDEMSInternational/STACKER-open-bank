@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Find the size (rows by columns) of a randomly chosen matrix by counting its rows and columns.
-Kind of task: recall
-What the course has taught: matrix dimensions; rows and columns; transpose of a matrix
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-3-4-(Size-of-a-matrix-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the number of rows of the matrix.
-(2) the number of columns of the matrix.
-RANDOMIZATION (negotiable): - mat: one of aa, bb, cc, dd, ee, ff, gg, hh, ii, jj
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer matsize(mat)[1]
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer matsize(mat)[2]
-FEEDBACK (negotiable): Part 1: mistake `matsize(mat)[2]`, scores 0.5, hint: Hint: you have given the number of columns; the first entry is the number of rows, so count the horizontal lines of entries from top to bottom.
-Part 2: mistake `matsize(mat)[2]`, scores 0.5, hint: Hint: count the entries across one row from left to right to get the number of columns, not the number of rows.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read off the size of a matrix as its number of rows by its number of columns.
+DESCRIPTION: The student sees one matrix and fills two small boxes either side of a times sign: the number of rows in `ans1` and the number of columns in `ans2`. Both are plain integers.
+STRUCTURE: One part with two boxes, marked by a single tree `prt1` that checks rows and then columns independently.
+RANDOMIZATION: The matrix `mat` is picked from ten fixed matrices (`aa` to `jj`), with sizes from 1 by 3 up to 3 by 6. Two pairs of them are identical (`dd` and `ff`, `ee` and `gg`), so there are eight distinct matrices.
+ANSWER TESTS: `ans1` against `ta1` (rows) and `ans2` against `ta2` (columns), both by algebraic equivalence; each correct box is worth half of the mark.
+FEEDBACK: No mistake is named and no hint is given; a swapped rows and columns answer simply scores 0 for each wrong box. The worked solution states the counts of rows and columns and the size.
+KEYWORDS: matrix size, dimensions of a matrix, order of a matrix, rows and columns, m by n, introductory linear algebra, Introductory Mathematics week 7
 
-KEYWORDS: matrix dimensions; rows and columns; transpose of a matrix, matrix size, dimensions, rows and columns, order of a matrix, m by n, transpose, linear algebra basics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

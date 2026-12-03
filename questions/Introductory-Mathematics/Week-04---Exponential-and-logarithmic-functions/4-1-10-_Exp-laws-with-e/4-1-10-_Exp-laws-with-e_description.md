@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Use the exponent laws with base e to rewrite exp(-a·x + y/b) in terms of the known values of exp(x) and exp(y), giving a product of powers of constants.
-Kind of task: calculate
-What the course has taught: exponent laws (product and power rules), the exponential function with base e, the relation e^(ln k) = k, rewriting exponentials of sums and scalar multiples
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-1-10-(Exp-laws-with-e).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write exp(-a·x + y/b) as a constant expression, given exp(x) = A and exp(y) = B.
-RANDOMIZATION (negotiable): - A: integer 2..5
-- B: integer 2..5
-- a: integer 2..5
-- b: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer A^(-a)*B^(1/b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Using the laws of exponentials to evaluate an exponential expression from given values of e^x and e^y.
+DESCRIPTION: Given e^x = A and e^y = B for small integers A and B, the student writes e^(-a x + y/b) as a number expression in A and B in one algebraic box (`ans1`); the answer is A^(-a) B^(1/b).
+STRUCTURE: One part, one PRT (`prt1`).
+RANDOMIZATION: `A`, `B`, `a`, `b` each an integer from 2 to 5, independently.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` by algebraic equivalence, so any equal form such as a fraction with a root is accepted.
+FEEDBACK: No feedback for particular mistakes. The worked solution splits the exponential into a product, rewrites each factor as a power of e^x or e^y and substitutes.
+KEYWORDS: laws of exponents, exponential function, base e, index laws, product of exponentials, power of an exponential, substitution, introductory university mathematics, pre-calculus
 
-KEYWORDS: exponent laws (product and power rules), the exponential function with base e, the relation e^(ln k) = k, rewriting exponentials of sums and scalar multiples, exponential laws, index laws, base e, exp of sum, exp of product, substitution, powers, algebraic simplification, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

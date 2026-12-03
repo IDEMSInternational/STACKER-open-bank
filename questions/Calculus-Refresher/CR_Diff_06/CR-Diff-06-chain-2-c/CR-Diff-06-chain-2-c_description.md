@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a sine of a sine with respect to a variable by applying the chain rule once.
-Kind of task: calculate
-What the course has taught: chain rule; derivative of sine; derivative of a composite function; differentiation of nested trigonometric functions
-Source: Calculus-Refresher/CR_Diff_06/CR-Diff-06-chain-2-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the nested sine with respect to the variable, entering the derivative as an algebraic expression
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `-diff(p,v)`, scores 0, hint: Your sign is flipped: the outer derivative of sine is cosine, which carries no minus sign, so recheck the sign of each factor.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a sine of a sine with the chain rule.
+DESCRIPTION: The student finds the derivative of sin(sin(x)) with respect to x. One part, one algebraic box `ans1` for the derivative.
+STRUCTURE: A single part marked by the tree `Result`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The right answer is cos(sin(x))cos(x); the Diff test with respect to `v` accepts any equivalent form.
+FEEDBACK: The exact negative of the right answer scores 0 with a reminder that the derivative of sine is cosine. A worked solution names the outer and inner sines and multiplies their derivatives.
+KEYWORDS: chain rule, differentiation, nested functions, derivative of sine, trigonometric functions, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; derivative of sine; derivative of a composite function; differentiation of nested trigonometric functions, chain rule, derivative, nested sine, sine of sine, composite function, differentiate, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

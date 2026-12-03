@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rearrange a linear formula in which the unknown p appears on both sides of the grouping, by factoring p out and dividing, to make p the subject.
-Kind of task: calculate
-What the course has taught: factorising out a common factor; dividing both sides by a non-zero expression; making a variable the subject of a formula; equivalent algebraic forms
-Source: Algebra-Refresher/11-Rearranging-algebraic-formulae/AlgMap-11-4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter p as an expression in T and h, given that T equals cf1 times p plus p times h.
-RANDOMIZATION (negotiable): - cf1: integer 1..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer T/(cf1+h)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Make p the subject of a formula where p appears in two terms, by factorising it out and dividing.
+DESCRIPTION: The student rearranges T = cf1 p + p h for p and types p as an expression in T and h into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: Only the coefficient `cf1` is drawn, from 1 to 6.
+ANSWER TESTS: `prt1` checks `ans` against `ta` = T/(cf1 + h) by algebraic equivalence.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution factorises p out of the right side and divides by the bracket. Penalty 0.1.
+KEYWORDS: rearranging formulae, changing the subject, factorising the subject, common factor, algebra refresher, pre-university algebra
 
-KEYWORDS: factorising out a common factor; dividing both sides by a non-zero expression; making a variable the subject of a formula; equivalent algebraic forms, rearranging formulae; change the subject; make p the subject; factorise common factor; linear formula; algebra refresher; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Work out how steep a power curve y = x^n is at a chosen point, by letting the difference quotient shrink to zero step size.
-Kind of task: calculate
-What the course has taught: slope of a curve at a point; limit definition of the derivative; differentiation from first principles; expanding (x+h)^n for n = 2 or 3; cancelling h in a difference quotient before taking the limit
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-18-(Finding-gradient-of-tangent-at-a-point-one-power).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the steepness at the marked point as a number, found by simplifying the difference quotient and then setting h to zero.
-RANDOMIZATION (negotiable): - pp: one of 2, 3
-- xx: integer 1..20
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(lim2,h=0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the gradient of the tangent to y = x^2 or y = x^3 at a point from first principles, as the limit of a difference quotient.
+DESCRIPTION: The student sees f(x) = x^pp and a point (xx, yy) on it and types the gradient of the tangent there, a number, into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `pp` is 2 or 3; `xx` is an integer from 1 to 20; `yy` is its function value.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1`, obtained by expanding the difference quotient (`lim2`) and setting h = 0, that is pp times xx^(pp-1).
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution writes the limit of the difference quotient, substitutes, expands and lets h tend to 0.
+KEYWORDS: gradient of a tangent, derivative at a point, first principles, difference quotient, limit definition of the derivative, power functions, calculus, introductory university mathematics
 
-KEYWORDS: slope of a curve at a point; limit definition of the derivative; differentiation from first principles; expanding (x+h)^n for n = 2 or 3; cancelling h in a difference quotient before taking the limit, slope at a point, derivative from first principles, limit of difference quotient, power curve steepness, x squared slope, x cubed slope, STACK calculus week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

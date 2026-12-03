@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic given as a product of two linear factors, then solve it by setting each factor to zero.
-Kind of task: calculate
-What the course has taught: factorising quadratics; zero product property; solving linear equations; solution sets
-Source: Algebra-Refresher/15-Quadratic-equations/AlgMap-15-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) solve the quadratic, giving the set of both roots
-(2) write the expanded quadratic as a product of two linear factors, equal to zero
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 1..5
-- cf2: integer 1..5
-- a: rand(6)*rand([-1,1])
-- b: (rand(6)+1)*rand([-1,1])
-- Cases: the two roots arise from the two linear factors, one for each factor; signs of the constants a and b decide whether roots are positive or negative
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: the same set as {ta1,ta2} (an answer still holding the {?,?} of the example scores 0 first); right answer {ta1,ta2}
-Part 2: algebraic answer box; counts as right: fully factored (STACK's FacForm: a common factor taken out of each bracket); right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student solves a quadratic equation by factorising it and applying the zero product rule.
+DESCRIPTION: Two boxes. The student sees an expanded quadratic equal to zero, types its factorised form into `ansf`, then gives both roots as a set, such as {x1, x2}, in `ans`.
+STRUCTURE: Two parts, each with its own tree: `fac` marks the factorised form and `prt1` the solution set. The second part follows from the first but is marked independently.
+RANDOMIZATION: `v` is one of x, y, z, t. `cf1` and `cf2` are integers from 1 to 5. `a` is an integer from −5 to 5 (zero allowed) and `b` a nonzero integer from −6 to 6.
+ANSWER TESTS: `fac` uses the FacForm test with variable `v` against (cf1·v + a)(cf2·v + b), which needs an equivalent expression in factorised form. `prt1` checks the set against {ta1, ta2}, with ta1 = −a/cf1 and ta2 = −b/cf2, by algebraic equivalence.
+FEEDBACK: FacForm gives STACK's own feedback on an unfactorised answer. `prt1` node 0 tells a student who left a question-mark placeholder in the set to replace it. Wrong roots score 0 silently. The worked solution factorises, sets each factor to zero and gives the set.
+KEYWORDS: quadratic equations, factorising quadratics, zero product rule, roots, solution set, algebra refresher, secondary school, first-year university
 
-KEYWORDS: factorising quadratics; zero product property; solving linear equations; solution sets, quadratic equation, factorise, factored form, zero product, solution set, roots, linear factors
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

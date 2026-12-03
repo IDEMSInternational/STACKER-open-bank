@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the point where two straight lines meet, given as a product of their linear equations set equal to zero, by solving the pair of linear equations simultaneously.
-Kind of task: calculate
-What the course has taught: pair of straight lines as a product of linear factors; solving two linear equations simultaneously; expanding a product of linear factors; coordinates of an intersection point
-Source: Topics/Conics/Intersection_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the coordinates [x, y] of the single point where the two lines meet, as an algebraic expression.
-RANDOMIZATION (negotiable): - n1: integer 1..9
-- n2: -(rand(9)+1)
-- n3: -(rand(9)+1)
-- n4: integer 1..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [rhs(sol[1]),rhs(sol[2])]
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the intersection point of two lines given together as one factorised quadratic equation.
+DESCRIPTION: The student sees an expanded quadratic in x and y equal to 0 that is the product of two linear factors, and enters the point where the two lines meet as a list [x, y] in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`, worth 2).
+RANDOMIZATION: The lines are x + n1·y + n2 = 0 and x + n3·y + n4 = 0, with `n1` and `n4` from 1 to 9 and `n2` and `n3` from -1 to -9; opposite signs of the y coefficients keep the lines from being parallel.
+ANSWER TESTS: Full marks if `ans1` is algebraically equivalent to `correctanswer`, the solution of the two linear equations.
+FEEDBACK: No feedback beyond right or wrong. The worked solution shows the factorisation and solves the pair of linear equations.
+KEYWORDS: pair of straight lines, intersection of lines, factorising a quadratic in two variables, simultaneous linear equations, degenerate conic, coordinate geometry, secondary school
 
-KEYWORDS: pair of straight lines as a product of linear factors; solving two linear equations simultaneously; expanding a product of linear factors; coordinates of an intersection point, intersection of two lines; pair of straight lines; product of linear factors; simultaneous linear equations; point of intersection; conics; factorised quadratic; coordinates
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Solve a first-order separable ODE of the form x dy/dx + a x + b = 0 by dividing out x and integrating, including the arbitrary constant c.
-Kind of task: calculate
-What the course has taught: separable first-order ODEs; integration of rational terms (constant and 1/x); the arbitrary constant of integration; checking a solution by differentiation
-Source: Topics/Calculus/First-Order-ODE/1st-Order-ODE-1-sep.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give the general solution y(x) of the equation, using c for the constant
-RANDOMIZATION (negotiable): - n1: integer 2..9
-- n2: integer 2..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(fans,v)+c
-FEEDBACK (negotiable): mistake `-n2-n1/v`, scores 0.75, hint: Your answer satisfies the equation, but you have differentiated instead of integrating: the result is the derivative, not y. Integrate the right-hand side with respect to the variable, and remember that the integral of 1/x is a logarithm.
-Marking: penalty 0; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a separable first-order ODE of the form x y' + a x + b = 0 by dividing by x and integrating, keeping an arbitrary constant c.
+DESCRIPTION: The student is given x dy/dx + n2 x + n1 = 0 with small random integers and types the general solution y(x) in one algebraic box `ans1`, using c for the constant. The expected answer is y = -n2 x - n1 ln(abs(x)) + c.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `n1` is an integer from 2 to 9 and `n2` an integer from 2 to 7, drawn independently with no condition.
+ANSWER TESTS: Node 0 gives 1 when the answer is algebraically equivalent to `correctanswer` (Maxima's integral, with the logarithm of abs(x), plus c). Otherwise node 1 checks that the derivative of the answer equals the required dy/dx (`fans`) and gives 0.75; node 2 then adds 0.25 if c appears in the answer.
+FEEDBACK: An answer that satisfies the equation but is not equivalent to the key is told it satisfies the ODE but is not in the correct form; one with no c is also told the constant is missing and stays at 0.75. An answer that fails the derivative check scores 0 with no message. The worked solution rearranges, integrates term by term and gives y.
+KEYWORDS: first order ODE, separable differential equation, general solution, arbitrary constant, integral of 1/x, natural logarithm, differential equations, university calculus
 
-KEYWORDS: separable first-order ODEs; integration of rational terms (constant and 1/x); the arbitrary constant of integration; checking a solution by differentiation, first order ODE, separable, integrate, arbitrary constant, general solution, 1/x term, logarithm, dy/dx
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

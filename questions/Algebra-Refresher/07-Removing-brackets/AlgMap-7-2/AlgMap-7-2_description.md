@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Expand the square of a binomial with a sign that may be plus or minus, giving a polynomial in x.
-Kind of task: calculate
-What the course has taught: expanding a squared binomial; the square of a sum; multiplying out brackets; collecting like terms; the middle term 2ab; signs of constants when squaring.
-Source: Algebra-Refresher/07-Removing-brackets/AlgMap-7-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand (x+b)^2 into a polynomial in x, with b a random positive or negative integer from 1 to 10 in magnitude.
-RANDOMIZATION (negotiable): - a: integer 1..10
-- e: one of -1, 1
-- Cases: b = 1 (so (x+1)^2 gives 2x and constant 1); b = -1 (so (x-1)^2 gives -2x and constant 1); other values of a from 2 to 10 with either sign.
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer x^2+2*b*x+b^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand the square of a binomial (x + b)², with b positive or negative.
+DESCRIPTION: The student sees (x + b)², shown as for example (x − 4)², and enters the expanded quadratic in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `a` is a whole number from 1 to 10 and `e` is ±1, giving `b` = a·e.
+ANSWER TESTS: Node 0 compares `ans` with `ta` = x² + 2bx + b² by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta`, catching an answer left squared. The word expand is forbidden.
+FEEDBACK: An equivalent but unexpanded answer scores 0 with a message to multiply out the brackets. The general feedback states (a+b)² = a² + 2ab + b² and applies it. Penalty 0.1.
+KEYWORDS: expanding brackets, perfect square, square of a binomial, removing brackets, quadratics, algebra refresher, pre-university
 
-KEYWORDS: expanding a squared binomial; the square of a sum; multiplying out brackets; collecting like terms; the middle term 2ab; signs of constants when squaring., expand brackets, squaring a binomial, (x+b)^2, perfect square, removing brackets, algebra refresher, polynomial, middle term 2ab.
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

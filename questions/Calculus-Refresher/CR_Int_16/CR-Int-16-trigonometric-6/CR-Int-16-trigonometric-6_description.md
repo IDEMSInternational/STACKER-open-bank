@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate the fourth power of a cosine of a multiple of the variable, using the half-angle identity twice to turn cos^4 into a sum of constants and cosines of multiples of the variable.
-Kind of task: calculate
-What the course has taught: Integration of trigonometric functions; the double-angle identity for cos^2 (cos^2 A = (1 + cos 2A)/2) applied repeatedly; expanding powers of sums; integrating constants and cosines of linear arguments; the constant of integration.
-Source: Calculus-Refresher/CR_Int_16/CR-Int-16-trigonometric-6.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of the fourth power of cos(a multiple of v) with respect to v, giving the answer as an expression plus a constant c.
-RANDOMIZATION (negotiable): - rdm1: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer expand(int(p,v))+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate cos^4(kt) by applying the identity cos^2(A) = (1 + cos 2A)/2 twice.
+DESCRIPTION: The student sees the integral of the fourth power of cos(kt), with a hint to square an identity for cos^2, and enters its antiderivative with the constant c. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 1 to 3, the multiple k; the power is fixed at 4 by `k`.
+ANSWER TESTS: `Result` uses the Int test in `v` against expand(int(p,v))+c: any correct antiderivative with a constant of integration, in any equivalent form; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution squares the cos^2 identity, applies it again to the cos^2(2kt) term, and integrates the resulting constants and cosines of 2kt and 4kt.
+KEYWORDS: integration using trigonometric identities, cosine to the fourth power, power reduction, double-angle formula, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: Integration of trigonometric functions; the double-angle identity for cos^2 (cos^2 A = (1 + cos 2A)/2) applied repeatedly; expanding powers of sums; integrating constants and cosines of linear arguments; the constant of integration., integral, cosine fourth power, cos^4, trigonometric identity, double angle, reduction formula, indefinite integral, cos squared squared, trigonometric integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

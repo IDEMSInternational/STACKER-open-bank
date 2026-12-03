@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Judge which statements about the Remainder Theorem are valid deductions, by checking whether each one correctly states p(a)=b giving a factor form or a remainder form.
-Kind of task: classify
-What the course has taught: Remainder Theorem; polynomial division; factor theorem; evaluating polynomials at a point; the link between p(a) and the remainder when dividing by (x-a)
-Source: Features/MCQ_example_Remainder-Theorem-T-F.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every statement that is a valid deduction from the Remainder Theorem; the box is a checkbox over several lettered statements.
-RANDOMIZATION (negotiable): - a: one of 2, 3, 4, 5
-- b: integer 2..5, not a
-- Cases: a value of p(a) equal to b as remainder; a value of p(b) equal to a as remainder; p(0) as remainder when dividing by x; p(a)=0 misread as remainder
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide which deductions from the Remainder Theorem are valid.
+DESCRIPTION: A demonstration of a checkbox question built from a list of true/false statements. The student sees four lettered statements about a polynomial p, each of the form "p(value) = value, so p(x) = divisor times q(x) plus remainder", and ticks every valid one in a checkbox (`ans1`).
+STRUCTURE: One part, one checkbox input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: `a` is drawn from 2 to 5 and `b` from 2 to 5 avoiding `a`; the four `statements` are shuffled and then lettered (a) to (d) in display order.
+ANSWER TESTS: Sets test comparing the chosen letters with `tans`, the two true statements: p(a) = b gives remainder b on division by x - a, and p(0) = a gives remainder a on division by x. Full marks only for exactly those two.
+FEEDBACK: A wrong selection scores 0 with a penalty of 0.1 and is told how many of its choices were correct (`nocorrect`). No worked solution.
+KEYWORDS: remainder theorem, polynomial division, factor theorem, true or false, checkbox, multiple response, STACK feature demo, secondary school, A level
 
-KEYWORDS: Remainder Theorem; polynomial division; factor theorem; evaluating polynomials at a point; the link between p(a) and the remainder when dividing by (x-a), remainder theorem; polynomial; true or false; checkbox; factor theorem; valid deduction; p(a); divisor x-a
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

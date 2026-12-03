@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic inequality by factorising the expression into two linear factors and reading off the interval where the product is zero or negative, then writing it as a pair of linked inequalities.
-Kind of task: calculate
-What the course has taught: factorising quadratics; solving quadratic inequalities; sign of a product of two linear factors; compound inequalities written with "and"; equivalent forms of an interval answer
-Source: Topics/Inequalities/Inequality_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the solution set of the quadratic inequality as a pair of linked inequalities in x, with the lower root on the left and the upper root on the right.
-RANDOMIZATION (negotiable): - n1: integer -9..-1 step 1
-- n2: integer 1..9 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer v>=n1 and v<=n2
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises solving a quadratic inequality by factorising and finding the interval between the roots.
+DESCRIPTION: The student sees an expanded quadratic (x - a)(x - b) <= 0 and types the solution as linked inequalities such as x >= a and x <= b in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one node.
+RANDOMIZATION: `n1` is an integer from -9 to -1 and `n2` from 1 to 9; these are the two roots.
+ANSWER TESTS: `ans1` is compared with x >= `n1` and x <= `n2` by algebraic equivalence, so any equivalent logical form is accepted.
+FEEDBACK: No mistakes are recognised by message. The worked solution factorises and explains the sign of the product.
+KEYWORDS: quadratic inequality, factorising, roots, interval, sign of a product, compound inequality, algebra, GCSE, A-level
 
-KEYWORDS: factorising quadratics; solving quadratic inequalities; sign of a product of two linear factors; compound inequalities written with "and"; equivalent forms of an interval answer, quadratic inequality; factorise; product less than or equal to zero; sign of product; interval between roots; compound inequality; solution set; algebra; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

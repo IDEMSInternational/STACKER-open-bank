@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic in one variable whose leading coefficient is not 1, by finding the two integer brackets whose expansion gives the expression.
-Kind of task: calculate
-What the course has taught: expanding two binomial brackets; factorising quadratics with a non-unit leading coefficient; finding integer pairs whose product and cross-sum match given coefficients; factorising out constants
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-9.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the expanded quadratic (two brackets, integer coefficients, constant factored out if needed) into the product of two linear factors.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 2..3
-- cf2: integer 3..3
-- a: (rand(9)+1)
-- b: -(rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a quadratic whose leading coefficient is not 1 and whose constant term is negative.
+DESCRIPTION: The student sees an expanded quadratic from (c·v + a)(3v + b) with a positive and b negative, and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: `v` is one of x, y, z, t; `cf1` is 2 or 3; `cf2` is always 3; `a` is from 1 to 9 and `b` from −1 to −9, drawn independently.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the product, with any common constant taken out. FacForm with variable `v` gives 1 to an equivalent factored answer and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution matches coefficients with (cx + a)(dx + b), names the four values and gives the factored form. Penalty 0.1.
+KEYWORDS: factorising quadratics, non-monic quadratic, leading coefficient not 1, negative constant term, matching coefficients, algebra refresher, secondary school algebra
 
-KEYWORDS: expanding two binomial brackets; factorising quadratics with a non-unit leading coefficient; finding integer pairs whose product and cross-sum match given coefficients; factorising out constants, factorise, factorize, quadratic, non-unit leading coefficient, binomial brackets, expand, algebra refresher, factor out constant, AlgEquiv
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

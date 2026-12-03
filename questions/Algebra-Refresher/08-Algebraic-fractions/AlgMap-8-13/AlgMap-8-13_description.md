@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Adding two algebraic fractions with linear numerators and different denominators (consecutive integers), by finding a common denominator and collecting like terms into a single fraction in lowest terms.
-Kind of task: calculate
-What the course has taught: adding algebraic fractions; common denominator; collecting like terms in linear expressions; simplifying a fraction to lowest terms by cancelling common factors; expanding brackets
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-13.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Add the two algebraic fractions a/c and b/d and write the result as a single fraction in lowest terms.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: (rand(3)+1)*v+rand(4)+1
-- b: (rand(3)+1)*v-rand(4)
-- c: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ratsimp(a/c+b/d)
-FEEDBACK (negotiable): mistake `(a+b)/(c+d)`, scores 0, hint: Hint: the numerators and denominators are not added separately. Use a common denominator, multiply each numerator by the factor needed to reach it, then add the numerators.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Add two algebraic fractions with linear numerators and different numeric denominators, giving one fraction in lowest terms.
+DESCRIPTION: The student sees a sum such as (2x+3)/2 + (x-1)/3, with linear numerators in one letter and consecutive whole-number denominators, and must write it as a single fraction in lowest terms. One part, one algebraic box `ans`.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t. `a` is (1 to 3) times `v` plus 1 to 4; `b` is (1 to 3) times `v` minus 0 to 3; `c` is 2 to 5 and `d` is `c`+1, so the two denominators are consecutive integers and their product is the lowest common denominator.
+ANSWER TESTS: The answer `ta` is ratsimp(a/c+b/d), one fraction with a linear numerator over a number. Node 0 of `prt1` uses EqualComAss against `ta`, so full marks need that form, up to the order of terms.
+FEEDBACK: An equivalent answer in another form scores 0 with a message that it is correct but not simplified. Adding numerators and denominators separately, (a+b)/(c+d), scores 0 with a reminder of the rule for adding fractions with different denominators. Other answers score 0 with no hint. The worked solution rewrites both fractions over the lowest common denominator, adds them and simplifies. Penalty 0.1.
+KEYWORDS: algebraic fractions, adding fractions, common denominator, lowest common multiple, linear expressions, collecting like terms, single fraction, lowest terms, algebra refresher, secondary school algebra
 
-KEYWORDS: adding algebraic fractions; common denominator; collecting like terms in linear expressions; simplifying a fraction to lowest terms by cancelling common factors; expanding brackets, algebraic fractions; adding fractions; common denominator; single fraction; lowest terms; linear numerator; simplify; like terms; algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Evaluate the tangent of 0°, 180° and 360° by dividing sine by cosine at each angle, and see that all three are zero.
-Kind of task: calculate
-What the course has taught: tangent as sine over cosine; sine and cosine at multiples of 180°; exact values of trigonometric functions at 0 and full turns
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-13-(Values-of-tan).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Value of tan 0, from sin 0 divided by cos 0.
-(2) Value of tan 180°, from sin 180° divided by cos 180°.
-(3) Value of tan 360°, from sin 360° divided by cos 360°.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 0
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 0
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer 0
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute tan at 0, 180 and 360 degrees from tan as sin over cos.
+DESCRIPTION: The student uses tan equals sin over cos to give tan 0, tan 180 degrees and tan 360 degrees. Three algebraic boxes, one per value.
+STRUCTURE: Three independent parts (a) to (c), inputs `ans1` to `ans3`, PRTs `prt1` to `prt3`, all keyed to the same `ta1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Each box is compared with 0 by algebraic equivalence; full mark or 0 per part.
+FEEDBACK: No specific mistakes recognised. The worked solution divides sin by cos at each angle (written in radians as 0, pi and 2 pi) to get 0 three times. Penalty 0.1.
+KEYWORDS: tangent, tan as sine over cosine, tangent at multiples of 180 degrees, exact trigonometric values, unit circle, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: tangent as sine over cosine; sine and cosine at multiples of 180°; exact values of trigonometric functions at 0 and full turns, tan 0, tan 180, tan 360, tangent of multiples of 180 degrees, sine over cosine, trigonometric values at 0 and 360 degrees, STACK trigonometry
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

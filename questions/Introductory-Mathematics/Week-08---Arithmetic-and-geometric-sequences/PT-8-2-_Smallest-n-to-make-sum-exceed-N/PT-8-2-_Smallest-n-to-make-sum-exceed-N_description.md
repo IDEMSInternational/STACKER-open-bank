@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the smallest number of terms of a geometric series whose partial sum first reaches or exceeds a given bound, by solving an inequality with logarithms.
-Kind of task: calculate
-What the course has taught: geometric sequences, nth term formula, partial sums of geometric series, solving exponential inequalities with logarithms, rounding up to the next whole number of terms
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/PT-8-2-(Smallest-n-to-make-sum-exceed-N).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: State the smallest number of terms n for which the sum of the first n terms is at least N.
-RANDOMIZATION (negotiable): - r: one of 2, 3, 4
-- nval: one of 7, 9, 11
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer nval
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the smallest number of terms of a geometric series that makes its partial sum exceed a given bound.
+DESCRIPTION: The student sees the first six terms of a geometric series with first term 1 and ratio 2, 3 or 4 (for example 1+3+9+27+81+243+...) and a whole number N, and gives the smallest number of terms whose sum exceeds N. One part, one algebraic box taking a whole number.
+STRUCTURE: A single part: input `ans1` marked by `prt1`.
+RANDOMIZATION: The ratio `r` is drawn from 2, 3, 4 (the first term `a` is fixed at 1); the intended count `nval` from 7, 9, 11; the bound `N` is a random integer between the sum of `nval`-1 terms plus 10 and the sum of `nval` terms minus 5, so the answer is always `nval`.
+ANSWER TESTS: `prt1` has one node: `ans1` algebraically equivalent to `ta1` (equal to `nval`) scores 1, anything else 0. Floats are forbidden.
+FEEDBACK: No feedback for particular mistakes. The worked solution gives the general term, the sum formula S_n = a(1-r^n)/(1-r), rearranges the inequality, takes logarithms, shows the logarithm quotient to three decimals and concludes n = `nval`.
+KEYWORDS: geometric series, partial sum, sum of first n terms, smallest n, exceed a bound, exponential inequality, logarithms, geometric sequence, introductory university mathematics
 
-KEYWORDS: geometric sequences, nth term formula, partial sums of geometric series, solving exponential inequalities with logarithms, rounding up to the next whole number of terms, geometric series, partial sum, smallest number of terms, exceed a bound, logarithm inequality, geometric sequence, sum exceeds N, arithmetic and geometric sequences, week 08
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

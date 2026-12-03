@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the sum of the first n positive integers by recognising them as an arithmetic progression and applying the sum formula.
-Kind of task: calculate
-What the course has taught: arithmetic progressions; sum of an arithmetic series; first and last term; the formula n(n+1)/2 for the sum of the first n integers; algebraic simplification
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-3-(Sum-of-first-n-integers-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the sum of the first n positive integers as an algebraic expression in n (any equivalent form is accepted).
-RANDOMIZATION (negotiable): - n: integer 0..34
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n*(n+1)/2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the sum of the first n positive integers for a given n by treating them as an arithmetic progression.
+DESCRIPTION: The student is told a number n and enters the value of 1 + 2 + ... + n in one algebraic box `ans1`. One part; the answer is a single number.
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: `n` is drawn with rand(35), so an integer from 0 to 34; the key `ta` is n(n+1)/2.
+ANSWER TESTS: `prt1` compares `ans1` with `ta` by algebraic equivalence; any expression equal to the number earns full marks. The input forbids the + sign, so the student cannot type the sum term by term.
+FEEDBACK: No mistake-specific feedback; wrong is 0. The worked solution uses number of terms over 2 times (first term + last term) to reach the value. A test case checks the off-by-one value n(n-1)/2 is marked wrong.
+KEYWORDS: sum of first n integers, arithmetic progression, arithmetic series, triangular numbers, Gauss sum, n(n+1)/2, sequences and series, introductory university mathematics
 
-KEYWORDS: arithmetic progressions; sum of an arithmetic series; first and last term; the formula n(n+1)/2 for the sum of the first n integers; algebraic simplification, sum of first n integers; arithmetic progression; Gauss sum; triangular number; arithmetic series; sum formula; n(n+1)/2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

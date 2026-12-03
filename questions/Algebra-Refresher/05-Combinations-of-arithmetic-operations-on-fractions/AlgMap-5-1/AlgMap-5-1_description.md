@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Combine a complex fraction, whose numerator and denominator are each a sum of two fractions, into one simplified fraction.
-Kind of task: calculate
-What the course has taught: adding fractions with unlike denominators; dividing by a fraction (multiplying by its reciprocal); simplifying a fraction to lowest terms
-Source: Algebra-Refresher/05-Combinations-of-arithmetic-operations-on-fractions/AlgMap-5-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the nested sum-over-sum expression as one fraction in lowest terms.
-RANDOMIZATION (negotiable): - a: integer 1..5
-- b: a+rand(4)+1
-- c: integer 1..5
-- d: c+rand(4)+1
-- e: integer 1..5
-- f: e+rand(4)+1
-- g: integer 1..5
-- h: g+rand(4)+1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ((a/b)+(c/d))/((e/f)+(g/h))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify a complex fraction whose numerator and denominator are each a sum of two fractions into one fraction in lowest terms.
+DESCRIPTION: The student sees (a/b + c/d) divided by (e/f + g/h) and enters the value as a single fraction in lowest terms in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a single node.
+RANDOMIZATION: `a`, `c`, `e`, `g` from 1 to 5, and each denominator is its numerator plus 1 to 4, so all four fractions are proper. The key `ta` is computed with simplification on, then simplification is switched off for display.
+ANSWER TESTS: `prt1` compares `ans` with `ta`, the reduced rational number, by EqualComAss. The input also requires lowest terms and forbids floats.
+FEEDBACK: No specific feedback: any other answer scores 0. The general feedback is only a one-line tip to take the operations one at a time, with no worked solution. Penalty 0.1.
+KEYWORDS: complex fractions, adding fractions, dividing fractions, common denominator, lowest terms, arithmetic of fractions, algebra refresher, pre-university
 
-KEYWORDS: adding fractions with unlike denominators; dividing by a fraction (multiplying by its reciprocal); simplifying a fraction to lowest terms, complex fraction; sum of fractions; divide fractions; single fraction; simplify; algebra refresher; combining operations on fractions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify a division by a reciprocal of a squared variable, where the numerator is a squared difference plus two, and write the result as a polynomial-style expression without brackets or fractions.
-Kind of task: calculate
-What the course has taught: expanding a squared binomial with a reciprocal term; dividing by a fraction is multiplying by its reciprocal; simplifying products of powers of one variable; combining like terms; writing a result without brackets
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-23.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Simplify the expression, dividing by 1 over v squared, and give an equivalent form without brackets (a single algebraic expression in v).
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ratsimp(((v-1/v)^2+2)/(1/v^2))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify a squared difference with a reciprocal, plus 2, divided by 1 over the variable squared, into an expression without brackets.
+DESCRIPTION: The student sees ((v - 1/v)^2 + 2) divided by 1/v^2, with v a letter such as x, and must give an equivalent expression without brackets; the answer is v^4 + 1. One part, one algebraic box `ans`.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t; nothing else is drawn.
+ANSWER TESTS: The answer `ta` is ratsimp of the expression, v^4+1. Node 0 of `prt1` uses EqualComAss against `ta`, so full marks need that polynomial, up to order.
+FEEDBACK: An equivalent answer in another form scores 0 with a message that it is correct but not simplified. Other answers score 0 with no hint. The worked solution expands the square and multiplies by v^2.
+KEYWORDS: algebraic fractions, expanding brackets, squaring a binomial, dividing by a fraction, reciprocal, index laws, simplify, algebra refresher, secondary school algebra
 
-KEYWORDS: expanding a squared binomial with a reciprocal term; dividing by a fraction is multiplying by its reciprocal; simplifying products of powers of one variable; combining like terms; writing a result without brackets, algebraic fractions, simplify, dividing by a fraction, reciprocal, expand square, binomial square, remove brackets, equivalent expression, powers of a variable, algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

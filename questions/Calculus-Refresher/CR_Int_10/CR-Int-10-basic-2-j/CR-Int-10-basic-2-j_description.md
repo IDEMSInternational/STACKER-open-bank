@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate an exponential function e^(ax) with a negative integer coefficient, recognising that the antiderivative divides by that coefficient.
-Kind of task: calculate
-What the course has taught: indefinite integral of exponential functions; reverse of the chain rule; constant of integration; checking an antiderivative by differentiation
-Source: Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-j.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of the exponential e^(ax) with respect to x, plus a constant c.
-RANDOMIZATION (negotiable): - rdm: -1-rand(7)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `rdm*p`, scores 0, hint: The integral of e^(ax) is (1/a)e^(ax)+c; the a factor belongs in the denominator, so check where it was lost.; mistake `q`, scores 0, hint: The integrand is the exponential itself, not e^x; the coefficient in the exponent has been dropped, so keep it.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate exp(ax) for a negative whole number a, keeping the factor 1/a.
+DESCRIPTION: One part. The student integrates e^(ax) with respect to x, a negative, and types an antiderivative with a constant c in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The multiple a (`rdm`) is drawn from -1 to -7.
+ANSWER TESTS: Node 0 uses the Int test against `ta1`, e^(ax)/a + c, with respect to x; any correct antiderivative with an arbitrary constant scores 1, while a missing constant fails.
+FEEDBACK: Two nodes score 0 with a hint: an answer whose derivative is a e^(ax) (1/a missing); an answer whose derivative is e^x, held in `q` (the multiple dropped). The worked solution notes the derivative of e^(ax) and divides by a.
+KEYWORDS: indefinite integral, integral of exponential, exponential decay, e to the ax, integration by inspection, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral of exponential functions; reverse of the chain rule; constant of integration; checking an antiderivative by differentiation, integrate exponential, indefinite integral, e to the ax, antiderivative, chain rule reverse, constant of integration, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

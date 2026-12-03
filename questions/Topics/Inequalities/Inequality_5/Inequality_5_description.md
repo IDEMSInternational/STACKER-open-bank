@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Solve an inequality involving a square root by first requiring the expression under the root to be non-negative, then checking when the inequality itself holds.
-Kind of task: calculate
-What the course has taught: solving linear inequalities; square roots and their domain (expression under the root must be non-negative); reversing inequality signs when dividing by a negative; comparing the sign of both sides of an inequality
-Source: Topics/Inequalities/Inequality_5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve sqrt(2·n1·v − n1²) > v for v, entering the answer as a single inequality of the form v ≤ value (with n1 between −7 and −3).
-RANDOMIZATION (negotiable): - n1: integer -7..-3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer v<= n1/2
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises solving an inequality with a square root by finding where the root is defined and comparing signs.
+DESCRIPTION: The student sees sqrt(2ax - a^2) > x with a negative and types the solution as a single inequality in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result`: an equivalence check, then a form check.
+RANDOMIZATION: `n1` is an integer from -7 to -3. The key is x <= `n1`/2, a fraction when `n1` is odd.
+ANSWER TESTS: Node 0 checks algebraic equivalence with x <= `n1`/2 (score 0, quiet); node 1 then checks EqualComAss, so only the form with x on the left gets full marks.
+FEEDBACK: An equivalent answer with x on the right gets 0 and the message that it is the wrong way round; other wrong answers get 0 with no message. The worked solution finds the domain of the root and notes the left side is non-negative while the right is negative there.
+KEYWORDS: square root inequality, domain, radical, sign comparison, solving inequalities, algebra, A-level
 
-KEYWORDS: solving linear inequalities; square roots and their domain (expression under the root must be non-negative); reversing inequality signs when dividing by a negative; comparing the sign of both sides of an inequality, inequality, square root, domain, solve, linear inequality, non-negative under root, sign of sides, logical sequence, algebraic answer
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

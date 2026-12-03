@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Given x and y as functions of a parameter t, find dx/dy by dividing dx/dt by dy/dt and simplifying the resulting algebraic ratio.
-Kind of task: calculate
-What the course has taught: parametric differentiation; chain rule for dx/dy; differentiating polynomials and powers of a parameter; simplifying and factorising rational expressions
-Source: Calculus-Refresher/CR_Diff_08/CR-Diff-08-parametrical-2-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give dx/dy in terms of the parameter, as a ratio of the two derivatives with respect to the parameter.
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(x,v)/diff(y,v)
-FEEDBACK (negotiable): mistake `-(diff(x,v)/diff(y,v))`, scores 0, hint: Hint: The overall sign is wrong. Check the sign of each derivative and of the quotient.; mistake `(diff(y,v)/diff(x,v))`, scores 0, hint: Hint: You have inverted the ratio. This gives dy/dx, not dx/dy. Put dx/dt on top.; mistake `diff(y,v)`, scores 0, hint: Hint: You have only found dy/dt. dx/dy needs dy/dt in the denominator, divided into dx/dt.; mistake `diff(x,v)`, scores 0, hint: Hint: You have only found dx/dt. dx/dy also needs dividing by dy/dt.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find dx/dy for a curve given by parametric equations in powers of t.
+DESCRIPTION: Given x = a t + t^a and y = b t^b + t^(b^2), the student gives dx/dy in terms of t in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result` with five nodes.
+RANDOMIZATION: a = `rdm1` and b = `rdm2` are integers from 2 to 5.
+ANSWER TESTS: The answer (a + a t^(a-1))/(b^2 t^(b-1) + b^2 t^(b^2-1)) is checked with the Diff answer test (variable t); any equivalent form is accepted.
+FEEDBACK: Four mistakes score 0 with a message: the negative of the answer, dy/dx (the reciprocal), dy/dt alone and dx/dt alone. Other wrong answers score 0 silently. The worked solution divides dx/dt by dy/dt and factorises. Penalty 0.1.
+KEYWORDS: parametric differentiation, parametric equations, dx/dy, power rule, polynomials, calculus refresher, first-year university calculus
 
-KEYWORDS: parametric differentiation; chain rule for dx/dy; differentiating polynomials and powers of a parameter; simplifying and factorising rational expressions, parametric equations; parametric differentiation; dx/dy; chain rule; parameter t; derivative ratio; reciprocal of dy/dx; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

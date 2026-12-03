@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve an equation equating two exponentials with quadratic exponents by reducing it to a quadratic and factoring it, then giving the solution set.
-Kind of task: calculate
-What the course has taught: exponential laws (e^u = e^v iff u = v); rearranging exponents; expanding and factoring quadratics; solving quadratic equations; solution sets.
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-1-14-(Intersection-of-two-exps).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give all solutions x of the equation, entered as a set of values.
-RANDOMIZATION (negotiable): - a: integer 2..4
-- b: integer 1..3
-- c: (rand(3)+1)*(a+b)
-- d: integer 2..7, not a, b
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {c/(a+b), -d}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an equation between two exponentials whose exponents are quadratics, by equating the exponents and factorising the resulting quadratic.
+DESCRIPTION: The student sees e raised to one quadratic in x set equal to e raised to another, and enters all solutions as a set such as {1,-3} in one algebraic box (the syntax hint shows the set shape). One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: `a` from 2 to 4, `b` from 1 to 3, `c` a multiple (1, 2 or 3 times) of a+b, `d` from 2 to 7 excluding `a` and `b`. The difference of exponents factorises as ((a+b)x - c)(x + d), so the roots are a positive integer and the negative integer -`d`, always distinct.
+ANSWER TESTS: `prt1` compares the set `ans1` with `ta1` = {c/(a+b), -d} by algebraic equivalence; the set must contain exactly the two roots, in any order, for 1 mark.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution divides the two exponentials, notes that e^y = 1 only when y = 0, factorises the quadratic and reads off both roots.
+KEYWORDS: exponential equation, equating exponents, quadratic exponent, factorising quadratics, solution set, intersection of two exponentials, base e, introductory mathematics, first-year university
 
-KEYWORDS: exponential laws (e^u = e^v iff u = v); rearranging exponents; expanding and factoring quadratics; solving quadratic equations; solution sets., exponential equation; intersection of two exponentials; quadratic exponent; factorise quadratic; solution set; e to the power; equate exponents; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

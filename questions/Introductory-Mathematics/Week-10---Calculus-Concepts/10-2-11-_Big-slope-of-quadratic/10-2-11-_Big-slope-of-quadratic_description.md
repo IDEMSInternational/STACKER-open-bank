@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the least x where the slope of a quadratic reaches a given threshold, by differentiating and solving a linear inequality.
-Kind of task: calculate
-What the course has taught: derivative of a polynomial; slope of a function at a point; solving a linear inequality; rearranging to isolate x
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-11-(Big-slope-of-quadratic).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the lower bound for x, as an expression in the parameters, so that the derivative is at least k.
-RANDOMIZATION (negotiable): - a: integer 1..5
-- b: -(1+rand(10))
-- c: integer 1..5
-- k: integer 0..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (k-b)/(2*a)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find where the slope of a quadratic is at least a given value by differentiating and solving a linear inequality.
+DESCRIPTION: The student sees f(x) = a·x^2 + b·x + c and is asked for which x the slope is at least k; the answer x ≥ (k - b)/(2a) is entered as the bound only in one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `a` is an integer 1 to 5; `b` an integer -10 to -1; `c` an integer 1 to 5; `k` an integer 0 to 9.
+ANSWER TESTS: `prt1` checks `ans1` against `ta` = (k - b)/(2a) with AlgEquiv; any equivalent exact value scores 1. Floats are refused.
+FEEDBACK: No specific mistakes are recognised. The worked solution differentiates, writes 2a·x + b ≥ k and solves for x.
+KEYWORDS: derivative, slope of a function, quadratic, linear inequality, increasing function, introductory calculus, first-year university
 
-KEYWORDS: derivative of a polynomial; slope of a function at a point; solving a linear inequality; rearranging to isolate x, derivative, slope, quadratic, inequality, greater than or equal, linear inequality, calculus, tangent slope, minimum x
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

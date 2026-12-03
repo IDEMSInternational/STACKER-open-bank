@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the upper limits k of a definite integral of a function involving a square-root term and a constant, so that the integral equals a given value, by solving a resulting quadratic.
-Kind of task: calculate
-What the course has taught: definite integrals; antiderivatives of 1/sqrt(x) and constants; evaluating integrals with a variable upper limit; squaring both sides of an equation and solving a quadratic; checking candidate solutions against the original equation.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-36-(Definite-integral---find-limit).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find all values of k, entered as a set, for which the definite integral from 0 to k of the given function equals the given constant.
-RANDOMIZATION (negotiable): - v: one of 1, 2, 3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer set(k1,k2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the upper limits k for which a definite integral with a square-root term equals a given value, by reducing the condition to a quadratic.
+DESCRIPTION: The student sees the integral from 0 to k of a/(2 sqrt(x)) - 1 set equal to a constant c and gives every value of k as a set in one algebraic box `ans1` (syntax hint of a two-element set). The integral is a sqrt(k) - k, so the equation a sqrt(k) - k = c has two positive solutions.
+STRUCTURE: One part, one PRT `prt1` with a single node.
+RANDOMIZATION: `v` picks one of three fixed cases: a = 3, c = 2 (k = 1 or 4); a = 3 sqrt(2), c = 4 (k = 2 or 8); a = 5, c = 6 (k = 4 or 9).
+ANSWER TESTS: `prt1` compares `ans1` with the set `ta1` of both values by AlgEquiv: full marks for the right set, 0 otherwise. Floats are forbidden.
+FEEDBACK: No feedback for particular mistakes (a single root, a list instead of a set). The worked solution finds the antiderivative, sets up the equation, isolates the root term, squares both sides and solves the quadratic (k - k1)(k - k2) = 0. Penalty 0.1.
+KEYWORDS: definite integral, variable upper limit, integral of 1/sqrt(x), solve for the limit of integration, squaring an equation, quadratic equation, set of solutions, first-year calculus, introductory university mathematics
 
-KEYWORDS: definite integrals; antiderivatives of 1/sqrt(x) and constants; evaluating integrals with a variable upper limit; squaring both sides of an equation and solving a quadratic; checking candidate solutions against the original equation., definite integral, find upper limit, square root integrand, solve for k, quadratic in k, set of solutions, integral equals constant
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

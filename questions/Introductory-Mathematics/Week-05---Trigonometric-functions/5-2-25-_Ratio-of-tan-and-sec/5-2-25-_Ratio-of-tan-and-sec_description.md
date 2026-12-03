@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify a quotient involving tan t and sec²t into a single tangent of a multiple of t, using the identity sec²t = 1 + tan²t and the double-angle formula for tan.
-Kind of task: calculate
-What the course has taught: Pythagorean identity linking sec and tan; double-angle formula for tan; simplifying trigonometric expressions to a single function.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-25-(Ratio-of-tan-and-sec).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the expression as tan(nt) for an integer n, entered as a single algebraic expression (answer: tan(2*t)).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer tan(2*t)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify 2tan t/(2 − sec²t) to tan 2t using sec²t = 1 + tan²t and the double-angle formula for tangent.
+DESCRIPTION: The student writes 2tan t/(2 − sec²t) as tan(nt) for an integer n and types it in one algebraic box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1` with one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ta1` is tan(2t), checked up to order (EqualComAss), so only that form earns the mark.
+FEEDBACK: No specific mistakes are recognised; any other answer, including an equivalent fraction in tan t, scores 0 with no message. Penalty 0.1. The worked solution rewrites the denominator as 1 − tan²t.
+KEYWORDS: tangent, secant, double-angle formula, tan 2t, Pythagorean identity, trigonometric identities, simplify, introductory mathematics, secondary school
 
-KEYWORDS: Pythagorean identity linking sec and tan; double-angle formula for tan; simplifying trigonometric expressions to a single function., tangent, secant, double angle, trigonometric identity, simplify ratio, tan 2t, sec squared, Week 05 trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

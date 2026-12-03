@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Typing a function of x as an algebraic expression, and checking that a differently written but equivalent answer is accepted.
-Kind of task: recall
-What the course has taught: algebraic expressions, function notation, sine function, powers and exponents, equivalent forms of an expression
-Source: Features/input-type-sample-questions/Algebraic_input_align_to_the_right.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Type the expression sin(x^2) into the box; any equivalent form is accepted.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer sin(x^2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Type sin(x^2) in an algebraic input whose text is right-aligned.
+DESCRIPTION: A sample of the algebraic input with the align:right option. The student types sin(x^2) into one algebraic box (`ans1`) whose contents are aligned to the right.
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Algebraic equivalence with `ta`, sin(x^2).
+FEEDBACK: None; no worked solution.
+KEYWORDS: algebraic input, input alignment, right-aligned input, sine, function notation, STACK input sample, STACK feature demo
 
-KEYWORDS: algebraic expressions, function notation, sine function, powers and exponents, equivalent forms of an expression, algebraic input, sin(x^2), equivalent expression, input box, align right, STACK sample, function of x, sine of x squared, AlgEquiv
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

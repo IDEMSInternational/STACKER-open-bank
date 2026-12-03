@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Spot a perfect-square trinomial in two variables and write it as the square of a binomial.
-Kind of task: factorise
-What the course has taught: perfect square trinomial; the square-of-a-sum identity; factorising quadratics in two variables; expanding a squared binomial; matching the square terms and the middle term
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-13.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter the trinomial x^2 + 8xy + 16y^2 as a single squared binomial, written in factored form.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor(x^2+8*x*y+16*y^2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise a perfect-square trinomial in two variables and write it as the square of a binomial.
+DESCRIPTION: The student sees x² + 8xy + 16y² and types its factorised form, (x + 4y)², into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is `ta` = (x + 4y)². FacForm with variable x gives 1 to an equivalent factored answer and 0 otherwise; the expanded expression scores 0 (a question test checks this).
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution splits the expression as square, twice product, square and concludes (x + 4y)². Penalty 0.1.
+KEYWORDS: factorising, perfect square trinomial, square of a binomial, two variables, algebra refresher, secondary school algebra
 
-KEYWORDS: perfect square trinomial; the square-of-a-sum identity; factorising quadratics in two variables; expanding a squared binomial; matching the square terms and the middle term, factorising, factorise, perfect square, square of a binomial, trinomial, two variables, algebra refresher, square of a sum
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

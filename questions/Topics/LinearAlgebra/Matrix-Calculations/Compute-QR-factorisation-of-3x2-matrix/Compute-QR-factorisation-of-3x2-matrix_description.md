@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Factorise a random 3×2 matrix of full column rank into an orthonormal-column matrix Q times an upper-triangular matrix R by Gram-Schmidt, then check the product returns the original matrix.
-Kind of task: construct an example
-What the course has taught: QR factorisation; Gram-Schmidt orthogonalisation; orthonormal columns; upper-triangular matrices; matrix multiplication; dot products and vector norms
-Source: Topics/LinearAlgebra/Matrix-Calculations/Compute-QR-factorisation-of-3x2-matrix.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Give the 3×2 matrix Q whose columns are orthonormal and whose first column is the normalised first column of A.
-(2) Give the 2×2 upper-triangular matrix R so that Q times R equals A. (may use the answer of part 1: follow-through)
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: varmatrix answer box; counts as right: has the property: triup(stu_R); right answer addcol(q1,q2)
-Part 2: varmatrix answer box; counts as right: has the property: triup(stu_R); right answer matrix([0,0],[0,0])
-FEEDBACK (negotiable): Marking: penalty 0.5; follow-through
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute a QR factorisation of a 3×2 matrix.
+DESCRIPTION: The student sees a 3×2 integer matrix A and enters Q and R in two variable-size matrix boxes (`stu_Q`, `stu_R`), with a hint on how to check: Q has orthonormal columns, R is upper triangular, QR = A.
+STRUCTURE: One response tree, `prt_QR`, judges Q and R together.
+RANDOMIZATION: Entries are drawn from -2, -1, 1, 2, then one random entry is set to 0.
+ANSWER TESTS: Full marks when R is upper triangular, Q has orthonormal columns and QR equals A; each failed property takes 1 off, so any failure leaves 0. Sign choices and a full 3×3 Q with a 3×2 R are therefore accepted.
+FEEDBACK: Each property reports whether it holds. There is no worked solution.
+KEYWORDS: QR factorisation, QR decomposition, Gram-Schmidt, orthonormal columns, upper triangular matrix, linear algebra, first-year university
 
-KEYWORDS: QR factorisation; Gram-Schmidt orthogonalisation; orthonormal columns; upper-triangular matrices; matrix multiplication; dot products and vector norms, QR factorisation; QR decomposition; Gram-Schmidt; orthonormal columns; upper triangular; 3x2 matrix; linear algebra; matrix calculations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Find the coefficients of a quadratic f(x) = ax² + bx + c so that a second-order Euler-type differential expression in f equals a given quadratic for all x, by matching coefficients.
-Kind of task: calculate
-What the course has taught: Derivatives of polynomials; second derivative; differential equations of Euler type; equating coefficients of polynomials; solving linear equations in three unknowns (here, triangular system).
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/PT-10-10-(ODE).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Find the coefficient a of x² in f(x), using the x² terms of the identity.
-(2) Find the coefficient b of x in f(x), using the x terms of the identity after a is known.
-(3) Find the constant term c of f(x), using the constant terms of the identity after b is known.
-RANDOMIZATION (negotiable): - a: integer -3..3, not 0
-- b: integer 1..3
-- c: integer 1..5, not b
-- alpha: integer -5..5, not 0
-- beta: integer 2..5, not 0, -a
-- gamma: integer 2..4, not 0, -beta, -2*(a+b)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer b
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficients of a quadratic f(x) = ax^2 + bx + c that satisfies a given Euler-type differential equation, by equating coefficients.
+DESCRIPTION: The student is given alpha x^2 f''(x) + beta x f'(x) + gamma f(x) equal to a quadratic in x and enters a, b and c in three algebraic boxes `ans1`, `ans2`, `ans3`, each with its own feedback. Substituting gives a triangular system: (2 alpha + 2 beta + gamma) a, (beta + gamma) b and gamma c equal the given coefficients.
+STRUCTURE: Three parts with their own PRTs (`prt1`, `prt2`, `prt3`); each coefficient is found from its own equation.
+RANDOMIZATION: `a` from -3 to 3 (not 0), `b` from 1 to 3, `c` from 1 to 5 (not `b`), `alpha` from -5 to 5 (not 0), `beta` from 2 to 5 (not -a), `gamma` from 2 to 4 (not -beta or -2(a+b)); the right-hand side is built from these.
+ANSWER TESTS: AlgEquiv of each box with the drawn coefficient. All words are forbidden, so only numbers are accepted.
+FEEDBACK: Right or wrong for each box. The worked solution differentiates, collects coefficients, sets up the three equations and divides through. Penalty 0.1.
+KEYWORDS: differential equation, Euler equation, polynomial solution, equating coefficients, second derivative, quadratic, undetermined coefficients, first-year calculus, introductory university mathematics
 
-KEYWORDS: Derivatives of polynomials; second derivative; differential equations of Euler type; equating coefficients of polynomials; solving linear equations in three unknowns (here, triangular system)., Euler differential equation; quadratic function; equating coefficients; second derivative; polynomial identity; find constants; ODE; calculus concepts; week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

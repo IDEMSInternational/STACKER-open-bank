@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate the logarithm of a difference of two exponentials with respect to the variable, applying the chain rule to a nested function.
-Kind of task: calculate
-What the course has taught: chain rule; derivative of natural logarithm; derivative of exponential functions; simplifying the resulting expression
-Source: Calculus-Refresher/CR_Diff_06/CR-Diff-06-chain-3-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the log of a difference of two exponentials with respect to the variable
-RANDOMIZATION (negotiable): - rdm1: integer 2..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/diff(pp,v)`, scores 0, hint: Your result is off by a factor: you divided by the derivative of the inner function when you should have multiplied by it. Work out the outer derivative (of ln) first, then multiply by the derivative of the inner expression.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate the logarithm of a difference of two exponentials with the chain rule.
+DESCRIPTION: The student differentiates log(e^(a x) - e^(-a x)) with respect to x and types the derivative in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result`.
+RANDOMIZATION: a = `rdm1` is an integer from 2 to 8.
+ANSWER TESTS: The answer a(e^(a x) + e^(-a x))/(e^(a x) - e^(-a x)) is checked with the Diff answer test (variable x); any equivalent form is accepted.
+FEEDBACK: Giving 1/(e^(a x) - e^(-a x)) alone, without the inner derivative, scores 0 with the chain-rule reminder that dg/dx is missing; other wrong answers score 0 silently. The worked solution sets g as the difference of exponentials and multiplies 1/g by dg/dx. Penalty 0.1.
+KEYWORDS: chain rule, logarithm, exponential functions, derivative of ln, composite function, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; derivative of natural logarithm; derivative of exponential functions; simplifying the resulting expression, chain rule, composite function, logarithm of exponentials, natural log derivative, differentiate ln of exponential difference, calculus refresher, nested function derivative
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Simplify a product of two square roots of whole numbers by combining them under one root, pulling out square factors, and leaving a surd with a squarefree part.
-Kind of task: calculate
-What the course has taught: square roots of products; prime factorisation of whole numbers; taking even powers of primes out of a square root; simplifying surds; squarefree numbers; equivalence of algebraic forms
-Source: Algebra-Refresher/02-Factorisation-of-whole-numbers/AlgMap-2-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the product of the two square roots in the form a times the square root of b, with b squarefree.
-RANDOMIZATION (negotiable): - a: 2^(rand(1)+1)*3^(rand(2))*5^(rand(2))
-- b: 2^(rand(1)+1)*3^(rand(2))*5^(rand(2))*7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ratsimp(rootscontract(radcan(sqrt(a)*sqrt(b))))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises simplifying a product of two square roots into the form k times the square root of a squarefree number.
+DESCRIPTION: The student sees the product of the square roots of two whole numbers and enters it simplified as a whole number times a square root with no square factor left inside, in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1`.
+RANDOMIZATION: `a` is 2 times 3 to the power 0 or 1 times 5 to the power 0 or 1. `b` is the same kind of number times 7. The factor 2 is fixed in both, because rand(1) is always 0, so the product always has a square factor 4.
+ANSWER TESTS: The answer `ta` is the simplified surd, for example 2*sqrt(21). Node 0 uses EqualComAss with simplification off, so the coefficient and the surd must be written in that form.
+FEEDBACK: An answer equal in value but in another form (the original product, or a single unsimplified root) gets 0 and a message that it is not written in the required form. Other wrong answers get 0 silently. The worked solution combines the roots, factors the product into primes and takes even powers outside. Penalty 0.1.
+KEYWORDS: surds, simplifying square roots, product of square roots, squarefree, prime factorisation, radicals, algebra refresher, secondary school, university bridging
 
-KEYWORDS: square roots of products; prime factorisation of whole numbers; taking even powers of primes out of a square root; simplifying surds; squarefree numbers; equivalence of algebraic forms, rationalise surd; simplify surd; product of square roots; square root of product; factorise into primes; squarefree; surds; simplify radical
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

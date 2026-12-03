@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Divide a cubic polynomial by a quadratic with no scaffolding, writing the result as a polynomial plus a proper fraction.
-Kind of task: calculate
-What the course has taught: polynomial long division; remainder theorem; partial fractions as a check; algebraic equivalence of rational expressions; degree of polynomials
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-15-(Division-cubic-over-quadratic-no-scaffolding).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the quotient plus remainder over the divisor, as an expression in x, for the given cubic divided by the given quadratic (any equivalent form is accepted).
-RANDOMIZATION (negotiable): - coeffsP: makelist(rand_with_prohib(-7,7,[0]),k,4)
-- Q: x^2+rand_with_prohib(-2,2,[0])*x+rand_with_prohib(-2,2,[0])
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ansBits[1]+ansBits[2]/Q
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a cubic by a quadratic without scaffolding and write the result as quotient plus proper fraction.
+DESCRIPTION: The student sees a cubic over a monic quadratic Q and types the result as quotient + remainder/Q into one algebraic box (`ans1`), with a syntax hint.
+STRUCTURE: One part, one input, one PRT (`prt1`): an equivalence check, then a form check.
+RANDOMIZATION: The cubic has leading coefficient 2, 3 or 4, no constant term, and nonzero x and x^2 coefficients from -7 to 7 (`coeffsP`); `Q` is x^2+bx+c with b and c nonzero from -2 to 2.
+ANSWER TESTS: Node 0 compares `ans1` with `ta3` by AlgEquiv (wrong value scores 0); node 1 checks that `ans1` minus `fracpart` is a polynomial in x for the full mark.
+FEEDBACK: An equivalent answer not in the required form, such as the original fraction, scores 0 with a not-in-the-correct-form message; penalty 0.1. The worked solution shows the numerator as Q times quotient plus remainder and the final form.
+KEYWORDS: polynomial long division, quotient and remainder, proper fraction, rational functions, algebraic fractions, algebra, introductory university mathematics
 
-KEYWORDS: polynomial long division; remainder theorem; partial fractions as a check; algebraic equivalence of rational expressions; degree of polynomials, polynomial division; cubic over quadratic; long division; quotient and remainder; rational function; improper fraction; algebraic division; Week 02 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

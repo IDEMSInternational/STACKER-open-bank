@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrating cosine of a scaled variable, cos(ax), with respect to x, which tests whether the reciprocal factor 1/a is carried into the antiderivative.
-Kind of task: calculate
-What the course has taught: indefinite integral; antiderivative of cos; chain rule for linear substitution; constant of integration; differentiation to check an antiderivative
-Source: Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-l.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of cos(ax) with respect to x, where a is a nonzero integer, plus a constant.
-RANDOMIZATION (negotiable): - rdm: -2-rand(7)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer ta1: int(p,v)+c
-FEEDBACK (negotiable): mistake `rdm*p`, scores 0, hint: Hint: you have dropped the factor 1/a in front of the sine; the chain rule for cos(ax) divides by a, so differentiate your answer and check you get the integrand back.; mistake `q`, scores 0, hint: Hint: you have integrated cos(x) rather than cos(ax); the scale factor a inside the cosine has been lost, so restore it before integrating.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate cos(ax) for a whole-number multiple, keeping the factor 1/a, and add a constant.
+DESCRIPTION: One part. The student integrates the cosine of a multiple of x with respect to x and types an antiderivative with a constant c in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The multiple a (`rdm`) is drawn from -2 to -8.
+ANSWER TESTS: Node 0 uses the Int test against `ta1`, the integral of `p` plus c, with respect to x; any correct antiderivative with an arbitrary constant scores 1, while a missing constant fails.
+FEEDBACK: Two nodes score 0 with a hint: an answer whose derivative is a times `p` (1/a missing); an answer whose derivative is cos x, held in `q` (the multiple dropped). The worked solution writes cos(ax) with the negative multiple and divides by a.
+KEYWORDS: indefinite integral, integral of cosine, cos(ax), linear substitution, reverse chain rule, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral; antiderivative of cos; chain rule for linear substitution; constant of integration; differentiation to check an antiderivative, integrate cosine; integral of cos(ax); indefinite integral; antiderivative; trigonometric integral; linear substitution; constant of integration; reciprocal coefficient
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

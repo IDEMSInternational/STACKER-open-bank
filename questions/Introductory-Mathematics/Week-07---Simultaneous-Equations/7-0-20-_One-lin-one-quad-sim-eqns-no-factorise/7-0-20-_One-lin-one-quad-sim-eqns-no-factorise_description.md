@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Solve a pair of simultaneous equations where one is a quadratic in x and the other is linear, by equating the expressions for y and solving the resulting quadratic without factorising.
-Kind of task: calculate
-What the course has taught: simultaneous equations; substitution method; rearranging to standard quadratic form; solving quadratics with the formula (no factorising); substituting back to find the matching y values
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-20-(One-lin-one-quad-sim-eqns-no-factorise).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find all pairs (x, y) satisfying both equations, entered as a list of lists such as [[x=..,y=..],[x=..,y=..]].
-RANDOMIZATION (negotiable): - a1: integer 1..5
-- a2: integer 1..5
-- a3: integer 1..5
-- b1: integer 1..5
-- b2: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a quadratic and a linear equation simultaneously when the resulting quadratic needs the formula rather than factorising.
+DESCRIPTION: The student sees y = a1 x^2 + a2 x + a3 and y = b1 x + b2 and enters all solution pairs as a list of lists such as [[x=..,y=..],[x=..,y=..]] in one algebraic box `ans1`.
+STRUCTURE: Single part, single box, one-node tree `prt1`.
+RANDOMIZATION: `a1`, `a2`, `a3`, `b1` are integers from 1 to 5 and `b2` from 1 to 10; nothing checks the discriminant of a1 x^2 + (a2 - b1) x + (a3 - b2).
+ANSWER TESTS: The set of the student's pairs against the set from `ta1` (Maxima's solve) by algebraic equivalence; a list is required and decimals are refused.
+FEEDBACK: Right or wrong only. The worked solution equates the two expressions for y and states the answer, without the formula steps. Penalty 0.1.
+KEYWORDS: simultaneous equations, one linear one quadratic, quadratic formula, intersection of line and parabola, surds, introductory algebra
 
-KEYWORDS: simultaneous equations; substitution method; rearranging to standard quadratic form; solving quadratics with the formula (no factorising); substituting back to find the matching y values, simultaneous equations, quadratic and linear, substitution, quadratic formula, no factorise, one linear one quadratic, intersection of parabola and line, solve for x and y
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

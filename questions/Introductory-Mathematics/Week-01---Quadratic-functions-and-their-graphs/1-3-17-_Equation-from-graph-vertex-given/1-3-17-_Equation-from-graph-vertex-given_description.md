@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the equation of a parabola from its graph, given the turning point, by writing it in vertex form and using one more point to find the leading coefficient.
-Kind of task: calculate
-What the course has taught: vertex form of a quadratic, completing the square, turning point of a parabola, reading coordinates from a graph, solving a linear equation for the leading coefficient, sign of the leading coefficient and whether the parabola opens up or down
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-3-17-(Equation-from-graph-vertex-given).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the equation of the parabola shown in the graph as an algebraic expression for y in x.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer -(x +4)^2 -3
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the equation of a parabola from its graph, given its turning point and one other point, using vertex form.
+DESCRIPTION: The student sees a static image of a downward parabola with its turning point and its y-intercept (0, -19) marked, and types y = ... into one algebraic box (`ans1`). The expected answer is -(x+4)^2-3.
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = -(x+4)^2-3 with AlgEquiv, so the expanded form -x^2-8x-19 is also full marks.
+FEEDBACK: No targeted feedback on mistakes. The worked solution writes y = a(x+4)^2-3, substitutes the point (0, -19) to get 16a = -16, so a = -1.
+KEYWORDS: parabola from graph, turning point, vertex, vertex form, completing the square, leading coefficient, quadratic functions, introductory university mathematics
 
-KEYWORDS: vertex form of a quadratic, completing the square, turning point of a parabola, reading coordinates from a graph, solving a linear equation for the leading coefficient, sign of the leading coefficient and whether the parabola opens up or down, parabola equation from graph, turning point, vertex form, completing the square, quadratic from vertex, leading coefficient, sign of a, Week 01 quadratic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

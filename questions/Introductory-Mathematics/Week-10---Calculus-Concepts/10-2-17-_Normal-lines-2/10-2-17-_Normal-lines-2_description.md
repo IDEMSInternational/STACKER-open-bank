@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the equation of the line perpendicular to a curve at a given point, using the point's height and the slope of the curve there, and write it as a function of x.
-Kind of task: calculate
-What the course has taught: derivative as gradient of tangent; gradient of a perpendicular line as negative reciprocal; point-slope form of a line; substituting a point to find the intercept
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-17-(Normal-lines-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation of the normal line as y = (expression in x), with the slope taken as the negative reciprocal of the derivative and the intercept fixed by the known point.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 2..15, not a
-- cc: integer -5..5, not 0, a, b
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer mm*x+AA
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of the normal line at a point, using the negative reciprocal of the derivative as its gradient.
+DESCRIPTION: The student is given f(x0) and f'(x0) and enters the normal line as y = (expression in x) in one algebraic box `ans1`. One part. A copy of 10.2.16.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `aa` is an integer 1 to 5; `bb` an integer 2 to 15; `cc` an integer -5 to 5, not 0; `mm` = -1/cc.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = mm·x + (bb - mm·aa) with AlgEquiv; any equivalent expression scores 1.
+FEEDBACK: No specific mistakes are recognised. The worked solution takes the gradient -1/f'(x0) and finds the intercept from the known point.
+KEYWORDS: normal line, perpendicular gradient, negative reciprocal, equation of a line, introductory calculus, first-year university
 
-KEYWORDS: derivative as gradient of tangent; gradient of a perpendicular line as negative reciprocal; point-slope form of a line; substituting a point to find the intercept, normal line, perpendicular to curve, negative reciprocal gradient, tangent gradient, point-slope equation, find line equation, derivative at a point, calculus week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

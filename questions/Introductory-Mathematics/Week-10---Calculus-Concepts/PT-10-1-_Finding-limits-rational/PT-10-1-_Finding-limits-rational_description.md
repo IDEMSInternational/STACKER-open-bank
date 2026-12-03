@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the limit as x approaches 0 of a rational function whose numerator and denominator both vanish at 0, by cancelling the common factor x and substituting.
-Kind of task: calculate
-What the course has taught: limits of rational functions; cancelling common factors; direct substitution after simplification; limit laws for linear functions
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/PT-10-1-(Finding-limits-rational).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of the limit of f(x) as x tends to 0, as a simple fraction in terms of the constants.
-RANDOMIZATION (negotiable): - aa: integer 5..14
-- bb: integer 1..10
-- cc: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa/cc
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the limit at 0 of a rational function of the form 0/0 by cancelling the common factor x.
+DESCRIPTION: The student is given f(x) = (aa x + bb x^2)/(cc x) and enters its limit as x tends to 0 in one algebraic box `ans1`.
+STRUCTURE: One part, PRT `prt1` with a single node.
+RANDOMIZATION: `aa` from 5 to 14, `bb` from 1 to 10, `cc` from 1 to 10, all integers.
+ANSWER TESTS: AlgEquiv of `ans1` with aa/cc. Floats are forbidden, so the answer is an exact fraction.
+FEEDBACK: Right or wrong only. The worked solution explains that x = 0 cannot be substituted, cancels x to get aa/cc + (bb/cc) x, and takes the limit. Penalty 0.1.
+KEYWORDS: limit, limit at zero, rational function, indeterminate form 0/0, removable discontinuity, cancelling a common factor, first-year calculus, introductory university mathematics
 
-KEYWORDS: limits of rational functions; cancelling common factors; direct substitution after simplification; limit laws for linear functions, limit, limit at zero, rational function, removable discontinuity, cancel common factor, 0/0 form, direct substitution, calculus, week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Expand (1 − x) to a power between 5 and 9 and (1 + a x²) to a power between 10 and 14 as truncated series up to x⁴, then multiply them, check the product's first terms, and find the next term.
-Kind of task: calculate
-What the course has taught: binomial theorem for a positive integer power; truncating series at a given power; multiplying truncated polynomials and collecting like terms; handling negative and squared variable terms
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/PT-9-8-(Expand-up-to-nth-term).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Expand (1 − x) raised to a power between 5 and 9, up to the term in x⁴.; Expand (1 + a x²) raised to a power between 10 and 14, up to the term in x⁴, where a is 2 or 3. (answer boxes: ans1, ans2)
-(2) Multiply the two expansions, show the product starts with the given terms up to x², and give the next term, in x³.
-RANDOMIZATION (negotiable): - a: one of 2, 3
-- n1: integer 5..9
-- n2: integer 10..14
-ANSWER TESTS (negotiable): Part 1, box ans1: algebraic answer box; counts as right: any equivalent form; right answer taytorat(taylor(p1,ev(v),0,k))
-Part 1, box ans2: algebraic answer box; counts as right: any equivalent form; right answer taytorat(taylor(p2,ev(v),0,k))
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer taytorat(taylor(p3,ev(v),0,3)-p3_s)
-FEEDBACK (negotiable): Part 1: box ans1: mistake `0`, scores 0, hint: Your expression is zero, which cannot be right: the first term of the expansion is 1, so check the constant term from the binomial theorem.; box ans1: mistake `length(nz1)`, scores 0.25, hint: Part (a) first bracket: the coefficients of some powers of x are wrong. Recheck each binomial coefficient and the sign (−x)^r for each power.; box ans2: mistake `0`, scores 0, hint: Your expression is zero, which cannot be right: the first term of the expansion is 1, so check the constant term from the binomial theorem.; box ans2: mistake `length(nz2)`, scores 0.25, hint: Part (a) second bracket: the coefficients of some powers of x are wrong. Recheck each binomial coefficient and the factor (a x²)^r, remembering that a is squared or cubed too.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand two binomials up to the x^4 term and multiply the truncated expansions to find the x^3 term of the product.
+DESCRIPTION: Part (a): expand (1-x)^n1 and (1+a x^2)^n2 up to the term in x^4, each in its own algebraic box (`ans1`, `ans2`). Part (b): the first terms of the product up to x^2 are shown and the student enters the next term, in x^3, in `ans3`.
+STRUCTURE: Three inputs, each with its own PRT (`prt1`, `prt2`, `prt3`) placed next to it. Part (b) builds on (a) but is marked on its own.
+RANDOMIZATION: `a` is 2 or 3; `n1` is an integer from 5 to 9; `n2` from 10 to 14; `k` is fixed at 4.
+ANSWER TESTS: `ans1` equivalent to `ta1`, the degree-4 Taylor polynomial of `p1`; `ans2` equivalent to `ta2`, three terms up to x^4; `ans3` equivalent to `ta3`, the x^3 coefficient of the product times x^3. The word binomial is forbidden in the (a) boxes.
+FEEDBACK: In `prt1` and `prt2` a wrong answer is compared coefficient by coefficient up to x^4: if all match (extra higher terms) it asks whether there are too many terms, score 0; if one or two coefficients differ it names those powers and gives 0.25; three or more wrong scores 0 without comment. `prt3` is right or wrong only. The worked solution expands both brackets by the binomial theorem, then multiplies them, dropping terms of degree 4 or more.
+KEYWORDS: binomial theorem, binomial expansion, truncated expansion, product of expansions, coefficient of x^3, polynomials, introductory university mathematics, A-level further mathematics
 
-KEYWORDS: binomial theorem for a positive integer power; truncating series at a given power; multiplying truncated polynomials and collecting like terms; handling negative and squared variable terms, binomial theorem, binomial expansion, series expansion, truncated expansion, up to x^4, product of expansions, next term, collecting terms, negative power of x, integer power
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

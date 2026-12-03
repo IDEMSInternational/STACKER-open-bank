@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Decide whether a linear recurrence u_{n+1} = a·u_n + b has a limit when the multiplier a is greater than 1, and type "none" if it does not.
-Kind of task: classify
-What the course has taught: Recurrence relations of the form u_{n+1} = a·u_n + b; convergence of geometric-type sequences; the condition -1 < a < 1 for a limit to exist; limits of sequences.
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-3-6-(Does-limit-exist-limit-from-recurrence-relation-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the limit of the sequence, or type "none" if the limit does not exist (the multiplier is above 1, so it diverges).
-RANDOMIZATION (negotiable): - aa: 1/100*(100+rand(98))
-- bb: integer 1..50
-- Cases: a > 1 (the multiplier lies outside (-1, 1), so no limit exists)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer none
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise that a sequence given by u_{n+1} = a u_n + b with a at least 1 has no limit.
+DESCRIPTION: The student sees the recurrence with numbers and enters the limit in `ans1`, or none if there is no limit; here the answer is always none. One part.
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: `aa` is a fraction k/100 with k from 100 to 197, so from 1 to 1.97; `bb` is 1 to 50.
+ANSWER TESTS: `ans1` must be the word none (algebraic equivalence with `ta1`).
+FEEDBACK: No mistake-specific feedback. The worked solution recalls the condition -1 < a < 1 and says it fails here.
+KEYWORDS: recurrence relation, linear recurrence, limit of a sequence, does the limit exist, divergent sequence, convergence condition, sequences and series, introductory university mathematics
 
-KEYWORDS: Recurrence relations of the form u_{n+1} = a·u_n + b; convergence of geometric-type sequences; the condition -1 < a < 1 for a limit to exist; limits of sequences., recurrence relation, limit of sequence, does limit exist, linear recurrence, geometric sequence, convergence, divergence, first-order recurrence, arithmetic and geometric sequences
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

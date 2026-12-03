@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rewrite a power a^x as e^(x ln a) using logarithm laws, then integrate the exponential to find an indefinite integral with a constant of integration.
-Kind of task: calculate
-What the course has taught: laws of logarithms; rewriting exponentials with base e; integrating exponential functions; indefinite integration and the constant of integration
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-06.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: indefinite integral of a^x with respect to x, plus a constant
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rewrite a^x as e^(x ln a) using logarithm laws and integrate it.
+DESCRIPTION: The student is told to show, by taking natural logarithms, that a^x equals e^(x ln a), and then to find the integral of a^x with respect to x. One algebraic box (`ans1`) takes the antiderivative with a constant; the base a stays a letter.
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node; the rewriting step is not marked separately.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Int test with respect to x against int(`p`,`v`)+c, that is a^x/ln(a) plus a constant; any form differing by a constant is accepted, and an answer without a constant is marked wrong.
+FEEDBACK: No answer-specific feedback beyond the Int test's messages. The worked solution uses e^(ln y) = y and ln(y^k) = k ln y to rewrite the integrand, then gives the antiderivative.
+KEYWORDS: integral of a^x, exponential with base a, natural logarithm, laws of logarithms, e^(x ln a), indefinite integral, constant of integration, calculus refresher, first-year university
 
-KEYWORDS: laws of logarithms; rewriting exponentials with base e; integrating exponential functions; indefinite integration and the constant of integration, integrate a^x; exponential base a; natural logarithm rewrite; e^(x ln a); indefinite integral exponential; constant of integration; logarithm laws
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

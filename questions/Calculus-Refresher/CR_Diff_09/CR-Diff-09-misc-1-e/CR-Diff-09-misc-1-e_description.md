@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate an exponential whose exponent is a sum of a negative power and a scaled exponential, with respect to the variable, by applying the composite-function rule.
-Kind of task: calculate
-What the course has taught: chain rule; derivative of the exponential function; differentiating powers of a variable; differentiating a sum of terms; product of a constant and an exponential
-Source: Calculus-Refresher/CR_Diff_09/CR-Diff-09-misc-1-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the derivative with respect to v of e raised to an expression built from a power of v and an exponential of v, entered as an algebraic expression.
-RANDOMIZATION (negotiable): - rdm: -1-rand(4)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/diff(pp,v)`, scores 0, hint: Dividing by the derivative of the inner exponent is wrong; multiply the exponential by the inner derivative instead.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate e raised to a sum of a power of x and a multiple of e^x with the chain rule.
+DESCRIPTION: The student finds d/dx of exp(x^n - n e^x) and types the derivative in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result`.
+RANDOMIZATION: `rdm` is an integer from -4 to -1; the exponent is x^n - n e^x with n = -`rdm`, so n runs from 1 to 4.
+ANSWER TESTS: The answer (n x^(n-1) - n e^x) e^(x^n - n e^x) is checked with the Diff answer test (variable x); any equivalent form is accepted.
+FEEDBACK: Giving the exponential unchanged, without the inner derivative, scores 0 with a chain-rule reminder and the fact sheet; other wrong answers score 0 silently. The worked solution sets g as the exponent and multiplies e^g by dg/dx. Penalty 0.1.
+KEYWORDS: chain rule, exponential function, composite function, derivative of e^x, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; derivative of the exponential function; differentiating powers of a variable; differentiating a sum of terms; product of a constant and an exponential, chain rule, exponential function, derivative, differentiation, composite function, e to the power, miscellaneous differentiation, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

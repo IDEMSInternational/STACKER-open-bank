@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Factorise a difference of two squares whose bases are sums sharing a common term, by spotting the pattern and substituting.
-Kind of task: calculate
-What the course has taught: difference of two squares; substitution of expressions for variables; expanding and collecting like terms; full factorisation of algebraic expressions
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-17.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise (a+b)^2 - (a+c)^2 fully into a product of brackets.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((a+b)^2-(a+c)^2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a difference of two squares whose terms are themselves binomials.
+DESCRIPTION: The student sees (a + b)² − (a + c)² and types its factorised form, (2a + b + c)(b − c), into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the expression. FacForm with variable a gives 1 to an equivalent factored answer and 0 otherwise; the unchanged expression scores 0.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution substitutes u = a + b and v = a + c, factorises u² − v² and simplifies each bracket. Penalty 0.1.
+KEYWORDS: factorising, difference of two squares, substitution, three variables, algebra refresher, secondary school algebra
 
-KEYWORDS: difference of two squares; substitution of expressions for variables; expanding and collecting like terms; full factorisation of algebraic expressions, factorise, factorising, difference of two squares, substitution, algebra refresher, (a+b)^2-(a+c)^2, factored form
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

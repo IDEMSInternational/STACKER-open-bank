@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Compare the total earned from compound interest with the total from simple interest over a long period, and find the gap to the nearest pound.
-Kind of task: calculate
-What the course has taught: simple interest (P(1+rt)); compound interest (P(1+r)^t); rounding to the nearest pound; difference of two amounts; exponential growth
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-4-7-(Compound-beats-simple-interest).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: How much more money is earned using compound rather than simple interest after the given years, to the nearest pound?
-RANDOMIZATION (negotiable): - PP: 100+rand([100,200,300,400,500])
-- tt: integer 20..39
-- ii: one of 0.05, 0.1, 0.03, 0.01, 0.02
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer comp-simp
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student compares compound and simple interest on the same investment and finds how much more compound interest earns.
+DESCRIPTION: One part. For P pounds at a yearly rate i over t years, the student enters, to the nearest pound, the compound balance minus the simple balance in one algebraic box (`ans1`, decimals refused).
+STRUCTURE: A single box marked by `prt1`; the key combines two computed balances.
+RANDOMIZATION: `PP` is 200 to 600 in steps of 100, `tt` an integer 20 to 39, `ii` one of 0.01, 0.02, 0.03, 0.05, 0.1. `comp` and `simp` are the rounded balances and `ta1` = `comp` - `simp`.
+ANSWER TESTS: `prt1` compares with `ta1` using the default test (algebraic equivalence); only the exact difference scores 1.
+FEEDBACK: No feedback for wrong answers. The worked solution computes both balances and subtracts.
+KEYWORDS: compound interest, simple interest, comparison, exponential versus linear growth, financial mathematics, rounding, introductory university mathematics
 
-KEYWORDS: simple interest (P(1+rt)); compound interest (P(1+r)^t); rounding to the nearest pound; difference of two amounts; exponential growth, compound interest, simple interest, difference, investment, exponential growth, finance, Week 04, logarithms, percentage growth, money earned
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

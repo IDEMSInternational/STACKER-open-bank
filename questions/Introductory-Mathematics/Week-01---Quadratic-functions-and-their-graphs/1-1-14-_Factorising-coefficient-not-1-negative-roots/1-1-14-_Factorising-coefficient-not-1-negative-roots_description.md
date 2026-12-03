@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic whose leading coefficient is not 1 and whose roots are negative, then solve it by the null factor law.
-Kind of task: calculate
-What the course has taught: Expanding a product of two linear brackets; factorising a quadratic with leading coefficient not equal to 1; the null factor law; solving a quadratic equation from its factors; equivalent algebraic forms.
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-1-14-(Factorising-coefficient-not-1-negative-roots).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the quadratic as a product of two brackets, each linear in x, equal to the expanded expression.
-(2) Enter the solutions of the quadratic as a list, giving a repeated root twice if there is one.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 1..5
-- cc: integer 1..5
-- dd: integer 1..5
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (cc*x + aa)*(dd*x+ bb)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer [-aa/cc,-bb/dd]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student factorises a quadratic with leading coefficient other than 1 and negative roots, then solves it by the null factor law.
+DESCRIPTION: The student sees an expanded quadratic, enters its factorisation in `ans1` (followed by a printed "= 0") and the list of solutions in `ans2`. Two parts.
+STRUCTURE: Two parts with trees `prt1` and `prt2`, marked independently.
+RANDOMIZATION: `aa`, `bb`, `cc`, `dd` are integers 1 to 5; `fact` = (`cc` x + `aa`)(`dd` x + `bb`), so both roots are negative fractions.
+ANSWER TESTS: `prt1`: `ans1` algebraically equivalent to `fact`. `prt2`: set of `ans2` equal to set of `ta2` = [-`aa`/`cc`, -`bb`/`dd`]. 1 mark each.
+FEEDBACK: Right or wrong only. The worked solution explains the product-and-sum search and states the factors and roots.
+KEYWORDS: factorising quadratics, leading coefficient not 1, negative roots, null factor law, solving quadratic equations, algebra, introductory university mathematics
 
-KEYWORDS: Expanding a product of two linear brackets; factorising a quadratic with leading coefficient not equal to 1; the null factor law; solving a quadratic equation from its factors; equivalent algebraic forms., factorising quadratic, coefficient not 1, negative roots, null factor law, solve quadratic, factorise by inspection, quadratic equation, introductory algebra, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

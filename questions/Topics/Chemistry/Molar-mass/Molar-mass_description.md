@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Calculate the molar mass of a compound from its formula by summing the atomic masses of its elements, weighted by atom counts, and give the result with units.
-Kind of task: calculate
-What the course has taught: molar mass; relative atomic mass from the periodic table; summing atomic masses by atom count; significant figures; units of g mol⁻¹
-Source: Topics/Chemistry/Molar-mass.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the molar mass of the displayed compound in g mol⁻¹, to 3 to 6 significant figures.
-RANDOMIZATION (negotiable): - CL: rand(CLL)
-ANSWER TESTS (negotiable): units answer box; counts as right: other: STACK's Units test; right answer stackunits(dispsf(apply("+",map(lambda([ex],second(ex)*chem_data(first(ex),"AtomicMass")), CL)),3), chem_units("AtomicMass"))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Calculate the molar mass of a compound from its formula by summing atomic masses weighted by atom counts, with units.
+DESCRIPTION: A chemistry demonstration of STACK's units input and its chemical data: the student is shown a formula (water, carbon dioxide or calcium carbonate), typeset with mhchem, and enters its molar mass with units in one units box `ans1`.
+STRUCTURE: One part, one input, one PRT `prt1`.
+RANDOMIZATION: `CL` is one of three compounds (H2O, CO2, CaCO3); the formula string `CN`, the key `ta1` and the table of atomic masses `tt` follow from it.
+ANSWER TESTS: STACK's Units test against `ta1` with option 3 (three significant figures): 1 or 0. `ta1` is the sum of atom counts times atomic masses from STACK's chemistry data, rounded to 3 significant figures, in g/mol. The input requires between 3 and 6 significant figures and accepts negative powers in units.
+FEEDBACK: No node messages beyond the test's own. The worked solution gives the general formula, a table of the atomic masses used, and the sum written out term by term with a castext loop.
+KEYWORDS: molar mass, relative atomic mass, chemical formula, units, significant figures, g/mol, chemistry, STACK units input
 
-KEYWORDS: molar mass; relative atomic mass from the periodic table; summing atomic masses by atom count; significant figures; units of g mol⁻¹, molar mass, relative atomic mass, chemical formula, calculate molar mass, periodic table, g/mol, CO2, CaCO3, water, sum of atomic masses
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

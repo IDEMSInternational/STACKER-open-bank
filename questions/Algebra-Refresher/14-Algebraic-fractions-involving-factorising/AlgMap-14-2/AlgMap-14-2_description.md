@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Reduce a rational expression in one variable to lowest terms by factorising the numerator and denominator and cancelling common factors, where the denominator is a quadratic that does not factor cleanly over the integers.
-Kind of task: calculate
-What the course has taught: factorising quadratics and taking out common factors; cancelling common factors in algebraic fractions; lowest terms; recognising when a quadratic denominator has no further rational factorisation; expanding and checking equivalence of rational expressions.
-Source: Algebra-Refresher/14-Algebraic-fractions-involving-factorising/AlgMap-14-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the fraction in lowest terms, as a single factorised expression in the variable.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- f: integer 2..3
-- v21: (rand(5)+1)*f
-- v22: (rand(5)+1)*f
-- v11: (rand(5)+1)*f
-- k1: (rand(3)+1)*f
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer factor(n/d)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Reduce a rational expression to lowest terms by factorising numerator and denominator and cancelling common constants.
+DESCRIPTION: The student sees a fraction (p·v² − q·v)/(r·v² + s) with even or multiple-of-3 coefficients and types it in lowest terms into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, a three-node tree: equivalence, then single fraction, then lowest terms.
+RANDOMIZATION: `v` is one of x, y, z, t; `f` is 2 or 3; `v21`, `v22` and `v11` are 1 to 5 times `f`; `k1` is 1 to 3 times `f`. The numerator is `v21`v² − `v11`v and the denominator `v22`v² + `k1`.
+ANSWER TESTS: The answer is `ta`, the factored reduced fraction; `ta2` is the same fraction multiplied out. Node 0 checks equivalence with `ta` (no test name is shown, so it appears to be the default algebraic equivalence); node 1 checks SingleFrac; node 2 gives 1 when the gcd of numerator and denominator is 1.
+FEEDBACK: No message of its own on any branch: an unreduced, non-equivalent or not-single-fraction answer scores 0 with only the automatic messages of the tests. The worked solution factorises both parts and cancels the constants. Penalty 0.1.
+KEYWORDS: algebraic fractions, rational expressions, lowest terms, cancelling common factors, factorising, algebra refresher, secondary school algebra
 
-KEYWORDS: factorising quadratics and taking out common factors; cancelling common factors in algebraic fractions; lowest terms; recognising when a quadratic denominator has no further rational factorisation; expanding and checking equivalence of rational expressions., algebraic fractions; lowest terms; simplify rational expression; cancel common factor; factorise numerator and denominator; reduce fraction; polynomial in one variable; quadratic denominator
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

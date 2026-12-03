@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the speed of an object moving around a quarter of a circular track, using speed as distance over time with the arc length of a quarter circle.
-Kind of task: calculate
-What the course has taught: arc length of a circle; quarter of a circumference; speed as distance divided by time; rounding to the nearest whole number
-Source: Introductory-Mathematics/Week-06---The-Circle/6-4-7-(Find-speed-and-acceleration).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the speed of the runner in metres per second, rounded to the nearest whole number
-RANDOMIZATION (negotiable): - mm: integer 90..109
-- rr: integer 10..19
-- tt: integer 2..16
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(vv)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the speed of a runner who covers a quarter of a circular track in a given time.
+DESCRIPTION: The student is given the runner's mass, the track radius (m) and the time (s) for a quarter lap, and enters the speed in m/s rounded to the nearest whole number in one algebraic box, `ans1`.
+STRUCTURE: One part, marked by `prt1`.
+RANDOMIZATION: Mass `mm` is an integer from 90 to 109 (not used in the answer); radius `rr` an integer from 10 to 19; time `tt` an integer from 2 to 16.
+ANSWER TESTS: `prt1` checks ans1 is algebraically equivalent to round(π·rr/(2·tt)) (`ta1`): 1 or 0.
+FEEDBACK: No mistake is recognised and there is no feedback text. The worked solution divides a quarter of the circumference by the time. Penalty 0.1.
+KEYWORDS: circular motion, speed, arc length, circumference, quarter circle, speed distance time, rounding, introductory university mathematics, foundation year
 
-KEYWORDS: arc length of a circle; quarter of a circumference; speed as distance divided by time; rounding to the nearest whole number, circular track speed; quarter circle arc length; speed distance time; circumference; circular motion; rounding speed
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

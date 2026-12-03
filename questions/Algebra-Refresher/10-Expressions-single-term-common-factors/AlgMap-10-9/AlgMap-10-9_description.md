@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Factorise a difference of two products that share the common compound factor (y+k1), pulling that bracketed factor out front.
-Kind of task: calculate
-What the course has taught: common factor extraction; factorising by a repeated bracketed term; distributive law in reverse; treating a compound bracket as a single unit
-Source: Algebra-Refresher/10-Expressions-single-term-common-factors/AlgMap-10-9.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the expression in fully factorised form, with the shared bracket (y+k1) taken outside, without expanding.
-RANDOMIZATION (negotiable): - k1: integer 1..8
-- k2: integer 2..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor(x*(y+k1)-k2*(y+k1))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise an expression by taking out a common bracket, treating the bracket as a single unit.
+DESCRIPTION: The student sees x(y + k1) - k2(y + k1) and types the factorised form (x - k2)(y + k1) into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: `k1` is 1 to 8 and `k2` is 2 to 9.
+ANSWER TESTS: `prt1` uses FacForm in x against `ta` = factor(x(y + k1) - k2(y + k1)); an equivalent, factorised answer scores 1, the given expression scores 0. The word factor is forbidden.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution shows the result and notes there is no need to expand the shared bracket. Penalty 0.1.
+KEYWORDS: factorising, common bracket, common factors, grouping, distributive law, algebra refresher, pre-university algebra
 
-KEYWORDS: common factor extraction; factorising by a repeated bracketed term; distributive law in reverse; treating a compound bracket as a single unit, factorise, factorize, common factor, common bracket, single term, expression, distributive law, algebra refresher, compound term
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

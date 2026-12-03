@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Find the constants a and b of a first-order linear recurrence u(n+1) = a·u(n) + b from the first three terms, by forming and solving two simultaneous linear equations.
-Kind of task: calculate
-What the course has taught: recurrence relations; first-order linear recurrence; substitution of consecutive terms; solving two simultaneous linear equations
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/PT-8-4-(Find-recurrence-relation).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the value of a, the multiplier in the recurrence
-(2) the value of b, the constant term in the recurrence
-RANDOMIZATION (negotiable): - u1: integer 1..10
-- u2: integer 1..10
-- u3: integer 1..20
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer map(rhs,aa)[1]
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer map(rhs,bb)[2]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the constants a and b of a first-order linear recurrence u_{n+1} = a u_n + b from its first three terms by solving two simultaneous equations.
+DESCRIPTION: The student is given integer values of u_1, u_2 and u_3 for a sequence with u_{n+1} = a u_n + b and enters a and b in two algebraic boxes; either may be a fraction.
+STRUCTURE: Two parts from one system of equations: a in `ans1` (marked by `prt1`) and b in `ans2` (marked by `prt2`), marked independently.
+RANDOMIZATION: `u1` and `u2` are integers from 1 to 10 and `u3` from 1 to 20, drawn independently with no condition.
+ANSWER TESTS: `ta1` and `ta2` come from solving `eqn1` (u2 = a u1 + b) and `eqn2` (u3 = a u2 + b), so a = (u3-u2)/(u2-u1). Each box is tested for algebraic equivalence with its answer, scoring 1 or 0. Floats are forbidden.
+FEEDBACK: Right or wrong only. The worked solution shows the two equations and the values of a and b.
+KEYWORDS: recurrence relation, first-order linear recurrence, sequence defined recursively, simultaneous linear equations, finding constants, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: recurrence relations; first-order linear recurrence; substitution of consecutive terms; solving two simultaneous linear equations, recurrence relation; first-order linear recurrence; find a and b; consecutive terms; simultaneous equations; arithmetic sequence style recursion; sequences
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Solve a quadratic equation with randomised integer coefficients by applying the quadratic formula and giving both roots as a set.
-Kind of task: calculate
-What the course has taught: quadratic formula; discriminant; solving quadratic equations; writing a solution as a set; simplifying surds and fractions
-Source: Algebra-Refresher/15-Quadratic-equations/AlgMap-15-4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the solution set of the quadratic equation for the unknown variable, using the quadratic formula.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: integer 2..3
-- b: integer 8..12
-- c: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {ta1,ta2}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student solves a quadratic equation with the quadratic formula and gives both roots as a set.
+DESCRIPTION: One part. For a·v^2 + b·v + c = 0 with positive coefficients, the student types the set of the two roots, −b/(2a) ± sqrt(b^2 − 4ac)/(2a), into one algebraic box `ans`.
+STRUCTURE: A single part marked by one tree, `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t. `a` is 2 or 3, `b` an integer from 8 to 12 and `c` from 1 to 3, so the discriminant is always positive.
+ANSWER TESTS: `prt1` compares the set with {ta1, ta2} by algebraic equivalence, for a mark of 1.
+FEEDBACK: No messages: a wrong answer scores 0. The worked solution states the formula, derives it by completing the square, and substitutes the values.
+KEYWORDS: quadratic formula, quadratic equations, discriminant, roots, solution set, surds, algebra refresher, secondary school, first-year university
 
-KEYWORDS: quadratic formula; discriminant; solving quadratic equations; writing a solution as a set; simplifying surds and fractions, quadratic formula; quadratic equation; roots; solution set; discriminant; surds; algebra refresher; AlgMap 15.4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

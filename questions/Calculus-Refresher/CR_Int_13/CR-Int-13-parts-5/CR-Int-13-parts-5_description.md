@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate a logarithm function by parts, choosing u as the log and dv as the differential, then accept the antiderivative up to an added constant.
-Kind of task: calculate
-What the course has taught: integration by parts; derivative of logarithm; antiderivative of a constant; indefinite integrals with constant of integration
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: integrate log(x) with respect to x by parts, giving the antiderivative plus a constant
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate log(x) by parts, writing it as 1 times log(x).
+DESCRIPTION: The student integrates log(x) with respect to x by parts, taking the integrand as 1 times log(x), and enters an antiderivative plus a constant in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, one single-node PRT `Result`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The Int answer test compares `ans1` with int(p,v)+c with respect to x: x log(x) - x plus any constant earns full marks.
+FEEDBACK: No authored feedback beyond the Int test's own messages. Penalty 0.1. The worked solution sets u = log(x), dv = dx and gives x log(x) - x + c.
+KEYWORDS: integration by parts, integral of log x, integral of ln x, natural logarithm, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by parts; derivative of logarithm; antiderivative of a constant; indefinite integrals with constant of integration, integration by parts, integrate log x, integral of ln x, antiderivative of logarithm, indefinite integral, constant of integration, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

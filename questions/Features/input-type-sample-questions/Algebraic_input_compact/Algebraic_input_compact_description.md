@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise and state the closed form of the sum of the first n positive integers, entered as an algebraic expression.
-Kind of task: recall
-What the course has taught: summation notation, arithmetic series, algebraic expressions, equivalent algebraic forms, expanding and simplifying polynomials
-Source: Features/input-type-sample-questions/Algebraic_input_compact.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter a closed-form expression for the sum of k from 1 to n.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n*(n+1)/2
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: State the closed form of the sum of the first n positive integers.
+DESCRIPTION: A sample of an algebraic input with compact validation and compact PRT feedback placed inline. The student completes "sum of k from 1 to n equals" in one algebraic box (`ans1`), with the validation shown before the box and the feedback after it.
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Algebraic equivalence with `ta`, n(n + 1)/2, so any expanded or rearranged form is accepted.
+FEEDBACK: No answer-specific feedback; the PRT uses the compact feedback style. No worked solution.
+KEYWORDS: sum of first n integers, arithmetic series, triangular numbers, closed form, compact validation, inline feedback, STACK input sample, STACK feature demo
 
-KEYWORDS: summation notation, arithmetic series, algebraic expressions, equivalent algebraic forms, expanding and simplifying polynomials, sum of first n integers, arithmetic series, Gauss sum, triangular numbers, closed form summation, algebraic input, equivalent expressions, STACK sample
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

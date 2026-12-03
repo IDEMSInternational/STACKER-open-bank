@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the term of a binomial expansion that contains no power of x, where one term is a power of x and the other is a constant divided by x.
-Kind of task: calculate
-What the course has taught: binomial theorem; general term of a binomial expansion; solving a linear equation for the term index; powers of a monomial with exponents
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-3-3-(Binomial-term-independent-of-x-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the value of the term in the expansion of the given power that has no x in it, entered as one number.
-RANDOMIZATION (negotiable): - n: integer 4..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer coeff(expand(p),v,k)
-FEEDBACK (negotiable): mistake `binomial(n,k)`, scores 0, hint: Stopping at the binomial coefficient leaves out the other factors. Find the index r that makes the total power of x equal zero, then multiply the binomial coefficient by the powers of both terms at that r.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the general term of a binomial expansion to find the term independent of x.
+DESCRIPTION: The student is given (x^(n-1)+2/x)^n and types the constant term of its expansion, a number, into `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `n` is an integer from 4 to 9; c is fixed at 2. The answer is n·2^(n-1).
+ANSWER TESTS: Node 0: EqualComAss against `ta` (the evaluated number), full marks. Node 1: algebraic equivalence with binomial(`n`,`k`), intended for a student who stops at the binomial coefficient.
+FEEDBACK: Node 1 says more than the binomial coefficient is needed. Penalty 0.1. The worked solution finds r from the power of x in the general term and evaluates that term.
+KEYWORDS: binomial theorem, binomial expansion, general term, term independent of x, constant term, binomial coefficients, introductory university mathematics, first year
 
-KEYWORDS: binomial theorem; general term of a binomial expansion; solving a linear equation for the term index; powers of a monomial with exponents, binomial theorem, independent of x, constant term, general term, binomial expansion, zero power of x, Week 09
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

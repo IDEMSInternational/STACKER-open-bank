@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Solve a linear and a quadratic simultaneous equation by rearranging one to make y the subject, equating, and factorising the resulting quadratic in x.
-Kind of task: calculate
-What the course has taught: simultaneous equations; rearranging linear equations to make a variable the subject; expanding and factorising quadratics; solving quadratics by factorising; substituting back to find the paired value.
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/PT-7-8-(One-lin-one-quad-sim-eqns-rearrange-and-factorise).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve the pair of equations (one linear in y, one quadratic in x), giving all solution pairs as a list of lists [x=..,y=..].
-RANDOMIZATION (negotiable): - aa: integer 1..15
-- bb: integer 1..15
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a linear and a quadratic equation simultaneously by rearranging, equating and factorising.
+DESCRIPTION: The student sees y = x^2 + aa x + aa bb/2 and y + bb x + aa bb/2 = 0, rearranges the second for y, equates and factorises; all solutions go in one algebraic box `ans1` as a list of lists [[x=..., y=...], [x=..., y=...]].
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: `aa` and `bb` are integers from 1 to 15. The combined quadratic is always (x + aa)(x + bb) = 0, so x = -aa and x = -bb; when they are equal there is one solution.
+ANSWER TESTS: The outer list of `ans1` is turned into a set and compared with the set of `ta1` by algebraic equivalence; within each pair x must come before y. Decimals forbidden.
+FEEDBACK: No mistakes are recognised. The worked solution rearranges the second equation, equates, shows the quadratic and gives the solutions.
+KEYWORDS: simultaneous equations, linear and quadratic, rearranging, factorising quadratics, substitution, intersection of line and parabola, introductory algebra, Introductory Mathematics week 7
 
-KEYWORDS: simultaneous equations; rearranging linear equations to make a variable the subject; expanding and factorising quadratics; solving quadratics by factorising; substituting back to find the paired value., simultaneous equations; linear and quadratic; rearrange; factorise; quadratic in x; substitution; solve for x and y; introductory algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

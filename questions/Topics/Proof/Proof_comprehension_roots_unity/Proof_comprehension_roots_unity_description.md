@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Follow a proof that the nth roots of unity are exactly the powers of w = e^{2πi/n}, checking each step and the reasons behind it.
-Kind of task: interpret
-What the course has taught: complex numbers in polar form; powers of a complex number in polar form; equality of complex numbers via modulus and argument; definition of nth roots of unity; types of proof, including if and only if
-Source: Topics/Proof/Proof_comprehension_roots_unity.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Fill the blank in step 2 with the polar form of z^n, expressed through r, n and θ.
-(2) Pick the reason that step 3 holds, from the options about equal complex numbers in polar form.
-(3) Pick the correct definition of an nth root of unity from the five options.
-(4) Name the proof technique used, from the five options.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer r^n*exp(n*i*theta)
-Part 2: checkbox answer box; counts as right: the right option
-Part 3: checkbox answer box; counts as right: the right option
-Part 4: checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Follow a proof that the nth roots of unity are exactly the powers of w = e^(2 pi i/n), and justify its steps.
+DESCRIPTION: An eight-line proof is shown. The student completes line 2 by writing z^n in polar form in r, n and theta (algebraic box `ans1`), then answers three multiple-choice items with checkboxes: why line 3 holds (`ans2`), the definition of an nth root of unity (`ans3`) and the proof technique used (`ans4`).
+STRUCTURE: Four independent parts, each with its own tree (`prt1` to `prt4`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans1` AlgEquiv to r^n exp(n i theta); `ans2` option A, on equality of complex numbers in polar form; `ans3` option B, z^n - 1 = 0; `ans4` option D, an if-and-only-if proof. Each scores 1 or 0.
+FEEDBACK: Right or wrong only. The worked solution gives the polar form, the reason for step 3 and the definition, and explains that lines 1 to 5 prove one direction and lines 6 to 8 the other.
+KEYWORDS: roots of unity, complex numbers, polar form, exponential form, proof comprehension, if and only if, introduction to proof, first-year university
 
-KEYWORDS: complex numbers in polar form; powers of a complex number in polar form; equality of complex numbers via modulus and argument; definition of nth roots of unity; types of proof, including if and only if, roots of unity; nth roots of unity; complex numbers; polar form; proof comprehension; if and only if; e^{2πi/n}; powers of w
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

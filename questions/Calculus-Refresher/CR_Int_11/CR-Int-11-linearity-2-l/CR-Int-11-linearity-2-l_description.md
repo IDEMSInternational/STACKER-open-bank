@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a sum of two power terms, one with a negative fractional power and one with a positive integer power, each scaled by a constant, applying linearity of the integral and the power rule, and include the constant of integration.
-Kind of task: calculate
-What the course has taught: linearity of integration; power rule for integration; constant of integration; indefinite integrals of fractional and negative powers; sign checking by differentiation
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-2-l.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the indefinite integral with respect to x of a sum of a constant times x to the power minus one half and a constant times x squared, plus c
-RANDOMIZATION (negotiable): - rdm1: -2-rand(4)
-- rdm2: 1/(2+rand(4))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `-p`, scores 0, hint: Hint: you have integrated correctly up to a sign, giving the negative of the antiderivative. Differentiate your answer and check the signs of each term.; mistake `q`, scores 0, hint: Hint: you have integrated the non-constant part alone and dropped the constant coefficient in front of the first term. Keep that coefficient multiplying its integral.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a sum of two scaled powers of x, one with exponent −1/2 and one squared, using linearity and the power rule.
+DESCRIPTION: The student integrates a·x^(−1/2) + (1/k)·x^2 with respect to x, where a is from −2 to −5 and k from 2 to 5, and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is an integer from −5 to −2; `rdm2` is 1/k with k an integer from 2 to 5. The variable is x.
+ANSWER TESTS: The key is 2a·x^(1/2) + x^3/(3k) + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1.
+FEEDBACK: Two mistakes score 0 with a hint: an answer whose derivative is minus the integrand, and one whose derivative is x^(−1/2) + x^2 (the feedback variable `q`). The worked solution splits the integral and applies the power rule to each term.
+KEYWORDS: integration, linearity of integration, sum rule, constant multiple rule, power rule, fractional powers, negative powers, indefinite integral, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: linearity of integration; power rule for integration; constant of integration; indefinite integrals of fractional and negative powers; sign checking by differentiation, integration, linearity, indefinite integral, power rule, fractional power, constant of integration, sum of terms, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

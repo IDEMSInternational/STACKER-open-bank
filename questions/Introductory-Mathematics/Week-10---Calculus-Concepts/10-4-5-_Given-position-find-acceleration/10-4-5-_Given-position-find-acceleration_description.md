@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the acceleration of a particle from a position function that mixes a power term, an exponential and another power term, by differentiating twice.
-Kind of task: calculate
-What the course has taught: second derivative as acceleration; differentiating power functions; differentiating exponential functions; differentiating with respect to time; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-4-5-(Given-position-find-acceleration).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give a(t), the second derivative of the position x(t), as an algebraic expression in t, accepting any equivalent form.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 5..9
-- cc: integer 1..10
-- dd: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer acc
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a particle's acceleration by differentiating its position function twice.
+DESCRIPTION: The student is given x(t) as a sum of a power of t, e^t and a lower power of t, and enters a(t) in one algebraic box `ans1`.
+STRUCTURE: One part, PRT `prt1` with a single node.
+RANDOMIZATION: Coefficient `aa` from 1 to 10, power `bb` from 5 to 9, coefficient `cc` from 1 to 10, power `dd` from 1 to 3.
+ANSWER TESTS: The Diff answer test of `ans1` against the second derivative `ta1`, with respect to t; any equivalent form is accepted.
+FEEDBACK: No feedback of its own beyond what the answer test gives. The worked solution differentiates once for the velocity and again for the acceleration. Penalty 0.1.
+KEYWORDS: acceleration, position, velocity, second derivative, kinematics, power rule, derivative of e^t, particle motion, first-year calculus, introductory university mathematics
 
-KEYWORDS: second derivative as acceleration; differentiating power functions; differentiating exponential functions; differentiating with respect to time; equivalent algebraic forms, acceleration, position, velocity, second derivative, differentiation, kinematics, particle motion, exponential, power rule, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

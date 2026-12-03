@@ -1,14 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-16-(Sum-of-AP-given-terms).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - a_magnitude: integer 2..9
-- d_magnitude: integer 1..8
-- d_sign: 2*rand(2)-1
-- nval: ev((rand(9)+19), simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(two_sumn/2,simp)
-FEEDBACK (negotiable): mistake `ev( (aval + (nval-1)*dval),simp)`, scores 0; mistake `sum_n/nval`, scores 0; mistake `ev(nval*(aval+nvalm1*dval)/2,simp)`, scores 0; mistake `ev(nval*(2*aval+nval*dval)/2,simp)`, scores 0; mistake `ev((nval*(2*aval+nvalm1*dval)),simp)`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the sum of the first n terms of an arithmetic progression given its first few terms.
+DESCRIPTION: The student sees the first five terms of an arithmetic progression added together and types the sum of the first `nval` terms, a single integer, in one algebraic box ("+" is forbidden, lowest terms required).
+STRUCTURE: One part: box `ans1`, tree `Result` with six nodes, simplification off.
+RANDOMIZATION: First term `aval` from 2 to 9; difference `dval` a nonzero integer from −8 to 8; `nval` from 19 to 27.
+ANSWER TESTS: `sum_n` = n(2a + (n − 1)d)/2; algebraic equivalence gives full marks.
+FEEDBACK: Five recognised mistakes, all scoring 0 with a hint: giving the nth term instead of the sum, the sum without the factor n, using a instead of 2a, using n instead of n − 1, and forgetting to divide by 2; each restates S_n = n(2a + (n − 1)d)/2 with the values. The worked solution finds the last term and uses n(first + last)/2, then gives the formula route too.
+KEYWORDS: arithmetic series, sum of an arithmetic progression, S_n formula, first term, common difference, nth term, arithmetic and geometric sequences, introductory university mathematics
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Combine two powers of the same base by multiplication, adding the exponents to get a single power.
-Kind of task: calculate
-What the course has taught: laws of exponents (product rule for powers with the same base); simplifying algebraic expressions; writing answers in the form x^y
-Source: Algebra-Refresher/01-Combinations-of-arithmetic-operations/AlgMap-1-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Simplify the product c^a × c^b and give the result as a single power of c.
-RANDOMIZATION (negotiable): - a: ev(rand(6)+2,simp)
-- b: ev(rand(6)+2,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(c^(a+b),simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises the index law for multiplying two powers of the same base.
+DESCRIPTION: The student sees a product c^a times c^b with numeric exponents and enters it as a single power of c in one algebraic box. One part.
+STRUCTURE: A single part with one input `ans` and one tree `prt1`.
+RANDOMIZATION: `a` and `b` are each drawn from 2 to 7, so the answer is c raised to a power between 4 and 14.
+ANSWER TESTS: The answer `ta` is c^(a+b) evaluated. Node 0 uses EqualComAss with simplification off, so only the single power earns full marks.
+FEEDBACK: An answer equal to the product but not collapsed (for example the original product `p`, or c^(3+4)) gets 0 and a message that it is not fully simplified. Other wrong answers get 0 silently. The worked solution states the index law and applies it to the drawn exponents. Penalty 0.1.
+KEYWORDS: laws of indices, product rule for exponents, multiplying powers with the same base, exponents, simplifying powers, algebra refresher, secondary school, university bridging
 
-KEYWORDS: laws of exponents (product rule for powers with the same base); simplifying algebraic expressions; writing answers in the form x^y, product of powers; laws of indices; exponent rule; same base multiply; simplify powers; c^a times c^b; algebra refresher; combining arithmetic operations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

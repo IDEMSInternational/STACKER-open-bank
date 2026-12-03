@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the general solution of a second-order linear homogeneous differential equation with constant coefficients whose characteristic roots are two distinct real numbers.
-Kind of task: calculate
-What the course has taught: second-order linear homogeneous ODEs with constant coefficients; characteristic equation; distinct real roots; general solution as a linear combination of exponentials with two arbitrary constants; checking a solution by substitution; linear independence of solutions.
-Source: Topics/Calculus/2nd-Order-Differential-Equations/ODE_2nd_order_linear.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the general solution y(t) of the given second-order homogeneous equation, using two arbitrary constants.
-RANDOMIZATION (negotiable): - l1: 1+(-1)^rand(1)*rand(6)
-- l2: l1+(-1)^rand(1)*(1+rand(4))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer A*%e^(l1*t)+B*%e^(l2*t)
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the general solution of a second-order linear homogeneous ODE with constant coefficients and two distinct real auxiliary roots.
+DESCRIPTION: The student is shown y'' + c1 y' + c2 y = 0 and enters the general solution y(t) in one algebraic box `ans1`, with any two arbitrary constants. One part.
+STRUCTURE: One part, one PRT `Result` with three nodes.
+RANDOMIZATION: `l1` and `l2` are the roots, with `c1` = -(l1+l2) and `c2` = l1 l2. As written, `l1` runs from 1 to 6 and `l2` is 1 to 4 above it.
+ANSWER TESTS: Marked by properties: the answer must satisfy the ODE, contain exactly two constants (any names), and have linearly independent parts; then it scores 1.
+FEEDBACK: Not a solution: 0, showing the non-zero residual. A solution with the wrong number of constants: 0.75 with a message. Two constants but dependent terms: 0 with a message. Penalty 0.1. No worked solution.
+KEYWORDS: second-order differential equations, linear ODE with constant coefficients, characteristic equation, auxiliary equation, distinct real roots, general solution, linear independence, university calculus
 
-KEYWORDS: second-order linear homogeneous ODEs with constant coefficients; characteristic equation; distinct real roots; general solution as a linear combination of exponentials with two arbitrary constants; checking a solution by substitution; linear independence of solutions., second order differential equation; general solution; constant coefficients; characteristic equation; distinct real roots; exponential solutions; linear independence; homogeneous ODE
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

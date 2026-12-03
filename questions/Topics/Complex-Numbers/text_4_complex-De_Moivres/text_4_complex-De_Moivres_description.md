@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Apply De Moivre's theorem to raise a complex number given in polar (exponential) form to a positive integer power, and read off the modulus and principal argument of the result.
-Kind of task: calculate
-What the course has taught: polar and exponential form of complex numbers; modulus and argument; De Moivre's theorem and the index laws for powers; reducing an angle to the principal argument in the range 0 to 2π.
-Source: Topics/Complex-Numbers/text_4_complex-De_Moivres.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Give the modulus of z^n, which is a power of the given modulus a.
-(2) Give the principal argument of z^n, as a multiple of π, reduced into the range 0 to 2π.
-RANDOMIZATION (negotiable): - a: ev(2+rand(15),simp)
-- b: ev((-1)^rand(2)*((1+rand(10)))/(2+rand(15)),simp)
-- n: ev(3+rand(20),simp)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a^n
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer p*%pi
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use de Moivre's theorem to find the modulus and argument of a power of a complex number in exponential form.
+DESCRIPTION: The student is given z = a e^{bπi} and enters, in two algebraic boxes, the modulus of z^n (`ans1`) and the argument of z^n (`ans2`).
+STRUCTURE: Two independent parts, each with its own input and PRT (`prt1` for the modulus, `prt2` for the argument).
+RANDOMIZATION: `a` is an integer 2 to 16; `b` is ± a fraction with numerator 1 to 10 and denominator 2 to 16; the power `n` is 3 to 22.
+ANSWER TESTS: `prt1`: `ans1` algebraically equivalent to a^n. `prt2`: the cos and sin of `ans2` equal those of bnπ, so any argument equal to bnπ up to a multiple of 2π is accepted.
+FEEDBACK: No feedback beyond right or wrong. The worked solution applies the index laws to get a^n e^{bnπi} and reduces the angle to the range 0 to 2π (`p`).
+KEYWORDS: complex numbers, de Moivre's theorem, exponential form, modulus, argument, powers of complex numbers, principal argument, first-year university, A-level Further Mathematics
 
-KEYWORDS: polar and exponential form of complex numbers; modulus and argument; De Moivre's theorem and the index laws for powers; reducing an angle to the principal argument in the range 0 to 2π., De Moivre's theorem; complex number power; modulus of z^n; argument of z^n; polar form; exponential form; principal argument; index laws complex
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

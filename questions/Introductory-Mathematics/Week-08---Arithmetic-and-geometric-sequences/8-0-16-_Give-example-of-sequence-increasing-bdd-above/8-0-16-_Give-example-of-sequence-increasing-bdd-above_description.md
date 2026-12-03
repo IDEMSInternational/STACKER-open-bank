@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise that a sequence can be increasing yet bounded above, by writing an explicit formula whose increments shrink as n grows.
-Kind of task: construct an example
-What the course has taught: arithmetic and geometric sequences; increasing sequences; bounded above sequences; limits of sequences; geometric series of powers of 1/2
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-16-(Give-example-of-sequence-increasing-bdd-above).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: a formula for the nth term of a sequence that is increasing and bounded above
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: has the property: is(termdiff>0); right answer 1-2^(-n)
-FEEDBACK (negotiable): mistake `false`, scores 0, hint: Your formula is not increasing: check whether each term is larger than the one before it, for every n.; mistake `false`, scores 0.5, hint: Your formula is increasing but not bounded above: the terms must stay below some fixed number, so the steps must get smaller as n grows.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Construct an example of a sequence that is increasing and bounded above, given as a formula for the nth term.
+DESCRIPTION: The student is asked for any sequence that is both increasing and bounded above and types a formula for u_n in n in one algebraic box `ans1`; many answers are right, the model one being 1-2^(-n).
+STRUCTURE: One part, one box, one tree `prt1` that checks the two properties in turn: increasing first, then bounded.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: No fixed answer is matched. With n assumed greater than 1, the tree forms u_(n+1)-u_n and asks Maxima whether it is positive (half marks for increasing); then it takes the limit of the formula as n tends to infinity, and a limit that is not infinite earns the other half (bounded). So 1-2^(-n) scores 1, n scores 0.5.
+FEEDBACK: Not increasing: 0 with a note; Maxima unable to decide whether it increases: 0 with advice to try a simpler example; increasing but limit undefined: 0.5 with the same advice; increasing with an infinite limit: 0.5 and a note that it does not appear bounded. The worked solution explains why u_n=n fails and builds 0, 1/2, 3/4, ... as the example 1-2^(-n), noting other answers exist.
+KEYWORDS: increasing sequence, bounded above, monotone sequence, convergent sequence, nth term formula, limit of a sequence, example construction, sequences, introductory university mathematics
 
-KEYWORDS: arithmetic and geometric sequences; increasing sequences; bounded above sequences; limits of sequences; geometric series of powers of 1/2, increasing sequence; bounded above; bounded sequence; example of sequence; nth term formula; limit at infinity; monotone sequence; convergent sequence
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

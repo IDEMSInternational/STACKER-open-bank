@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Express cos 4x purely in terms of cos x by applying the double-angle formula twice, then expanding.
-Kind of task: calculate
-What the course has taught: double-angle formulas for cosine; squaring a binomial; expanding and collecting powers of cos x; equivalence of algebraic expressions
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-22-(Double-angle-cos(4x)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write cos 4x as a polynomial in cos x, with the expression typed into the box (equivalent forms accepted).
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer 8*cos(x)^4-8*cos(x)^2+1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Express cos 4x as a polynomial in cos x by applying the double-angle formula twice.
+DESCRIPTION: The student writes cos 4x as cos 2(2x), or otherwise, and types cos 4x in terms of cos x in one algebraic box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ta1` is 8cos⁴x − 8cos²x + 1. The first node checks algebraic equivalence; the second checks the form up to order (EqualComAss) and gives the mark.
+FEEDBACK: An equivalent but unexpanded answer scores 0 with a message that it can be simplified; cos(4x) typed back gets the same; a non-equivalent answer scores 0 with no message. Penalty 0.1. The worked solution expands step by step.
+KEYWORDS: double-angle formula, multiple angles, cos 4x, polynomial in cos x, Chebyshev polynomial, trigonometric identities, expanding, introductory mathematics, secondary school
 
-KEYWORDS: double-angle formulas for cosine; squaring a binomial; expanding and collecting powers of cos x; equivalence of algebraic expressions, double angle, cos 4x, cos 2x, cosine multiple angle, express in terms of cos x, trigonometric identity, Week 05, expand, polynomial in cosine
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

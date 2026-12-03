@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Substitute a given number into a quadratic polynomial with integer coefficients and simplify to a single number.
-Kind of task: calculate
-What the course has taught: function notation; substituting a value into a polynomial; evaluating powers; order of operations with signs; equivalent algebraic forms of a numerical answer
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-3-7-(Evaluate-a-function).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the numerical value of f at the stated input, as a single number (any equivalent form accepted).
-RANDOMIZATION (negotiable): - zz: integer 1..30
-- aa: integer 1..10
-- bb: integer 1..10
-- cc: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(func,x=zz)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a quadratic function at a given integer.
+DESCRIPTION: A quadratic f(x) = px^2 + qx - r with positive integer coefficients is shown; one algebraic box `ans1` takes f at a stated whole number.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: `zz` (the point) from 1 to 30; `aa`, `bb`, `cc` from 1 to 10.
+ANSWER TESTS: AlgEquiv with the value of f at `zz`.
+FEEDBACK: No mistake-specific feedback. The worked solution substitutes and evaluates. Penalty 0.1.
+KEYWORDS: function notation, evaluating a function, substitution, quadratic, introductory university mathematics, pre-calculus
 
-KEYWORDS: function notation; substituting a value into a polynomial; evaluating powers; order of operations with signs; equivalent algebraic forms of a numerical answer, evaluate function; substitution; quadratic polynomial; function notation; f(x); plug in value; order of operations; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Build a quadratic with two given integer roots, checking that the answer vanishes at each root.
-Kind of task: construct an example
-What the course has taught: roots of a polynomial; factorised form of a quadratic; substitution into a polynomial; degree of a polynomial; sign of roots
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-5-(Example-of-a-quadratic-with-given-roots).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: a quadratic in x with the two given roots, entered as a polynomial expression
-RANDOMIZATION (negotiable): - r2: integer 1..9, not -r1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: has the property: polynomialp(ans1,[x]); right answer (x-r1)*(x-r2)
-FEEDBACK (negotiable): mistake `2`, scores 0.2, hint: Right degree, but the roots are not yet correct. Substitute each root into your expression and see whether it gives zero.; mistake `0`, scores 0.4, hint: Your expression does not vanish at the first given root. Check the sign of that root when you form its factor.; mistake `0`, scores 0.4, hint: Your expression does not vanish at the second given root. Check the sign of that root when you form its factor.; mistake `0`, scores 0, hint: Your expression vanishes at the negated first root instead. Recheck the sign inside that factor.; mistake `0`, scores 0, hint: Your expression vanishes at the negated second root instead. Recheck the sign inside that factor.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Construct a quadratic with two given integer roots.
+DESCRIPTION: The student is given roots x = r1 (negative) and x = r2 (positive) and types any quadratic q(x) with those roots into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`) that checks properties rather than a fixed answer.
+RANDOMIZATION: `r1` is an integer in -9..-1; `r2` is an integer in 1..9 other than -r1, so the two roots are not opposites.
+ANSWER TESTS: `prt1` first checks that `ans1` is a polynomial in x (otherwise 0 with a message), then adds 0.2 if its degree is 2, 0.4 if it vanishes at r1 and 0.4 if it vanishes at r2, so any nonzero multiple of (x-r1)(x-r2) scores 1.
+FEEDBACK: A non-polynomial gets a message; a wrong degree gets a message stating the degree; a missing root gets a message naming it, and if the answer vanishes at the negated root instead (a sign error in the factor), the message says so.
+KEYWORDS: quadratic with given roots, factor theorem, roots of a polynomial, factorised form, constructing examples, degree of a polynomial, introductory university mathematics
 
-KEYWORDS: roots of a polynomial; factorised form of a quadratic; substitution into a polynomial; degree of a polynomial; sign of roots, quadratic, roots, factorised form, example, zeros, substitution, degree, factor
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

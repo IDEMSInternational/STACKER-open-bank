@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Factorise a quadratic whose leading coefficient is -1 by first pulling out -1, then finding two integers whose sum and product match the remaining terms.
-Kind of task: calculate
-What the course has taught: factorising quadratics; expanding brackets; removing a common factor of -1; sum and product of roots; checking equivalent algebraic expressions
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-12.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the expanded product (cf1·v+a)(cf2·v+b), where the expression has a leading coefficient of -1 in v².
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: (rand(9)+1)
-- b: (rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a quadratic whose squared term has coefficient −1.
+DESCRIPTION: The student sees an expanded quadratic of the form −v² + (a − b)v + ab and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: `v` is one of x, y, z, t; `a` and `b` are integers from 1 to 9 drawn independently; `cf1` is fixed at −1 and `cf2` at 1, so the expression is (−v + a)(v + b) expanded.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the product, which appears as −(v − a)(v + b). FacForm with variable `v` gives 1 to an equivalent factored answer and 0 otherwise; a form such as (a − v)(v + b) should also count as factored.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution takes out −1, matches the remaining monic quadratic with the sum and product of two numbers, and gives the factored form. Penalty 0.1.
+KEYWORDS: factorising quadratics, negative leading coefficient, taking out a factor of −1, sum and product method, algebra refresher, secondary school algebra
 
-KEYWORDS: factorising quadratics; expanding brackets; removing a common factor of -1; sum and product of roots; checking equivalent algebraic expressions, factorise quadratic, negative x squared, factor out -1, sum and product, expand brackets, algebra refresher, factorising algebraic expressions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Starting from the sine and cosine difference formulae, reach a single fraction for the tangent of a difference, using only the tangents of the two angles.
-Kind of task: extend
-What the course has taught: Compound angle formulae for sine and cosine; tangent defined as sine over cosine; dividing top and bottom of a fraction by the same nonzero quantity; simplifying algebraic fractions.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-16-(Tan-of-difference-of-angles).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give tan(A−B) as one fraction in tan A and tan B; any equivalent algebraic form is accepted.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (tan(A)-tan(B))/(1+tan(A)*tan(B))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Derive the subtraction formula tan(A−B) = (tan A − tan B)/(1 + tan A tan B) from those for sine and cosine.
+DESCRIPTION: Given the identities for sin(A−B) and cos(A−B), the student types tan(A−B) as an expression in tan A and tan B in one algebraic box; sin and cos are forbidden words.
+STRUCTURE: One part, one box `ans1`, one tree `prt1` with two nodes.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ta` is (tan A − tan B)/(1 + tan A tan B). The first node checks algebraic equivalence; the second replaces tan(A) and tan(B) by placeholders (`ans1_aa`, `ans1_ab`) and compares with `ta_ab`, so full marks need an expression in tan A and tan B only.
+FEEDBACK: An equivalent answer not built from tan A and tan B (for example tan(A−B) itself) scores 0 with a message that it can be simplified; a correct one gets Well done; a non-equivalent one scores 0 with no message. Penalty 0.1. The worked solution divides top and bottom by cos A cos B.
+KEYWORDS: compound angle formulae, tangent subtraction formula, tan(A-B), trigonometric identities, sine and cosine difference formulas, introductory mathematics, secondary school
 
-KEYWORDS: Compound angle formulae for sine and cosine; tangent defined as sine over cosine; dividing top and bottom of a fraction by the same nonzero quantity; simplifying algebraic fractions., tan(A-B); tangent of a difference; compound angle identity; tangent subtraction formula; derive from sin and cos; trigonometry week 5
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

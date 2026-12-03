@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Identify the coefficient of a given power, the leading coefficient, and the constant term of a polynomial of degree four with positive whole-number coefficients.
-Kind of task: recall
-What the course has taught: polynomial terms; coefficients; degree of a polynomial; leading coefficient; constant term
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-0-2-(Identifying-coefficients-positive).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the coefficient of x squared in the polynomial
-(2) the leading coefficient, the coefficient of the highest power
-(3) the constant term, the term with no x
-RANDOMIZATION (negotiable): - a4: integer 1..10
-- a3: integer 1..10
-- a2: integer 1..10
-- a1: integer 1..10
-- a0: integer 1..10
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer a4
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer a0
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read off a named coefficient, the leading coefficient and the constant term of a polynomial.
+DESCRIPTION: The student sees a quartic with positive integer coefficients and fills three algebraic boxes: the coefficient of x^2 (`ans1`), the leading coefficient (`ans2`) and the constant term (`ans3`).
+STRUCTURE: Three independent parts, each with its own input and PRT (`prt1`, `prt2`, `prt3`) and feedback shown beside it.
+RANDOMIZATION: `a4`, `a3`, `a2`, `a1`, `a0` are integers 1 to 10; the polynomial is a4x^4+a3x^3+a2x^2+a1x+a0.
+ANSWER TESTS: Each PRT compares its input with the key by AlgEquiv: `ta1` = `a2`, `ta2` = `a4`, `ta3` = `a0`.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution defines each term and gives the three values.
+KEYWORDS: polynomial coefficients, leading coefficient, constant term, degree, polynomials, algebra, introductory university mathematics
 
-KEYWORDS: polynomial terms; coefficients; degree of a polynomial; leading coefficient; constant term, polynomial coefficients; leading coefficient; constant term; identify coefficients; degree four polynomial; STACK introductory algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

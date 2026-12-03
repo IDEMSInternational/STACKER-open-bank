@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Completing the square for a monic quadratic x^2+2bx+c, then solving the resulting equation to find its roots, including a repeated root.
-Kind of task: calculate
-What the course has taught: completing the square; expanding a binomial squared; solving a quadratic equation by taking square roots; repeated roots; penalty-based marking of algebraic inputs
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-2-4-(Solve-by-completing-the-square-x^2+2-bx+c).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the quadratic in completed square form (x+b)^2 plus a constant, accepting any equivalent algebraic expression.
-(2) Hence solve the quadratic equation set equal to zero, entering the roots as a list with a repeated root listed twice.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: completed square; right answer (x+bb)^2+cc-bb^2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer solve(quad,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student completes the square for x^2 + 2b x + c and uses it to solve the equation.
+DESCRIPTION: The student writes the quadratic in completed square form in `ans1`, then gives the solutions as a list of equations in `ans2`. Two parts.
+STRUCTURE: Two parts with trees `prt1` and `prt2`, marked independently.
+RANDOMIZATION: `bb` is an integer 5 to 15 and `cc` 1 to 11, so the roots are always real and distinct surds.
+ANSWER TESTS: `prt1`: CompSquare in x against `ta1` = (x + `bb`)^2 + `cc` - `bb`^2. `prt2`: set of `ans2` equal to set of `ta2` from solve, equations x = root. 1 mark each.
+FEEDBACK: Only the tests' own feedback. The worked solution is meant to show halving the x coefficient and adjusting the constant; it does not cover the solving.
+KEYWORDS: completing the square, solving quadratic equations, vertex form, surds, roots, algebra, introductory university mathematics
 
-KEYWORDS: completing the square; expanding a binomial squared; solving a quadratic equation by taking square roots; repeated roots; penalty-based marking of algebraic inputs, completing the square; quadratic; vertex form; solve quadratic; roots; x squared plus 2bx plus c; introductory mathematics; week 01
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

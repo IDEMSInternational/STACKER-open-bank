@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a rational function by splitting it into partial fractions, one linear term and one squared linear term, then applying the fundamental theorem of calculus between 0 and 1.
-Kind of task: calculate
-What the course has taught: partial fraction decomposition; integrating 1/(x+a) and 1/(x+a)^2; logarithm and reciprocal antiderivatives; fundamental theorem of calculus for definite integrals; evaluating antiderivatives at the limits
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-4-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of the definite integral from 0 to 1 of the given rational function, as an exact expression equivalent to the stated answer.
-RANDOMIZATION (negotiable): - rdm1: integer 1..4
-- rdm2: integer 1..4
-- rdm3: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm5,rdm4)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral from 0 to 1 of a rational function with a repeated linear factor, using partial fractions.
+DESCRIPTION: The student sees the integral from 0 to 1 of a rational function (ax + b)/(x + k)^2, built from a/(x+k) + c/(x+k)^2, and is asked for its exact value by partial fractions. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 1 to 4 (the factor x+`rdm1`), `rdm2` and `rdm3` 1 to 4 (the two numerators); the limits are fixed at `rdm5` = 0 and `rdm4` = 1. The factor never vanishes on the interval.
+ANSWER TESTS: `Result` checks `ans1` with algebraic equivalence against int(p,v,rdm5,rdm4), the exact value (a logarithm plus a rational number). Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution states the decomposition without details, integrates to a logarithm and a reciprocal term, defines F, and computes F(1) - F(0).
+KEYWORDS: partial fractions, repeated linear factor, definite integral, rational function, logarithm, fundamental theorem of calculus, integration, calculus refresher, first-year university calculus
 
-KEYWORDS: partial fraction decomposition; integrating 1/(x+a) and 1/(x+a)^2; logarithm and reciprocal antiderivatives; fundamental theorem of calculus for definite integrals; evaluating antiderivatives at the limits, partial fractions, definite integral, integration, rational function, logarithm, squared linear denominator, fundamental theorem of calculus, integrate from 0 to 1, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

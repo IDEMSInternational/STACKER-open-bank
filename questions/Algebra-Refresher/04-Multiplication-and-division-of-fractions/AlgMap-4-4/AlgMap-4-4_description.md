@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Divide a fraction by a whole number by multiplying its denominator by that number, then leave the result fully simplified.
-Kind of task: calculate
-What the course has taught: dividing fractions by integers; multiplying the denominator; simplifying fractions to lowest terms; equivalence of algebraic expressions
-Source: Algebra-Refresher/04-Multiplication-and-division-of-fractions/AlgMap-4-4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Divide the fraction a/b by the integer c, giving the answer in simplest form (answer a/(b·c) reduced).
-RANDOMIZATION (negotiable): - a: ev(rand(12)+1,simp)
-- b: ev(rand(11)+2,simp)
-- c: ev(rand(5)+2,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(a/(b*c),simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a fraction by a whole number and give the result in simplest form.
+DESCRIPTION: The student sees a fraction a/b divided by a whole number c and enters the quotient, fully simplified, in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: `a` from 1 to 12, `b` from 2 to 12, `c` from 2 to 6, independently. The shown fraction is reduced before display and may be a whole number.
+ANSWER TESTS: Node 0 compares `ans` with `ta`, the reduced value of a/(bc), by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta` to spot an unsimplified correct answer.
+FEEDBACK: A correct but unsimplified answer such as a/(b*c) left as typed scores 0 with a message that it still needs simplifying. The general feedback explains multiplying the denominator by c and gives the result. Penalty 0.1.
+KEYWORDS: dividing fractions, fraction divided by an integer, simplifying fractions, lowest terms, arithmetic of fractions, algebra refresher, pre-university
 
-KEYWORDS: dividing fractions by integers; multiplying the denominator; simplifying fractions to lowest terms; equivalence of algebraic expressions, dividing fraction by integer; fraction divided by whole number; multiply denominator; simplify fraction; algebra refresher; STACK fractions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

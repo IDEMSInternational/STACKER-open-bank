@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise that an exponential function of the form c·a^x + b is defined for every real input, so its domain is all real numbers.
-Kind of task: classify
-What the course has taught: exponential functions; domain of a function; real numbers versus integers, rationals and positives; reading a domain from a formula
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-3-4-(Find-domain-of-exponential).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: choose from a dropdown the option stating which set of inputs the exponential expression accepts (answer: x is real).
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- cc: integer 1..5
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student recognises that an exponential function c a^x + b is defined for every real x, so its domain is all real numbers.
+DESCRIPTION: One part. The student sees c a^x + b with random a, b, c and completes the set {x: ...} by choosing from a dropdown (`ans1`) the statement "x is real" among integer, rational, positive, negative and "y is positive".
+STRUCTURE: A single dropdown marked by `prt1`.
+RANDOMIZATION: `aa` and `bb` are integers 1 to 10, `cc` an integer 1 to 5; they change only the displayed function (stored as `exp`), never the answer (always C).
+ANSWER TESTS: `prt1` compares the choice with C using the default test; C scores 1, anything else 0.
+FEEDBACK: No feedback for wrong choices. The worked solution says an exponential accepts any real input, so C is right.
+KEYWORDS: domain of a function, exponential function, real numbers, dropdown, functions, introductory university mathematics, foundation year
 
-KEYWORDS: exponential functions; domain of a function; real numbers versus integers, rationals and positives; reading a domain from a formula, exponential function domain; domain of exponential; real numbers; input x; dropdown; week 4; a^x; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

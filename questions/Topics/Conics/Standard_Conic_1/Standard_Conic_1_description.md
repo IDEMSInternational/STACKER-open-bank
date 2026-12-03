@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Recognise a shifted quadratic equation as a hyperbola by completing the squares, and read off its standard format and the values of a and b.
-Kind of task: classify
-What the course has taught: completing the square; standard forms of conics (ellipse, hyperbola, parabola); centre-shifted conics; identifying which squared term carries the positive sign
-Source: Topics/Conics/Standard_Conic_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the list [format number, a, b] for the given quadratic equation after completing the squares, with b set to 0 only for parabolas.
-RANDOMIZATION (negotiable): - xc: integer 1..7
-- yc: -(rand(7)+1)
-- a: integer 2..7
-- b: integer 2..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [form,a,b]
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Reduce a shifted quadratic equation to the standard form of a conic and read off its type and parameters.
+DESCRIPTION: The question lists five standard forms (ellipse, two hyperbolas, two parabolas); the student reduces an expanded quadratic equation by completing the squares and enters [format number, a, b] in one algebraic box `ans1` (b = 0 for a parabola).
+STRUCTURE: One part, one input, one PRT (`Result`, worth 2).
+RANDOMIZATION: The centre has `xc` from 1 to 7 and `yc` from -1 to -7; `a` and `b` are integers 2 to 7. The format `form` is fixed at 3.
+ANSWER TESTS: Full marks if `ans1` is algebraically equivalent to [3, a, b].
+FEEDBACK: No feedback beyond right or wrong. The worked solution shows the completed-square form and names the format and values.
+KEYWORDS: conic sections, standard form of a conic, hyperbola, completing the square, classifying conics, shifted conic, first-year university, upper secondary
 
-KEYWORDS: completing the square; standard forms of conics (ellipse, hyperbola, parabola); centre-shifted conics; identifying which squared term carries the positive sign, conic, hyperbola, standard form, completing the square, classify conic, shifted centre, format and parameters
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

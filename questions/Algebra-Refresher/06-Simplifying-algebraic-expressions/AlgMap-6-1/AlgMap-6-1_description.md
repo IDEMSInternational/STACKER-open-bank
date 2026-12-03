@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Collect like terms in a linear expression in x and y with a constant, combining the x-coefficients and the y-coefficients into one simplified form.
-Kind of task: calculate
-What the course has taught: like terms; combining coefficients of a common variable; distributing and grouping terms in a sum; simplifying an algebraic expression; constants stay separate
-Source: Algebra-Refresher/06-Simplifying-algebraic-expressions/AlgMap-6-1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the expression simplified by collecting like terms in x, y and the constant, as one expression.
-RANDOMIZATION (negotiable): - a: integer 2..10
-- b: integer 2..10
-- c: integer 2..10
-- d: integer 2..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(a*x+b*y-c*x-d*y+5,simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Collect like terms in a linear expression in x and y with a constant.
+DESCRIPTION: The student sees an expression ax + by − cx − dy + 5 with whole-number coefficients and enters the simplified expression in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a single node.
+RANDOMIZATION: `a`, `b`, `c`, `d` are drawn independently from 2 to 10. When a = c or b = d a variable drops out of the answer.
+ANSWER TESTS: `prt1` compares `ans` with `ta`, the collected expression (a−c)x + (b−d)y + 5, by EqualComAss, so terms may come in any order but must be collected. The word ratsimp is forbidden.
+FEEDBACK: No specific feedback: an equivalent but uncollected answer scores 0 silently. The general feedback factors out x and y and gives the collected result. Penalty 0.1.
+KEYWORDS: collecting like terms, simplifying algebraic expressions, linear expressions, coefficients, algebra refresher, pre-university
 
-KEYWORDS: like terms; combining coefficients of a common variable; distributing and grouping terms in a sum; simplifying an algebraic expression; constants stay separate, simplify algebraic expression; collect like terms; combine like terms; linear expression x and y; coefficients; algebra refresher; simplifying
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

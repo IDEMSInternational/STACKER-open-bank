@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise which sequences repeat their values after a fixed step, by testing a few terms and spotting a cycle.
-Kind of task: classify
-What the course has taught: periodic sequence; period; sine and cosine of multiples of pi; alternating sign powers (-1)^n; constant sequence; factorial growth; sequences that tend to zero or diverge
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-20-(Which-are-periodic-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every sequence from the list that is periodic, choosing from several candidate formulas.
-RANDOMIZATION (negotiable): - Cases: u_n = sin(nπ) (always zero, so periodic); u_n = (-1)^n (alternates between 1 and -1, so periodic); u_n = 1 (constant, so periodic); u_n = n! (not periodic, grows without bound); u_n = n (not periodic, strictly increasing); u_n = sin(1/n) (not periodic, its terms do not repeat)
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which sequences, given by their general term, are periodic.
+DESCRIPTION: A checkbox list `ans1` of four sequences given as formulas for u_n; the student ticks every periodic one.
+STRUCTURE: One part, one checkbox input, one tree `prt1`.
+RANDOMIZATION: Two periodic formulas from sin(n pi), (-1)^n, 1, and two non-periodic ones from n!, n, sin(1/n), labelled and shuffled by `multiselqnalpha`.
+ANSWER TESTS: The set of ticked options must equal exactly the set of periodic ones; anything else scores 0.
+FEEDBACK: No specific feedback; the worked solution only suggests listing a few terms to spot a pattern.
+KEYWORDS: periodic sequence, period, constant sequence, alternating sequence, multiple selection, checkbox, sequences, introductory university mathematics
 
-KEYWORDS: periodic sequence; period; sine and cosine of multiples of pi; alternating sign powers (-1)^n; constant sequence; factorial growth; sequences that tend to zero or diverge, periodic sequence, periodic, sequence, period, repeating terms, sin(nπ), alternating sequence, (-1)^n, constant sequence, arithmetic geometric sequences, week 08, select all that apply, checkbox
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

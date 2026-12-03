@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rewrite a fraction of consecutive descending products as a single quotient of factorials.
-Kind of task: construct an example
-What the course has taught: factorial notation; simplifying products of consecutive integers; equivalent forms of a fraction; binomial coefficients as factorial quotients
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-0-6-(Express-fraction-in-terms-of-factorials).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the given product fraction as a quotient involving factorials, with the factorial form required.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n1/n2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rewrite a quotient of products of consecutive integers as a quotient of factorials.
+DESCRIPTION: The student expresses (11 × 10 × 9 × 8)/(4 × 3 × 2 × 1) in terms of factorials in one algebraic box; the intended answer is 11!/(4! × 7!). An answer with no factorial is refused at validation.
+STRUCTURE: A single part: input `ans1` marked by `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` runs without simplification. Node 0 uses CasEqual against `ta1` = `n1`/`n2`, that is 11!/(4!*7!) exactly as written, for full marks. Otherwise node 1 tests algebraic equivalence: an equal value in another form scores 0 with a message that it is equivalent but not in the right form.
+FEEDBACK: Equivalent answers not in the expected form get a message saying so, with 0. The custom validator `validate_contains_factorial` rejects answers without a factorial. The worked solution multiplies top and bottom by 7! to reach 11!/(4! × 7!).
+KEYWORDS: factorial, factorial notation, quotient of factorials, products of consecutive integers, binomial coefficient, binomial theorem, introductory university mathematics
 
-KEYWORDS: factorial notation; simplifying products of consecutive integers; equivalent forms of a fraction; binomial coefficients as factorial quotients, factorial, express in factorials, fraction, consecutive product, 11!, 4!, 7!, binomial theorem, week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

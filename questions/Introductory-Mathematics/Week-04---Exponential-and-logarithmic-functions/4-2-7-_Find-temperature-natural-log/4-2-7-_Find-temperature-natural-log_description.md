@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the time at which an exponentially growing temperature reaches a given value, by solving an exponential equation with the natural logarithm and rounding to the nearest second.
-Kind of task: calculate
-What the course has taught: exponential growth model; solving exponential equations using natural logarithms; log rules (quotient of logs); rounding to a whole number
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-7-(Find-temperature-natural-log).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the time in seconds, to the nearest second, when the temperature reaches the target value
-RANDOMIZATION (negotiable): - aa: integer 70..89
-- b1: integer 2..6
-- cc: integer 140..159
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(log(cc/aa)/b2)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve an exponential growth model for the time at which it reaches a given value, using natural logarithms.
+DESCRIPTION: A reaction's temperature is T = A e^(kt); the student finds the time, to the nearest second, at which T reaches a target, and enters it in one algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1`.
+RANDOMIZATION: Initial temperature `aa` from 70 to 89, rate `b2` = `b1`/100 with `b1` from 2 to 6, target `cc` from 140 to 159.
+ANSWER TESTS: `prt1` compares `ans1` with `ta` = the rounded value of ln(cc/aa)/b2 by algebraic equivalence for 1 mark; floats are forbidden, so only the whole number is accepted.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution rearranges, takes logs and gives the decimal time and its rounding.
+KEYWORDS: exponential growth, exponential model, natural logarithm, solving for time, rounding, applied problem, temperature, introductory mathematics, first-year university
 
-KEYWORDS: exponential growth model; solving exponential equations using natural logarithms; log rules (quotient of logs); rounding to a whole number, exponential growth, natural logarithm, temperature, reaction, solve for time, ln, rounding, STACK, exponential and logarithmic functions, week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

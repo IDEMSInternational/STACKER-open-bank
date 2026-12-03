@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Evaluate a binomial coefficient C(n, n−k) for a small k by writing it as a falling product over k factorial, then reducing to an integer.
-Kind of task: calculate
-What the course has taught: binomial coefficient definition; symmetry of binomial coefficients C(n, n−k) = C(n, k); factorial simplification; cancelling common factors in a fraction
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/PT-9-2-(Evaluate-binomial-(scaffolded)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the numerator after cancelling the common factors: the product of the top n terms of n! that remain after dividing by (n−k)!, i.e. a product of k consecutive integers starting at n.
-(2) Give the value of the binomial coefficient as a single number, from the fraction in part 1 divided by k!.
-RANDOMIZATION (negotiable): - k: one of 2, 3
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (simp:false,apply("*",terms2))
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer binomial(n,n-k)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a binomial coefficient C(n, n-k) for small k by cancelling the factorials to a short product divided by k!.
+DESCRIPTION: A worked chain is laid out in a table: C(n, n-k) = n!/((n-k)!k!) = [box]/k! = [box]. `ans1` takes the numerator after cancelling, the product of the top k integers from n down; `ans2` takes the value of the coefficient. Products of integers may be typed.
+STRUCTURE: Two inputs with separate trees: `prt1` for the cancelled numerator and `prt2` for the final value; the second follows from the first but is marked on its own.
+RANDOMIZATION: n is an integer from 100 to 120; `k` is 2 or 3.
+ANSWER TESTS: `prt1`: algebraic equivalence of `ans1` with `ta1`, the product of k consecutive integers; full marks or none. `prt2`: algebraic equivalence of `ans2` with `ta2` = binomial(n, n-k); full marks or none.
+FEEDBACK: No messages. Penalty 0.1. The worked solution writes the same chain with the numbers filled in.
+KEYWORDS: binomial coefficients, n choose k, factorials, cancelling factorials, symmetry of binomial coefficients, combinations, introductory university mathematics, first year
 
-KEYWORDS: binomial coefficient definition; symmetry of binomial coefficients C(n, n−k) = C(n, k); factorial simplification; cancelling common factors in a fraction, binomial coefficient, choose, n choose k, factorial, symmetry of binomial, evaluate binomial, scaffolded, combinatorics, week 9 binomial theorem
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

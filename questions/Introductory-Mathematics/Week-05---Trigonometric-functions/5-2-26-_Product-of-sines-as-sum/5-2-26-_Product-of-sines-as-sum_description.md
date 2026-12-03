@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Rewrite a product of a sine and a cosine of multiples of x as a sum of sines, using the sum-to-product identity in reverse.
-Kind of task: calculate
-What the course has taught: product-to-sum identities; sine and cosine addition formulas; trigonometric identities; simplifying trigonometric expressions
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-26-(Product-of-sines-as-sum).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Express sin(a x)cos(b x) as a sum or difference of two sines, with a and b given integers.
-RANDOMIZATION (negotiable): - b1: integer 2..5
-- a1: 1+b1+rand(4)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 1/2*(sin(A1*x)+sin(B1*x))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write a product sin(ax)cos(bx) as a sum of two sines with the product-to-sum identity.
+DESCRIPTION: The student is shown sin(a1 x)cos(b1 x) with integers in place of a1 and b1 and types it as a sum or difference of two sines in one algebraic box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1` with two nodes.
+RANDOMIZATION: `b1` is an integer from 2 to 5; `a1` is `b1` plus 1 to 4; `A1` = a1+b1 and `B1` = a1−b1, from 1 to 4.
+ANSWER TESTS: The answer `ta1` is (sin(A1 x) + sin(B1 x))/2. The first node checks algebraic equivalence; the second replaces sin(A1 x) and sin(B1 x) by placeholders (`ans1_aa`, `ans1_ab`) and compares with `ta1_ab`, so the answer must be built from those two sines.
+FEEDBACK: An equivalent answer in another form (the product typed back) scores 0 with a message that it can be simplified; a non-equivalent answer scores 0 with no message. Penalty 0.1. The worked solution quotes the sum-to-product identity and reads off A and B, without writing the final answer.
+KEYWORDS: product-to-sum identity, sum-to-product, sine times cosine, sum of sines, trigonometric identities, introductory mathematics, secondary school, first-year university
 
-KEYWORDS: product-to-sum identities; sine and cosine addition formulas; trigonometric identities; simplifying trigonometric expressions, product of sines, sine times cosine, product to sum, trigonometric identity, sum of sines, half-angle identity, STACK, week 05, trigonometric functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

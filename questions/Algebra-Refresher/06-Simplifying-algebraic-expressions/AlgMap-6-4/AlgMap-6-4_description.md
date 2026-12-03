@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Simplify a product of two powers with the same base by adding the exponents, giving the answer in the form x^y.
-Kind of task: calculate
-What the course has taught: laws of indices (product rule: c^a · c^b = c^(a+b)); simplifying algebraic expressions with symbolic exponents; equivalence of expressions
-Source: Algebra-Refresher/06-Simplifying-algebraic-expressions/AlgMap-6-4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the product c^a · c^b as a single power of c, written as c^(...) with the exponent simplified.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer c^(a+b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Simplify a product of two powers of the same base by adding the exponents.
+DESCRIPTION: The student sees c^a · c^b with all letters symbolic and enters a single power in one algebraic box `ans`, as asked in the form x^y. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Node 0 compares `ans` with `ta` = c^(a+b) by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta`, catching the unsimplified product `p`. A question test confirms c^(ab) gets 0 with no message.
+FEEDBACK: An equivalent but unsimplified answer scores 0 with a message that it is not fully simplified. The general feedback states the index law, but writes the two powers as a sum where a product is meant. Penalty 0.1.
+KEYWORDS: laws of indices, index laws, product of powers, exponents, adding exponents, simplifying algebraic expressions, algebra refresher, pre-university
 
-KEYWORDS: laws of indices (product rule: c^a · c^b = c^(a+b)); simplifying algebraic expressions with symbolic exponents; equivalence of expressions, indices, index laws, product of powers, same base, add exponents, simplify powers, algebraic exponents, algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

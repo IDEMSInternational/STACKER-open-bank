@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Expand a product of two bracketed sums in a variable, then differentiate the resulting terms one by one with respect to that variable, and see that this matches the product rule.
-Kind of task: calculate
-What the course has taught: linearity of differentiation; product rule; expanding products of sums; power rule; derivative of 1/x and 1/x^2 written as powers; the sum rule does not apply to a product
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-4-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the expanded expression with respect to the variable; give the derivative as an algebraic expression.
-RANDOMIZATION (negotiable): - rdm1: integer 2..3
-- rdm2: -2-rand(2)
-- rdm3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(q,v)
-FEEDBACK (negotiable): mistake `diff(pp1+pp2,v)`, scores 0, hint: You have treated the whole product as if it were a sum and differentiated the two brackets added together. Differentiating a product this way is wrong; use the product rule [[facts:calc_product_rule]] instead.; mistake `diff(pp1,v)*diff(pp2,v)`, scores 0, hint: Differentiating each bracket separately and multiplying those two results does not give the derivative of the product. To differentiate a product correctly, apply the product rule [[facts:calc_product_rule]].
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of two brackets in x and differentiate term by term.
+DESCRIPTION: The student is shown (a x + b/x)(c/x^2 + x) and asked to expand it and differentiate with respect to x; one part, one algebraic box `ans1` for the derivative.
+STRUCTURE: One part with one input, marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is 2 or 3, `rdm2` is -2 or -3, `rdm3` is an integer from 1 to 5; the variable is always x.
+ANSWER TESTS: The Diff answer test (with respect to `v`) against diff(q,v), where `q` is the expanded product; any equivalent form scores 1, expanded or not.
+FEEDBACK: Two mistakes score 0, each pointing to the product rule fact sheet: differentiating the sum of the brackets instead of their product, and multiplying the derivatives of the two brackets. The worked solution shows the expansion and its term-by-term derivative. Penalty 0.1.
+KEYWORDS: differentiation, expanding brackets, term by term, power rule, negative powers, product rule, sum rule, calculus refresher
 
-KEYWORDS: linearity of differentiation; product rule; expanding products of sums; power rule; derivative of 1/x and 1/x^2 written as powers; the sum rule does not apply to a product, differentiation, linearity, expand then differentiate, product of two brackets, term by term, sum rule versus product rule, power rule, negative powers, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

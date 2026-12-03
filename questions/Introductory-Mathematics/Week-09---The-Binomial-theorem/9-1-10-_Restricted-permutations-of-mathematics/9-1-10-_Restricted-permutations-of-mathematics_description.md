@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Count arrangements of a fixed-length word that must start and end with given letters, filling the middle from a multiset of available letters, using a permutation count.
-Kind of task: calculate
-What the course has taught: permutations P(n,k); restricted arrangements with fixed positions; multiset letter counts (repeated letters in MATHEMATICS); factorial simplification
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-10-(Restricted-permutations-of-mathematics).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: number of distinct words of length rr starting with M and ending with S, as a permutation count P(9, rr-2) entered as 9!/(9-rr+2)!
-RANDOMIZATION (negotiable): - rr: integer 3..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 9!/(9-rr+2)!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count arrangements with fixed first and last letters using the permutation formula P(n, r).
+DESCRIPTION: The student counts the words of a given length (3 to 6 letters) that start with M and end with S, made from the letters of MATHEMATICS, and enters the number in one algebraic box.
+STRUCTURE: A single part: input `ans1` marked by `prt1`.
+RANDOMIZATION: The word length `rr` is an integer from 3 to 6.
+ANSWER TESTS: `prt1` has one node: `ans1` algebraically equivalent to `ta1` = 9!/(9-rr+2)!, that is P(9, rr-2), scores 1, otherwise 0.
+FEEDBACK: Right or wrong only. The worked solution fixes the first and last letters and arranges rr-2 of the remaining 9 letters with P(9, rr-2).
+KEYWORDS: permutations, arrangements, restricted permutations, fixed positions, counting words, P(n,r), factorials, combinatorics, binomial theorem, introductory university mathematics
 
-KEYWORDS: permutations P(n,k); restricted arrangements with fixed positions; multiset letter counts (repeated letters in MATHEMATICS); factorial simplification, permutations, restricted permutations, fixed first and last letter, word arrangements, MATHEMATICS letters, P(n,r), factorial, counting words, binomial theorem week
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

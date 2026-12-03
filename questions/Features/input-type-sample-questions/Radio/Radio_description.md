@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise that the derivative of sin(2x) with respect to x is the correct option among several distractors (the function itself, its integral, and a wrong-looking derivative).
-Kind of task: calculate
-What the course has taught: differentiation of trigonometric functions; chain rule; distinguishing derivative from antiderivative
-Source: Features/input-type-sample-questions/Radio.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Choose the derivative of sin(2x) with respect to x from a list of radio options, including a "None of these" choice.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): radio answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate sin(2x) by choosing the derivative from radio buttons.
+DESCRIPTION: A demonstration of the radio input. The student is asked to differentiate sin(2x) and picks one of 2cos(2x), sin(2x), -cos(2x)/2, cos(2x)+c, or "None of these". One choice.
+STRUCTURE: One part, radio input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed and the options appear in a fixed order.
+ANSWER TESTS: The Diff test with respect to x compares the choice with the derivative 2cos(2x); only that option scores 1.
+FEEDBACK: No feedback text or worked solution; a wrong choice scores 0 with penalty 0.1.
+KEYWORDS: radio input, multiple choice, derivative of sin(2x), chain rule, differentiation, calculus, STACK input type demo
 
-KEYWORDS: differentiation of trigonometric functions; chain rule; distinguishing derivative from antiderivative, differentiate sin(2x); derivative of sine; chain rule; radio buttons; multiple choice; STACK sample; trigonometric derivative
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise that a circle of given centre and radius can be written with cosine and sine, and produce x and y as functions of a parameter t.
-Kind of task: construct an example
-What the course has taught: circle equation in standard form; parametric equations; cosine and sine identity cos²+sin²=1; translating a curve by its centre
-Source: Introductory-Mathematics/Week-06---The-Circle/6-3-10-(Parametrize-circle-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give x = f(t): the centre's x-coordinate plus radius times cos t.; give y = g(t): the centre's y-coordinate plus radius times sin t, following part 1. (answer boxes: ans1, ans2)
-RANDOMIZATION (negotiable): - r: integer 2..10, not p, q
-ANSWER TESTS (negotiable): Box ans1: algebraic answer box; counts as right: any equivalent form; right answer x
-Box ans2: algebraic answer box; counts as right: any equivalent form; right answer y
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write a parametric representation of a circle with given centre and radius using cosine and sine.
+DESCRIPTION: The student is given a circle's radius and centre and types x = f(t) and y = g(t) as expressions in t in two boxes, for example p + r cos(t) and q + r sin(t).
+STRUCTURE: One marked part with two boxes (`ans1`, `ans2`), marked together by `prt1`.
+RANDOMIZATION: The centre (`p`, `q`) has integer coordinates from -10 to 10; the radius `r` is an integer from 2 to 10 chosen different from p and q.
+ANSWER TESTS: The feedback variable `dist` = (ans1 - p)^2 + (ans2 - q)^2 is compared with r^2 by algebraic equivalence, so any pair that stays on the circle counts: sine and cosine swapped, opposite direction or a multiple of t.
+FEEDBACK: No named mistakes; full marks or none. The worked solution checks the model answer with cos^2 t + sin^2 t = 1.
+KEYWORDS: parametric equations, parametrisation of a circle, circle centre and radius, cosine and sine, Pythagorean identity, coordinate geometry, introductory mathematics, university foundation year
 
-KEYWORDS: circle equation in standard form; parametric equations; cosine and sine identity cos²+sin²=1; translating a curve by its centre, parametric equations, parametrize circle, circle centre radius, cos sin parameter, STACK week 6 circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

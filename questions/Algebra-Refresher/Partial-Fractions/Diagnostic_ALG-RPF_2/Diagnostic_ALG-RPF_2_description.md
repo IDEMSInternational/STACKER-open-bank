@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Decompose a rational function with a linear factor and a repeated linear factor into partial fractions, then check the result against the original expression.
-Kind of task: calculate
-What the course has taught: partial fraction decomposition; repeated linear factors; solving for coefficients by substituting convenient values of x; combining fractions and checking algebraic equivalence.
-Source: Algebra-Refresher/Partial-Fractions/Diagnostic_ALG-RPF_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the rational expression f(x) as a sum of partial fractions with a simple linear term, a second simple linear term, and a squared linear term in the denominator.
-RANDOMIZATION (negotiable): - a: integer 1..9
-- mag_b: integer 1..9
-- sign_b: 2*rand(2)-1
-- c: 2*rand(2)-1
-- mag_d: integer 2..9
-- sign_d: 2*rand(2)-1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: partial fractions; right answer partfrac(f,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student decomposes a rational function with one simple and one repeated linear factor into partial fractions.
+DESCRIPTION: One part. The student sees (a·x + b)/((x + c)(x + d)^2) and types A/(x + c) + B/(x + d) + C/(x + d)^2 with the constants found into one algebraic box `ans1`.
+STRUCTURE: A single part marked by one tree, `Result`.
+RANDOMIZATION: `a` is an integer from 1 to 9, `b` is ± an integer from 1 to 9, `c` is ±1 and `d` is ± an integer from 2 to 9, so the two factors are always different.
+ANSWER TESTS: The key `answer` is partfrac(f, x). `Result` node 0 uses PartFrac with variable x for the mark of 1. If that fails, it checks algebraic equivalence and, for an equivalent answer, whether it is just the original fraction.
+FEEDBACK: An unchanged copy of the original fraction gets a message that it is the expression started with. Another equivalent answer not in partial fractions gets a message saying so. A non-equivalent answer scores 0 with no message. The worked solution includes the fact sheet and finds A, C and B by substituting x = −c, x = −d and x = 0.
+KEYWORDS: partial fractions, repeated linear factor, cover-up substitution, rational functions, decomposition, algebra refresher, diagnostic, first-year university
 
-KEYWORDS: partial fraction decomposition; repeated linear factors; solving for coefficients by substituting convenient values of x; combining fractions and checking algebraic equivalence., partial fractions, partial fraction decomposition, repeated linear factor, squared denominator, rational function, algebra refresher, decompose fraction, coefficients A B C
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

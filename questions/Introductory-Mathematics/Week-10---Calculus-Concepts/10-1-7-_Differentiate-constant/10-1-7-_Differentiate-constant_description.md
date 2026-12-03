@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise that the derivative of a constant power of a number, with respect to x, is zero because the expression does not depend on x.
-Kind of task: calculate
-What the course has taught: derivative of a constant; differentiation with respect to a variable; constant rule; powers of numbers as constants
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-1-7-(Differentiate-constant).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the derivative with respect to x of a^b, where a and b are fixed numbers, as an algebraic expression.
-RANDOMIZATION (negotiable): - a: integer 2..9
-- b: integer 15..44
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(f,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise that a number raised to a number is a constant, so its derivative with respect to x is 0.
+DESCRIPTION: The student is asked for d/dx of a^b, where a and b are given whole numbers, and enters the result in one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `a` is an integer 2 to 9 and `b` an integer 15 to 44.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = 0 with AlgEquiv; scores 1 or 0.
+FEEDBACK: No specific mistakes are recognised. The worked solution explains that a^b does not depend on x, so its derivative is 0.
+KEYWORDS: derivative of a constant, constant rule, differentiation, power rule misconception, introductory calculus, first-year university
 
-KEYWORDS: derivative of a constant; differentiation with respect to a variable; constant rule; powers of numbers as constants, differentiate constant, derivative of constant, constant rule, derivative zero, d/dx constant power, calculus week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

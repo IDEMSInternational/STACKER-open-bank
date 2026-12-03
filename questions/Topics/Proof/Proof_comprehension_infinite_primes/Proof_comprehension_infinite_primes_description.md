@@ -1,25 +1,9 @@
-GOAL (non-negotiable): Recognise the structure of Euclid's proof that there are infinitely many primes, and locate the key steps (the unique factorisation use, the assumption to be refuted, and the contradicting lines).
-Kind of task: interpret
-What the course has taught: prime numbers; unique prime factorisation; proof by contradiction; divisibility and differences; reading the logical structure of a proof
-Source: Topics/Proof/Proof_comprehension_infinite_primes.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the step where the unique prime factorisation fact is used (a line number)
-(2) the step where the assumption to be contradicted is stated (a line number)
-(3) the step where the fact that every integer has a unique prime factorisation is applied (a line number)
-(4) the two lines that contradict each other, entered as a set of line numbers
-(5) in your own words, explain which two lines contradict and why they form a contradiction
-(6) the kind of proof used, chosen from a dropdown of proof techniques
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 4
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer 1
-Part 4: matrix answer box; counts as right: any equivalent form; right answer matrix([1,7])
-Part 5: notes answer box; counts as right: ; right answer null
-Part 6: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read Euclid's proof that there are infinitely many primes and identify its method and key steps.
+DESCRIPTION: A proof is shown in seven numbered lines. The student fills the blank in line 6 with the value of N minus the product of the primes (`ans0`, algebraic), picks the kind of proof from a dropdown (`ansp`), gives the line that uses unique prime factorisation (`ans1`) and the line stating the assumption to be contradicted (`ans2`), enters the two contradicting lines in a 1 by 2 matrix (`ans3`), and explains the contradiction in a free-text box (`ans4`).
+STRUCTURE: Six boxes; five are marked independently by their own trees (`prt0`, `prtp`, `prt1`, `prt2`, `prt3`); the free-text box is not marked.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans0` AlgEquiv to 1; `ansp` the option G, proof by contradiction; `ans1` AlgEquiv to 4; `ans2` AlgEquiv to 1; `ans3` compared by the Sets test after setify(args(...)) with lines 1 and 7.
+FEEDBACK: Right or wrong only; `prt0` and `prtp` are quiet. The worked solution names the method, says line 4 uses the factorisation, and explains that line 7 contradicts the assumption made in line 1.
+KEYWORDS: proof comprehension, proof by contradiction, infinitely many primes, Euclid, prime factorisation, divisibility, number theory, introduction to proof, first-year university
 
-KEYWORDS: prime numbers; unique prime factorisation; proof by contradiction; divisibility and differences; reading the logical structure of a proof, infinitely many primes; Euclid; proof by contradiction; prime factorisation; reductio ad absurdum; proof comprehension
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

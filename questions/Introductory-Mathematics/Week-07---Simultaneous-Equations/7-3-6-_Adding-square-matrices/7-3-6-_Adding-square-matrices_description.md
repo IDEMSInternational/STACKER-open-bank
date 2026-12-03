@@ -1,31 +1,9 @@
-GOAL (non-negotiable): Add two 3×3 matrices entry by entry and enter the resulting matrix.
-Kind of task: calculate
-What the course has taught: matrix addition; entrywise operations on matrices of equal size; matrix entries as numbers
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-3-6-(Adding-square-matrices).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the 3×3 matrix that is the sum of the two given matrices.
-RANDOMIZATION (negotiable): - a11: integer 0..9
-- a12: 1-rand(10)
-- a13: integer 0..9
-- a21: 1-rand(10)
-- a22: integer 0..9
-- a23: 1-rand(10)
-- a31: 1-rand(10)
-- a32: integer 0..9
-- a33: integer 0..9
-- b11: 1- rand(10)
-- b12: integer 0..9
-- b13: integer 0..9
-- b21: 1-rand(10)
-- b22: integer 0..9
-- b23: integer 0..9
-- b31: integer 0..9
-- b32: 1- rand(10)
-- b33: 1-rand(10)
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer aa+bb
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Add two 3 by 3 matrices entry by entry.
+DESCRIPTION: The student sees the sum of two 3 by 3 integer matrices and types the result into a 3 by 3 matrix input `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: Each of the 18 entries is drawn independently, either from 0 to 9 or from -8 to 1, in a fixed pattern of positions.
+ANSWER TESTS: `ans1` against `ta1` = `aa`+`bb` by algebraic equivalence; full marks or none.
+FEEDBACK: No mistakes are recognised. The worked solution recalls that addition is entrywise and shows the sum.
+KEYWORDS: matrix addition, sum of matrices, entrywise addition, 3 by 3 matrix, square matrix, introductory linear algebra, Introductory Mathematics week 7
 
-KEYWORDS: matrix addition; entrywise operations on matrices of equal size; matrix entries as numbers, matrix addition, add matrices, entrywise sum, 3 by 3 matrix, square matrix, linear algebra, simultaneous equations week 7
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

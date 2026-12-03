@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Factorise a four-term algebraic expression by grouping terms in pairs, pulling out a common factor from each pair and then the shared binomial.
-Kind of task: calculate
-What the course has taught: common factor extraction; factorising by grouping; distributive law; expanding brackets to check a factorisation; factored form versus expanded form
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-20.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the expression ax + ay − bx − by into a product of brackets.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor(a*x+a*y-b*x-b*y)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a four-term expression by grouping.
+DESCRIPTION: The student sees ax + ay − bx − by and types its factorised form, (a − b)(x + y), into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the expression. FacForm with variable x gives 1 to an equivalent factored answer in any order of factors (a question test checks (a − b)(y + x)) and 0 otherwise.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution groups the a terms, then the b terms, and takes out x + y. Penalty 0.1.
+KEYWORDS: factorising, factorising by grouping, common factor, four terms, algebra refresher, secondary school algebra
 
-KEYWORDS: common factor extraction; factorising by grouping; distributive law; expanding brackets to check a factorisation; factored form versus expanded form, factorise, factorising, factor by grouping, four terms, common factor, algebraic expression, brackets, binomial factor, STACK algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

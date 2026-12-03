@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Given an exponential function f(x) = 9^x and an output value, find the input x that produces it, by recognising that 9 raised to a whole-number power gives that output.
-Kind of task: calculate
-What the course has taught: exponential functions; laws of indices; powers of a fixed base; inverse of an exponential as a matching input; integer exponents including negatives
-Source: Topics/Functions/Function_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the input x such that 9^x equals the given output value (a whole number between -4 and 4).
-RANDOMIZATION (negotiable): - n1: integer -4..4 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer n1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the input of the exponential function 9^x that gives a stated output.
+DESCRIPTION: The student is given f(x) = 9^x and an output (a power of 9 with exponent from -4 to 4, e.g. 1/81 or 729) and enters the input x as a number in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`, worth 2).
+RANDOMIZATION: The exponent `n1` is an integer from -4 to 4; the output is 9 to that power.
+ANSWER TESTS: Full marks if `ans1` matches `correctanswer` = n1 up to commutativity and associativity, so the integer itself is expected.
+FEEDBACK: A wrong answer is shown the value 9 to the power of their input, set against the required output. The worked solution notes that 9^n1 gives the output.
+KEYWORDS: functions, exponential function, inverse of a function, finding the input, indices, powers of 9, logarithms, secondary school
 
-KEYWORDS: exponential functions; laws of indices; powers of a fixed base; inverse of an exponential as a matching input; integer exponents including negatives, exponential function; find input from output; powers of 9; indices; integer exponent; 9^x; inverse value; function input output; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

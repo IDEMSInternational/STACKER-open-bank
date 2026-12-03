@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Dividing a polynomial in one variable by -1 and writing the result as a simplified polynomial, by applying the sign change to every term.
-Kind of task: calculate
-What the course has taught: dividing by a negative number; sign of each term; collecting like terms in a polynomial; expanding a bracket with a minus sign in front
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-4.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Divide the quadratic a·v² − b·v + c by −1 and write the result as a polynomial in v, with every term's sign reversed.
-RANDOMIZATION (negotiable): - v: ev(rand([x,y,t]),simp)
-- a: ev(rand(2)+2,simp)
-- b: ev(rand(4)+2,simp)
-- c: ev(rand(7)+1,simp)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(-a*v^2+b*v-c,simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Divide a quadratic by -1, changing the sign of every term.
+DESCRIPTION: The student sees a quadratic over -1, such as (2x^2 - 3x + 5)/(-1), and must give the result as a polynomial, here -2x^2 + 3x - 5. One part, one algebraic box `ans`.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `v` is one of x, y, t; `a` is 2 or 3, `b` is 2 to 5 and `c` is 1 to 7, the coefficients of a v^2 - b v + c.
+ANSWER TESTS: The answer `ta` is -a v^2 + b v - c. Node 0 of `prt1` uses EqualComAss against `ta` with simplification off, so the polynomial with every sign changed is needed, up to the order of terms.
+FEEDBACK: An equivalent answer in another form (for example still over -1, or with the minus outside a bracket) scores 0 with a message that it is not fully simplified. Other answers score 0 with no hint. The worked solution notes that dividing by -1 is multiplying by -1. Penalty 0.1.
+KEYWORDS: algebraic fractions, dividing by minus one, sign change, negative of a polynomial, quadratic, simplify, algebra refresher, secondary school algebra
 
-KEYWORDS: dividing by a negative number; sign of each term; collecting like terms in a polynomial; expanding a bracket with a minus sign in front, algebraic fractions; divide by minus one; negative of a polynomial; sign change; simplify polynomial; quadratic in v; STACK refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

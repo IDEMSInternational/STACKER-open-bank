@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise which sequences given by a formula repeat their values after a fixed number of steps, and which do not.
-Kind of task: classify
-What the course has taught: periodic sequence; sine of multiples of pi; alternating sign powers; constant sequence; factorial growth; sequences that tend to a limit without repeating
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-21-(Which-are-periodic-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every sequence from the list that is periodic.
-RANDOMIZATION (negotiable): - Cases: u_n = sin(nπ) and u_n = (-1)^n and u_n = 1 are periodic; (none) for the non-periodic options
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which sequences, given by their general term, are periodic.
+DESCRIPTION: A checkbox list `ans1` of four sequences given as formulas for u_n; the student ticks every periodic one.
+STRUCTURE: One part, one checkbox input, one tree `prt1`.
+RANDOMIZATION: Two periodic formulas from sin(n pi), (-1)^n, 1, and two non-periodic ones from n!, n, sin(1/n), labelled and shuffled by `multiselqnalpha`.
+ANSWER TESTS: The set of ticked options must equal exactly the set of periodic ones; anything else scores 0.
+FEEDBACK: No specific feedback; the worked solution only suggests listing a few terms to spot a pattern.
+KEYWORDS: periodic sequence, period, constant sequence, alternating sequence, multiple selection, checkbox, sequences, introductory university mathematics
 
-KEYWORDS: periodic sequence; sine of multiples of pi; alternating sign powers; constant sequence; factorial growth; sequences that tend to a limit without repeating, periodic sequence, periodic sequences, recurring terms, repeating sequence, sine nπ, alternating sequence, constant sequence, factorial, identify periodic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

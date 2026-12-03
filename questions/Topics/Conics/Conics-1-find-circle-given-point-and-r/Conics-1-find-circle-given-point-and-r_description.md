@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Write the equation of a circle from its centre and radius by substituting the given numbers into the standard form.
-Kind of task: recall
-What the course has taught: equation of a circle, centre and radius, substituting given values into the standard form, algebraic equivalence of equations
-Source: Topics/Conics/Conics-1-find-circle-given-point-and-r.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter the equation of the circle with the given centre and radius, in any equivalent algebraic form.
-RANDOMIZATION (negotiable): - a: integer 2..5
-- b: a+rand(4)
-- r: integer 3..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (x-a)^2+(y-b)^2=r^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a circle from its centre and radius.
+DESCRIPTION: The student is given a centre (a, b) and a radius r and enters the circle's equation in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `a` is an integer 2 to 5; `b` is a plus 0 to 3; `r` is an integer 3 to 5.
+ANSWER TESTS: `prt1` accepts any equation algebraically equivalent to (x-a)² + (y-b)² = r², expanded or not.
+FEEDBACK: No feedback beyond right or wrong. The worked solution states the standard form and substitutes the values.
+KEYWORDS: circle, equation of a circle, centre and radius, standard form, conic sections, coordinate geometry, secondary school
 
-KEYWORDS: equation of a circle, centre and radius, substituting given values into the standard form, algebraic equivalence of equations, circle equation, centre and radius, standard form, conics, equation of a circle, analytic geometry
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

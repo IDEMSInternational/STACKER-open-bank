@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Integrate a rational function by splitting it into partial fractions: a linear factor, a second linear factor, and the square of that second factor.
-Kind of task: calculate
-What the course has taught: partial fractions with repeated linear factors; integrating 1/(x+a) and 1/(x+a)^2; logarithms and reciprocal powers in antiderivatives; factoring a combined rational expression back into its parts.
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral with respect to x of the factored rational expression, entered as an antiderivative plus a constant.
-RANDOMIZATION (negotiable): - rdm1: 1+2*rand(2)
-- rdm2: 2+2*rand(2)
-- rdm3: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a rational function with one simple linear factor and one repeated linear factor by partial fractions.
+DESCRIPTION: The student sees one rational function in x, the factored combined form of a/(x+b) + a/(x+d) + a/(x+d)^2, and is asked for its indefinite integral. One part with one algebraic box, `ans1`, for the antiderivative with the constant c.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 1 or 3 and `rdm2` 2 or 4 (the shifts, one odd and one even so they never coincide), `rdm3` 1 to 4 (the numerator of all three fractions).
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution sets up A/(x+b) + B/(x+d) + C/(x+d)^2, clears denominators, finds A = B = C, and integrates term by term to two logarithms and a reciprocal term.
+KEYWORDS: partial fractions, repeated linear factor, distinct linear factors, integration of rational functions, logarithmic integral, indefinite integral, calculus refresher, first-year university calculus
 
-KEYWORDS: partial fractions with repeated linear factors; integrating 1/(x+a) and 1/(x+a)^2; logarithms and reciprocal powers in antiderivatives; factoring a combined rational expression back into its parts., partial fractions, integration, rational function, repeated linear factor, logarithm integral, reciprocal square, indefinite integral, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Given the first three terms of an arithmetic sequence with integer entries, write a formula for the nth term in terms of n.
-Kind of task: calculate
-What the course has taught: arithmetic sequences; common difference; first term; general term of an arithmetic sequence; nth term formula
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-3-(AP-given-terms,-find-u_n-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the general term u_n as a formula in n, with a as the first term and r as the common difference.
-RANDOMIZATION (negotiable): - a: integer -5..5, not 0
-- r: integer -5..5, not 0, 1, -1, a, -a
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a+(n-1)*r
-FEEDBACK (negotiable): mistake `a*r^n`, scores 0, hint: This is the geometric form, which multiplies by r at each step. An arithmetic sequence adds r at each step, so the formula should be a + (n-1)r.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the general term of an arithmetic sequence from its first three terms.
+DESCRIPTION: The student sees three integer terms of an arithmetic sequence and types a formula for u_n in terms of n in one algebraic box.
+STRUCTURE: One part: box `ans1`, tree `prt1` with two nodes.
+RANDOMIZATION: First term `a` is a nonzero integer from −5 to 5; difference `r` is an integer from −5 to 5 other than 0, 1, −1, a and −a, so the sequence cannot be mistaken for a geometric one.
+ANSWER TESTS: `ta1` = a + (n − 1)r; any algebraically equivalent expression gets full marks.
+FEEDBACK: A second node recognises the geometric form a·r^n (`wa1`), scores 0 and explains that it gives the wrong first term. The worked solution reads off the first term and the difference and writes u_n.
+KEYWORDS: arithmetic sequence, arithmetic progression, general term, nth term formula, common difference, first term, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; common difference; first term; general term of an arithmetic sequence; nth term formula, arithmetic sequence, nth term, general term, common difference, first term, find u_n, formula, sequence
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Work out one particular coefficient in a high power of a two-term linear expression, by squaring a given cube and picking out the matching pairs of terms.
-Kind of task: calculate
-What the course has taught: binomial expansion; powers of linear expressions; collecting like terms; coefficients of polynomials; squaring a given polynomial to get a higher power
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-0-13-(Binomial-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the number multiplying x^4 in the sixth power of (ax+b), using the supplied cube of that expression
-RANDOMIZATION (negotiable): - a: one of 2, 3
-- b: integer -3..3, not 0, a, -a
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer coeff(expand(p^6),x,4)
-FEEDBACK (negotiable): mistake `w1`, scores 0, hint: You have given the coefficient of x rather than the coefficient of x^3. Pair an x^3 term from one factor with an x term from the other, and also an x^2 term with an x^2 term, then add the products.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficient of x^4 in (ax+b)^6 by squaring the given expansion of (ax+b)^3.
+DESCRIPTION: The student is given the expansion of (ax+b)^3 and asked for the coefficient of x^4 in (ax+b)^6, typing a number. One box.
+STRUCTURE: One part, algebraic input `ans`, one PRT `prt1` with two nodes.
+RANDOMIZATION: `a` is 2 or 3; `b` is an integer from -3 to 3, never 0, a or -a.
+ANSWER TESTS: Algebraic equivalence with the true coefficient `ta` (15 a^4 b^2) scores 1. Node 1 compares with `w1`.
+FEEDBACK: The worked solution writes the sixth power as the square of the cube and lists the three pairs of terms that give x^4, then sums them. Node 1's message speaks of the coefficient of x^3 rather than x.
+KEYWORDS: binomial expansion, coefficient of x^4, powers of a linear expression, squaring a polynomial, binomial coefficients, algebra, introductory university mathematics
 
-KEYWORDS: binomial expansion; powers of linear expressions; collecting like terms; coefficients of polynomials; squaring a given polynomial to get a higher power, binomial expansion, power coefficient, sixth power, cube squared, linear expression, selective multiplication, polynomial coefficients, Week 01 quadratics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

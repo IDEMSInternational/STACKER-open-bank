@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rearrange a formula containing a square root so that the unknown under the root becomes the subject, by squaring and then dividing.
-Kind of task: calculate
-What the course has taught: rearranging formulae; inverse operations; squaring to remove a surd; dividing both sides by a coefficient; equivalent algebraic expressions
-Source: Algebra-Refresher/11-Rearranging-algebraic-formulae/AlgMap-11-8.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter x as an algebraic expression in a and b, equal to a squared over b squared (any equivalent form accepted)
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a^2/b^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Make x the subject of a formula where x is under a square root multiplied by a coefficient.
+DESCRIPTION: The student rearranges a = b sqrt(x) for x and types x as an expression in a and b into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans` against `ta` = a^2/b^2 by algebraic equivalence, so (a/b)^2 is accepted too.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution squares both sides and divides by b^2. Penalty 0.1.
+KEYWORDS: rearranging formulae, changing the subject, square roots, surds, squaring both sides, algebra refresher, pre-university algebra
 
-KEYWORDS: rearranging formulae; inverse operations; squaring to remove a surd; dividing both sides by a coefficient; equivalent algebraic expressions, rearranging formulae; change of subject; make x the subject; square root; surd; squaring both sides; algebra refresher; equivalent expressions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

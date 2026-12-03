@@ -1,10 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-17-(Which-geo-seq-are-converging-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - k: one of 2, 3, 5
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise which geometric sequences converge, from their common ratio.
+DESCRIPTION: A checkbox list `ans1` of five geometric sequences a r^(n-1) with numeric a and r; the student ticks every one that converges.
+STRUCTURE: One part, one checkbox input, one tree `prt1`.
+RANDOMIZATION: `k` is 2, 3 or 5 and the first terms are nonzero integers from -7 to 7. The convergent ones have ratio 1/k, -1/k and 1; the divergent ones k and -k. All five are shown, shuffled.
+ANSWER TESTS: The set of ticked options must equal exactly the three convergent ones; anything else scores 0.
+FEEDBACK: No specific feedback; the worked solution states that a geometric sequence converges when -1 < r <= 1 and explains each case.
+KEYWORDS: geometric sequence, convergence, common ratio, limit of a sequence, multiple selection, checkbox, sequences, introductory university mathematics
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

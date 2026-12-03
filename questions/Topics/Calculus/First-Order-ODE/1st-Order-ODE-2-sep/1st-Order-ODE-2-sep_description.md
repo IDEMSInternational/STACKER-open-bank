@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Solve a separable first-order ODE with a square-root coefficient in x, giving the general solution with an arbitrary constant c.
-Kind of task: calculate
-What the course has taught: separation of variables; integration by substitution; logarithms and exponentials; arbitrary constant in a general solution; checking a solution by differentiation
-Source: Topics/Calculus/First-Order-ODE/1st-Order-ODE-2-sep.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find y(x) as the general solution of the separable equation, using c for the constant
-RANDOMIZATION (negotiable): - n1: integer 2..9
-- n2: integer 2..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer c*e^(-(n1-x^2)^(1/2))-n2
-FEEDBACK (negotiable): mistake `x/sqrt(n1-x^2)`, scores 0.75, hint: Your expression satisfies the equation, but you have not simplified it to the required form: the answer should be y = c e^(-sqrt(n1-x^2)) minus the constant, with the exponent written as a single term. Rewrite y as an explicit function of x, with the constant term subtracted at the end.
-Marking: penalty 0; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a separable first-order ODE with a square-root coefficient, sqrt(n1 - x^2) y' = x (y + n2), giving the general solution with a constant c.
+DESCRIPTION: The student sees the equation with random integers and types y(x) in one algebraic box `ans1`, using c for the constant. The expected answer is y = c e^(-sqrt(n1 - x^2)) - n2.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `n1` is an integer from 2 to 9 and `n2` an integer from 2 to 7, with no condition.
+ANSWER TESTS: Node 0 gives 1 for algebraic equivalence with `correctanswer`; node 1 also gives 1 for equivalence with `correctanswer2`, the form with the constant inside the exponential, e^(c - sqrt(n1 - x^2)) - n2. Node 2 computes y'/(y + n2) from the answer (`studentderivcheck`) and compares it with x/sqrt(n1 - x^2) (`check2`), giving 0.75 if they agree.
+FEEDBACK: A solution in another form (another constant letter, or no constant) gets 0.75 and is told it satisfies the equation but is not in the simplest form; anything else scores 0 with no message. The worked solution separates the variables, substitutes u = n1 - x^2, integrates and exponentiates.
+KEYWORDS: first order ODE, separable differential equation, separation of variables, integration by substitution, exponential solution, arbitrary constant, general solution, university calculus
 
-KEYWORDS: separation of variables; integration by substitution; logarithms and exponentials; arbitrary constant in a general solution; checking a solution by differentiation, separable differential equation; first order ODE; general solution; separation of variables; square root coefficient; integrating factor not needed; arbitrary constant; exponential solution
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise which graphs show a function that takes each output value only once, so that it has an inverse.
-Kind of task: classify
-What the course has taught: one-to-one functions; horizontal line test; invertibility of a function; odd powers; even powers; inverse trigonometric and exponential functions; graphs of polynomials and rational functions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-3-28-(Spot-invertible-function).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every graph shown that belongs to an invertible function, from a random selection of four graphs (two invertible, two not).
-RANDOMIZATION (negotiable): - sel_cor: maplist(lambda([ex], [ex, true]), rand_selection(corbase, 2))
-- sel_incorr: maplist(lambda([ex], [ex, false]), rand_selection(wrongbase, 2))
-- opts: random_permutation(append(sel_cor,sel_incorr))
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise from their graphs which functions are invertible, that is, take each value only once.
+DESCRIPTION: A checkbox `ans1` shows four plotted graphs labelled (a) to (d), two invertible and two not; the student ticks every invertible one.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: Two graphs from `corbase` (x^3, arctan x, (1/2)^x, -x^5) and two from `wrongbase` (x^2-1, (x-1)x(x+1), 1/x^2, cos x), shuffled.
+ANSWER TESTS: Exactly the invertible ones earn 1; only invertible ones but one missed earns 0.5; any wrong tick earns 0.
+FEEDBACK: Names a missed label, or the wrongly ticked labels. The worked solution states that a function is invertible when it takes each value in its range once, and the others repeat values. Penalty 0.1 on a wrong answer.
+KEYWORDS: invertible functions, one-to-one, injective, horizontal line test, inverse functions, graphs of functions, select all that apply, introductory university mathematics
 
-KEYWORDS: one-to-one functions; horizontal line test; invertibility of a function; odd powers; even powers; inverse trigonometric and exponential functions; graphs of polynomials and rational functions, invertible function; one-to-one; horizontal line test; inverse function; graph; checkbox; spot invertible; monotonic; injective
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

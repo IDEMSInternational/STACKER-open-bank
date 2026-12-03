@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Checks that a student can evaluate sin²θ + cos²θ at several standard angles and see that the sum is always 1, the Pythagorean identity.
-Kind of task: calculate
-What the course has taught: Sine and cosine of standard angles (30°, 45°, 60°, 90°, 120°, 135°, 150°); squaring exact trigonometric values; the Pythagorean identity sin²θ + cos²θ = 1.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-16-(Explore-Pythagoras).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Evaluate sin²θ + cos²θ at the first randomly chosen angle, using exact values.
-(2) Evaluate sin²θ + cos²θ at the second randomly chosen angle, using exact values.
-(3) Evaluate sin²θ + cos²θ at the third randomly chosen angle, using exact values.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 1
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer 1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate sin squared plus cos squared at standard angles and discover that it always equals 1.
+DESCRIPTION: Three angles are shown; for each the student evaluates sin^2 theta + cos^2 theta using exact values and types the result in an algebraic box. Three parts.
+STRUCTURE: Three independent parts, inputs `ans1` to `ans3`, PRTs `prt1` to `prt3`, all keyed to `ta1` = 1.
+RANDOMIZATION: `a1`, `a2`, `a3` are three distinct angles chosen by rand_selection from 30, 45, 60, 90, 120, 135, 150.
+ANSWER TESTS: Each box is compared with 1 by algebraic equivalence; full mark or 0 per part.
+FEEDBACK: No specific mistakes recognised. The general feedback states the result is 1 by the Pythagorean identity. Penalty 0.1.
+KEYWORDS: Pythagorean identity, sin squared plus cos squared, exact trigonometric values, special angles, trigonometric identities, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: Sine and cosine of standard angles (30°, 45°, 60°, 90°, 120°, 135°, 150°); squaring exact trigonometric values; the Pythagorean identity sin²θ + cos²θ = 1., Pythagorean identity; sin squared plus cos squared; trigonometry; standard angles; exact values; unit circle; Pythagoras; trig identity
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

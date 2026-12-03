@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise which proposed antiderivatives are genuinely correct, checking the +C and the dx and differentiating to confirm.
-Kind of task: classify
-What the course has taught: indefinite integral; antiderivative; power rule for integration; integrals of sine, cosine and exponential; the constant of integration; differentiation to check an antiderivative
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-21-(Which-are-correct-indef-integrals).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every proposed indefinite integral that is correct, from a list of three correct and three incorrect statements.
-RANDOMIZATION (negotiable): - n: one of 3, 4, 5, 6
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise correctly written indefinite integrals, attending to the constant of integration, the dx and the antiderivative itself.
+DESCRIPTION: A multiple-selection (checkbox) question: the student ticks every correct statement in a list of five proposed indefinite integrals involving cos, sin, exp and powers of x. One part, one checkbox input `ans1`.
+STRUCTURE: A single part with one PRT `prt1` of three nodes.
+RANDOMIZATION: `n` is 3, 4, 5 or 6 (setting the powers in the statements). Two right statements are drawn from three (the integrals of cos x, x^(n-1) and e^x, each with +C) and three wrong ones from three (sin x without dx, x^n "integrated" by differentiating, and a power rule result without +C), shown with letter labels.
+ANSWER TESTS: Full marks when the ticked set equals the right set (`corr1`); a proper subset of the right set scores 0.5; anything containing a wrong statement scores 0.
+FEEDBACK: A partial selection is told which right statements were missed; a selection with a wrong one is told which it selected incorrectly. The general feedback reminds that the +C and the dx both matter and that differentiating checks an antiderivative. Penalty 0.1 on a wrong attempt.
+KEYWORDS: indefinite integral, antiderivative, constant of integration, dx notation, integrals of sin cos and exp, power rule, multiple selection, calculus, introductory university mathematics
 
-KEYWORDS: indefinite integral; antiderivative; power rule for integration; integrals of sine, cosine and exponential; the constant of integration; differentiation to check an antiderivative, indefinite integral, antiderivative, constant of integration, +C, power rule, checkbox, multiple selection, which are correct, integration check
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

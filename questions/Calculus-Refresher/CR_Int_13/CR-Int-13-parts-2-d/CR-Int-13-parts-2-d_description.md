@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a product of log(x) and a linear term by integration by parts, then apply the limits.
-Kind of task: calculate
-What the course has taught: Integration by parts; antiderivatives of log(x) and polynomials; the fundamental theorem of calculus for definite integrals; evaluating an antiderivative at the limits.
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-2-d.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: evaluate the definite integral of (linear term in x)·log(x) over the given limits, as a number.
-RANDOMIZATION (negotiable): - rdm2: integer 2..6
-- rdm3: integer 3..5
-- rdm4: integer 1..2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm4,rdm3)
-FEEDBACK (negotiable): mistake `ppp1*ppp2`, scores 0, hint: Your expression is the integrand itself, not its antiderivative; you have not integrated, so the answer is not a value. Integrate by parts first, then substitute the limits.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of a multiple of x times log(x) using integration by parts and then the limits.
+DESCRIPTION: The student evaluates the definite integral of k*x*log(x) dx from a lower limit of 1 or 2 to an upper limit of 3, 4 or 5, and types the exact value (it contains logarithms) into one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1` marked by one PRT `Result`.
+RANDOMIZATION: The coefficient `rdm2` is an integer 2..6, the upper limit `rdm3` an integer 3..5 and the lower limit `rdm4` is 1 or 2; the variable is x.
+ANSWER TESTS: Node 0 of `Result` compares `ans1` with int(p,v,rdm4,rdm3) by algebraic equivalence for full marks; otherwise node 1 checks whether the derivative of `ans1` equals the integrand `p`.
+FEEDBACK: An antiderivative entered instead of a number is caught at node 1 (0 marks) with a message that the integral is right but has not been evaluated. Penalty 0.1. The worked solution takes u = log(x) and dv = kx dx, finds the antiderivative, then subtracts its values at the two limits.
+KEYWORDS: definite integral, integration by parts, x log x, natural logarithm, antiderivative, fundamental theorem of calculus, limits of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: Integration by parts; antiderivatives of log(x) and polynomials; the fundamental theorem of calculus for definite integrals; evaluating an antiderivative at the limits., definite integral, integration by parts, logarithm, x log x, fundamental theorem of calculus, antiderivative, limits of integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

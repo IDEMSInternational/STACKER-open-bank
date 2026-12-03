@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Convert a purely imaginary complex number to polar form, then find three distinct cube roots of it in exponential form.
-Kind of task: calculate
-What the course has taught: polar form of complex numbers; modulus; principal argument; exponential form re^{iθ}; cube roots of complex numbers via the modulus and angle divided by n, with angles spaced by 2π/n
-Source: Topics/Complex-Numbers/Complex_cube_roots.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) give the modulus r of z, as a number.; give the principal argument θ of z in radians. (answer boxes: SAns1, SAns2)
-(2) give the first cube root u₁ of z in exponential form.; give a second, different cube root u₂ in exponential form, with the angle advanced by one step from u₁.; give a third, different cube root u₃ in exponential form, with the angle advanced by one further step. (answer boxes: SAns3, SAns4, SAns5)
-RANDOMIZATION (negotiable): - numerator: one of 2, 3, 5, 7, 11, 13
-- denominator: integer 2..13, not numerator, numerator*2, numerator*3
-- arg_z: one of -pi/2, pi/2
-- Cases: z = r·e^{iθ} with θ = −π/2 or θ = π/2 (purely imaginary z, below or above the real axis)
-ANSWER TESTS (negotiable): Part 1, box SAns1: numerical answer box; counts as right: any equivalent form; right answer radius
-Part 1, box SAns2: numerical answer box; counts as right: any equivalent form; right answer arg_z
-Part 2, box SAns3: algebraic answer box; counts as right: any equivalent form; right answer polarform_simp(u1)
-Part 2, box SAns4: algebraic answer box; counts as right: any equivalent form; right answer polarform_simp(u2)
-Part 2, box SAns5: algebraic answer box; counts as right: any equivalent form; right answer polarform_simp(u3)
-FEEDBACK (negotiable): Part 1: box SAns1: mistake `arg_z`, scores 0.5, hint: Hint: This is the length of the arrow from the origin to the point, not its angle. Find it with the Pythagorean theorem applied to the imaginary part alone.; box SAns2: mistake `arg_z`, scores 0.5, hint: Hint: With no horizontal component, the point lies straight up or straight down from the origin, so the angle is a quarter turn in one direction or the other. Check which way the imaginary part points and keep the angle within the principal range.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write a purely imaginary complex number in exponential polar form and find its three cube roots in exponential form.
+DESCRIPTION: Part a): the student converts z (a purely imaginary number) to r e^{iθ}, entering the modulus in `SAns1` and the principal argument in `SAns2` (both numerical inputs, exact values). Part b): the student enters the three distinct cube roots `SAns3`, `SAns4`, `SAns5`, each in exponential form such as (6/5)*exp(%i*%pi/7).
+STRUCTURE: Two parts, five inputs, five PRTs. `prt1` marks a) (half for the modulus, half for the argument). `prt2` marks the three roots together as a set; `prt3`, `prt4`, `prt5` mark each root alone (a root of z, and written in exponential form).
+RANDOMIZATION: The modulus is (p/q)³ with `numerator` p from 2, 3, 5, 7, 11, 13 and `denominator` q from 2 to 13, excluding p, 2p and 3p; the argument `arg_z` is π/2 or -π/2.
+ANSWER TESTS: `prt1`: `SAns1` equal to the modulus and `SAns2` equal to ±π/2. `prt2`: every answer cubed equals z, then the set of the three answers equals the set of the three roots (Sets test, order free). `prt3` to `prt5`: the answer cubed equals z (1 mark), and complex_exponentialp confirms the form, otherwise the mark is set to 0.
+FEEDBACK: Wrong modulus or argument get hints (Pythagoras for the distance; the argument of a number on the imaginary axis). A wrong root gets its own cube shown against z; a root in the wrong form is told it is not r e^{iθ}. The Sets test reports missing or extra roots, with a note that the shown sets are simplified. The worked solution finds r and θ, then the roots by the formula with k = 0, 1, 2.
+KEYWORDS: complex numbers, polar form, exponential form, modulus, principal argument, cube roots, nth roots of a complex number, de Moivre's theorem, first-year university
 
-KEYWORDS: polar form of complex numbers; modulus; principal argument; exponential form re^{iθ}; cube roots of complex numbers via the modulus and angle divided by n, with angles spaced by 2π/n, complex numbers, polar form, exponential form, modulus, principal argument, cube roots, purely imaginary, de Moivre
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a product of a polynomial and a sine function with respect to x, using integration by parts.
-Kind of task: calculate
-What the course has taught: integration by parts; integrating sine; differentiating a linear function; expanding and simplifying products; adding the constant of integration
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-1-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the indefinite integral of the given product of a linear term and a sine of a scaled x, with respect to x, plus a constant.
-RANDOMIZATION (negotiable): - rdm1: 1/(2+rand(3))
-- rdm2: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a multiple of x times sin(x/k) by parts.
+DESCRIPTION: The student integrates a·x·sin(x/k) with respect to x (a from 2 to 5, k from 2 to 4) and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is 1/k with k from 2 to 4; `rdm2` (a) is from 2 to 5. The variable is x.
+ANSWER TESTS: The key `ta1` is −a·k·x·cos(x/k) + a·k^2·sin(x/k) + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1; the word int is forbidden.
+FEEDBACK: No specific mistakes are recognised beyond the Int test's own messages. The worked solution sets u = a·x and dv = sin(x/k) dx and applies the parts formula.
+KEYWORDS: integration by parts, trigonometric integrals, x sin x, product of polynomial and sine, indefinite integral, antiderivative, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: integration by parts; integrating sine; differentiating a linear function; expanding and simplifying products; adding the constant of integration, integration by parts, integrate product, sine times linear, indefinite integral, integration by parts x sin, calculus refresher, antiderivative
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the limit of a sequence defined by a first-order linear recurrence u(n+1) = a·u(n) + b, where the coefficient a lies strictly between -1 and 1, and give it as an expression.
-Kind of task: calculate
-What the course has taught: first-order linear recurrence relations; convergence condition -1 < a < 1; fixed point of a recurrence; limit of a geometric-type sequence; rearranging an algebraic expression to L = b/(1-a)
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-3-5-(Does-limit-exist-limit-from-recurrence-relation).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the limit L of the sequence as an algebraic expression, or type none if the limit does not exist.
-RANDOMIZATION (negotiable): - aa: 1/100*(1+rand(98))
-- bb: integer 1..50
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer bb/(1-aa)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether a sequence given by a linear recurrence has a limit and find it.
+DESCRIPTION: The student sees u_{n+1} = a u_n + b with numbers and enters the limit in `ans1`, or the word none if they think there is no limit. One part.
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: `aa` is a fraction k/100 with k from 1 to 98, so a limit always exists; `bb` is 1 to 50.
+ANSWER TESTS: `ans1` must be algebraically equivalent to `ta1` = bb/(1-aa); none scores 0.
+FEEDBACK: No mistake-specific feedback. The worked solution checks the condition -1 < a < 1 and evaluates b/(1-a).
+KEYWORDS: recurrence relation, linear recurrence, limit of a sequence, does the limit exist, fixed point, convergence, sequences and series, introductory university mathematics
 
-KEYWORDS: first-order linear recurrence relations; convergence condition -1 < a < 1; fixed point of a recurrence; limit of a geometric-type sequence; rearranging an algebraic expression to L = b/(1-a), recurrence relation, limit of sequence, convergence, fixed point, first-order linear recurrence, geometric convergence, u(n+1), limit exists, STACK, arithmetic and geometric sequences
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise that the rabbit count follows the Fibonacci sequence and find the nth term for a given month, here via Binet's closed form.
-Kind of task: calculate
-What the course has taught: Fibonacci sequence; recurrence relations; arithmetic and geometric sequences; closed form (Binet's formula) using the golden ratio; powers and surds.
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-4-7-(Fibonacci-rabbits).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of rabbit pairs after the given number of months, as a closed-form expression in surds.
-RANDOMIZATION (negotiable): - nn: integer 1..50
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer simplify(1/sqrt(5)*(gg1^nn - gg2^nn))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise Fibonacci's rabbit problem and give the number of pairs after a given number of months.
+DESCRIPTION: The classic rabbit-breeding story starting from one pair; the student enters the number of pairs after a given number of months in `ans1`. One part, one number (an exact closed form is also accepted).
+STRUCTURE: One part, one input, one PRT `prt1` with a single node.
+RANDOMIZATION: The number of months `nn` is 1 to 50.
+ANSWER TESTS: `ans1` must be algebraically equivalent to `ta1`, the Binet formula with the golden ratio `gg1` and `gg2` = 1 - gg1, simplified to the Fibonacci number F(nn).
+FEEDBACK: No mistake-specific feedback. The worked solution says the counts follow the Fibonacci sequence and states the term.
+KEYWORDS: Fibonacci sequence, rabbit problem, recurrence relation, Binet formula, golden ratio, nth term, population growth, sequences and series, introductory university mathematics
 
-KEYWORDS: Fibonacci sequence; recurrence relations; arithmetic and geometric sequences; closed form (Binet's formula) using the golden ratio; powers and surds., Fibonacci, rabbits, rabbit breeding problem, recurrence, sequence, golden ratio, Binet formula, nth term, population growth, month
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

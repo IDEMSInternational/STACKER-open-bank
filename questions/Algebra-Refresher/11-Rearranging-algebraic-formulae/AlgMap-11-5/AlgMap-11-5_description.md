@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rearrange a formula in which the unknown sits inside a bracket and is multiplied by a constant, so that it becomes the subject.
-Kind of task: calculate
-What the course has taught: expanding brackets; rearranging equations by inverse operations on both sides; dividing by a negative coefficient; equivalent algebraic fractions
-Source: Algebra-Refresher/11-Rearranging-algebraic-formulae/AlgMap-11-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Make a the subject of r² = V(h − a), entered as an algebraic expression.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (V*h-r^2)/V
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Make a the subject of a formula where a sits inside a bracket multiplied by another letter.
+DESCRIPTION: The student rearranges r^2 = V(h - a) for a and types a as an expression in r, V, h into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans` against `ta` = (V h - r^2)/V by algebraic equivalence, so h - r^2/V is also accepted.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution expands the bracket, subtracts V h and divides by -V. Penalty 0.1.
+KEYWORDS: rearranging formulae, changing the subject, expanding brackets, dividing by a negative, algebra refresher, pre-university algebra
 
-KEYWORDS: expanding brackets; rearranging equations by inverse operations on both sides; dividing by a negative coefficient; equivalent algebraic fractions, rearrange formula; make subject; change of subject; algebra refresher; bracket; expand brackets; solve for variable; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

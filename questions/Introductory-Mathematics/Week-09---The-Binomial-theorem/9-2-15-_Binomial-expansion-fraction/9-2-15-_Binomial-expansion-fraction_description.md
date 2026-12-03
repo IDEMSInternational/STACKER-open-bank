@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Expand the square root of 1 minus 8x as a binomial series, giving the leading four terms with exact fractional coefficients.
-Kind of task: calculate
-What the course has taught: binomial theorem for non-integer powers; generalised binomial coefficients; expanding (1+ax)^n with fractional n; collecting terms of a power series; exact fraction arithmetic
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-15-(Binomial-expansion-fraction).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the leading four terms of the series for the square root of 1 minus 8x as one algebraic expression.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer 1-4*x - 8*x^2 - 32*x^3
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a square root, sqrt(1-8x), as a binomial series to four terms.
+DESCRIPTION: The student finds the first four terms of the expansion of sqrt(1-8x), in one algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans1` against `ta1` = 1 - 4x - 8x^2 - 32x^3 with EqualComAss: the four terms with numeric coefficients in any order.
+FEEDBACK: No specific mistakes are recognised. The worked solution writes the root as a power one half and expands with the generalised binomial coefficients. Penalty 0.1.
+KEYWORDS: binomial expansion, fractional index, square root series, generalised binomial theorem, binomial series, introductory university mathematics
 
-KEYWORDS: binomial theorem for non-integer powers; generalised binomial coefficients; expanding (1+ax)^n with fractional n; collecting terms of a power series; exact fraction arithmetic, binomial expansion, binomial theorem, fractional power, square root series, leading terms, generalised binomial, series expansion, sqrt(1-8x), Maclaurin, coefficients as fractions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

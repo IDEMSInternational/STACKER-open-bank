@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate a difference of two scaled power-type terms with respect to a variable, using the linearity rules (constant multiples and sums or differences).
-Kind of task: calculate
-What the course has taught: derivative of a power function; linearity of differentiation (constant multiple rule and sum/difference rule); the power rule
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-1-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the difference of two scaled terms, one a multiple of v and one a multiple of v squared, with respect to v
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 2..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(q1,v)`, scores 0, hint: Hint: you have dropped the minus sign between the two terms. Remember that the derivative of a difference is the difference of the derivatives, so keep the subtraction.; mistake `diff(q2,v)`, scores 0, hint: Hint: you have forgotten the constant coefficients. Each term must keep its multiplying constant when you differentiate, since the derivative of k times f is k times the derivative of f.; mistake `diff(q3,v)`, scores 0, hint: Hint: you have forgotten the constant coefficients and also combined the two terms with a plus sign. Keep both the coefficients and the subtraction between the terms.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a x - b x^2 using the sum and constant multiple rules.
+DESCRIPTION: A one-part calculus refresher exercise on linearity. The student sees a x - b x^2, a from 2 to 5 and b from 2 to 4, and types the derivative with respect to x into one algebraic box `ans1`; the expected answer is a - 2b x.
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with four nodes and feedback variables `q1`, `q2`, `q3`.
+RANDOMIZATION: `rdm1` = rand(4)+2 (2 to 5), `rdm2` = 2+rand(3) (2 to 4); `v` is fixed as x.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Score 0 with feedback for: a + 2b x, sign lost (node 1); 1 - 2x, coefficients dropped (node 2); 1 + 2x, coefficients dropped and sign wrong (node 3), each with the matching rule. The worked solution splits the terms, pulls out the constants and differentiates. Penalty 0.1.
+KEYWORDS: differentiation, linearity, sum and difference rule, constant multiple rule, power rule, polynomial, calculus refresher, first-year university calculus
 
-KEYWORDS: derivative of a power function; linearity of differentiation (constant multiple rule and sum/difference rule); the power rule, differentiation, derivative, linearity, constant multiple, sum rule, difference rule, power rule, polynomial, with respect to
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

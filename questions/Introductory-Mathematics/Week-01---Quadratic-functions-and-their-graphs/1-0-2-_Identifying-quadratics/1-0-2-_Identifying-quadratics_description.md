@@ -1,35 +1,9 @@
-GOAL (non-negotiable): Decide whether each given equation can be rearranged into the form ax² + bx + c = 0 with a nonzero, testing recognition of quadratics versus linear or cancelling equations.
-Kind of task: classify
-What the course has taught: standard form of a quadratic equation; the squared term and its coefficient; rearranging equations to make one side zero; recognising linear equations; cancelling like terms
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-0-2-(Identifying-quadratics).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Is x² + a2·x + a3 = 0 a quadratic equation? Tick true or false.
-(2) Is b1·x² − b2·x = b3 a quadratic equation once rearranged? Tick true or false.
-(3) Is c1·x² + c3 = 0 a quadratic equation? Tick true or false.
-(4) Is d2·x − d3 = 0 a quadratic equation? Tick true or false.
-(5) Is e1·x² − e3 = e1·x² + e2·x a quadratic equation after rearranging? Tick true or false.
-RANDOMIZATION (negotiable): - a2: integer 2..11
-- a3: integer 2..11
-- b1: integer 2..11
-- b2: integer 2..11
-- b3: integer 2..11
-- c1: integer 2..11
-- c3: integer 2..11
-- d2: integer 2..11
-- d3: integer 2..11
-- e1: integer 2..11
-- e2: integer 2..11
-- e3: integer 2..11
-- Cases: the squared term survives after rearranging (quadratic) versus the squared terms cancel or no squared term appears (not quadratic)
-ANSWER TESTS (negotiable): Part 1: boolean answer box; counts as right: the right option
-Part 2: boolean answer box; counts as right: the right option
-Part 3: boolean answer box; counts as right: the right option
-Part 4: boolean answer box; counts as right: the right option
-Part 5: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether each of five equations is a quadratic equation.
+DESCRIPTION: The student sees five equations, (a) to (e), and answers true or false for each: a monic quadratic, a quadratic needing rearrangement, a quadratic with no x term, a linear equation, and an equation whose x^2 terms cancel. Five true/false inputs.
+STRUCTURE: Five independent parts, each a boolean input (`ans1` to `ans5`) with its own PRT (`prt1` to `prt5`), feedback shown beside each.
+RANDOMIZATION: All twelve coefficients are integers from 2 to 11; the correct answers are fixed at true, true, true, false, false.
+ANSWER TESTS: Each part scores 1 for the right choice: true for (a), (b), (c); false for (d), (e).
+FEEDBACK: No per-part messages. The worked solution explains each case: standard form with its a, b, c, rearranging to zero, a missing squared term, and the squared terms cancelling to leave a linear equation.
+KEYWORDS: quadratic equation, identifying quadratics, standard form, linear equation, rearranging equations, true or false, algebra, introductory university mathematics, quadratic functions
 
-KEYWORDS: standard form of a quadratic equation; the squared term and its coefficient; rearranging equations to make one side zero; recognising linear equations; cancelling like terms, quadratic equation, identify quadratic, standard form, ax squared plus bx plus c, linear equation, classify equation, squared term cancels
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

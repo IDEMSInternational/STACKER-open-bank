@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Solving a first-order linear-looking differential equation by separating variables and integrating term by term, including the 1/x case that produces a logarithm, and writing the arbitrary constant as c.
-Kind of task: calculate
-What the course has taught: separation of variables; term-by-term integration; integral of 1/x giving a natural log; arbitrary constant of integration; rearranging a differential equation to isolate dy/dx
-Source: Topics/Calculus/First-Order-ODE/Differential_Equation_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find y(x) as the general solution, giving the expression with constant c
-RANDOMIZATION (negotiable): - n1: integer 2..9
-- n2: integer 2..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(fans,v) + c
-FEEDBACK (negotiable): mistake `-n2-n1/v`, scores 0, hint: Hint: you have dropped the step of dividing through by x before integrating; the term -n1/x must be integrated to a logarithm, not left as a rational term. Rearrange to dy/dx = -n2 - n1/x first, then integrate each term.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a separable first-order ODE x y' + a x + b = 0 by dividing by x and integrating, keeping an arbitrary constant c.
+DESCRIPTION: The student is given x dy/dx + n2 x + n1 = 0 with random integers and types the general solution y(x) in one algebraic box `ans1`, using c for the constant. The expected answer is y = -n2 x - n1 ln(abs(x)) + c.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `n1` is an integer from 2 to 9 and `n2` an integer from 2 to 7, with no condition.
+ANSWER TESTS: Node 0 gives 1 for algebraic equivalence with `correctanswer`. Node 1 checks whether the derivative of the answer equals `fans`; both branches score 0.
+FEEDBACK: An answer whose derivative is right but which is not equivalent to the key (no constant, another constant letter, ln(x) without the absolute value) scores 0 with a message that it may satisfy the ODE but has a wrong integral of 1/f(x), no constant or a constant other than c. Other wrong answers get no message. The worked solution rearranges and integrates term by term.
+KEYWORDS: first order ODE, separable differential equation, general solution, arbitrary constant, integral of 1/x, natural logarithm, differential equations, university calculus
 
-KEYWORDS: separation of variables; term-by-term integration; integral of 1/x giving a natural log; arbitrary constant of integration; rearranging a differential equation to isolate dy/dx, first order ODE; separable differential equation; integrate dy/dx; logarithm from 1/x; general solution; arbitrary constant c; x dy/dx
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

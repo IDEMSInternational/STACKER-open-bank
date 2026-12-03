@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the coefficient of a given power of x in the expansion of a binomial with two terms, using the general term of the binomial theorem.
-Kind of task: calculate
-What the course has taught: binomial theorem; general term of a binomial expansion; binomial coefficients; powers of x and matching exponents; simplifying terms with fractional or negative powers
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-19-(Find-coefficient-x^k).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the coefficient of the given power of x in the expansion of the bracketed binomial raised to the power n
-RANDOMIZATION (negotiable): - a: integer 2..4
-- n: one of 5, 7
-- k: one of n+2, n-2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer coeff(expand(p^n),x,k)
-FEEDBACK (negotiable): mistake `binomial(n,k)`, scores 0, hint: Hint: the binomial coefficient alone is not enough. Match the power of x to find the correct index r, then include the powers of the two terms at that index as well.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficient of a given power of x in (a x^3 + c/x)^n using the general term of the binomial theorem.
+DESCRIPTION: The student finds the coefficient of x^k in the expansion of an expression like (3x^3 - 2/x)^7, in one algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1` with a second node for one mistake.
+RANDOMIZATION: `a` from 2 to 4, `c` = -(a-1), `n` is 5 or 7, `k` is n+2 or n-2; `j_val` = (3n-k)/4 is the index of the term, always a whole number; `ta` is the coefficient from the expansion.
+ANSWER TESTS: `ans1` against `ta` with EqualComAss: the number itself; `expand`, `coeff` and `!` are forbidden.
+FEEDBACK: A wrong answer equal to binomial(n,k) gets "you must calculate more than just the binomial coefficient" and 0; other wrong answers get 0 silently. The worked solution gives the general term, solves for r and shows the term and its coefficient. Penalty 0.1.
+KEYWORDS: binomial theorem, general term, coefficient of x^k, binomial expansion, negative powers, binomial coefficient, introductory university mathematics
 
-KEYWORDS: binomial theorem; general term of a binomial expansion; binomial coefficients; powers of x and matching exponents; simplifying terms with fractional or negative powers, binomial theorem; coefficient of x^k; general term; binomial expansion; power of x; binomial coefficient; expand; term containing x
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

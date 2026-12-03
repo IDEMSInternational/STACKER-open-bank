@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Read the vertex, its type, the axis of symmetry and the roots of a concave-up parabola off its graph.
-Kind of task: interpret
-What the course has taught: vertex (turning point) of a parabola; minimum versus maximum; concave up; axis of symmetry; roots as x-intercepts
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-7-(Graph-terminology-concave-up).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) coordinates of the turning point (x and y), entered as a pair; whether the turning point is a minimum or a maximum (dropdown) (answer boxes: ans11, ans12)
-(2) equation of the axis of symmetry
-(3) roots of the curve, entered as a set of x-values, with repeats listed twice
-(4) (none; the root answer is checked as a set, not as a separate part)
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1, box ans11: algebraic answer box; counts as right: any equivalent form; right answer 1
-Part 1, box ans12: algebraic answer box; counts as right: any equivalent form; right answer -9
-Part 2: dropdown answer box; counts as right: the right option
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer x = 1
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer solve((x-4)*(x+2),x)
-FEEDBACK (negotiable): Part 1: box ans11: mistake `-9`, scores 0.5, hint: Hint: the y-value of the vertex is the lowest point on the curve, so check the height where the curve bottoms out; a y-coordinate of -9 is the right value for the second entry, so look again at the first entry, the x-coordinate.; box ans12: mistake `-9`, scores 0.5, hint: Hint: a parabola that opens upwards has a lowest point, so the turning point is a minimum; check whether the curve opens up or down before choosing.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read the turning point, its type, the axis of symmetry and the roots of an upward-opening parabola from its graph.
+DESCRIPTION: From a static image of a parabola, the student answers: (a) the turning point in two small boxes (`ans11`, `ans12`); (b) minimum or maximum from a dropdown (`ans2`); (c) the axis of symmetry as an equation (`ans3`); (d) the roots as a list of equations, or `none` (`ans4`). The answers are (1, -9), minimum, x = 1, and roots x = -2 and x = 4.
+STRUCTURE: Four independent parts, each with its own PRT (`prt1` to `prt4`), all read from one graph.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` gives 0.5 per coordinate; `prt2` checks the dropdown choice `b` (minimum); `prt3` checks x = 1 with AlgEquiv; `prt4` compares setify of `ans4` with setify of `ta4` = solve((x-4)(x+2), x), so the order is free.
+FEEDBACK: No targeted feedback. The worked solution reads the vertex, says it is a minimum, gives the axis x = 1, and reads the roots -2 and 4.
+KEYWORDS: parabola, turning point, vertex, minimum, concave up, axis of symmetry, roots, x-intercepts, reading a graph, quadratic functions, introductory university mathematics
 
-KEYWORDS: vertex (turning point) of a parabola; minimum versus maximum; concave up; axis of symmetry; roots as x-intercepts, parabola, turning point, vertex, minimum, maximum, concave up, axis of symmetry, roots, x-intercepts, quadratic graph, reading a graph
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the limit of a rational function as the variable tends to plus or minus infinity, by comparing the highest-power terms of numerator and denominator.
-Kind of task: calculate
-What the course has taught: rational functions; limits at infinity; dividing numerator and denominator by the highest power; polynomial degree and leading coefficients; reading a limit as "does not exist" when it diverges
-Source: Topics/Limits/Limits_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the limit of the quotient of two polynomials of equal degree as the variable tends to plus or minus infinity; enter 1111 if it does not exist.
-RANDOMIZATION (negotiable): - degr1: integer 3..9 step 1
-- p1: block(for i:1 while i<=degr1 do (q:q+v^i*(-(rand(9)+1))),return(q))
-- p2: block(for i:1 while i<=degr1 do (q1:q1+v^i*(rand(9)+1)),return(q1))
-- ind1: integer 1..2
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer limit(p1/p2,v,set1[ind1])
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the limit of a rational function at plus or minus infinity when numerator and denominator have the same degree.
+DESCRIPTION: The student sees the limit as x tends to infinity or minus infinity of a quotient of two polynomials of equal degree, and types the value in one algebraic box `ans1` (or 1111 if it does not exist). One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one node.
+RANDOMIZATION: `degr1` is from 3 to 9; `p1` has negative coefficients and `p2` positive ones, each from 1 to 9, for powers 1 to `degr1` (no constant term). `ind1` picks infinity or minus infinity. The key is computed by Maxima's limit and is minus the ratio of the leading coefficients.
+ANSWER TESTS: `ans1` is compared with `correctanswer` by algebraic equivalence.
+FEEDBACK: No mistakes are recognised by message. The worked solution divides through by the highest power and keeps the constants.
+KEYWORDS: limit at infinity, rational function, leading coefficients, highest power, equal degree, horizontal asymptote, first-year calculus, A-level
 
-KEYWORDS: rational functions; limits at infinity; dividing numerator and denominator by the highest power; polynomial degree and leading coefficients; reading a limit as "does not exist" when it diverges, limit at infinity; rational function; ratio of polynomials; leading term; highest power; limit as x tends to infinity; limit as x tends to minus infinity; does not exist
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

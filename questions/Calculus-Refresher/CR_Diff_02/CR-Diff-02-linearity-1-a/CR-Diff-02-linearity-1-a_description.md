@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Differentiate a sum in which one term carries a constant coefficient, applying the linearity rules for differentiation.
-Kind of task: calculate
-What the course has taught: derivative of a sum; linearity of differentiation; constant multiple rule; derivative of a power of x (here x to the first power and a constant term)
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-1-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Differentiate the given sum with respect to the variable v, giving the derivative as a single expression.
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(q2,v)`, scores 0, hint: Hint: the student has differentiated the sum but dropped the constant coefficient on the first term. Remember that a constant factor passes through the derivative: multiply the derivative of the first term by its coefficient.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a linear function a x + b using the linearity of differentiation.
+DESCRIPTION: A one-part calculus refresher exercise on linearity. The student sees a x + b, a from 2 to 5 and b from 2 to 6, and types its derivative with respect to x into one algebraic box `ans1`; the expected answer is the constant a.
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with two nodes and a feedback variable `q2`.
+RANDOMIZATION: `rdm1` = rand(4)+2 (2 to 5), `rdm2` = 2+rand(5) (2 to 6); `v` is fixed as x.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Node 1 catches the answer 1, the derivative of x + b (score 0), and reminds that a constant factor stays in front. The worked solution splits the sum, pulls out the constant and differentiates each term. Penalty 0.1.
+KEYWORDS: differentiation, linearity, sum rule, constant multiple rule, derivative of a linear function, calculus refresher, first-year university calculus
 
-KEYWORDS: derivative of a sum; linearity of differentiation; constant multiple rule; derivative of a power of x (here x to the first power and a constant term), linearity, differentiation, derivative, sum rule, constant multiple, constant coefficient, differentiate with respect to x, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

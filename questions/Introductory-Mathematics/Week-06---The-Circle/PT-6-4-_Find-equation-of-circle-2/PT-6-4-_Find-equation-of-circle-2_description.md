@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Write the equation of a circle in centre-radius form from a given centre and radius.
-Kind of task: recall
-What the course has taught: equation of a circle; centre-radius form; squaring the coordinate differences; equivalence of algebraic expressions
-Source: Introductory-Mathematics/Week-06---The-Circle/PT-6-4-(Find-equation-of-circle-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Type the equation of the circle with the given centre and radius, with the squared horizontal and vertical offsets from the centre set equal to the squared radius.
-RANDOMIZATION (negotiable): - xx: integer 1..10
-- yy: integer 1..10
-- rr: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (x - xx)^2 + (y - yy)^2 = rr^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a circle in centre-radius form from its centre and radius.
+DESCRIPTION: The student is given the centre (xx, yy) and radius rr and types the equation (x - a)^2 + (y - b)^2 = r^2 with numbers in one algebraic box, `ans1`.
+STRUCTURE: One part, marked by `prt1`.
+RANDOMIZATION: Centre coordinates `xx` and `yy` and radius `rr` are integers from 1 to 10.
+ANSWER TESTS: `prt1` uses EqualComAss against (x - xx)^2 + (y - yy)^2 = rr^2, with rr^2 already evaluated to a number. So the terms may be reordered, but an expanded equation, or a radius written as a power such as 5^2, is marked wrong. 1 or 0.
+FEEDBACK: No mistake is recognised and there is no feedback text. The worked solution recalls (x - a)^2 + (y - b)^2 = r^2 and states the answer. Penalty 0.1.
+KEYWORDS: circle, equation of a circle, centre-radius form, standard form, coordinate geometry, secondary school, introductory university mathematics
 
-KEYWORDS: equation of a circle; centre-radius form; squaring the coordinate differences; equivalence of algebraic expressions, circle equation; centre-radius form; equation of circle; centre and radius; introductory mathematics; week 06
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

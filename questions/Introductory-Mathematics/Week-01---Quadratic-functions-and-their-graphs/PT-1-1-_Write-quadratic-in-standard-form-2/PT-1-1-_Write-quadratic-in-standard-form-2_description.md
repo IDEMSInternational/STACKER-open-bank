@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Rearrange a quadratic equation so that all terms sit on one side and zero on the other, then combine like terms into standard form.
-Kind of task: calculate
-What the course has taught: moving terms across an equals sign; combining like terms; standard form of a quadratic ax^2 + bx + c; coefficients of x^2, x and the constant.
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-1-(Write-quadratic-in-standard-form-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the left-hand side of the quadratic after subtracting the right-hand side, so the equation reads (expression) = 0 in standard form, any equivalent form accepted.
-RANDOMIZATION (negotiable): - aa1: integer 2..21
-- aa2: integer 2..11
-- bb1: integer 2..21
-- bb2: integer 2..11
-- cc1: integer 2..21
-- cc2: integer 2..11
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa3*x^2 + bb3*x +cc3
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rearrange an equation with quadratic expressions on both sides into standard form, equal to zero.
+DESCRIPTION: The student is shown an equation of the form aa1 x^2 + bb1 x + cc1 = aa2 x^2 + bb2 x + cc2 and types the left-hand side of the standard form (ending in "= 0") into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `aa1`, `bb1`, `cc1` are integers in 2..21 and `aa2`, `bb2`, `cc2` integers in 2..11; the answer coefficients are their differences, with no condition, so any of them can be zero or negative.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = aa3 x^2 + bb3 x + cc3 with AlgEquiv, so any expanded or rearranged form of that exact expression scores 1.
+FEEDBACK: No targeted feedback. The worked solution says to move everything to one side and combine coefficients.
+KEYWORDS: standard form of a quadratic, rearranging equations, collecting like terms, coefficients, quadratic equations, introductory university mathematics
 
-KEYWORDS: moving terms across an equals sign; combining like terms; standard form of a quadratic ax^2 + bx + c; coefficients of x^2, x and the constant., quadratic equation, standard form, rearrange to zero, combine like terms, coefficients, algebra, Week 01 quadratic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

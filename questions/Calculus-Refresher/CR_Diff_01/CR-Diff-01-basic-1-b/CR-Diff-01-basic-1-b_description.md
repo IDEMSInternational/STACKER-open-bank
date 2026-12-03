@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a power of x with a random whole-number exponent with respect to x, applying the power rule.
-Kind of task: calculate
-What the course has taught: power rule for differentiation; derivative of x^n; bringing the exponent down as a coefficient; equivalent algebraic forms of a result
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-1-b.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the derivative of x raised to a whole-number power, entered as an algebraic expression
-RANDOMIZATION (negotiable): - rdm: (2+rand(8))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(expr,v)
-FEEDBACK (negotiable): mistake `diff(expr,v)/rdm`, scores 0, hint: Your result is missing the multiplier from the exponent. Under the power rule the exponent n multiplies the power, giving n·x^(n−1). Dividing by n instead of multiplying removes that factor.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student differentiates a positive integer power of x using the power rule.
+DESCRIPTION: One part. The student differentiates x^n, with n a whole number from 2 to 9, and types n·x^(n−1) into one algebraic box `R`. The word diff is forbidden.
+STRUCTURE: A single part marked by one tree, `Result`.
+RANDOMIZATION: `rdm` is an integer from 2 to 9. The variable `v` is fixed as x.
+ANSWER TESTS: The key `ta` is the derivative. `Result` uses STACK's Diff test with variable `v`, for a mark of 1.
+FEEDBACK: The answer x^(n−1), with the coefficient dropped, gets a message that a coefficient has been lost and restating the rule. The Diff test also gives STACK's own feedback, such as when the student appears to have integrated. The worked solution applies the power rule.
+KEYWORDS: differentiation, power rule, derivative of x^n, basic derivatives, calculus refresher, secondary school, first-year university
 
-KEYWORDS: power rule for differentiation; derivative of x^n; bringing the exponent down as a coefficient; equivalent algebraic forms of a result, differentiation; derivative; power rule; x to the n; basic derivatives; calculus refresher; algebraic input
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

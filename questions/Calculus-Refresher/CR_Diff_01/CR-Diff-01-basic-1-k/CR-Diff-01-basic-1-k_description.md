@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a power of x whose exponent is a random negative fraction, applying the power rule to get an equivalent algebraic expression.
-Kind of task: calculate
-What the course has taught: power rule for derivatives; negative and fractional exponents; subtracting one from the exponent; equivalent algebraic forms
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-1-k.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate x raised to a random negative fractional power with respect to x; enter the result as an algebraic expression
-RANDOMIZATION (negotiable): - rdm: -(1+2*rand(5))/(2+2*rand(5))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm`, scores 0, hint: You have dropped the multiplying factor. The exponent is the number that multiplies the power, so it must be multiplied into the result, not divided out. Check that the exponent is multiplied, and that the power is reduced by one.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate x raised to a random negative fraction with the power rule.
+DESCRIPTION: A one-part calculus refresher exercise. The student sees x^(-a/b), with a odd and b even, and types the derivative with respect to x into one algebraic box `R`; the expected answer is (-a/b)x^(-a/b - 1).
+STRUCTURE: One part, one input `R`, one PRT `Result`.
+RANDOMIZATION: `rdm` = -(1+2*rand(5))/(2+2*rand(5)): an odd numerator 1 to 9 over an even denominator 2 to 10, so never an integer; `v` is fixed as x.
+ANSWER TESTS: `Result` node 0 tests algebraic equivalence with diff(`p`,`v`); any equivalent form scores 1.
+FEEDBACK: Node 1 catches x^(`rdm`-1) without the coefficient (score 0) and names the missing factor. The worked solution applies the power rule to the drawn exponent. Penalty 0.1.
+KEYWORDS: differentiation, power rule, negative exponent, fractional exponent, calculus refresher, first-year university calculus
 
-KEYWORDS: power rule for derivatives; negative and fractional exponents; subtracting one from the exponent; equivalent algebraic forms, derivative, power rule, differentiate x to a power, fractional exponent, negative exponent, calculus refresher, basic derivatives
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

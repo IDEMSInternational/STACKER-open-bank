@@ -1,12 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-1-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm1: 1/(2+rand(4))
-- rdm2: -1/(3+rand(4))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `q`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a difference of two fractional powers of x term by term, using linearity.
+DESCRIPTION: The student integrates x^(1/a) − x^(−1/b) with respect to x (a from 2 to 5, b from 3 to 6) and enters the antiderivative plus a constant in one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` is 1/2, 1/3, 1/4 or 1/5; `rdm2` is −1/3, −1/4, −1/5 or −1/6. The variable is x.
+ANSWER TESTS: The key is the sum of the two power-rule antiderivatives plus c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1.
+FEEDBACK: If the derivative of the answer equals the sum x^(1/a) + x^(−1/b) (the feedback variable `q`), the student is told a minus sign was lost in the integrand (score 0). The worked solution splits the integral into two, integrates each by the power rule and adds c.
+KEYWORDS: integration, linearity of integration, sum and difference rule, power rule, fractional powers, negative powers, indefinite integral, constant of integration, calculus refresher, first-year calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

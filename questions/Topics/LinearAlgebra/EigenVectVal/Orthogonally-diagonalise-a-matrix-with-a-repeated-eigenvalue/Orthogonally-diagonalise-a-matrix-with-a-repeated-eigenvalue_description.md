@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Orthogonally diagonalise a symmetric 3×3 matrix that has a repeated eigenvalue: find an orthogonal Q and diagonal D with QDQᵀ = A, using an orthonormal basis of the two-dimensional eigenspace.
-Kind of task: construct an example
-What the course has taught: Eigenvalues and eigenvectors; diagonalisation; symmetric matrices and orthogonal diagonalisation; orthogonal matrices; Gram–Schmidt orthonormalisation; eigenspaces with repeated eigenvalues
-Source: Topics/LinearAlgebra/EigenVectVal/Orthogonally-diagonalise-a-matrix-with-a-repeated-eigenvalue.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Give the diagonal matrix D of eigenvalues, with the repeated eigenvalue appearing twice on the diagonal.
-(2) Give the orthogonal matrix Q whose columns are orthonormal eigenvectors of A, ordered to match D. (may use the answer of part 1: follow-through)
-RANDOMIZATION (negotiable): - v2: expand(scale_nicely(col(sol_Q,1)) + rand([1,-1])*scale_nicely(col(sol_Q,2)))
-ANSWER TESTS (negotiable): Part 1: matrix answer box; counts as right: has the property: orth_matrixp(stu_Q); right answer sol_D/ss
-Part 2: matrix answer box; counts as right: has the property: orth_matrixp(stu_Q); right answer radcan(rand_orth(3,2))
-FEEDBACK (negotiable): Marking: penalty 0.5; follow-through
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Orthogonally diagonalise a symmetric 3×3 matrix with a repeated eigenvalue, given its eigenspaces.
+DESCRIPTION: The student sees a symmetric 3×3 matrix A and its two eigenspaces: a line spanned by one vector and a plane spanned by two vectors that are not orthogonal. They enter an orthogonal matrix Q (`stu_Q`) and a diagonal matrix D (`stu_D`), both 3×3, with QDQᵀ = A. A hint explains how to check the answer.
+STRUCTURE: One response tree, `prt_QDQT`, judges Q and D together; any valid ordering of the eigenvalues and choice of orthonormal basis is accepted.
+RANDOMIZATION: The two eigenvalues are 1 and 2 or 1 and 3 in random order, then divided by the gcd of the entries of the resulting matrix; Q is a random orthogonal matrix from the rand_matrix library. The second spanning vector of the plane is the first plus or minus a multiple of an orthogonal one, so the student must orthonormalise it.
+ANSWER TESTS: Three property checks: Q is orthogonal, D is diagonal, and QDQᵀ equals A. Full marks only when all three hold; a failed property takes 1 off, so any failure leaves 0.
+FEEDBACK: Each property reports whether it holds ("Your Q is orthogonal", "Your D is not diagonal", whether QDQᵀ = A). There is no worked solution.
+KEYWORDS: orthogonal diagonalisation, symmetric matrix, repeated eigenvalue, eigenspace, orthonormal basis, Gram-Schmidt, orthogonal matrix, spectral theorem, linear algebra, first-year university
 
-KEYWORDS: Eigenvalues and eigenvectors; diagonalisation; symmetric matrices and orthogonal diagonalisation; orthogonal matrices; Gram–Schmidt orthonormalisation; eigenspaces with repeated eigenvalues, orthogonal diagonalisation; orthogonally diagonalise; repeated eigenvalue; symmetric matrix; eigenspace; orthonormal eigenvectors; QDQᵀ; spectral decomposition; Gram–Schmidt
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Evaluate a limit of a ratio of sines at zero by rewriting each sine over its argument so the standard limit sin(u)/u → 1 applies, leaving the ratio of the scaling constants.
-Kind of task: calculate
-What the course has taught: limits at zero; the standard limit sin(x)/x → 1; limit laws for products and quotients; scaling inside sine; simplifying fractions
-Source: Topics/Limits/Limits_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of the limit as v tends to 0 of sin(n1·v)/sin(n2·v), as a number or fraction (no calculator, no L'Hôpital).
-RANDOMIZATION (negotiable): - n1: integer 2..9 step 1
-- n2: integer 11..19 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n1/n2
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises evaluating the limit of sin(ax)/sin(bx) at zero using the standard limit sin(x)/x tends to 1.
+DESCRIPTION: The student sees the limit as x tends to 0 of sin(ax)/sin(bx) and types its value, a fraction, in one algebraic box `ans1`, told not to use a calculator or L'Hopital's rule. One part.
+STRUCTURE: A single part, marked by the PRT `Result` with one node.
+RANDOMIZATION: `n1` is an integer from 2 to 9 and `n2` from 11 to 19. The key is `n1`/`n2`.
+ANSWER TESTS: `ans1` is compared with `n1`/`n2` by algebraic equivalence; it must be in lowest terms and exact.
+FEEDBACK: No mistakes are recognised by message. The worked solution splits the quotient into two standard limits times `n1`/`n2`.
+KEYWORDS: limits, standard trigonometric limit, sin x over x, limit at zero, limit laws, first-year calculus, A-level
 
-KEYWORDS: limits at zero; the standard limit sin(x)/x → 1; limit laws for products and quotients; scaling inside sine; simplifying fractions, limit of sin ratio; sin(ax)/sin(bx); standard limit sin x over x; limit as v tends to zero; no L'Hopital; limit of trigonometric quotient; STACK limits
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

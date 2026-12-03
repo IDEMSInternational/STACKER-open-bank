@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Combine three algebraic fractions with different denominators, each numerator a linear expression in one variable, into a single fraction in lowest terms.
-Kind of task: calculate
-What the course has taught: adding and subtracting algebraic fractions; finding a common denominator; expanding and collecting like terms in one variable; cancelling common factors to reach lowest terms
-Source: Algebra-Refresher/08-Algebraic-fractions/AlgMap-8-16.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the sum-minus-difference of the three fractions as one fraction in lowest terms, with the numerator and denominator simplified fully.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- a: (rand(3)+1)*v-rand(5)
-- b: integer 2..6
-- c: (rand(3)+1)*v+rand(5)
-- d: integer 2..6
-- e: (rand(3)+1)*v+rand(5)
-- f: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ratsimp(a/b+c/d-e/f)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Combine three algebraic fractions with linear numerators and numeric denominators (two added, one subtracted) into one fraction in lowest terms.
+DESCRIPTION: The student sees an expression such as (2x-1)/3 + (x+4)/5 - (3x+2)/2 and must write it as a single fraction in lowest terms. One part, one algebraic box `ans`.
+STRUCTURE: One part: one input and one tree `prt1`.
+RANDOMIZATION: `v` is one of x, y, z, t. `a` is (1 to 3) times `v` minus 0 to 4; `c` and `e` are (1 to 3) times `v` plus 0 to 4; `b`, `d`, `f` are each 2 to 6, drawn independently, so denominators may coincide.
+ANSWER TESTS: The answer `ta` is ratsimp(a/b+c/d-e/f). Node 0 of `prt1` uses EqualComAss against `ta`, so full marks need the same single fraction, up to the order of terms and factors.
+FEEDBACK: An equivalent answer in another form scores 0 with a message that it is correct but not simplified. Other answers score 0 with no hint. The worked solution puts all three fractions over the product of the denominators and gives the simplified result. Penalty 0.1.
+KEYWORDS: algebraic fractions, adding and subtracting fractions, three fractions, common denominator, linear numerators, collecting like terms, single fraction, lowest terms, algebra refresher, secondary school algebra
 
-KEYWORDS: adding and subtracting algebraic fractions; finding a common denominator; expanding and collecting like terms in one variable; cancelling common factors to reach lowest terms, algebraic fractions; single fraction; lowest terms; common denominator; add and subtract fractions; linear numerator; simplify rational expression; three fractions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

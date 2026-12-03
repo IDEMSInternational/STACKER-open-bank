@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Recognise the factored form of a quartic from its graph (repeated root, two simple roots), then find the leading constant from a given y-intercept.
-Kind of task: classify
-What the course has taught: factor theorem; roots of a polynomial and x-intercepts; repeated roots and touching the x-axis; sign and shape of quartic graphs; substituting x=0 to find a y-intercept; solving a linear equation for a constant
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-2-11-(Find-quartic-from-graph-(scaffolded)).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Choose the factorised quartic equation (with a squared factor and two single factors) that matches the graph, from five radio options.
-(2) Find the constant k by substituting the point where the graph crosses the y-axis into the factorised form.
-RANDOMIZATION (negotiable): - a1: integer -5..5, not 0
-- b1: integer -5..5, not 0, a1, a1+1, a1-1, -a1
-- c1: integer -5..5, not 0, a1, a1+1, a1-1, b1, b1+1, b1-1, -a1, -b1
-- y0: integer -8..8, not a1, b1, c1, -a1, -b1, -c1
-ANSWER TESTS (negotiable): Part 1: radio answer box; counts as right: the right option
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer k1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read the factorised form of a quartic from its graph (a double root and two single roots), then find the constant factor from the y-intercept.
+DESCRIPTION: A JSXGraph plot of a quartic is shown, with tick labels at its three x-intercepts and at the y-intercept. Part (a): radio buttons `ans1` offer six candidate equations of the form y = k times factors; the student picks the one with a squared factor at the touching root and single factors at the crossings. Part (b): an algebraic box `ans2` takes the value of k.
+STRUCTURE: Two parts with their own trees `prt1` and `prt2`, marked independently; (b) uses the form chosen in (a).
+RANDOMIZATION: `a1` (the double root) an integer from -5 to 5, not 0; `b1` and `c1` (single roots) from -5 to 5, not 0 and kept apart from each other, from the neighbours of the other roots and from their negatives; `y0` an integer from -8 to 8 avoiding the roots and their negatives; `k1` solved from the intercept. The six options (correct plus five distractors with flipped signs, a missing square or an extra factor) are shuffled.
+ANSWER TESTS: `prt1` compares the choice with the correct option `corr1`, all or nothing. `prt2` checks AlgEquiv with `ta2` = k1, all or nothing; k may be a fraction, decimals are refused.
+FEEDBACK: No mistake-specific feedback. The worked solution reads off the single and repeated roots, writes the form, then substitutes x = 0 and solves for k. Penalty 0.1.
+KEYWORDS: polynomial graphs, quartic, factorised form, repeated root, double root, x-intercepts, y-intercept, leading coefficient, graph to equation, introductory university mathematics
 
-KEYWORDS: factor theorem; roots of a polynomial and x-intercepts; repeated roots and touching the x-axis; sign and shape of quartic graphs; substituting x=0 to find a y-intercept; solving a linear equation for a constant, quartic from graph; factorised form of polynomial; repeated root; double root; x-intercepts; y-intercept; find leading coefficient; scaffolded; polynomial graph
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

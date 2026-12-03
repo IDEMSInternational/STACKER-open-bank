@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Checks that a student can enter π to at least three significant figures, with a tolerance check on the value and a penalty for wrong entries.
-Kind of task: recall
-What the course has taught: significant figures, rounding, decimal approximation of π, numerical input tolerance
-Source: Features/input-type-sample-questions/Numerical_input_min_sf.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: type π as a decimal with at least three significant figures
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): numerical answer box; counts as right: within 0.01 of the answer; right answer significantfigures(pi,5)
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Enter pi to at least three significant figures, as a demonstration of the numerical input's minimum significant figures option.
+DESCRIPTION: A demonstration of the numerical input. The student types a decimal value of pi with at least three significant figures. One box.
+STRUCTURE: One part, numerical input `ans1` with the option minsf:3, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: An entry with fewer than three significant figures (such as 3.1) is invalid and not marked. A valid entry scores 1 if it is within 0.01 of pi (NumAbsolute). The teacher's answer shown is 3.1416.
+FEEDBACK: No feedback text or worked solution; penalty 0.1 on a wrong try.
+KEYWORDS: significant figures, pi, decimal approximation, numerical input, minimum significant figures, accuracy tolerance, STACK input type demo
 
-KEYWORDS: significant figures, rounding, decimal approximation of π, numerical input tolerance, pi, significant figures, min sf, numerical input, decimal approximation, rounding, STACK sample, validation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Find the coefficients of a quadratic from its derivative and one point it passes through, by matching coefficients and then solving for the constant.
-Kind of task: calculate
-What the course has taught: derivative of a polynomial; matching coefficients; differentiating x^2 terms; substituting a point into a function to solve for an unknown constant
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-25-(Integrate-linear-function).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the coefficient alpha of x^2, read off by matching the x-term of the derivative (2 alpha x).
-(2) the coefficient beta of x, read off by matching the constant term of the derivative.
-(3) the constant gamma, found by substituting the given point into f(x) and solving.
-RANDOMIZATION (negotiable): - A: integer 2..6
-- B: integer 1..10, not a
-- m: integer 4..20 step 2
-- c: integer 2..4
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer alpha
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer beta
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer gamma
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a quadratic from its derivative and one point on its graph.
+DESCRIPTION: The student is told f(x) = αx^2 + βx + γ has derivative m·x + c and passes through a given point, and enters α, β and γ in three algebraic boxes (`ans1`, `ans2`, `ans3`). Three parts.
+STRUCTURE: Three parts with their own trees (`prt1` to `prt3`); α and β come from matching coefficients, and γ uses them with the point.
+RANDOMIZATION: `A` is an integer 2 to 6; `B` an integer 1 to 10; `m` an even integer 4 to 20; `c` an integer 2 to 4.
+ANSWER TESTS: Each box is compared by AlgEquiv: α = m/2, β = c, γ = B - (m/2)·A^2 - c·A; 1 or 0 each.
+FEEDBACK: No specific mistakes are recognised. The worked solution compares 2αx + β with the given derivative, then substitutes the point to find γ.
+KEYWORDS: antiderivative, integrating a linear function, equating coefficients, initial condition, quadratic, introductory calculus, first-year university
 
-KEYWORDS: derivative of a polynomial; matching coefficients; differentiating x^2 terms; substituting a point into a function to solve for an unknown constant, quadratic function; derivative; integrate linear function; antiderivative; coefficients; point on graph; find constants; polynomial; calculus; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

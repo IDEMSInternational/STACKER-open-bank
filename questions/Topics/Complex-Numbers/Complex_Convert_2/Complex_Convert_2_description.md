@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Converting a complex number given as modulus and argument (polar form) into Cartesian form p + qi, using cosine and sine of an angle that is a rational multiple of pi.
-Kind of task: calculate
-What the course has taught: polar form of complex numbers; modulus and argument; cosine and sine of standard angles; Cartesian form p + qi; real and imaginary parts
-Source: Topics/Complex-Numbers/Complex_Convert_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the complex number with modulus r and argument θ in the form p + qi, with exact values.
-RANDOMIZATION (negotiable): - fr: one of 1/6, 1/3, 1/4, 1/2, 3/4, 2/3
-- argz: ((-1)^rand(2))*Pi*fr
-- absz: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer ev(pval + qval * i, simp)
-FEEDBACK (negotiable): mistake `ev(realpart(z1),simp)`, scores 0.33, hint: Hint: the real part is r·cos(θ). Check that you used the cosine of the argument, and that the sign matches the quadrant the argument points into.; mistake `ev(imagpart(z1),simp)`, scores 0.33, hint: Hint: the imaginary part is r·sin(θ). Check that you used the sine of the argument, and that the sign matches the quadrant the argument points into.
-Marking: penalty 0; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Convert a complex number given by modulus and argument into the Cartesian form p + q i.
+DESCRIPTION: The student is given the modulus and an argument that is a rational multiple of pi, and types z as p + q i with exact values in one algebraic box `ans1`; sin and cos are forbidden.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `fr` is one of 1/6, 1/3, 1/4, 1/2, 3/4, 2/3; `argz` is pi times `fr` with a random sign; `absz` is an integer from 2 to 6.
+ANSWER TESTS: Node 0 gives 1 when the answer matches `z1` up to commutativity and associativity (EqualComAss). Otherwise node 3 gives 0.2 if it is algebraically equivalent. Otherwise nodes 1 and 2 give 0.33 each for the right real part (`zreal`) and the right imaginary part (`zimag`).
+FEEDBACK: An equivalent answer at node 3 is told it is not in the required p + q i format. Otherwise the student is told separately whether the real part and the imaginary part are right. The worked solution computes p = r cos and q = r sin.
+KEYWORDS: complex numbers, polar form, Cartesian form, modulus and argument, exact trigonometric values, real and imaginary parts
 
-KEYWORDS: polar form of complex numbers; modulus and argument; cosine and sine of standard angles; Cartesian form p + qi; real and imaginary parts, complex number, modulus, argument, polar form, Cartesian form, convert, p + qi, trigonometry, standard angles, real part, imaginary part
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

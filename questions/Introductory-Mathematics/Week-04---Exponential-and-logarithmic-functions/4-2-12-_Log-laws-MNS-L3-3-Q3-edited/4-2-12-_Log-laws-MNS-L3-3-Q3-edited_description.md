@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Use the power and product laws of logarithms to express the log of a power times a product in terms of the logs of its parts.
-Kind of task: calculate
-What the course has taught: laws of logarithms (power law, product law); substituting given values of log x and log y; algebraic simplification
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-12-(Log-laws-MNS-L3-3-Q3-edited).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write log(x^m · y) as an expression in m, p and q.
-RANDOMIZATION (negotiable): - m: integer 2..21
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer m * p + q
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the power and product laws of logarithms to write ln(x^m y) in terms of p = ln(x) and q = ln(y).
+DESCRIPTION: Given p = ln(x) and q = ln(y), the student writes the logarithm of x^m times y as an expression in p and q in one algebraic box. One part.
+STRUCTURE: One part, one input `ans1`, one PRT `Result`.
+RANDOMIZATION: `m` an integer from 2 to 21.
+ANSWER TESTS: `Result` compares `ans1` with `mpplusq` = m*p + q by algebraic equivalence for 1 mark; answers must be of the right type.
+FEEDBACK: No mistakes are recognised beyond answer notes for right and wrong; there is no PRT feedback text. The worked solution splits the logarithm with the product law and then applies the power law. Test cases check that p^m + q and m*p*q are marked wrong.
+KEYWORDS: laws of logarithms, logarithm of a power, logarithm of a product, power rule, product rule, substitution, natural logarithm, introductory mathematics, first-year university
 
-KEYWORDS: laws of logarithms (power law, product law); substituting given values of log x and log y; algebraic simplification, log laws; logarithm of a power; logarithm of a product; power rule; product rule; express in terms of p and q; STACK; exponential and logarithmic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

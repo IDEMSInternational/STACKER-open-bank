@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Multiply every entry of a 3×3 matrix by a single nonzero scalar, entry by entry, and enter the resulting matrix.
-Kind of task: calculate
-What the course has taught: scalar multiplication of matrices; entrywise operations on matrix entries; 3×3 matrix notation
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-3-10-(Scalar-multiplication-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the product of the scalar cc with the 3×3 matrix aa, entering the full matrix.
-RANDOMIZATION (negotiable): - a11: integer 0..9
-- a12: 1-rand(10)
-- a13: integer 0..9
-- a21: 1-rand(10)
-- a22: integer 0..9
-- a23: 1-rand(10)
-- a31: 1-rand(10)
-- a32: integer 0..9
-- a33: integer 0..9
-- cc: integer 1..10
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer cc*aa
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Multiplying a 3 by 3 matrix by a scalar, entry by entry.
+DESCRIPTION: The student sees an integer times a 3 by 3 integer matrix and fills in the product in a 3 by 3 matrix input grid. One part.
+STRUCTURE: A single part: matrix input `ans1`, tree `prt1`.
+RANDOMIZATION: `cc` is an integer from 1 to 10; entries `a11`, `a13`, `a22`, `a32`, `a33` are integers from 0 to 9 and `a12`, `a21`, `a23`, `a31` integers from -8 to 1, independent.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = `cc`*`aa` by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution recalls that scalar multiplication is entrywise and shows the product.
+KEYWORDS: scalar multiplication, matrix, 3 by 3 matrix, entrywise multiplication, matrix arithmetic, linear algebra, introductory university mathematics
 
-KEYWORDS: scalar multiplication of matrices; entrywise operations on matrix entries; 3×3 matrix notation, scalar multiplication, matrix, 3 by 3, entrywise, multiply matrix by number, linear algebra, simultaneous equations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

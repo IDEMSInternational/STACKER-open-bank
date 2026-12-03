@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Solve a linear equation paired with a cubic by substituting the linear expression for y, factorising the resulting cubic, and reading off the intersection points.
-Kind of task: calculate
-What the course has taught: simultaneous equations; rearranging a linear equation to make y the subject; substituting one equation into another; factorising a cubic using a root found by substitution; polynomial division; solving quadratics for the remaining roots
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-1-19-(One-lin-one-cubic-sim-eqns-rearrange-and-factorise-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find all pairs (x, y) that satisfy both equations, entered as a list of solution pairs.
-RANDOMIZATION (negotiable): - aa: integer 1..15
-- bb: integer 1..15
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve a linear and a cubic equation simultaneously by equating, finding a root by trial and factorising the cubic.
+DESCRIPTION: The student sees y = x^3 + (aa+bb+1) x^2 + aa bb x and -(aa+bb) x - aa bb = y, with a hint to try small values and divide, and enters all solution pairs as a list of lists in one algebraic box `ans1`.
+STRUCTURE: Single part, single box, one-node tree `prt1`.
+RANDOMIZATION: `aa` and `bb` are integers from 1 to 15; the roots are x = -1, -aa, -bb.
+ANSWER TESTS: The set of the student's pairs against the set from `ta1` by algebraic equivalence; a list is required.
+FEEDBACK: Right or wrong only. The worked solution rearranges the line, forms the cubic, uses x = -1 as a factor and states the answer. Penalty 0.1.
+KEYWORDS: simultaneous equations, linear and cubic, factor theorem, polynomial division, factorising cubics, intersection points, introductory algebra
 
-KEYWORDS: simultaneous equations; rearranging a linear equation to make y the subject; substituting one equation into another; factorising a cubic using a root found by substitution; polynomial division; solving quadratics for the remaining roots, simultaneous equations; linear and cubic; substitution; factorise cubic; polynomial division; intersection points; algebra; week 7
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

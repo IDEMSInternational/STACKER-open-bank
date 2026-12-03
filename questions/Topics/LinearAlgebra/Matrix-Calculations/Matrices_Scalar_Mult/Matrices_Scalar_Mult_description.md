@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Multiply every entry of a 2×2 matrix by a negative integer scalar and enter the resulting matrix.
-Kind of task: calculate
-What the course has taught: scalar multiplication of a matrix; multiplying each entry by a number; sign handling with negative scalars; matrix entry notation
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrices_Scalar_Mult.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the matrix equal to the scalar multiple of A, where the scalar is a negative integer, by multiplying every entry of A by that scalar.
-RANDOMIZATION (negotiable): - amatrix: matrix([rand_with_step(-5,5,1),rand_with_step(-5,5,1)],[rand_with_step(-5,5,1),rand_with_step(-5,5,1)])
-- sc: -(rand(6) + 2)
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer sc*amatrix
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises multiplying a 2x2 matrix by a negative integer scalar.
+DESCRIPTION: The student sees a 2x2 integer matrix A and a negative integer k and enters kA in a 2x2 matrix input `ans1`.
+STRUCTURE: One part, one input, one PRT `Result` with a single node.
+RANDOMIZATION: The entries of `amatrix` are integers from -5 to 5; the scalar `sc` is a negative integer from -7 to -2.
+ANSWER TESTS: AlgEquiv against `correctanswer`, the scalar times the matrix.
+FEEDBACK: No specific mistakes are recognised. The worked solution says each entry is multiplied by the scalar and shows the result.
+KEYWORDS: scalar multiplication, scalar multiple of a matrix, negative scalar, 2x2 matrix, matrix calculations, linear algebra, first-year university
 
-KEYWORDS: scalar multiplication of a matrix; multiplying each entry by a number; sign handling with negative scalars; matrix entry notation, scalar multiple, scalar multiplication, matrix, 2x2 matrix, multiply each element, negative scalar, linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

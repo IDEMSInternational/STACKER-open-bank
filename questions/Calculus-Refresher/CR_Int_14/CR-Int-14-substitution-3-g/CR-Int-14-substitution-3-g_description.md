@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of exp(√t)/√t over an interval by substituting u = √t, then applying the fundamental theorem of calculus.
-Kind of task: calculate
-What the course has taught: integration by substitution; definite integrals; fundamental theorem of calculus; antiderivatives of exponential functions; changing variables with square roots
-Source: Calculus-Refresher/CR_Int_14/CR-Int-14-substitution-3-g.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the definite integral of exp(√v)/√v with respect to v between the given limits (a number is expected).
-RANDOMIZATION (negotiable): - rdm1: integer 4..7
-- rdm2: integer 0..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm2,rdm1)
-FEEDBACK (negotiable): mistake `pp1/pp2`, scores 0, hint: Do not leave the integrand as the original expression: use the substitution u = √v, so dv = 2u du, and rewrite the whole integrand in terms of u before integrating.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of e^(sqrt t)/sqrt t by the substitution u = sqrt t.
+DESCRIPTION: The student evaluates the definite integral of exp(sqrt t)/sqrt t dt between two integer limits, with the hint to substitute u = sqrt t, and enters the exact value (with powers of e) in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, PRT `Result` with two nodes.
+RANDOMIZATION: The upper limit `rdm1` is an integer 4..7; the lower limit `rdm2` an integer 0..3.
+ANSWER TESTS: Node 0 compares `ans1` with int(p,v,rdm2,rdm1) by algebraic equivalence for full marks; node 1 checks whether the derivative of `ans1` equals the integrand `p`.
+FEEDBACK: An antiderivative entered instead of a number is caught at node 1 (0 marks) with a message that it has not been evaluated. Penalty 0.1. The worked solution writes t = u^2 and dt = 2u du, integrates to 2e^(sqrt t), and subtracts its values at the limits.
+KEYWORDS: definite integral, integration by substitution, square root substitution, exponential, fundamental theorem of calculus, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by substitution; definite integrals; fundamental theorem of calculus; antiderivatives of exponential functions; changing variables with square roots, definite integral, integration by substitution, exponential, square root, u-substitution, fundamental theorem of calculus, evaluate integral
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

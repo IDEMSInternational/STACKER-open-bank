@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Evaluate a sequence given by a general formula in n, substituting n = 1 to 5 and listing the terms in order.
-Kind of task: calculate
-What the course has taught: Sequences defined by a formula; substitution of values into an expression; factorials; the sine function at multiples of pi/2; evaluating a quadratic with a shift.
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-0-4-(Using-formula-to-generate-terms).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: List the first five terms of the sequence x_n given by the formula, entered as a list.
-RANDOMIZATION (negotiable): - fn: one of sin(n*pi/2), n!, n^2+k
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer S3
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Generate the first five terms of a sequence from its explicit formula.
+DESCRIPTION: A formula for x_n is given and the student types the first five terms as a list in one algebraic box `ans1`, as plain numbers.
+STRUCTURE: One part, one box, one tree `prt1`.
+RANDOMIZATION: The formula `fn` is one of sin(n pi/2), n!, n^2+k, with `k` from -3 to 3.
+ANSWER TESTS: The list must equal the five values in order; the symbols *, +, ! and sin are forbidden so the values must be worked out.
+FEEDBACK: No specific feedback; the worked solution substitutes n = 1 to 5 one at a time.
+KEYWORDS: sequence, explicit formula, nth term, substitution, first five terms, factorial, sequences, introductory university mathematics
 
-KEYWORDS: Sequences defined by a formula; substitution of values into an expression; factorials; the sine function at multiples of pi/2; evaluating a quadratic with a shift., sequence, nth term formula, first five terms, substitution, explicit formula, factorial, sine, list of terms, arithmetic and geometric sequences, Week 08
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

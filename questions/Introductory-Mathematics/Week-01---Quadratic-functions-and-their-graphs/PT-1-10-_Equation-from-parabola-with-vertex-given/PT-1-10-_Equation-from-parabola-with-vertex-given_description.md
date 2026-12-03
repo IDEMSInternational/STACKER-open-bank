@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the equation of a parabola from its turning point and one further point, by writing it in vertex form and solving for the leading coefficient.
-Kind of task: calculate
-What the course has taught: vertex form of a quadratic; completing the square; substituting a point into an equation; solving a linear equation for the leading coefficient; expanding brackets
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-10-(Equation-from-parabola-with-vertex-given).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation y = ... of the parabola, as an expression in x, using the turning point and the given point.
-RANDOMIZATION (negotiable): - dd: integer 1..5
-- ee: integer 1..10
-- ff: integer 0..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa*(x+dd)^2+ee
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the equation of a parabola from its turning point and its y-intercept, using vertex form.
+DESCRIPTION: The student is told the turning point (-dd, ee) and that the parabola passes through (0, ff), and types y = ... into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`).
+RANDOMIZATION: `dd` is an integer in 1..5, `ee` in 1..10, `ff` in 0..9; the leading coefficient `aa` = (ff - ee)/dd^2 is solved for in the question variables and may be a fraction.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = aa(x+dd)^2 + ee with AlgEquiv; the expanded form also scores 1.
+FEEDBACK: No targeted feedback. The worked solution writes y = a(x+dd)^2 + ee, substitutes (0, ff), solves for a, and states the equation.
+KEYWORDS: parabola, turning point, vertex form, completing the square, leading coefficient, equation of a quadratic, quadratic functions, introductory university mathematics
 
-KEYWORDS: vertex form of a quadratic; completing the square; substituting a point into an equation; solving a linear equation for the leading coefficient; expanding brackets, parabola, turning point, vertex form, completing the square, quadratic equation from vertex, leading coefficient, find equation, substitute point
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

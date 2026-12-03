@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the equation of a parabola from its turning point and one further point, by writing it in vertex form and solving for the leading coefficient.
-Kind of task: calculate
-What the course has taught: vertex form of a quadratic; completing the square; substituting a point to solve for a coefficient; expanding and rearranging to standard form
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-3-15-(Equation-from-parabola-with-vertex-given).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation y = ... of the parabola with the stated turning point that also passes through the point (0, ff), in any equivalent form.
-RANDOMIZATION (negotiable): - dd: integer 1..5
-- ee: integer 1..10
-- ff: integer 0..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa*(x+dd)^2+ee
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student finds a parabola's equation from its turning point and its y-intercept, using vertex form.
+DESCRIPTION: The student is told the turning point (-`dd`, `ee`) and that the parabola passes through (0, `ff`), and types y in one algebraic box `ans1`. One part.
+STRUCTURE: One part, tree `prt1`.
+RANDOMIZATION: `dd` is an integer 1 to 5, `ee` 1 to 10, `ff` 0 to 9. `aa` comes from solving a `dd`^2 + `ee` = `ff`.
+ANSWER TESTS: `prt1`: `ans1` algebraically equivalent to `ta1` = `aa`(x + `dd`)^2 + `ee`; the expanded form passes too. 1 mark.
+FEEDBACK: Right or wrong only. The worked solution writes the vertex form, substitutes the point to find a, and states the equation.
+KEYWORDS: equation of a parabola, turning point, vertex form, completing the square, y-intercept, quadratic functions, introductory university mathematics
 
-KEYWORDS: vertex form of a quadratic; completing the square; substituting a point to solve for a coefficient; expanding and rearranging to standard form, parabola; turning point; vertex form; completing the square; quadratic equation from vertex; find equation of parabola; substitute point; leading coefficient
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the derivative of x cubed from first principles by taking the limit of the difference quotient as h tends to zero.
-Kind of task: calculate
-What the course has taught: definition of the derivative as a limit; first principles; expanding (x+h)^3; limits as h tends to 0; power rule as the result
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-1-4-(Finding-derivatives-from-first-principals).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the derivative of x^3 as an expression in x, found from the limit definition.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(lim2, h=0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the derivative of x^3 from the limit definition of the derivative.
+DESCRIPTION: The student is asked to differentiate f(x) = x^3 from first principles and enters the derivative in one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = 3x^2 with AlgEquiv; any equivalent form scores 1. Only the final derivative is checked, not the limit working.
+FEEDBACK: No specific mistakes are recognised. The worked solution writes the difference quotient ((x+h)^3 - x^3)/h, expands it to 3x^2 + 3xh + h^2 and lets h tend to 0.
+KEYWORDS: derivative from first principles, definition of the derivative, difference quotient, limit, power rule, introductory calculus, first-year university
 
-KEYWORDS: definition of the derivative as a limit; first principles; expanding (x+h)^3; limits as h tends to 0; power rule as the result, derivative, first principles, first principals, differentiation, limit, difference quotient, x cubed, gradient, power rule, calculus
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

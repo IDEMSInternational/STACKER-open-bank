@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find a closed form in n for a sum of a quadratic-plus-constant term over k from 1 to n, by splitting it into standard sums of squares and of ones.
-Kind of task: calculate
-What the course has taught: summation notation; sum of the first n squares; sum of a constant; linearity of summation; algebraic simplification of polynomial expressions in n
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-2-28-(Lin-comb-of-sum-of-squares).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give an expression in n, equal to the sum from k=1 to n of (m k squared plus c), written as a simplified formula.
-RANDOMIZATION (negotiable): - m: one of 2, 3, 5
-- c: integer -6..6, not -1, 0, 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(sum(summand,k,1,n),simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a closed form for the sum from k = 1 to n of m·k^2 + c using the standard sums.
+DESCRIPTION: The student types an expression in n equal to the sum from 1 to n of a quadratic summand m·k^2 + c in one algebraic box.
+STRUCTURE: One part: box `ans2`, tree `prt1` (weight 2), simplification off in the tree.
+RANDOMIZATION: `m` one of 2, 3, 5; `c` an integer from −6 to 6 other than −1, 0, 1.
+ANSWER TESTS: `ta` is the evaluated sum, m·n(n + 1)(2n + 1)/6 + c·n; algebraic equivalence, full marks or nothing.
+FEEDBACK: No specific mistake is recognised. The worked solution splits the sum into m times the sum of squares plus c times the sum of 1, then gives the result.
+KEYWORDS: sum of squares, closed form, linearity of summation, sigma notation, finite sums, polynomial in n, introductory university mathematics
 
-KEYWORDS: summation notation; sum of the first n squares; sum of a constant; linearity of summation; algebraic simplification of polynomial expressions in n, summation, sum of squares, closed form, linear combination, arithmetic series, sigma notation, finite sums, polynomial in n
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

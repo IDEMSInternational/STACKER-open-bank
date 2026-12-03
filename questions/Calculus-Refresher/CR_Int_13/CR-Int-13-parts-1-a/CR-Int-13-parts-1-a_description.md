@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a product of a polynomial and an exponential by parts, giving an antiderivative plus a constant.
-Kind of task: calculate
-What the course has taught: integration by parts; antiderivatives of exponentials; differentiating and integrating polynomials; product rule in reverse; the constant of integration
-Source: Calculus-Refresher/CR_Int_13/CR-Int-13-parts-1-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Integrate the product of x and an exponential function of x with respect to x, typed as an expression plus a constant c.
-RANDOMIZATION (negotiable): - rdm1: integer 2..4
-- rdm2: integer 2..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate x times an exponential e^(k·x) by parts.
+DESCRIPTION: The student integrates x·e^(k·x) with respect to x (k from 2 to 4) and types the antiderivative plus a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm1` (k) is an integer from 2 to 4. `rdm2` is drawn but never used. The variable is x.
+ANSWER TESTS: The key is x·e^(kx)/k − e^(kx)/k^2 + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1; the word int is forbidden.
+FEEDBACK: No specific mistakes are recognised beyond the Int test's own messages. The worked solution sets u = x and dv = e^(kx) dx and applies the parts formula.
+KEYWORDS: integration by parts, exponential functions, product of polynomial and exponential, indefinite integral, antiderivative, constant of integration, calculus refresher, first-year calculus
 
-KEYWORDS: integration by parts; antiderivatives of exponentials; differentiating and integrating polynomials; product rule in reverse; the constant of integration, integration by parts; integrate product; polynomial times exponential; antiderivative; indefinite integral; calculus refresher; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

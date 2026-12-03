@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Factorise a quartic polynomial completely over the rationals, given one linear factor, by taking out the known factor and then finding a second root of the remaining cubic, leaving an irreducible quadratic.
-Kind of task: calculate
-What the course has taught: factor theorem; factorising polynomials by taking out known linear factors; polynomial division or grouping; discriminant of a quadratic to test whether it factorises over the reals or rationals; expanding products of linear and quadratic factors.
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-23-(Fully-factorise-a-quartic-with-irred-quad).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give p(x) fully factorised as a product of a linear factor, a linear factor, and an irreducible quadratic factor.
-RANDOMIZATION (negotiable): - r1: integer -4..4, not 0, 1, -1
-- r2: one of 1, -1
-- b: integer -3..3, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer ev((rdenom1*x-r1)*(x-r2)*(a*x^2+b*x+c),simp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Fully factorise a quartic given one root, leaving an irreducible quadratic factor.
+DESCRIPTION: The student sees an expanded monic quartic and is told one root; they type its full factorisation, two linear factors and a quadratic with no real roots, into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: `r1` is an integer -4 to 4 but not 0, 1 or -1; `r2` is 1 or -1; the quadratic is x^2+bx+c with `b` nonzero from -3 to 3 and `c` drawn above b^2/4 up to 4, so its discriminant is always negative.
+ANSWER TESTS: `prt1` uses FacForm in x against `ta1`: equivalent and factored, in any arrangement.
+FEEDBACK: FacForm's own messages for an unfactored or wrong answer; penalty 0.1. The worked solution takes out the given factor, spots the root ±1 of the cubic, and uses the discriminant to show the quadratic does not factorise.
+KEYWORDS: factorising a quartic, factor theorem, irreducible quadratic, discriminant, linear factors, algebra, introductory university mathematics
 
-KEYWORDS: factor theorem; factorising polynomials by taking out known linear factors; polynomial division or grouping; discriminant of a quadratic to test whether it factorises over the reals or rationals; expanding products of linear and quadratic factors., factorise quartic; fully factorise polynomial; factor theorem; given root; irreducible quadratic; discriminant; polynomial factorisation; cubic factor; week 2 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

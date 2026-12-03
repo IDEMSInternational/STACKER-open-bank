@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Locate the turning points of a cubic whose derivative factors into two linear terms, by setting the derivative to zero and reading off the roots.
-Kind of task: calculate
-What the course has taught: differentiating a cubic; stationary points where the derivative is zero; solving a factored quadratic; writing solutions as a set
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/PT-10-12-(Find-stationary-points-of-cubic).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the set of x-values where the slope of the cubic is zero, as a set.
-RANDOMIZATION (negotiable): - A: integer 2..5
-- B: integer -5..5, not 0, A
-- C: integer -3..3, not 0, A
-- D: integer -5..5, not 0, A, C
-- d: integer -20..20, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer set(B/A, D/C)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the x-coordinates of the stationary points of a cubic by solving f'(x) = 0.
+DESCRIPTION: The student is given an expanded cubic f(x) and enters the x-coordinates of its stationary points as a set in one algebraic box `ans1` (syntax hint of a two-element set).
+STRUCTURE: One part, PRT `prt1` with a single node.
+RANDOMIZATION: The derivative is built as (A x - B)(C x - D) with `A` from 2 to 5, `B` from -5 to 5, `C` from -3 to 3, `D` from -5 to 5 (each with a few exclusions), and f is its antiderivative plus a nonzero constant `d` from -20 to 20.
+ANSWER TESTS: AlgEquiv of `ans1` with the set {B/A, D/C}. Floats are forbidden.
+FEEDBACK: Right or wrong only. The worked solution expands and factorises f'(x) and reads off the roots. Penalty 0.1.
+KEYWORDS: stationary points, turning points, cubic, derivative equals zero, factorising a quadratic, set of solutions, first-year calculus, introductory university mathematics
 
-KEYWORDS: differentiating a cubic; stationary points where the derivative is zero; solving a factored quadratic; writing solutions as a set, stationary points; cubic function; turning points; derivative equals zero; critical x-values; calculus; differentiation; factored quadratic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

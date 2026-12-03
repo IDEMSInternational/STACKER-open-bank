@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a rational function by splitting it into partial fractions, integrating each term, and applying the limits.
-Kind of task: calculate
-What the course has taught: partial fraction decomposition of a rational function with linear denominators; integrating 1/(x+a) to a logarithm; evaluating a definite integral with the fundamental theorem of calculus; simplifying logarithmic differences.
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-2-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Evaluate the definite integral of the given rational function over its bounds, using partial fractions.
-RANDOMIZATION (negotiable): - rdm1: integer 2..4
-- rdm2: integer 2..4
-- rdm3: integer 1..4
-- rdm5: integer 4..5
-- rdm6: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm6,rdm5)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of a rational function by splitting it into partial fractions with two distinct linear denominators.
+DESCRIPTION: The student sees a definite integral of one rational function in x, the product form of a/(x+b) + c/x, between two positive integer limits, and is told to use partial fractions. One part with one algebraic box, `ans1`, for the exact value (a combination of logarithms).
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm3` 1 to 4 (the factor x+`rdm3`; the other factor is x, since `rdm4` is fixed at 0), `rdm1` and `rdm2` 2 to 4 (the numerators), lower limit `rdm6` 1 to 3, upper limit `rdm5` 4 or 5. The interval always lies where x > 0, so the integrand has no singularity there.
+ANSWER TESTS: `Result` checks `ans1` with algebraic equivalence against int(p,v,rdm6,rdm5), Maxima's exact value of the integral. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution finds A and B by clearing denominators and equating coefficients, integrates each term to a logarithm, then evaluates F at the upper limit minus F at the lower one.
+KEYWORDS: partial fractions, definite integral, rational function, logarithm, distinct linear factors, fundamental theorem of calculus, integration, calculus refresher, first-year university calculus
 
-KEYWORDS: partial fraction decomposition of a rational function with linear denominators; integrating 1/(x+a) to a logarithm; evaluating a definite integral with the fundamental theorem of calculus; simplifying logarithmic differences., partial fractions, definite integral, rational function, logarithm, integration, linear factors, fundamental theorem of calculus, A/(x+a) + B/(x+b)
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

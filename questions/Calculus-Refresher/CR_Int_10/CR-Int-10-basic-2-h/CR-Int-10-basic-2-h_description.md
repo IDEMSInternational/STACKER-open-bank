@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrating an exponential function e^(ax) with a random rate a, by recognising that the antiderivative is the function divided by a, plus a constant.
-Kind of task: calculate
-What the course has taught: indefinite integral; antiderivative of exponential functions; reverse of the chain rule; constant of integration
-Source: Calculus-Refresher/CR_Int_10/CR-Int-10-basic-2-h.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the indefinite integral of the exponential e^(rdm·v) with respect to v, plus a constant c, entered as an algebraic expression
-RANDOMIZATION (negotiable): - rdm: 1/(2+rand(4))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `rdm*p`, scores 0, hint: The antiderivative of e^(ax) is (1/a) times e^(ax) plus c; you have left out the factor 1/a in the denominator, so check the coefficient that the chain rule would produce.; mistake `q`, scores 0, hint: The integrand is the exponential with rate rdm; you have used e^v, which drops the rate factor, so the rate in the exponent must stay in both the integrand and the result.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate exp(x/k) by inspection, keeping the factor k from the inner coefficient.
+DESCRIPTION: One part. The student integrates e^(ax) with a = 1/k and types an antiderivative with a constant c in one box `ans1`.
+STRUCTURE: A single part with one input `ans1` and one tree `Result`.
+RANDOMIZATION: The coefficient a (`rdm`) is 1/k with k drawn from 2 to 5.
+ANSWER TESTS: Node 0 uses the Int test against `ta1`, k e^(x/k) + c, with respect to x; any correct antiderivative with an arbitrary constant scores 1, while a missing constant fails.
+FEEDBACK: Two nodes score 0 with a hint: an answer whose derivative is a e^(ax), such as e^(x/k) + c (1/a missing); an answer whose derivative is e^x, held in `q` (the coefficient dropped). The worked solution notes the derivative of e^(ax) and divides by a.
+KEYWORDS: indefinite integral, integral of exponential, e to the ax, fractional coefficient, integration by inspection, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral; antiderivative of exponential functions; reverse of the chain rule; constant of integration, integrate exponential; indefinite integral; antiderivative of e to the ax; integration by inspection; constant of integration; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

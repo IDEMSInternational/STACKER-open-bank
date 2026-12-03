@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Find the coefficients of a quadratic so that a second-order linear differential expression in it equals a given quadratic, by matching powers of x.
-Kind of task: calculate
-What the course has taught: second derivatives of polynomials; equating coefficients of polynomials; solving linear equations in one unknown; Euler-type operator x^2 f'' and x f' acting on powers of x
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-6-(ODE-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the leading coefficient a, found by dividing the x^2 coefficient of the right side by the combined factor 2α+2β+γ.
-(2) the linear coefficient b, found by dividing the x coefficient of the right side by β+γ.
-(3) the constant c, found by dividing the constant term of the right side by γ.
-RANDOMIZATION (negotiable): - a: integer -3..3, not 0
-- b: integer 1..3
-- c: integer 1..5, not b
-- alpha: integer -5..5, not 0
-- beta: integer 2..5, not 0, -a
-- gamma: integer 2..4, not 0, -beta, -2*(a+b)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer b
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficients of a quadratic that satisfies a given Euler-type differential equation by equating coefficients.
+DESCRIPTION: The student finds a, b, c so that f(x) = ax^2 + bx + c satisfies α·x^2·f'' + β·x·f' + γ·f = (a given quadratic) for all x, in three algebraic boxes (`ans1`, `ans2`, `ans3`). Three parts. A copy of 10.2.5.
+STRUCTURE: Three independent parts with their own trees (`prt1` to `prt3`).
+RANDOMIZATION: `a` is a nonzero integer -3 to 3; `b` 1 to 3; `c` 1 to 5, not b; `alpha` a nonzero integer -5 to 5; `beta` 2 to 5; `gamma` 2 to 4.
+ANSWER TESTS: Each box is compared by AlgEquiv with `ta1` = a, `ta2` = b, `ta3` = c; 1 or 0 each. The * sign is forbidden.
+FEEDBACK: No specific mistakes are recognised. The worked solution collects powers of x and solves each coefficient equation.
+KEYWORDS: differential equations, Euler equation, equating coefficients, polynomial solution, introductory calculus, first-year university
 
-KEYWORDS: second derivatives of polynomials; equating coefficients of polynomials; solving linear equations in one unknown; Euler-type operator x^2 f'' and x f' acting on powers of x, differential equation; Euler equation; quadratic polynomial; equating coefficients; second derivative; find coefficients; x^2 f''; calculus concepts; week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the equation of the tangent to a circle given in general form at a point on it, by finding the centre, the radius gradient, and the perpendicular gradient.
-Kind of task: calculate
-What the course has taught: Completing the square to reach centre-radius form of a circle; gradient of a radius; perpendicular gradients for tangents; point-gradient form of a straight line; rearranging a line into ax + by + c = 0.
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-17-(Find-equation-of-tangent)-(test).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the tangent's equation at the point P in the form ax + by + c = 0, with the right-hand side zero.
-RANDOMIZATION (negotiable): - gg: integer -5..-2
-- ff: integer -10..-7
-- cc: integer 1..10
-- px: integer 1..3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (-1)*expand(tang)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the tangent to a randomly generated circle at a given point on it, using the perpendicular radius.
+DESCRIPTION: The student is given an expanded circle equation and a point P on it whose y-coordinate is usually a surd, and enters the tangent as an expression ax + by + c (the box is followed by "= 0"). One part, one algebraic box `ans1`.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `gg` is an integer from -5 to -2, `ff` from -10 to -7, `cc` from 1 to 10, so the centre is (-`gg`, -`ff`) and `rsq` = gg^2 + ff^2 - cc is always positive. `px` is an integer from 1 to 3 and `py` is the upper point of the circle at that x, generally involving a square root.
+ANSWER TESTS: Right answer `ta1` = minus the expansion of `tang`, the tangent formula at P. Node 0 checks algebraic equivalence with `ta1`, node 1 with its negative; either gives full marks.
+FEEDBACK: No answer-specific feedback. The worked solution completes the square, computes the radius gradient `mrad` and the tangent gradient, and gives the tangent. Penalty 0.1.
+KEYWORDS: tangent to a circle, perpendicular gradients, completing the square, surds, equation of a straight line, coordinate geometry, introductory university mathematics
 
-KEYWORDS: Completing the square to reach centre-radius form of a circle; gradient of a radius; perpendicular gradients for tangents; point-gradient form of a straight line; rearranging a line into ax + by + c = 0., tangent to circle, equation of tangent, circle centre radius, completing the square circle, perpendicular gradient, point on circle, general form circle, ax + by + c = 0
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the number of elements in the Cartesian product of two finite sets, given their sizes, by multiplying the two cardinalities.
-Kind of task: calculate
-What the course has taught: Cartesian product of sets; cardinality of a set; ordered pairs; multiplication principle for counting.
-Source: Topics/Sets/Cartesian_Set_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of elements of X × Y, as a product of the two set sizes.
-RANDOMIZATION (negotiable): - m: integer 2..9 step 1
-- n: integer 2..9 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer m*n
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count the elements of the Cartesian product of two finite sets.
+DESCRIPTION: Given that X has m elements and Y has n, the student enters the number of elements of X x Y in the algebraic box `ans1`.
+STRUCTURE: One part, one box.
+RANDOMIZATION: `m` and `n` from 2 to 9 each.
+ANSWER TESTS: AlgEquiv to m n; right or wrong.
+FEEDBACK: No mistake feedback. The worked solution defines the Cartesian product as ordered pairs and counts n pairs for each of the m elements of X.
+KEYWORDS: Cartesian product, cardinality, ordered pairs, counting, multiplication principle, set theory, discrete mathematics, first-year university
 
-KEYWORDS: Cartesian product of sets; cardinality of a set; ordered pairs; multiplication principle for counting., cartesian product; cardinality; number of elements; ordered pairs; finite sets; counting pairs; set theory
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

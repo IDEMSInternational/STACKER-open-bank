@@ -1,11 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Calculus-Refresher/CR_Int_11/CR-Int-11-linearity-1-k.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm: integer 2..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): mistake `q`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a multiple of x minus the same multiple of 1/x, using linearity and the logarithm antiderivative.
+DESCRIPTION: The student integrates r·x − r/x with respect to x (r from 2 to 5) and enters the antiderivative plus a constant in one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`.
+RANDOMIZATION: `rdm` is an integer from 2 to 5. The variable is x.
+ANSWER TESTS: The key is r·x^2/2 − r·log(x) + c. Node 0 uses the Int test with respect to x, so any correct antiderivative with any constant scores 1.
+FEEDBACK: If the derivative of the answer is r·x + r/x (the feedback variable `q`), the student is told a minus sign was lost in the integrand (score 0). The worked solution splits the integral, takes `rdm` out of each piece, integrates x and 1/x and adds c.
+KEYWORDS: integration, linearity of integration, constant multiple rule, integral of 1/x, natural logarithm, power rule, indefinite integral, constant of integration, calculus refresher, first-year calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

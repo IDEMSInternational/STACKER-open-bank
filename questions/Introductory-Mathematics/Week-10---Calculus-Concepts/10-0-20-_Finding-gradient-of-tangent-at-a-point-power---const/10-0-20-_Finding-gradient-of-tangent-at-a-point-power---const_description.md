@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the gradient of the tangent to a power curve with a constant term at a given point, by taking the limit of the difference quotient from first principles.
-Kind of task: calculate
-What the course has taught: limit of a difference quotient; first principles derivative; power rule for x^n; derivative of a constant is zero; gradient of a tangent as the derivative at a point
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-20-(Finding-gradient-of-tangent-at-a-point-power---const).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the gradient of the tangent to f(x) at the given point, as an algebraic expression that evaluates to the derivative value.
-RANDOMIZATION (negotiable): - pp: one of 2, 3
-- qq: integer 1..20
-- xx: integer 1..20
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(lim2,h=0)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the gradient of the tangent to y = x^2 - q or y = x^3 - q at a point from first principles.
+DESCRIPTION: The student sees f(x) = x^pp minus a constant and a point (xx, yy) on the curve and types the gradient of the tangent there into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `pp` is 2 or 3; `qq` and `xx` are integers from 1 to 20; `yy` is the function value and can be negative or zero.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1`, the expanded difference quotient `lim2` at h = 0, that is pp times xx^(pp-1).
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution writes the difference quotient, substitutes, expands and lets h tend to 0.
+KEYWORDS: gradient of a tangent, derivative at a point, first principles, difference quotient, constant term, power functions, calculus, introductory university mathematics
 
-KEYWORDS: limit of a difference quotient; first principles derivative; power rule for x^n; derivative of a constant is zero; gradient of a tangent as the derivative at a point, tangent gradient, gradient of tangent, derivative at a point, first principles, limit definition, difference quotient, power function, constant term, calculus concepts, week 10
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

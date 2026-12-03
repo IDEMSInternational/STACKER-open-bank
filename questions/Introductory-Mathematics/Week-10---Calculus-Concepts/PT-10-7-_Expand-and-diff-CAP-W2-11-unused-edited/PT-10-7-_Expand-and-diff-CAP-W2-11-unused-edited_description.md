@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Expand a product of two bracketed expressions in x, simplify it to a polynomial-type sum of powers, then differentiate the result term by term.
-Kind of task: calculate
-What the course has taught: expanding brackets; simplifying products involving negative and reciprocal powers of x; power rule for differentiation; differentiating a sum term by term.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/PT-10-7-(Expand-and-diff-CAP-W2-11-unused-edited).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the derivative f'(x) of the expanded function, with the expression typed in as an algebraic answer in x.
-RANDOMIZATION (negotiable): - rdm1: integer 2..3
-- rdm2: -2-rand(2)
-- rdm3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(q,v)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a product of two brackets containing powers of x, including negative powers, and differentiate the result term by term.
+DESCRIPTION: The student is given f(x) = (rdm1 x + rdm2/x)(rdm3/x^2 + x), is told to expand and differentiate, and enters f'(x) in one algebraic box `ans1`.
+STRUCTURE: One part, PRT `Result` with a single node.
+RANDOMIZATION: `rdm1` is 2 or 3, `rdm2` is -2 or -3, `rdm3` from 1 to 5.
+ANSWER TESTS: The Diff answer test of `ans1` against the derivative of the expanded form; any equivalent form is accepted. Answers must be in lowest terms.
+FEEDBACK: No feedback of its own beyond what the answer test gives. The worked solution expands to a sum of powers and differentiates each. Penalty 0.1.
+KEYWORDS: expanding brackets, negative powers, power rule, differentiation, derivative of a sum, first-year calculus, introductory university mathematics
 
-KEYWORDS: expanding brackets; simplifying products involving negative and reciprocal powers of x; power rule for differentiation; differentiating a sum term by term., expand brackets, product of two brackets, differentiate, power rule, derivative of expanded function, negative powers, reciprocal powers, Week 10 calculus, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

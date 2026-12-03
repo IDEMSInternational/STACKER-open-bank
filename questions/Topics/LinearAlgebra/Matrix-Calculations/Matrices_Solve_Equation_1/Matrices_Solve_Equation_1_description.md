@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Solve a matrix equation A·X = B for an unknown 2 by 2 matrix X by multiplying through by the inverse of A, where A is upper triangular with a unit diagonal.
-Kind of task: calculate
-What the course has taught: matrix multiplication; inverse of a 2 by 2 matrix; solving a matrix equation by left-multiplying with A⁻¹; checking equivalence of matrix expressions
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrices_Solve_Equation_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter the 2 by 2 matrix X satisfying A·X = B
-RANDOMIZATION (negotiable): - matrixa: matrix([1,rand(6)+1],[0,1])
-- n1: integer 2..5
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer matrixx
-FEEDBACK (negotiable): mistake `matrixb.matrixa`, scores 0, hint: Hint: you have multiplied B by A on the wrong side. X comes from A⁻¹ times B, not B times A, and matrix products do not commute.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises solving the matrix equation AX = B for a 2x2 matrix X by multiplying on the left by the inverse of A.
+DESCRIPTION: The student sees 2x2 matrices A and B and enters the 2x2 matrix X with AX = B in a matrix input `ans1`.
+STRUCTURE: One part, one input, one PRT `Result` with two nodes.
+RANDOMIZATION: A is upper triangular with ones on the diagonal and top-right entry from 2 to 7; X has diagonal entries n (2 to 5) and top-right entry -n times an integer 1 to 9; B is computed as A times X.
+ANSWER TESTS: AlgEquiv against `correctanswer` (the generated X), which is the unique solution since A is invertible.
+FEEDBACK: Node 1 recognises B times A (product on the wrong side) but gives it no feedback text, only an answer note; score 0. The worked solution computes the inverse of A and then X as that inverse times B.
+KEYWORDS: matrix equation, solve AX = B, inverse matrix, left multiplication, 2x2 matrix, non-commutativity, linear algebra, first-year university
 
-KEYWORDS: matrix multiplication; inverse of a 2 by 2 matrix; solving a matrix equation by left-multiplying with A⁻¹; checking equivalence of matrix expressions, matrix equation, solve for X, inverse matrix, 2 by 2 matrix, A X = B, left multiplication, matrix inverse, linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

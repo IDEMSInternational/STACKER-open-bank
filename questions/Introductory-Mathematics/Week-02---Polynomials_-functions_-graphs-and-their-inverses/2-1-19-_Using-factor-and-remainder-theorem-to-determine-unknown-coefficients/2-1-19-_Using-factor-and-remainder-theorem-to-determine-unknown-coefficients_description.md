@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Use the factor theorem and the remainder theorem together to find two unknown coefficients a and b in a cubic polynomial, by setting up and solving two simultaneous linear equations.
-Kind of task: calculate
-What the course has taught: factor theorem; remainder theorem; polynomial evaluation; substitution; solving simultaneous linear equations in two unknowns; expanding products of linear factors
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-1-19-(Using-factor-and-remainder-theorem-to-determine-unknown-coefficients).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the value of a, the coefficient of x in the polynomial, found from the two conditions.
-(2) the value of b, the constant term in the polynomial, found from the two conditions.
-RANDOMIZATION (negotiable): - r1: one of 1, 2, 3, 4
-- rdenom1: one of 2, 3
-- r2: one of 1, 2, 3, 4
-- r3: -1*rand([1,2,3,4])
-- d: integer -4..-1, not r3
-ANSWER TESTS (negotiable): Part 1: numerical answer box; counts as right: any equivalent form; right answer aval
-Part 2: numerical answer box; counts as right: any equivalent form; right answer bval
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the factor theorem and the remainder theorem to find two unknown coefficients of a cubic.
+DESCRIPTION: The student sees a cubic whose x coefficient is a and constant term is b, told that a given linear factor divides it and that division by another linear expression leaves a given remainder. They enter a (`ans1`) and b (`ans2`) in numerical boxes.
+STRUCTURE: Two parts, each with its own PRT (`prt1`, `prt2`); both come from the same pair of simultaneous equations.
+RANDOMIZATION: The underlying cubic is (rdenom1 x - r1)(x-r2)(x-r3) with `r1` from 1 to 4, `rdenom1` 2 or 3, `r2` from 1 to 4, `r3` from -1 to -4; `d` is an integer -4 to -1 but not `r3`, so the remainder is nonzero.
+ANSWER TESTS: AlgEquiv against `ta1` = `aval` and `ta2` = `bval`, the true coefficients.
+FEEDBACK: Right or wrong only, penalty 0.1. The worked solution writes the two equations p(r2)=0 and p(d)=r and states a and b.
+KEYWORDS: factor theorem, remainder theorem, unknown coefficients, simultaneous equations, cubic polynomials, algebra, introductory university mathematics
 
-KEYWORDS: factor theorem; remainder theorem; polynomial evaluation; substitution; solving simultaneous linear equations in two unknowns; expanding products of linear factors, factor theorem, remainder theorem, unknown coefficients, cubic polynomial, simultaneous equations, polynomials week 2, find a and b, division by linear factor
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

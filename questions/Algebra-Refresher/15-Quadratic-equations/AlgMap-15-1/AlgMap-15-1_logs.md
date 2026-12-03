@@ -12,3 +12,8 @@
 - **Changed:** the factored-form input's model answer `(cf1*v+a)*(cf2*v+b)` is now `factor((cf1*v+a)*(cf2*v+b))`, as the question's own test already typed it; the plan says the factored form must be full, and what part 1 really checks.
 - **Why:** STACK's FacForm test wants a common factor taken out of each bracket, so the model answer shown to students, e.g. (3t+3)(4t-6), got 0 marks on the factored part on most variants (6(t+1)(2t-3) gets 1).
 - **Checked:** tools/check_open_bank.py before: grading problem (model answer 0 on the factored part); after: clean.
+
+## Entry 3 — description written from the question
+
+- **Changed:** the description written from the whole question by Claude Opus (tools/describe_by_hand.py): what a student sees and does, its marking and its notes; a rough quality of 5 of 5 (quality/review.jsonl).
+- **Why:** each question should have a full description like the one the pipeline writes, the basis for the search (Michele, 2026-11-28).

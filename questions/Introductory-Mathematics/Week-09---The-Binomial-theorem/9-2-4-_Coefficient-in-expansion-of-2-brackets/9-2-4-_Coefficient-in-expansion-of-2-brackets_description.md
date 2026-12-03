@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Work out the number multiplying the single x in a product of two straight-line brackets, by multiplying them out and gathering the x terms.
-Kind of task: calculate
-What the course has taught: expanding a product of two linear factors; collecting like terms; coefficient of a power of x; cross-multiplying constants and coefficients
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-4-(Coefficient-in-expansion-of-2-brackets).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: an expression in a, b, c, d giving the single-x term after the two brackets are multiplied out
-RANDOMIZATION (negotiable): - a: integer -4..4, not 0
-- b: integer -4..4, not 0
-- c: integer -4..4, not 0
-- d: integer -4..4, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a*d+b*c
-FEEDBACK (negotiable): mistake `a*c`, scores 0, hint: This is the coefficient of x², which comes from multiplying the two x-terms together. The x-coefficient takes one x-term from one bracket and one constant from the other, so add the two cross products.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficient of x in the product of two linear brackets by collecting the cross terms.
+DESCRIPTION: The student gives the coefficient of x in the expansion of (ax+b)(cx+d), with small nonzero integers, in one algebraic box `ans`.
+STRUCTURE: One part, one tree `prt1` with a second node for one mistake.
+RANDOMIZATION: `a`, `b`, `c`, `d` are integers from -4 to 4, never 0; `ta` = ad + bc; `w1` = ac.
+ANSWER TESTS: `ans` against `ta` by algebraic equivalence; the answer must be a number in lowest terms, and `expand` is forbidden.
+FEEDBACK: An answer equal to ac (the coefficient of x^2) gets a message saying so, and 0. The worked solution shows the full expansion and reads off the coefficient. Penalty 0.1.
+KEYWORDS: expanding brackets, product of linear factors, coefficient of x, collecting like terms, algebra, binomial expansion preparation, introductory university mathematics
 
-KEYWORDS: expanding a product of two linear factors; collecting like terms; coefficient of a power of x; cross-multiplying constants and coefficients, binomial expansion, expand two brackets, coefficient of x, product of linear factors, collect like terms, cross terms, algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

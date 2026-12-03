@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Find a basis for each of the three fundamental subspaces (row, column, null space) of a matrix, starting from a random matrix whose reduced row echelon form is given.
-Kind of task: calculate
-What the course has taught: row space, column space, null space, reduced row echelon form, pivot columns, rank-nullity theorem, linear independence, basis of a subspace
-Source: Topics/LinearAlgebra/Vector-Spaces/Find-bases-for-subspaces-of-matrix.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) basis for the column space of A, as a set of column vectors
-(2) basis for the null space of A, as a set of column vectors
-(3) basis for the row space of A, as a set of column vectors
-RANDOMIZATION (negotiable): - AA_rref: rand([ matrix([1,0,rv(),rv()],[0,1,rv(),rv()],[0,0,0,0]), matrix([1,rv(),0,rv()],[0,0,1,rv()],[0,0,0,0]), matrix([1,rv(),rv(),0],[0,0,0,1],[0,0,0,0]), matrix([1,rv(),rv(),rv()],[0,0,0,0],[0,0,0,0]), matrix([0,1,rv(),rv()],[0,0,0,0],[0,0,0,0]) ])
-- AA: rowop(AA,r2,r3,rand([-2,-1,1,2]))
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: has the property: check_form and not(check_row_vecs); right answer setify(map(lambda([ex],apply(c,scale_nicely(list_matrix_entries(ex)))),args(columnspace(AA))))
-Part 2: algebraic answer box; counts as right: has the property: check_form and not(check_row_vecs); right answer setify(map(lambda([ex],apply(c,scale_nicely(list_matrix_entries(ex)))),args(nullspace(AA))))
-Part 3: algebraic answer box; counts as right: has the property: check_form and not(check_row_vecs); right answer setify(map(lambda([ex],apply(c,scale_nicely(list_matrix_entries(ex)))),args(rowspace(AA))))
-FEEDBACK (negotiable): Marking: penalty 0.5
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding bases for the row space, column space and null space of a matrix from its reduced row echelon form.
+DESCRIPTION: The student sees a 3x4 matrix A and its RREF and enters three bases as sets of column vectors written with c(...), for the row space (`stu_row`), column space (`stu_col`) and null space (`stu_null`). A hint box suggests checks (equal dimensions of row and column spaces, rank-nullity, orthogonality of row and null spaces).
+STRUCTURE: Three independent parts, each with its own PRT (`prt_row`, `prt_col`, `prt_null`) of three nodes: form check, spans the subspace, linearly independent.
+RANDOMIZATION: The RREF is one of five 3x4 patterns of rank 1 or 2 with free entries plus or minus 1, 2, 3, 1/2, 1/3, 1/4, 2/3 or 3/4; A is made from it by scaling rows to integers and random row operations.
+ANSWER TESTS: Each PRT checks the answer is a set of column vectors (not row vectors), then uses the vectorspaces contrib library to test that it spans the same subspace as the key and is linearly independent; only spanning and independent scores 1.
+FEEDBACK: Row vectors are flagged as unexpected form; a set that does not span is told a vector is missing or does not belong; a dependent set is told it is not a basis. Penalty 0.5. No worked solution; the question note lists the bases.
+KEYWORDS: row space, column space, null space, basis, reduced row echelon form, rank-nullity theorem, fundamental subspaces, linear independence, linear algebra, first-year university
 
-KEYWORDS: row space, column space, null space, reduced row echelon form, pivot columns, rank-nullity theorem, linear independence, basis of a subspace, row space, column space, null space, basis, subspace, RREF, pivot columns, rank nullity, fundamental subspaces, matrix, linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

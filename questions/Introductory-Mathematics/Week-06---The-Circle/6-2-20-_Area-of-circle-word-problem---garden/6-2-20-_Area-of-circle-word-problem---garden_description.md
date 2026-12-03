@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Computing the cost of covering a circular region with turf, by finding its area from the radius and multiplying by a price per square metre, then rounding to the nearest pound.
-Kind of task: calculate
-What the course has taught: area of a circle; the formula A = πr²; multiplying by a unit price; rounding to a whole number; units of square metres.
-Source: Introductory-Mathematics/Week-06---The-Circle/6-2-20-(Area-of-circle-word-problem---garden).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Total cost in pounds for turfing the circle, rounded to the nearest pound.
-RANDOMIZATION (negotiable): - cost: integer 1..5
-- rr: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(cost*aa)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Apply the area of a circle in a costing problem: turfing a circular garden area at a price per square metre.
+DESCRIPTION: A word problem gives the price of turf per square metre and the radius of a circular area in metres; the student types the total cost to the nearest pound in one box.
+STRUCTURE: One part, one box (`ans1`), marked by `prt1`.
+RANDOMIZATION: The price `cost` is an integer from 1 to 5 pounds and the radius `rr` an integer from 1 to 10 metres; the answer is round(cost*pi*rr^2).
+ANSWER TESTS: `ans1` against the rounded total by algebraic equivalence, so only the exact integer counts.
+FEEDBACK: No named mistakes. The worked solution writes the area as a multiple of pi and states the rounded total.
+KEYWORDS: area of a circle, word problem, cost per square metre, pi r squared, rounding to the nearest pound, mensuration, money, secondary school, introductory mathematics
 
-KEYWORDS: area of a circle; the formula A = πr²; multiplying by a unit price; rounding to a whole number; units of square metres., circle area, turf, garden, cost per square metre, radius, pi, rounding to nearest pound, word problem, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Identify the coefficients a, b, c of a quadratic in standard form, then use the quadratic formula to find both roots of that quadratic.
-Kind of task: calculate
-What the course has taught: standard form of a quadratic; coefficients a, b, c; quadratic formula; discriminant; roots of a quadratic equation
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-2-15-(Solve-by-quadratic-formula-y).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) state the coefficient a (the leading coefficient of y squared)
-(2) state the coefficient b (the coefficient of y)
-(3) state the constant term c
-(4) give both roots of the equation as a list, entering a repeated root twice if there is one
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: -(1+ rand(10))
-- cc: integer 1..5
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 1+ rand(10)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer -(1+ rand(10))
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer 1+ rand(5)
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer solve(quad, y)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student identifies a, b, c in a quadratic in y and solves it with the quadratic formula.
+DESCRIPTION: The student sees `quad` = 0 in y, enters a, b, c in `ans11`, `ans12`, `ans13`, then the roots as a list of equations [y = ..., y = ...] in `ans2`. Two parts.
+STRUCTURE: Part 1 (three boxes, tree `prt1`) and part 2 (`prt2`), marked independently.
+RANDOMIZATION: `aa` is an integer 1 to 10, `bb` -1 to -10, `cc` 1 to 5. No condition on the discriminant.
+ANSWER TESTS: `prt1`: each coefficient checked in turn, each true branch giving 1. `prt2`: set of `ans2` equal to set of `ta2` from solve in y.
+FEEDBACK: `prt1` says which coefficient is wrong. The worked solution substitutes into the formula and states the roots.
+KEYWORDS: quadratic formula, coefficients of a quadratic, solving quadratic equations, discriminant, roots, variable y, introductory university mathematics
 
-KEYWORDS: standard form of a quadratic; coefficients a, b, c; quadratic formula; discriminant; roots of a quadratic equation, quadratic formula, coefficients, roots, solve quadratic, standard form, discriminant, repeated root, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

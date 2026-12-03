@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Compute the dot product of two given 3-component vectors and enter the single numerical result.
-Kind of task: calculate
-What the course has taught: dot product of vectors in R^3; component-wise multiplication and summation; handling negative integers
-Source: Topics/LinearAlgebra/Vector-Spaces/Vector_Dot_Product.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the scalar value of u dot v, given u and v as component lists.
-RANDOMIZATION (negotiable): - avar: integer 2..6 step 1
-- bvar: -rand_with_step(1,5,2)
-- cvar: integer 1..7 step 1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer avar+bvar*cvar
-FEEDBACK (negotiable): Marking: penalty 0.5
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Compute the dot product of two vectors in R^3.
+DESCRIPTION: u = [a, 1, b] and v = [1, 0, c] are given by their components; the student types the number u . v into the algebraic box `ans1`.
+STRUCTURE: One part, one box.
+RANDOMIZATION: `avar` from 2 to 6, `bvar` one of -1, -3, -5, `cvar` from 1 to 7.
+ANSWER TESTS: AlgEquiv to avar + bvar*cvar; right or wrong.
+FEEDBACK: None beyond right or wrong (quiet node); no worked solution.
+KEYWORDS: dot product, scalar product, inner product, vectors in R^3, linear algebra, secondary school, first-year university
 
-KEYWORDS: dot product of vectors in R^3; component-wise multiplication and summation; handling negative integers, dot product, vectors, R3, component multiplication, scalar product, linear algebra, vector spaces
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

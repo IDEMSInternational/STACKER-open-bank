@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Evaluate a sum of two definite integrals of the same polynomial over adjacent intervals, using the antiderivative and the rule that reversing limits flips the sign.
-Kind of task: calculate
-What the course has taught: definite integral as F(b) - F(a); integrating polynomials term by term; additivity of definite integrals over adjacent intervals; sign change when limits are swapped; no constant of integration in definite integrals
-Source: Calculus-Refresher/CR_Int_12/CR-Int-12-definite-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: evaluate the sum of the integral of the polynomial from a lower limit to a middle limit and from the middle limit to an upper limit, as a single number
-RANDOMIZATION (negotiable): - rdm2: integer 3..5
-- rdm3: -rand(5)-1
-- rdm4: integer 2..3
-- rdm5: integer 0..1
-- rdm6: integer 4..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm5,rdm6)
-FEEDBACK (negotiable): mistake `-int(p,v,rdm5,rdm6)`, scores 0, hint: Hint: the answer is the negative of the correct value. Check the order of the limits: the upper limit goes on top, and swapping them changes the sign.; mistake `int(p,v,rdm5,rdm6)+c`, scores 0, hint: Hint: definite integrals have a fixed numerical value, so no constant of integration is added. Remove the "+c".
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate the sum of two definite integrals of the same quadratic over adjacent intervals, recognising that they combine into one integral.
+DESCRIPTION: The student evaluates the integral of x^2 + b·x + c0 from a to m plus the integral of the same function from m to e, with b from 3 to 5 and c0 from −5 to −1, and types the exact value into one algebraic box `ans1`. One part.
+STRUCTURE: A single part marked by the PRT `Result`; the two integrals are summed into one answer.
+RANDOMIZATION: `rdm2` is from 3 to 5, `rdm3` from −5 to −1, the limits `rdm5` (0 or 1), `rdm4` (2 or 3) and `rdm6` (4 or 5). `rdm1` is fixed at 2. The variable is x.
+ANSWER TESTS: The key is the integral from `rdm5` to `rdm6`; the answer must be algebraically equivalent to it.
+FEEDBACK: Two mistakes score 0 with a hint: the negative of the answer (limits reversed) and the answer plus c (no constant is needed for definite integrals). The worked solution evaluates each integral separately with the antiderivative and adds the results.
+KEYWORDS: definite integral, additivity of integrals, adjacent intervals, polynomial integration, antiderivative, limits of integration, fundamental theorem of calculus, calculus refresher, first-year calculus
 
-KEYWORDS: definite integral as F(b) - F(a); integrating polynomials term by term; additivity of definite integrals over adjacent intervals; sign change when limits are swapped; no constant of integration in definite integrals, definite integral; evaluate; polynomial; sum of two integrals; limits of integration; fundamental theorem of calculus; antiderivative; adjacent intervals; additivity
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

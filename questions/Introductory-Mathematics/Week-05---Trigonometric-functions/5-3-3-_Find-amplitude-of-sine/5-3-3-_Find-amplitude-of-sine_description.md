@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Read the highest and lowest values of a plotted sine wave from its picture, then use them to find its amplitude.
-Kind of task: calculate
-What the course has taught: maximum and minimum values of a graph; amplitude as half the difference between maximum and minimum; reading values from a graph
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-3-3-(Find-amplitude-of-sine).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) read the maximum value of the plotted sine wave from the graph.
-(2) read the minimum value of the plotted sine wave from the graph.
-(3) work out the amplitude from the maximum and minimum values.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 6
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer -4
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer (max+abs(min))/2
-FEEDBACK (negotiable): Part 1: mistake `-4`, scores 0.5, hint: hint: You have given the minimum instead of the maximum. The maximum is the height of the highest crest, so look at the top of the curve.
-Part 2: mistake `-4`, scores 0.5, hint: hint: You have given the maximum instead of the minimum. The minimum is the depth of the lowest dip, so look at the bottom of the curve.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read the maximum and minimum of a sine wave from its graph and compute the amplitude.
+DESCRIPTION: The student looks at a picture of a sine wave and types its maximum, its minimum and its amplitude into three algebraic boxes.
+STRUCTURE: Two marked parts: `prt1` marks the maximum and minimum together, `prt2` marks the amplitude; the amplitude follows from the first two values.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `ans1` against 6 and `ans2` against -4, 0.5 each in `prt1`; `ans3` against 5 in `prt2`; algebraic equivalence throughout.
+FEEDBACK: No mistake-specific messages. The worked solution defines maximum and minimum points and computes the amplitude as half of max minus min.
+KEYWORDS: amplitude, sine graph, maximum, minimum, reading graphs, trigonometric functions, introductory mathematics
 
-KEYWORDS: maximum and minimum values of a graph; amplitude as half the difference between maximum and minimum; reading values from a graph, amplitude, sine wave, maximum, minimum, graph reading, trigonometric functions, half the range
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

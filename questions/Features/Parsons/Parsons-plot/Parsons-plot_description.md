@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recognise the algebraic degree of simple polynomial and root graphs by their shape, then order four plots from lowest to highest degree.
-Kind of task: classify
-What the course has taught: power functions; square root as a non-polynomial function; degree of a polynomial; odd and even powers and their graph shapes; ordering functions by degree
-Source: Features/Parsons/Parsons-plot.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Put the four plots of sqrt(x), x, x^2 and x^3 in order of increasing algebraic degree, by dragging the blocks into the answer box.
-RANDOMIZATION (negotiable): - proof_steps: random_permutation(proof_steps)
-ANSWER TESTS (negotiable): parsons answer box; counts as right: any equivalent form; right answer [ta, proof_steps]
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Order four graphs by the power of x they show.
+DESCRIPTION: A demonstration of a Parsons (drag-and-drop) block whose items are plots instead of text. The student sees unlabelled plots of sqrt(x), x, x^2 and x^3 on [-1, 1] in a shuffled order and drags them into increasing order; the underlying input `ans1` is hidden.
+STRUCTURE: One part, one hidden Parsons input, one PRT (`prt1`) with a single node.
+RANDOMIZATION: The order of the four plots in `proof_steps` is shuffled.
+ANSWER TESTS: The order is decoded and assessed with the proof library against `ta`, the sequence sqrt(x), x, x^2, x^3; full marks only for that order.
+FEEDBACK: A wrong order scores 0 and gets the proof library's display of the student's arrangement against the expected one. No worked solution.
+KEYWORDS: Parsons problem, drag and drop, ordering graphs, power functions, square root, polynomial degree, graph shapes, STACK feature demo, secondary school
 
-KEYWORDS: power functions; square root as a non-polynomial function; degree of a polynomial; odd and even powers and their graph shapes; ordering functions by degree, Parsons problem; algebraic degree; degree of polynomial; power functions; square root graph; order plots; graph shapes; x squared; x cubed; Features Parsons
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

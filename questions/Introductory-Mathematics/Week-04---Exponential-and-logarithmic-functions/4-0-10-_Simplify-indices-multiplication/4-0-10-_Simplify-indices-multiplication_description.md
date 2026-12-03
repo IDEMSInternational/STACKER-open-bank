@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Multiplying powers of the same variable by adding their indices, including a numerical coefficient in front of one of the factors.
-Kind of task: calculate
-What the course has taught: laws of indices (adding indices when multiplying like bases), simplifying products of monomials, handling numerical coefficients
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-0-10-(Simplify-indices-multiplication).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) simplify a single power of x multiplied by another power of x, with no coefficient.
-(2) simplify a coefficient times x to a power, multiplied by x to another power, where the powers are added.
-(3) simplify a coefficient times x to a power, multiplied by x to a power whose index is the coefficient's own power plus a larger value.
-(4) simplify a product of two monomials, each with a numerical coefficient and a power of x, multiplying the coefficients and adding the indices.
-RANDOMIZATION (negotiable): - a1: ev(rand(3)+6, simp:true)
-- a2: one of 3, 4, 5
-- b1: ev(rand(7)+3, simp:true)
-- b3: one of 2, 3, 4
-- c1: ev(rand(7)+2, simp:true)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer a1*x^a4
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ev(b1*x^(b3+b2), simp:true)
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer ev(c1*x^(c3+c2), simp:true)
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer ev(d1*d2*x^(d3+d4), simp:true)
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Multiplying powers of x with coefficients by adding the indices and multiplying the coefficients.
+DESCRIPTION: Four products to simplify, each into an algebraic box (`ans1` to `ans4`): a coefficient times x^m times x^(m-1); a coefficient times x^p times x^q; a coefficient c times x^(c+11) times x^c; and a product of two monomials, each with its own coefficient. Each answer is a single term k x^n. Brackets cannot be typed.
+STRUCTURE: Four independent parts, each with its own PRT (`prt1` to `prt4`).
+RANDOMIZATION: `a1` from 6 to 8 and `a2` from 3, 4, 5 with `a3` = `a2` - 1; `b1` from 3 to 9, `b2` = `b1` + 2, `b3` from 2, 3, 4; `c1` from 2 to 8, `c2` = `c1` + 11; part (d) reuses `b2`, `b3` as coefficients and `c1`, `c1` + 1 as indices.
+ANSWER TESTS: Each PRT first checks the answer with CasEqual against the simplified key (`ta1` to `ta4`, e.g. `a1` x^(2`a2`-1)): full marks. Otherwise an equivalent but unsimplified answer scores 0 with a message; anything else scores 0.
+FEEDBACK: Recognises the right value not written in simplest form (for example x^3 x^2 left as a product) and says so, for 0. No other mistake is recognised. No worked solution.
+KEYWORDS: laws of indices, index laws, multiplying powers, same base, adding exponents, monomials, coefficients, simplifying algebraic expressions, exponents, introductory university mathematics, pre-calculus
 
-KEYWORDS: laws of indices (adding indices when multiplying like bases), simplifying products of monomials, handling numerical coefficients, indices, index laws, multiply powers, same base, add exponents, simplify powers, monomial product, coefficient, algebra, week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

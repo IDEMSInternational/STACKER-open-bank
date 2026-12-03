@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Spot that an expanded quadratic is a product of two conjugate linear brackets, and rewrite it as the factored pair.
-Kind of task: calculate
-What the course has taught: Expanding a product of two binomials; recognising a difference of two squares; factorising quadratic expressions; checking that two algebraic forms are equivalent.
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-11.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Rewrite the given expanded quadratic, which has a squared-variable term and a constant term with no middle term, as a product of two brackets.
-RANDOMIZATION (negotiable): - v: one of x, y, z, t
-- cf1: integer 3..4
-- a: (rand(9)+1)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor((cf1*v+a)*(cf2*v+b))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise an expanded quadratic with no middle term as a difference of two squares and factorise it.
+DESCRIPTION: The student sees an expression of the form c²v² − a² (for example 9x² − 25) and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by one potential response tree `prt1` with one node.
+RANDOMIZATION: The variable `v` is drawn from x, y, z, t; `cf1` is 3 or 4 and `cf2` equals it; `a` is an integer from 1 to 9 and `b` is −a, so the expression is (cf1·v + a)(cf1·v − a) expanded.
+ANSWER TESTS: The answer is `ta`, Maxima's factor of the product. FacForm with variable `v` checks that the answer is equivalent to it and is written in factored form; that gives 1, anything else 0.
+FEEDBACK: No feedback of its own; FacForm's automatic messages appear, since the node is not quiet. The worked solution names the difference-of-two-squares rule, identifies the two square roots and gives the factored form. Penalty 0.1 per wrong try.
+KEYWORDS: factorising, difference of two squares, quadratic expressions, conjugate brackets, algebra refresher, secondary school algebra, university entry mathematics
 
-KEYWORDS: Expanding a product of two binomials; recognising a difference of two squares; factorising quadratic expressions; checking that two algebraic forms are equivalent., factorise, factorising, difference of two squares, conjugate brackets, binomial product, quadratic factorisation, expand brackets, algebra refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Turning two word problems about total lengths of two kinds of cable into a pair of linear simultaneous equations, then solving them.
-Kind of task: construct an example
-What the course has taught: forming linear equations from words; linear simultaneous equations in two unknowns; solving by substitution or elimination; equivalent forms of an equation
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-14-(Two-linear-sim-eqns-worded-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the equation for Alice's purchase: short cables times x plus long cables times y equals her total length.
-(2) Write the equation for Bob's purchase in the same way, using his counts and total length.
-(3) Give the solution pair for x and y as a list of equations, such as [x=2,y=3].
-RANDOMIZATION (negotiable): - ww1: integer 1..5
-- ww2: integer 1..5
-- ss1: integer 1..5
-- ss2: integer 1..5
-- tt1: integer 30..39
-- tt2: integer 20..29
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ww1*x+ss1*y = tt1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ww2*x+ss2*y=tt2
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Form two linear equations from a word problem about cable lengths and solve them for the length of each cable.
+DESCRIPTION: Two buyers take given numbers of short and long cables with given total lengths in metres; the student writes each buyer's equation in two algebraic boxes (`ans1`, `ans2`) and gives the solution as a list [x=..,y=..] in a third box (`ans3`).
+STRUCTURE: Three parts with their own trees (`prt1`, `prt2`, `prt3`); the equations may be entered in either order; the solution is marked separately.
+RANDOMIZATION: `ww1`, `ww2`, `ss1`, `ss2` are integers from 1 to 5, `tt1` from 30 to 39, `tt2` from 20 to 29; no condition on solvability or positivity.
+ANSWER TESTS: Each equation box gets 1 if equivalent to either `eqn1` or `eqn2`; the solution box compares the set of equations with that of `ta3` by algebraic equivalence.
+FEEDBACK: Right or wrong only. The worked solution means to state both equations, mentions substitution or elimination and gives the answer. Penalty 0.1.
+KEYWORDS: simultaneous equations, forming equations, word problem, cable lengths, linear equations, two unknowns, introductory algebra
 
-KEYWORDS: forming linear equations from words; linear simultaneous equations in two unknowns; solving by substitution or elimination; equivalent forms of an equation, simultaneous equations; two unknowns; word problem; cable lengths; linear equations; substitution; elimination; forming equations from words
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

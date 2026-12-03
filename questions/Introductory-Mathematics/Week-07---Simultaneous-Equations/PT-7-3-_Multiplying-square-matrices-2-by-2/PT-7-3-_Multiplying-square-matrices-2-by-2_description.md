@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Multiply two 2 by 2 matrices by taking row-by-column dot products, and enter the resulting 2 by 2 matrix.
-Kind of task: calculate
-What the course has taught: matrix multiplication; dot product of a row with a column; 2 by 2 matrices; entries of a product matrix
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/PT-7-3-(Multiplying-square-matrices-2-by-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the product of the two given 2 by 2 matrices as a single matrix.
-RANDOMIZATION (negotiable): - a11: integer 0..9
-- a12: 1-rand(10)
-- a21: 1-rand(10)
-- a22: integer 0..9
-- b11: 1- rand(10)
-- b12: integer 0..9
-- b21: 1-rand(10)
-- b22: integer 0..9
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer aa.bb
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Multiply two 2 by 2 matrices.
+DESCRIPTION: The student sees the product of two 2 by 2 integer matrices and enters the result in a 2 by 2 matrix input `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: Each of the eight entries is drawn independently, from 0 to 9 or from -8 to 1.
+ANSWER TESTS: `ans1` against `ta1` = `aa`.`bb` (the matrix product) by algebraic equivalence; full marks or none.
+FEEDBACK: No mistakes are recognised, not even the entrywise product or the reversed order. The worked solution recalls the row by column rule and shows the product.
+KEYWORDS: matrix multiplication, product of matrices, row by column, 2 by 2 matrix, introductory linear algebra, Introductory Mathematics week 7
 
-KEYWORDS: matrix multiplication; dot product of a row with a column; 2 by 2 matrices; entries of a product matrix, matrix multiplication; 2 by 2 matrix; dot product; row by column; product of matrices; linear algebra; simultaneous equations week 7
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

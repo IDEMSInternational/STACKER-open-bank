@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Read the centre and radius of a circle directly from its drawn graph, using the axes.
-Kind of task: recall
-What the course has taught: equation of a circle, centre and radius, reading coordinates from a graph
-Source: Introductory-Mathematics/Week-06---The-Circle/PT-6-2-(Centre-and-radius-of-circle-from-graph).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the radius of the drawn circle
-(2) the x-coordinate of the centre
-(3) the y-coordinate of the centre
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 3
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 4
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer -2
-FEEDBACK (negotiable): Part 2: mistake `-2`, scores 0.5, hint: Check the horizontal axis: the centre's x-value is where the circle sits along it, not the y-value you may have swapped in.
-Part 3: mistake `-2`, scores 0.5, hint: Check the vertical axis: the centre's y-value is read from the height of the circle's middle, and the sign depends on whether that point lies below the origin.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read the centre and radius of a circle from its drawn graph.
+DESCRIPTION: The student sees a picture of a circle on axes and enters the radius in `ans1` and the centre's coordinates in `ans21` and `ans22`, all algebraic boxes.
+STRUCTURE: Two independent parts: the radius (`ans1`, marked by `prt1`) and the centre (`ans21`, `ans22`, marked by `prt2`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks the radius is equivalent to 3: 1 or 0. `prt2` checks the x-coordinate is 4 (0.5) and the y-coordinate is -2 (adds 0.5).
+FEEDBACK: No mistake is recognised and there is no feedback text. The worked solution states the radius and centre as read from the axes. Penalty 0.1.
+KEYWORDS: circle, centre and radius, reading a graph, coordinates, coordinate geometry, secondary school, introductory university mathematics
 
-KEYWORDS: equation of a circle, centre and radius, reading coordinates from a graph, circle, centre, radius, graph, coordinates, axes, reading a graph
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

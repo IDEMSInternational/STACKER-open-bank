@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Expanding two binomial powers as far as a given power of x, then multiplying the truncated series to find the leading terms of the product and the next term.
-Kind of task: calculate
-What the course has taught: binomial theorem for positive integer powers; truncating an expansion at a given power of x; multiplying polynomials and collecting like powers; identifying the next nonzero term of a product.
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-13-(Expand-up-to-nth-term).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) write the binomial expansion of (1 - x)^n, with n from 5 to 9, up to and including the x^4 term.; write the binomial expansion of (1 + a x^2)^m, with m from 10 to 14 and a equal to 2 or 3, up to and including the x^4 term. (answer boxes: ans1, ans2)
-(2) multiply the two truncated expansions and give the next term of the product after the part already shown, which starts with the constant term and includes an x^2 term.
-RANDOMIZATION (negotiable): - a: one of 2, 3
-- n1: integer 5..9
-- n2: integer 10..14
-ANSWER TESTS (negotiable): Part 1, box ans1: algebraic answer box; counts as right: any equivalent form; right answer taytorat(taylor(p1,ev(v),0,k))
-Part 1, box ans2: algebraic answer box; counts as right: any equivalent form; right answer taytorat(taylor(p2,ev(v),0,k))
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer taytorat(taylor(p3,ev(v),0,3)-p3_s)
-FEEDBACK (negotiable): Part 1: box ans1: mistake `0`, scores 0, hint: Your answer gave no terms at all; write out the first few terms of the binomial expansion, starting with 1.; box ans1: mistake `length(nz1)`, scores 0.25, hint: Your first expansion has too many terms; stop it at the x^4 term, the power the question names.; box ans2: mistake `0`, scores 0, hint: Your answer gave no terms at all; write out the first few terms of the binomial expansion, starting with 1.; box ans2: mistake `length(nz2)`, scores 0.25, hint: Your second expansion has too many terms; stop it at the x^4 term, the power the question names.
-Marking: penalty 0.1; partial credit for named mistakes
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand two binomial powers as far as the x^4 term and multiply the truncated expansions to find a term of the product.
+DESCRIPTION: Part (a): the student writes (1 - x)^n1 and (1 + a x^2)^n2 each up to the term in x^4, in two algebraic boxes `ans1` and `ans2`. Part (b): told that the product begins with a given constant, x and x^2 part, the student gives the next term (the x^3 term) in a third box `ans3`. Three boxes.
+STRUCTURE: Part (a) has two independent boxes marked by `prt1` and `prt2`; part (b), marked by `prt3`, uses the same expansions but does not read the student's (a) answers.
+RANDOMIZATION: `a` is 2 or 3, `n1` from 5 to 9, `n2` from 10 to 14; `k` is fixed at 4. `ta1` and `ta2` are the truncated Taylor polynomials, `p3_s` the first three terms of their product and `ta3` its x^3 term.
+ANSWER TESTS: `ans1` and `ans2`: algebraic equivalence to `ta1` and `ta2`. `ans3`: algebraic equivalence to `ta3`, the x^3 term with its coefficient.
+FEEDBACK: In `prt1` and `prt2`, a wrong expansion that has correct coefficients up to x^4 but extra higher terms gets "too many terms?" and 0; one with one or two coefficients wrong (for example a missing x^4 term) gets 0.25 with no message; more errors get 0. `prt3` is right or wrong. There is no worked solution (the general feedback is empty). Penalty 0.1.
+KEYWORDS: binomial expansion, truncated series, expanding up to a given power, product of expansions, binomial theorem, polynomial multiplication, introductory university mathematics
 
-KEYWORDS: binomial theorem for positive integer powers; truncating an expansion at a given power of x; multiplying polynomials and collecting like powers; identifying the next nonzero term of a product., binomial theorem, expansion, expand up to nth term, truncated series, product of expansions, leading terms, next term, power of x, polynomial multiplication
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

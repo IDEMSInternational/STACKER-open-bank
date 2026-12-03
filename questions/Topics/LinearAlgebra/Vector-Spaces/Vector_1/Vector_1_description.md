@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Compute a linear combination of two column vectors in R^3, with scalars drawn at random, by scaling each vector and adding the results componentwise.
-Kind of task: calculate
-What the course has taught: scalar multiplication of a vector; vector addition; columns of a matrix as vectors in R^3; linear combination
-Source: Topics/LinearAlgebra/Vector-Spaces/Vector_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the 3×1 column vector equal to a1 times v1 plus b1 times v2, where v1 and v2 are columns of a product of two upper triangular matrices.
-RANDOMIZATION (negotiable): - Au: matrix([rand_with_step(-1,1,2),ev(rand(9)-4),ev(rand(9)-4)],[0,rand_with_step(-1,1,2),ev(rand(9)-4)],[0,0,rand_with_step(-1,1,2)])
-- Bu: matrix([rand_with_step(-1,1,2),ev(rand(9)-4),ev(rand(9)-4)],[0,rand_with_step(-1,1,2),ev(rand(9)-4)],[0,0,rand_with_step(-1,1,2)])
-- a1: integer 2..9
-- b1: integer 2..9
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer a1*c1+b1*c2
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises computing a linear combination of two column vectors in R3.
+DESCRIPTION: The student sees column vectors v1 and v2 in R3 and integers a and b and enters av1 + bv2 as a 3x1 matrix input `ans1`.
+STRUCTURE: One part, one input, one PRT `Result` with a single node.
+RANDOMIZATION: v1 and v2 are the first two columns of the product of two random triangular integer matrices (`Au`, `Bu`) with diagonal plus or minus 1 and other entries from -4 to 4; the scalars `a1` and `b1` are from 2 to 9.
+ANSWER TESTS: AlgEquiv against `correctanswer`.
+FEEDBACK: No specific mistakes are recognised. The worked solution scales each vector and adds them componentwise.
+KEYWORDS: linear combination, vector addition, scalar multiplication of vectors, column vectors, R3, linear algebra, first-year university
 
-KEYWORDS: scalar multiplication of a vector; vector addition; columns of a matrix as vectors in R^3; linear combination, linear combination; vector addition; scalar multiplication; columns of a matrix; R^3; column vectors; vector space; upper triangular matrix product
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

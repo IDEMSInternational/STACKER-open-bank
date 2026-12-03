@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Find the limit as x grows without bound of a ratio of two quadratic polynomials, by comparing the leading coefficients.
-Kind of task: calculate
-What the course has taught: limits at infinity; leading-term behaviour of rational functions; dividing numerator and denominator by the highest power of x; limit laws for sums, quotients and constants
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-13-(Finding-limits-quad-over-quad).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the value of the limit as x tends to infinity, entered as an algebraic expression in the coefficients
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-- cc: integer 1..10
-- dd: integer 1..10
-- ee: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer aa/dd
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the limit at infinity of a quotient of two quadratics from the ratio of leading coefficients.
+DESCRIPTION: The student sees f(x) = (aa x^2 + bb x + cc)/(dd x^2 + ee) and types its limit as x tends to infinity into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `aa`, `bb`, `cc`, `dd`, `ee` are integers from 1 to 10.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1` = aa/dd; floats forbidden.
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution divides every term by x^2 and lets the terms in 1/x and 1/x^2 vanish.
+KEYWORDS: limits at infinity, rational functions, leading coefficients, horizontal asymptote, end behaviour, dividing by the highest power, calculus, introductory university mathematics
 
-KEYWORDS: limits at infinity; leading-term behaviour of rational functions; dividing numerator and denominator by the highest power of x; limit laws for sums, quotients and constants, limit at infinity; rational function; quadratic over quadratic; leading coefficient; horizontal asymptote; end behaviour; dividing by highest power
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

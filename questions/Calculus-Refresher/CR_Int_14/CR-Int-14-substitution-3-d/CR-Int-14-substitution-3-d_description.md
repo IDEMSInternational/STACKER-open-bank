@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Evaluate a definite integral of a product by substitution, using a given substitution u to find the antiderivative and then applying the limits.
-Kind of task: calculate
-What the course has taught: definite integral; integration by substitution; antiderivative and the fundamental theorem of calculus; differentiation of a polynomial (to find du/dv)
-Source: Calculus-Refresher/CR_Int_14/CR-Int-14-substitution-3-d.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: evaluate the given definite integral, with limits from a negative-or-positive integer to 1 or 2, by substituting u = v² minus a constant, giving an exact numerical value.
-RANDOMIZATION (negotiable): - rdm1: integer 1..2
-- rdm3: integer 2..4
-- rdm4: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer int(p,v,rdm2,rdm1)
-FEEDBACK (negotiable): mistake `pp1*pp2`, scores 0, hint: You have written the integrand itself rather than an integral. Remember that the answer must be a number, so find the antiderivative with the substitution and then substitute the upper and lower limits.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a definite integral of t (t^2 - c)^m by the substitution u = t^2 - c.
+DESCRIPTION: The student evaluates the definite integral of t times a power (3 to 5) of (t^2 - c) between two consecutive integers (0 to 1 or 1 to 2), with the hint to substitute u = t^2 - c, and enters the exact number in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, PRT `Result` with two nodes.
+RANDOMIZATION: The upper limit `rdm1` is 1 or 2 and the lower limit `rdm2` one less; the power `rdm3` is 2..4 (the integrand carries one extra factor, so the shown power is 3..5); c (`rdm4`) is an integer 1..4.
+ANSWER TESTS: Node 0 compares `ans1` with int(p,v,rdm2,rdm1) by algebraic equivalence for full marks; node 1 checks whether the derivative of `ans1` equals the integrand `p`.
+FEEDBACK: An antiderivative entered instead of a number is caught at node 1 (0 marks) with a message that it has not been evaluated. Penalty 0.1. The worked solution writes du = 2t dt, integrates the power of u, and subtracts the factored antiderivative `q1` at the limits.
+KEYWORDS: definite integral, integration by substitution, u-substitution, polynomial power, fundamental theorem of calculus, calculus refresher, first-year university calculus
 
-KEYWORDS: definite integral; integration by substitution; antiderivative and the fundamental theorem of calculus; differentiation of a polynomial (to find du/dv), definite integral; integration by substitution; u-substitution; fundamental theorem of calculus; evaluate integral; polynomial integrand; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

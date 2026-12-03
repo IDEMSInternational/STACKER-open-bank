@@ -1,29 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Topics/LinearAlgebra/Proof/Diagonalizable-proof-comprehension.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-(3) 
-(4) 
-(5) 
-(6) 
-(7)  (answer boxes: answ1, answ2, answ3, answ4)
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: boolean answer box; counts as right: the right option
-Part 2: string answer box; counts as right: any equivalent form; right answer first(tballow2)
-Part 3: boolean answer box; counts as right: the right option
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer P^(-1)*A*P
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer P*D
-Part 6: algebraic answer box; counts as right: any equivalent form; right answer A*pk=lambdak*pk
-Part 7, box answ1: dropdown answer box; counts as right: the right option
-Part 7, box answ2: dropdown answer box; counts as right: the right option
-Part 7, box answ3: dropdown answer box; counts as right: the right option
-Part 7, box answ4: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Part 2: mistake `""`, scores 0; mistake `[tballow2,tbforbid2]`, scores 0.67
-Part 4: mistake `P*A*P^(-1)`, scores 0.25; mistake `P*D`, scores 0.5; mistake `D*P`, scores 0.25
-Part 5: mistake `P*A*P^(-1)`, scores 0.25; mistake `P*D`, scores 0.5; mistake `D*P`, scores 0.25
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises reading the proof that an n x n matrix is diagonalizable if and only if it has n linearly independent eigenvectors, filling its gaps and spotting that it proves only one direction.
+DESCRIPTION: A proof with gaps. The student types D in terms of P and A (`ans1`), AP in terms of P and D (`ans2`), the column equation for each k (`ans3`), and picks four words from dropdowns (`answ1` to `answ4`) to complete the conclusion. Then two follow-up questions: whether the proof is correct (boolean `an1`) with a free-text reason (string `an2`), and whether n distinct eigenvalues imply diagonalizable (boolean `an3`).
+STRUCTURE: Five PRTs: `prt1` (ans1 and ans2, worth 2), `prt2` (ans3), `prt3` (the four dropdowns together, worth 3), `prt4` (an1 and an2, worth 3), `prt5` (an3).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` uses CasEqual with simplification off: P^(-1)*A*P earns 0.5 and P*D earns 0.5. `prt2` substitutes subscripted names and compares A*pk = lambdak*pk. `prt3` needs all four dropdowns right (column vectors, eigenvectors, eigenvalues, diagonal entries). `prt4` expects false, then matches the reason by Levenshtein distance (threshold 0.6) against a list of accepted phrasings about the missing converse, with the converse is not true as a forbidden phrase. `prt5` expects true.
+FEEDBACK: Reversed products P*A*P^(-1) and D*P earn 0.25 each with an Almost message. A wrong dropdown set shows the full correct sentence. Saying the proof is correct is told it is not. Penalty 0.1. The general feedback only states A p_k = lambda_k p_k; there is no full worked solution.
+KEYWORDS: diagonalizable matrix, eigenvectors, eigenvalues, similar matrices, proof comprehension, converse, if and only if, distinct eigenvalues, linear algebra, second-year university
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

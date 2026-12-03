@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Evaluate sine and cosine of angles given in degrees, using a calculator, for angles that are multiples of 30 degrees.
-Kind of task: calculate
-What the course has taught: sine and cosine of an angle in degrees; degree-to-radian conversion; using a scientific calculator; exact values of sine and cosine at multiples of 30 degrees
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-0-11-(Sine-using-calculator).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) evaluate sin of a random multiple of 30 degrees, entered as a decimal
-(2) evaluate sin of a second random multiple of 30 degrees, entered as a decimal
-(3) evaluate cos of a random multiple of 30 degrees, entered as a decimal
-(4) evaluate cos of a fourth random multiple of 30 degrees, entered as a decimal
-RANDOMIZATION (negotiable): - a1: 30*(1+rand(5))
-- a2: 30*(1+rand(5))
-- a3: 30*(1+rand(5))
-- a4: 30*(1+rand(5))
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer sin(a1*pi/180)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer sin(a2*pi/180)
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer cos(a3*pi/180)
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer cos(a4*pi/180)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate the sine and cosine of angles given in degrees that are multiples of 30 degrees.
+DESCRIPTION: The student is asked for four values: sin of two angles and cos of two angles, each a random multiple of 30 degrees between 30 and 150. Four parts, each with one algebraic box taking the value.
+STRUCTURE: Four independent parts (a) to (d), one input and one PRT each (`ans1` to `ans4`, `prt1` to `prt4`).
+RANDOMIZATION: `a1`, `a2`, `a3`, `a4` are each drawn independently as 30 times an integer from 1 to 5 (30, 60, 90, 120 or 150 degrees); repeats are possible.
+ANSWER TESTS: Each part compares the box with the exact value (`ta1` to `ta4`, the sine or cosine of the angle converted to radians) by algebraic equivalence, so exact forms such as sqrt(3)/2 or 1/2 are accepted. Full mark per part, 0 otherwise.
+FEEDBACK: No specific mistakes are recognised. The general feedback only says that the calculator's sin or cos button gives the value; there is no worked solution. Penalty 0.1.
+KEYWORDS: sine, cosine, angles in degrees, special angles, multiples of 30 degrees, evaluating trigonometric functions, calculator use, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: sine and cosine of an angle in degrees; degree-to-radian conversion; using a scientific calculator; exact values of sine and cosine at multiples of 30 degrees, sine, cosine, degrees, calculator, trigonometric functions, evaluate, week 5, introductory mathematics, multiples of 30
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

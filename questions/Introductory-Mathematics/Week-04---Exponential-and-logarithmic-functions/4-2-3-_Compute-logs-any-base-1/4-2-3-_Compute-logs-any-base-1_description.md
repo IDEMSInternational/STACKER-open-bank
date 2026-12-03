@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Evaluate a logarithm of a power to its own base, and evaluate a power raised to a logarithm of its own base, using the inverse relationship between exponentials and logarithms.
-Kind of task: calculate
-What the course has taught: logarithm definition; inverse relationship between exponential and logarithm functions; laws of logarithms (power rule); exponent rules
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-3-(Compute-logs-any-base-1).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the value of log base aa of bb, where bb is a power of aa; enter a number
-(2) the value of aa raised to the power log base aa of cc; enter a number
-RANDOMIZATION (negotiable): - aa: one of 2, 3, 5
-- nn: integer 2..4
-- cc: integer 20..29
-ANSWER TESTS (negotiable): Part 1: numerical answer box; counts as right: any equivalent form; right answer nn
-Part 2: numerical answer box; counts as right: any equivalent form; right answer cc
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the inverse relation between exponentials and logarithms to evaluate log_a(a^n) and a^(log_a c).
+DESCRIPTION: Two expressions to evaluate: a logarithm of a power of its base, and the base raised to a logarithm in that base. The student enters each number in a small numerical box. Two independent parts.
+STRUCTURE: Two independent parts: `ans1` with `prt1`, `ans2` with `prt2`.
+RANDOMIZATION: Base `aa` one of 2, 3, 5; exponent `nn` from 2 to 4; `cc` from 20 to 29.
+ANSWER TESTS: Algebraic equivalence with `ta1` = `nn` and `ta2` = `cc`, 1 mark each; log, lg, ln and basic algebra keywords are forbidden.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution writes the argument as a power and uses that exponentiation and logs undo each other.
+KEYWORDS: logarithm, inverse functions, exponential and logarithm, definition of a logarithm, evaluating logarithms, introductory mathematics, secondary school, first-year university
 
-KEYWORDS: logarithm definition; inverse relationship between exponential and logarithm functions; laws of logarithms (power rule); exponent rules, logarithm, log base, inverse functions, exponential, power rule, compute logs, change of base 1, evaluate logarithm, inverse operations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

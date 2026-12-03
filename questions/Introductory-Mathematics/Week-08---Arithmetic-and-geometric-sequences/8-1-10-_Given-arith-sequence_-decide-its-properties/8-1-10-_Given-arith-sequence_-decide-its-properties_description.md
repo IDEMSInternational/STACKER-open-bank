@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Recognise from the formula of an arithmetic sequence whether its terms increase or decrease, and whether the sequence is bounded below or above.
-Kind of task: classify
-What the course has taught: arithmetic sequences; common difference; increasing and decreasing sequences; bounded above and below sequences; general term formula
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-10-(Given-arith-sequence,-decide-its-properties).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Choose whether the sequence is increasing, decreasing, or neither, from the sign of the common difference.
-(2) Choose which bound the sequence has: below, above, both, or neither, given that its terms run without limit in one direction.
-RANDOMIZATION (negotiable): - d: integer -5..5, not -1, 0, 1, a, -a
-- Cases: d positive (increasing, bounded below); d negative (decreasing, bounded above); the sign of d decides both answers
-ANSWER TESTS (negotiable): Part 1: radio answer box; counts as right: the right option
-Part 2: radio answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide from its formula whether an arithmetic sequence is increasing or decreasing and which bound it has.
+DESCRIPTION: An arithmetic sequence u_n is given as a linear expression in n. The student picks, from radio buttons, increasing, decreasing or neither in `ans1`, and bounded below, bounded above, bounded above and below, or unbounded in `ans2`.
+STRUCTURE: Two parts, each with its own tree `prt1` and `prt2`; both depend on the sign of the common difference.
+RANDOMIZATION: First term `a` from 2 to 8, difference `d` from -5 to 5 avoiding -1, 0, 1, a and -a.
+ANSWER TESTS: Positive `d`: increasing and bounded below; negative `d`: decreasing and bounded above; each the single right option.
+FEEDBACK: No specific feedback; the worked solution reads the sign of the common difference and names the bound, the first term.
+KEYWORDS: arithmetic sequence, common difference, increasing, decreasing, bounded above, bounded below, monotonic, multiple choice, sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; common difference; increasing and decreasing sequences; bounded above and below sequences; general term formula, arithmetic sequence; common difference; increasing; decreasing; bounded above; bounded below; general term; monotonic; sequence properties
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

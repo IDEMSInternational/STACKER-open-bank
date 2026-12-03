@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate an exponential of a power of v, e^(-v^n), with respect to v, using the chain rule.
-Kind of task: calculate
-What the course has taught: chain rule; derivative of the exponential function; power rule; composition of functions
-Source: Calculus-Refresher/CR_Diff_06/CR-Diff-06-chain-3-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Differentiate e to the power of minus v to a whole power, with respect to v; type the derivative as an algebraic expression.
-RANDOMIZATION (negotiable): - rdm1: integer 2..8
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/diff(pp,v)`, scores 0, hint: Hint: you have found the derivative of the outer function and the inner term, but forgotten to multiply by the derivative of the inner function; the chain rule needs the product, not the quotient.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate e raised to minus a power of y with the chain rule.
+DESCRIPTION: The student differentiates exp(-y^n) with respect to y and types the derivative in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one tree `Result`.
+RANDOMIZATION: The power n = `rdm1` is an integer from 2 to 8; the variable is always y.
+ANSWER TESTS: The answer -n y^(n-1) e^(-y^n) is checked with the Diff answer test (variable y); any equivalent form is accepted.
+FEEDBACK: Giving e^(-y^n) unchanged, the outer derivative without the inner factor, scores 0 with the chain-rule reminder that dg/dx is missing; other wrong answers score 0 silently. The worked solution sets g = -y^n and multiplies e^g by dg/dy. Penalty 0.1.
+KEYWORDS: chain rule, exponential function, derivative of e^x, composite function, differentiation, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; derivative of the exponential function; power rule; composition of functions, chain rule, exponential function, differentiation, derivative of e^x, composite function, power rule, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

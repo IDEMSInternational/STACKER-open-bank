@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Identify the hypothesis and the conclusion of a conditional statement about parity of integers.
-Kind of task: classify
-What the course has taught: conditional statements; hypothesis and conclusion; even and odd integers; parity of sums and cubes
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-3-11-(Identify-hypothesis-and-conclusion).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Pick the option that states the hypothesis (the "if" part) from a dropdown.
-(2) Pick the option that states the conclusion (the "then" part) from a dropdown.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Identifying the hypothesis and the conclusion of a conditional statement.
+DESCRIPTION: The statement "if x, y are integers, x even and y odd, then x^3 + y is odd" is shown. The student picks the hypothesis from one dropdown (`ans1`) and the conclusion from another (`ans2`), each offering the same six statements about the parity of x, y and x^3 + y.
+STRUCTURE: Two dropdowns marked together by one PRT (`prt1`), half a mark each.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` node 0 checks `ans1` is option C (x is even and y is odd), worth 0.5; node 1 checks `ans2` is option D (x^3 + y is odd), adding 0.5.
+FEEDBACK: No feedback for particular mistakes. The worked solution states the hypothesis and the conclusion.
+KEYWORDS: hypothesis, conclusion, conditional statement, implication, if then, parity, even and odd integers, logic, mathematical reasoning, introductory university mathematics
 
-KEYWORDS: conditional statements; hypothesis and conclusion; even and odd integers; parity of sums and cubes, hypothesis; conclusion; conditional statement; if then; implication; even; odd; parity; integers; reasoning; mathematical argument; identify
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

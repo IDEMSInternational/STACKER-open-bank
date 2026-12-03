@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the intercept k of a line with a given slope so that it touches a parabola at exactly one point, by setting the discriminant of the combined quadratic to zero.
-Kind of task: calculate
-What the course has taught: simultaneous equations of a line and a parabola; substitution to get a quadratic; discriminant equal to zero for a repeated root; tangency of a line to a parabola; completing the square or rearranging to isolate the constant term.
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-1-12-(Line-tangent-to-parabola).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of k, the y-intercept of the line y = mx + k, so that the line touches the parabola y = x² + 2mx + c at exactly one point.
-RANDOMIZATION (negotiable): - m: integer -2..2, not 0
-- c: integer -3..3, not 0
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer k_val
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the intercept k that makes a line of given slope tangent to a parabola, using a zero discriminant.
+DESCRIPTION: The student is told y = m x + k is tangent to y = x^2 + 2m x + c and enters the value of k in one algebraic box `ans1`.
+STRUCTURE: Single part, single box, one-node tree `prt1`.
+RANDOMIZATION: `m` is an integer from -2 to 2 other than 0 and `c` from -3 to 3 other than 0; the answer is c - m^2/4.
+ANSWER TESTS: `ans1` against `ta1` by algebraic equivalence; decimals are refused, so a quarter must be entered as a fraction.
+FEEDBACK: Right or wrong only. The worked solution equates line and parabola, sets the discriminant to zero and solves for k. Penalty 0.1.
+KEYWORDS: tangent line, parabola, discriminant, repeated root, simultaneous equations, quadratic, introductory algebra
 
-KEYWORDS: simultaneous equations of a line and a parabola; substitution to get a quadratic; discriminant equal to zero for a repeated root; tangency of a line to a parabola; completing the square or rearranging to isolate the constant term., tangent line, parabola, discriminant, repeated root, simultaneous equations, line tangent to parabola, find k, quadratic discriminant zero, intercept, double root
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

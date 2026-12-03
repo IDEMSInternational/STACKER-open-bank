@@ -12,3 +12,8 @@
 - **Changed:** The input's model answer -int(p,v)+c is now ta1 (int(p,v)+c); the worked solution's last line {@-int(p,v)@} is now {@int(p,v)@}; the plan's right answer to match.
 - **Why:** rdm is negative and Maxima writes cos(rdm*x) as cos(k*x), k=-rdm, so the integral is sin(k*x)/k+c; the minus sign gave its opposite, which the tree marks 0, and the worked solution's two lines disagreed.
 - **Checked:** tools/check_open_bank.py before: grading problem (the model answer gets 0, Result-2-F, on every variant); after: clean.
+
+## Entry 3 — description written from the question
+
+- **Changed:** the description written from the whole question by Claude Opus (tools/describe_by_hand.py): what a student sees and does, its marking and its notes; a rough quality of 4 of 5 (quality/review.jsonl).
+- **Why:** each question should have a full description like the one the pipeline writes, the basis for the search (Michele, 2026-11-28).

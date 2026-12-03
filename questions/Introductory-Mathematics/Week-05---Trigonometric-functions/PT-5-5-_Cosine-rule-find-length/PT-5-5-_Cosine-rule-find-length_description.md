@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the third side of a triangle from two sides and the included angle, using the cosine rule, then round to the nearest centimetre.
-Kind of task: calculate
-What the course has taught: cosine rule; included angle between two given sides; squaring and square roots; rounding to the nearest whole number; degrees mode on a calculator.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/PT-5-5-(Cosine-rule-find-length).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Length of side BC, to the nearest cm, given AB, AC and angle A.
-RANDOMIZATION (negotiable): - aa: integer 40..54
-- AB: integer 10..19
-- AC: integer 10..14
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(BC)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a side of a triangle from two sides and the included angle with the cosine rule.
+DESCRIPTION: With a triangle diagram, the student is given AB, AC and angle A and types BC to the nearest centimetre in one algebraic box.
+STRUCTURE: One part, one box.
+RANDOMIZATION: Angle A is an integer 40..54 degrees, AB an integer 10..19, AC an integer 10..14.
+ANSWER TESTS: `ans1` against the rounded cosine-rule value by algebraic equivalence; only the exact nearest integer scores.
+FEEDBACK: No specific feedback. The worked solution states the three forms of the cosine rule and substitutes the values.
+KEYWORDS: cosine rule, law of cosines, triangle, side length, included angle, rounding, introductory mathematics
 
-KEYWORDS: cosine rule; included angle between two given sides; squaring and square roots; rounding to the nearest whole number; degrees mode on a calculator., cosine rule; find a side; two sides and included angle; triangle; trigonometry; SAS; nearest centimetre; law of cosines; week 5
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

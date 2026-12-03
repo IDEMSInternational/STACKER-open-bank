@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Use the half-angle identity for sin² to rewrite the square of a sine as a cosine expression, then integrate it to get an antiderivative plus a constant.
-Kind of task: calculate
-What the course has taught: integration by substitution-free trigonometric identities; the double-angle identity for cosine; sin² rewritten as (1 − cos 2A)/2; integrating cosine of a linear multiple of the variable; antiderivatives with an added constant.
-Source: Calculus-Refresher/CR_Int_16/CR-Int-16-trigonometric-2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of the square of a sine of a multiple of x, with the constant of integration included.
-RANDOMIZATION (negotiable): - rdm: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate sin^2(kx) using the identity sin^2(A) = (1 - cos 2A)/2.
+DESCRIPTION: The student is given the half-angle identity for sin^2 and asked for the indefinite integral of sin^2(kx). One part with one algebraic box, `ans1`, for the antiderivative with the constant c.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm` 2 to 6, the multiple k.
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration, in any equivalent trigonometric form; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution rewrites the integrand with the identity, expands it, and integrates to x/2 - sin(2kx)/(4k) + c.
+KEYWORDS: integration using trigonometric identities, sine squared, half-angle identity, double-angle formula, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by substitution-free trigonometric identities; the double-angle identity for cosine; sin² rewritten as (1 − cos 2A)/2; integrating cosine of a linear multiple of the variable; antiderivatives with an added constant., integration, trigonometric identity, sin squared, half-angle, double angle, cosine, antiderivative, indefinite integral, reduction formula, integrate sin^2
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

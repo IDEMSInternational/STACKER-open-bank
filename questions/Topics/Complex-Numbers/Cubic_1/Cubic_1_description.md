@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find a complex root of a cubic with real coefficients by dividing out a known real root and solving the remaining quadratic, then giving the root in the form p + qi.
-Kind of task: calculate
-What the course has taught: complex roots of real polynomials come in conjugate pairs; factor theorem and polynomial division; quadratic formula with a negative discriminant; expanding a complex number from modulus-argument form to p + qi using cos and sin of standard angles
-Source: Topics/Complex-Numbers/Cubic_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give one complex root of the cubic (in the form p + qi) after finding the real root by division and solving the quadratic factor.
-RANDOMIZATION (negotiable): - n1: integer 2..10
-- n3: integer 2..5
-- arg1: one of Pi/6, Pi/4, Pi/3
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(n3*(cos(arg1)+i*sin(arg1)))
-FEEDBACK (negotiable): mistake `expand(n3*(cos(arg1)-i*sin(arg1)))`, scores 0, hint: Hint: this is the conjugate of the correct root, so the sign of the imaginary part is wrong; check that the imaginary part keeps the sign you get from the quadratic formula with a negative discriminant, and expand it into p + qi.
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a complex root of a real cubic by dividing out its real root and solving the remaining quadratic.
+DESCRIPTION: The student sees an expanded cubic equation in x with real coefficients, one integer root and a pair of complex conjugate roots, and enters one complex root in the form p + qi in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`, worth 2).
+RANDOMIZATION: The real root `n1` is an integer 2 to 10; the complex roots have modulus `n3` (2 to 5) and argument ± one of π/6, π/4, π/3 (`arg1`).
+ANSWER TESTS: Full marks if `ans1` matches either complex root `z1` or `z2` in expanded p + qi form, up to commutativity and associativity.
+FEEDBACK: An answer that equals a complex root once expanded (for instance n3 times a bracket) gets 0 and is told to expand into p + qi. The worked solution finds the real root from the factors of the constant term, divides it out, and applies the quadratic formula.
+KEYWORDS: complex roots, cubic equation, conjugate pairs, polynomial division, factor theorem, quadratic formula, complex numbers, A-level Further Mathematics, first-year university
 
-KEYWORDS: complex roots of real polynomials come in conjugate pairs; factor theorem and polynomial division; quadratic formula with a negative discriminant; expanding a complex number from modulus-argument form to p + qi using cos and sin of standard angles, complex roots, cubic equation, conjugate pair, polynomial division, quadratic formula, modulus argument, p + qi, complex number, Argand, roots of unity-style angles, pi/6, pi/4, pi/3
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

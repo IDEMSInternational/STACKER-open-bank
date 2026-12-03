@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the domain of a square-root function, where the radicand must be nonnegative, giving the answer as a pair of inequalities joined by "or".
-Kind of task: calculate
-What the course has taught: domain of a real function; square root defined for nonnegative radicand; solving quadratic inequalities; equality boundary inclusion; union of intervals
-Source: Topics/Functions/Domain_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: state the real domain of the square root of v squared minus a squared, as inequalities joined by "or"
-RANDOMIZATION (negotiable): - a: integer 2..7 step 1
-- Cases: v<=-a (radicand zero at the left endpoint, included); v>=a (radicand zero at the right endpoint, included)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer v<=-a or v>=a
-FEEDBACK (negotiable): mistake `v<-a or v>a`, scores 0, hint: Check whether the endpoints ±a belong to the domain: at v = a the radicand is zero, and the square root of zero is defined, so the endpoints must be included with "less than or equal" and "greater than or equal".
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the natural domain of a square root of x² - a².
+DESCRIPTION: The student finds the domain of f(x) = sqrt(x² - a²) under the domain convention and enters it as a logical combination of inequalities (e.g. x <= -a or x >= a) in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`).
+RANDOMIZATION: `a` is an integer from 2 to 7.
+ANSWER TESTS: Full marks if `ans1` is algebraically equivalent to `ta1`, x <= -a or x >= a.
+FEEDBACK: The strict version (x < -a or x > a, endpoints left out) is caught by a second node, but it scores 0 with no message, so the student is not told the endpoints belong. The worked solution requires x² - a² >= 0 and gives the union of two closed half-lines.
+KEYWORDS: domain of a function, natural domain, domain convention, square root, quadratic inequality, inequalities, pre-calculus, secondary school
 
-KEYWORDS: domain of a real function; square root defined for nonnegative radicand; solving quadratic inequalities; equality boundary inclusion; union of intervals, domain, square root, radicand, inequality, convention, quadratic inequality, real-valued function, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

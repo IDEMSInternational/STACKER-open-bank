@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Decide whether the divergence test settles a series when the terms tend to zero, recognising that a zero limit gives no conclusion.
-Kind of task: justify
-What the course has taught: Divergence test; limits of rational functions of n; convergence of series; the test is one-directional (a zero limit is inconclusive).
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-3-18-(Divergence-test-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: State whether the statement is true, false, or whether we cannot tell, given that the terms of the series tend to zero.
-RANDOMIZATION (negotiable): - aa1: integer 1..10
-- aa2: integer 1..10
-- bb1: integer 1..10
-- bb2: integer 1..10
-ANSWER TESTS (negotiable): dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise that the divergence test gives no conclusion when the terms of a series tend to zero.
+DESCRIPTION: The student sees a_n as a quadratic over a cubic in n and judges the statement that the series converges by the divergence test, choosing true, false or we cannot tell in the dropdown `ans1`. One part.
+STRUCTURE: One part, one dropdown input, one PRT `prt1` with a single node.
+RANDOMIZATION: The four coefficients `aa1`, `aa2`, `bb1`, `bb2` are each 1 to 10.
+ANSWER TESTS: The keyed option is C (we cannot tell); only that choice scores 1.
+FEEDBACK: No feedback on the choice. The worked solution shows the terms tend to 0 and says more information is needed.
+KEYWORDS: divergence test, nth term test, inconclusive test, convergence of series, limit of terms zero, harmonic comparison, dropdown, sequences and series, introductory university mathematics
 
-KEYWORDS: Divergence test; limits of rational functions of n; convergence of series; the test is one-directional (a zero limit is inconclusive)., divergence test, series convergence, limit of terms zero, inconclusive test, rational sequence, n cubed, p-series, dropdown true false cannot tell
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

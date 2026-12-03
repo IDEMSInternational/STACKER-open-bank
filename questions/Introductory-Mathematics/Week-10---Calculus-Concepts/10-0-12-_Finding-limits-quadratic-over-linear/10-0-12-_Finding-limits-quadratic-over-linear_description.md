@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Evaluate the limit of a rational function whose numerator and denominator share a common factor that cancels, so the limit becomes the value of the simplified expression at the point approached.
-Kind of task: calculate
-What the course has taught: limits at a point; factorising quadratics; cancelling common factors; direct substitution after simplification; limits of rational functions
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-12-(Finding-limits-quadratic-over-linear).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the value of the limit of f(x) as x approaches bb, typed as an algebraic expression equivalent to the answer.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..20
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ev(x+aa,x=bb)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the limit of a quadratic over a linear factor at the point where both vanish, by factorising and cancelling.
+DESCRIPTION: The student sees f(x) as an expanded quadratic divided by (x - bb) and types the limit at x = bb into one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `aa` is an integer from 1 to 10 and `bb` from 1 to 20; the numerator `top` is (x+aa)(x-bb) expanded and `bot` is x-bb.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1` = aa + bb.
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution factorises the numerator, cancels x - bb and substitutes.
+KEYWORDS: limits, limit at a point, rational functions, factorising quadratics, cancelling common factors, removable discontinuity, calculus, introductory university mathematics
 
-KEYWORDS: limits at a point; factorising quadratics; cancelling common factors; direct substitution after simplification; limits of rational functions, limit, quadratic over linear, removable discontinuity, cancel common factor, factorise, rational function, direct substitution, STACK calculus
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

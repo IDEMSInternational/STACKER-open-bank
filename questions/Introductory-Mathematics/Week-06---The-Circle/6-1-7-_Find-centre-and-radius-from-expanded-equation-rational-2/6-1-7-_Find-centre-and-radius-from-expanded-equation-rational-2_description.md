@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Find the centre and radius of a circle whose equation is given in expanded form, by completing the square in each variable.
-Kind of task: calculate
-What the course has taught: centre-radius form of a circle's equation; completing the square in two variables; reading the centre and radius from the squared brackets and the constant; expanded form with linear terms and a constant, where the centre comes from half the linear coefficients with signs reversed
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-7-(Find-centre-and-radius-from-expanded-equation-rational-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the x-coordinate of the centre
-(2) the y-coordinate of the centre
-(3) the radius of the circle
-RANDOMIZATION (negotiable): - xx: (1+rand(5))/(1+rand(5))
-- yy: (1+rand(5))/(1+rand(5))
-- rr: integer 1..10
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer xx
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer yy
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer rr
-FEEDBACK (negotiable): Part 1: mistake `yy`, scores 0.5, hint: Hint: you have given the y-coordinate of the centre in place of the x-coordinate. Look again at the x terms and the sign inside the bracket with x.
-Part 2: mistake `yy`, scores 0.5, hint: Hint: the y-coordinate is the value that goes with y in the bracket. Check that you have not swapped it with the x-coordinate.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the centre and radius of a circle whose equation is given in expanded form, with centre coordinates that may be fractions.
+DESCRIPTION: The student sees the expanded equation of a circle, x^2 + y^2 plus linear terms and a constant equal to 0, and enters the x- and y-coordinates of the centre in two small boxes and the radius in a third. Each box takes an algebraic expression; fractions are expected and decimals are refused.
+STRUCTURE: Two independent marked parts: the centre (`ans11` and `ans12`, marked together by `prt1`) and the radius (`ans2`, marked by `prt2`).
+RANDOMIZATION: `xx` and `yy` are each (1+rand(5))/(1+rand(5)), a ratio of integers from 1 to 5; `rr` is an integer from 1 to 10. No condition between them.
+ANSWER TESTS: Centre: `ans11` against `xx` and `ans12` against `yy` by algebraic equivalence, 0.5 each. Radius: `ans2` against `rr` by algebraic equivalence.
+FEEDBACK: No named mistakes; partial credit only for one correct coordinate. The worked solution completes the square to the centre-radius form and also gives the g, f, c formula route for the centre and radius.
+KEYWORDS: circle, equation of a circle, centre and radius, completing the square, expanded form, general form, coordinate geometry, introductory mathematics, university foundation year
 
-KEYWORDS: centre-radius form of a circle's equation; completing the square in two variables; reading the centre and radius from the squared brackets and the constant; expanded form with linear terms and a constant, where the centre comes from half the linear coefficients with signs reversed, circle, centre, radius, expanded equation, completing the square, centre-radius form, circle equation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

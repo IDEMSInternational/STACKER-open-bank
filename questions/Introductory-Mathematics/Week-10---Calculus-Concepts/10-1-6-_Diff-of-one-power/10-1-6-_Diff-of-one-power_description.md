@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a single power of x with a large whole-number exponent by applying the power rule, and give the result as a simplified algebraic expression.
-Kind of task: calculate
-What the course has taught: power rule for differentiation; derivative of x^n; differentiating with respect to a variable; simplifying exponents (n minus one); algebraic input with equivalent-form checking
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-1-6-(Diff-of-one-power).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the derivative f'(x) of x raised to a large whole-number power, as an algebraic expression.
-RANDOMIZATION (negotiable): - rdm: (50+rand(12)+10*rand(6))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm`, scores 0, hint: The multiplying factor is missing: the exponent should come down in front as a multiplier, but this answer divides by it instead, so the factor that belongs in the result has been removed.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate x^n for a large whole-number n with the power rule.
+DESCRIPTION: The student differentiates f(x) = x^n, with n between 50 and 111, and enters f'(x) in one algebraic box `R`. One part.
+STRUCTURE: A single part with one tree, `Result`, of two nodes.
+RANDOMIZATION: `rdm` = 50 + rand(12) + 10·rand(6), an integer from 50 to 111.
+ANSWER TESTS: Node 0 of `Result` uses the Diff test against n·x^(n-1); any equivalent form scores 1. The input forbids `diff`, floats, and fractions not in lowest terms.
+FEEDBACK: Node 1 recognises x^(n-1) without the factor n: score 0 with a hint that the coefficient n is missing. The worked solution applies d/dx x^n = n·x^(n-1).
+KEYWORDS: power rule, derivative of x^n, differentiation, exponents, introductory calculus, first-year university
 
-KEYWORDS: power rule for differentiation; derivative of x^n; differentiating with respect to a variable; simplifying exponents (n minus one); algebraic input with equivalent-form checking, derivative, power rule, differentiate x to the n, single power, exponent minus one, calculus concepts, week 10, algebraic input, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Find the largest upper limit k of a definite integral of a linear function so that the integral equals a given constant, by applying the Fundamental Theorem and solving a quadratic.
-Kind of task: calculate
-What the course has taught: definite integrals, Fundamental Theorem of Calculus, antiderivatives of linear functions, solving quadratic equations, choosing the largest root
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-30-(Definite-integral---find-limit).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the largest value of k satisfying the definite integral equation, as an expression in the parameters.
-RANDOMIZATION (negotiable): - b: integer 1..5, not a
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer b
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an unknown upper limit k from the value of a definite integral, by integrating and solving a quadratic.
+DESCRIPTION: The student finds the largest k for which the integral from 0 to k of (2x + a - b) dx equals ab, and types k into one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `a` from 1 to 4; `b` from 1 to 5, not equal to `a`.
+ANSWER TESTS: The integral gives k^2 + (a - b)k = ab, which factorises as (k + a)(k - b) = 0, so the roots are -a and b and the right answer `ta1` is b; AlgEquiv.
+FEEDBACK: Right or wrong only. The worked solution integrates, sets up the quadratic, factorises it and picks the larger root. Penalty 0.1.
+KEYWORDS: definite integral, unknown limit of integration, Fundamental Theorem of Calculus, quadratic equations, factorising, calculus, introductory university mathematics
 
-KEYWORDS: definite integrals, Fundamental Theorem of Calculus, antiderivatives of linear functions, solving quadratic equations, choosing the largest root, definite integral, upper limit, Fundamental Theorem of Calculus, find k, largest value, quadratic equation, integral equals constant, limit of integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

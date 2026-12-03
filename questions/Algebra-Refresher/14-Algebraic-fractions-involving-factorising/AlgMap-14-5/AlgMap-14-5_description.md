@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Reduce a algebraic fraction to lowest terms by factorising the numerator and denominator and cancelling common factors, where the denominator is a quadratic-minus-linear expression in one variable.
-Kind of task: calculate
-What the course has taught: factorising out a common factor; factorising algebraic expressions; cancelling common factors in algebraic fractions; simplifying to lowest terms; powers of a single variable; the difference of a squared term and a linear term.
-Source: Algebra-Refresher/14-Algebraic-fractions-involving-factorising/AlgMap-14-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the given fraction in its lowest terms, entering the simplified algebraic expression.
-RANDOMIZATION (negotiable): - v: one of a, b, c
-- f: integer 2..4
-- cf1: (rand(4)+1)*f
-- cf2: (rand(1)+1)*f
-- cf3: (rand(4)+1)*f
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: other: STACK's SingleFrac test; right answer factor(n/d)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student reduces an algebraic fraction in one variable to lowest terms by cancelling the variable and a common numerical factor.
+DESCRIPTION: One part. The fraction has numerator cf1·v and denominator (cf2·v)^2 − cf3·v, all coefficients being multiples of f. The student types the fraction in lowest terms, of the form k/(f·v − m), into one algebraic box `ans`.
+STRUCTURE: A single part marked by one tree, `prt1`.
+RANDOMIZATION: `v` is one of a, b, c. `f` is an integer from 2 to 4. `cf1` and `cf3` are f times an integer from 1 to 4. `cf2` is always f, because rand(1) is always 0.
+ANSWER TESTS: The key `ta` is factor(n/d). `prt1` checks with SingleFrac that the answer is a single fraction equivalent to `ta`, then that the gcd of its numerator and denominator is 1, which gives the mark of 1. QTEST 2 confirms the ratsimp form `ta2` is also accepted.
+FEEDBACK: An equivalent single fraction with a remaining common factor gets a message to cancel common factors. A non-equivalent or non-single-fraction answer scores 0 with no message. The worked solution factorises both parts and cancels the variable and constants.
+KEYWORDS: algebraic fractions, lowest terms, cancelling common factors, factorising, numerical common factor, rational expressions, algebra refresher, secondary school, first-year university
 
-KEYWORDS: factorising out a common factor; factorising algebraic expressions; cancelling common factors in algebraic fractions; simplifying to lowest terms; powers of a single variable; the difference of a squared term and a linear term., algebraic fractions; lowest terms; simplify fraction; factorising; cancel common factors; reduce fraction; single variable; quadratic denominator; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

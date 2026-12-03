@@ -1,25 +1,9 @@
-GOAL (non-negotiable): Matching four graphed functions to the graphs of their derivatives, by reading slopes, turning points and sign changes.
-Kind of task: classify
-What the course has taught: derivative as slope of a graph; reading increasing/decreasing intervals; stationary points; derivatives of polynomials, exponentials, logarithms and reciprocals; sign of a derivative.
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-21-(Match-function-and-deriv-CAP-W3-Q24-used).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Identify which of Graphs A to D is the derivative of Function 1 (shown in the thumbnail above).
-(2) Identify which of Graphs A to D is the derivative of Function 2.
-(3) Identify which of Graphs A to D is the derivative of Function 3.
-(4) Identify which of Graphs A to D is the derivative of Function 4.
-RANDOMIZATION (negotiable): - m: integer -3..3, not -1, 0, 1
-- c: integer -3..3, not 0
-- pm: one of -1, 1
-- funcstoplot: rand_selection(funcs,4)
-- reordering: random_permutation([1,2,3,4])
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2: dropdown answer box; counts as right: the right option
-Part 3: dropdown answer box; counts as right: the right option
-Part 4: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Match the graphs of four functions to the graphs of their derivatives.
+DESCRIPTION: Four function graphs are plotted, labelled Function 1 to 4, and below them four derivative graphs labelled A to D in shuffled order; the student picks a letter for each function from four dropdowns (`ans1` to `ans4`). Four parts.
+STRUCTURE: Four independent parts, one dropdown and one tree each (`prt1` to `prt4`).
+RANDOMIZATION: Four functions are drawn from a list of ten (an exponential minus a line, ln|x|, 1/x, a shifted exponential, 5x·e^x, a parabola ±x^2 + k, two cubics/quartics, a line m·x + c); the derivative graphs are permuted by `reordering`. `m` is ±2 or ±3, `c` a nonzero integer -3 to 3, `k` -2 to 2, `pm` ±1.
+ANSWER TESTS: Each tree compares its dropdown with `corr`, the letter of the matching derivative graph, by AlgEquiv; 1 or 0 per part.
+FEEDBACK: No specific mistakes are recognised and there is no worked solution: the general feedback is a single full stop.
+KEYWORDS: graph of the derivative, sketching derivatives, matching graphs, slope, stationary points, increasing and decreasing, introductory calculus, first-year university
 
-KEYWORDS: derivative as slope of a graph; reading increasing/decreasing intervals; stationary points; derivatives of polynomials, exponentials, logarithms and reciprocals; sign of a derivative., derivative graph, match function to derivative, slope of a curve, stationary points, increasing decreasing, graph matching, differentiation, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

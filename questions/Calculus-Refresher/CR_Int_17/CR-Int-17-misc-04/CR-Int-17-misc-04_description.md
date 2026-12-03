@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the indefinite integral of a sum of a scaled square root, a scaled integer power of v, and a constant, using linearity and the power rule.
-Kind of task: calculate
-What the course has taught: indefinite integral; linearity of integration; power rule for integrating v^n (including v^(1/2)); constant of integration
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-04.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the antiderivative with respect to v of the given sum, plus an arbitrary constant c
-RANDOMIZATION (negotiable): - rdm1: integer 2..8
-- rdm2: integer 1..3
-- rdm3: -1-rand(4)
-- rdm4: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a sum of a multiple of sqrt(t), a multiple of a power of t and a constant, using linearity and the power rule.
+DESCRIPTION: The student sees the integral of a sqrt(t) + b t^m + c with respect to t and enters its antiderivative with the constant of integration. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` 2 to 8 (multiple of sqrt(t)), `rdm2` 1 to 3 (the power), `rdm3` -1 to -4 (its coefficient), `rdm4` 1 to 5 (the constant term).
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution splits the integral by linearity, takes the constants out, and integrates each term by the power rule.
+KEYWORDS: indefinite integral, linearity of integration, power rule, square root, fractional power, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integral; linearity of integration; power rule for integrating v^n (including v^(1/2)); constant of integration, indefinite integral, linearity, power rule, square root, polynomial, constant of integration, calculus refresher, miscellaneous integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

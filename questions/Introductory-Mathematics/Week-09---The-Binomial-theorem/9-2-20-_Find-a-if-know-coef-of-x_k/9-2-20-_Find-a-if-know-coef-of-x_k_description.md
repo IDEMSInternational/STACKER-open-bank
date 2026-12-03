@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the positive constant a so that a chosen power term of a binomial expansion has a given coefficient.
-Kind of task: calculate
-What the course has taught: binomial theorem; general term of a binomial expansion; matching exponents of x; solving for an unknown constant in a coefficient
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-20-(Find-a-if-know-coef-of-x^k).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the positive value of a, entered as an algebraic expression.
-RANDOMIZATION (negotiable): - a_val: one of 2, 3, 4, 5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer a_val
-FEEDBACK (negotiable): mistake `binomial(n,k)`, scores 0, hint: Stopping at the binomial factor leaves out the powers of a and x that the general term also carries. Keep those factors in your working.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a positive constant a so that a chosen term of (x^2 + 1/(ax))^n has a given coefficient.
+DESCRIPTION: The student is told the coefficient of x^k in the expansion of (x^2 + 1/(ax))^n and finds a > 0, in one algebraic box `ans1` after "a =".
+STRUCTURE: One part, one tree `prt1` with a second node.
+RANDOMIZATION: `a_val` is 2, 3, 4 or 5, `n` from 8 to 12, `j_val` 2 or 3; `k` = 2n - 3 `j_val`; `coef` = C(n, `j_val`)/`a_val`^`j_val`; `ta` = `a_val`.
+ANSWER TESTS: `ans1` against `ta` with EqualComAss: the integer value of a; `expand`, `coeff` and `!` are forbidden.
+FEEDBACK: A wrong answer equal to binomial(n,k) gets "you must calculate more than just the binomial coefficient" and 0; other wrong answers get 0. The worked solution finds the general term, solves for r, writes the coefficient in terms of a and solves for a. Penalty 0.1.
+KEYWORDS: binomial theorem, general term, unknown constant, coefficient of x^k, solving for a parameter, binomial expansion, introductory university mathematics
 
-KEYWORDS: binomial theorem; general term of a binomial expansion; matching exponents of x; solving for an unknown constant in a coefficient, binomial theorem, general term, coefficient of x power, find a, binomial expansion, unknown constant, term matching
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

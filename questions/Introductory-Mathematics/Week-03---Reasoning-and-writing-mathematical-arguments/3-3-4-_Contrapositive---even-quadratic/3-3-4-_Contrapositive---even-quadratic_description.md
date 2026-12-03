@@ -1,18 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Introductory-Mathematics/Week-03---Reasoning-and-writing-mathematical-arguments/3-3-4-(Contrapositive---even-quadratic).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) 
-(2) 
-(3)  (answer boxes: ans31, ans32)
-(4) 
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 2*k
-Part 3, box ans31: algebraic answer box; counts as right: exactly as written, up to order; right answer (2*k)^2 - 4*(2*k) + 5
-Part 3, box ans32: algebraic answer box; counts as right: exactly as written, up to order; right answer 2*k^2-4*k+2
-Part 4: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Proving a statement about parity by proving its contrapositive.
+DESCRIPTION: The lemma "for an integer n, if n^2 - 4n + 5 is even then n is odd" is shown as a fill-in-the-blanks proof. The student picks the contrapositive from a dropdown of six statements (`ans1`), types n in terms of an integer k when n is even (`ans2`, 2k), types the substituted quadratic (`ans31`, (2k)^2 - 4(2k) + 5), types the bracket in 2( ... ) + 1 (`ans32`, 2k^2 - 4k + 2), and picks odd or even from a dropdown (`ans4`).
+STRUCTURE: Four PRTs: `prt1` for the contrapositive, `prt2` for n = 2k, `prt3` for the two calculation boxes (half each), `prt4` for the final parity.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1`: option E (if n is even then the quadratic is odd). `prt2`: `ans2` algebraically equivalent to 2k. `prt3`: `ans31` and `ans32` checked with EqualComAss (same form up to order) against `ta31` and `ta32`, 0.5 each. `prt4`: option A (odd).
+FEEDBACK: No feedback for particular mistakes. The worked solution recalls that the contrapositive of A implies B is not B implies not A, applies it, and shows the calculation.
+KEYWORDS: contrapositive, proof by contrapositive, parity, even and odd integers, quadratic expression, fill in the blanks proof, implication, negation, introductory university mathematics, proof writing
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

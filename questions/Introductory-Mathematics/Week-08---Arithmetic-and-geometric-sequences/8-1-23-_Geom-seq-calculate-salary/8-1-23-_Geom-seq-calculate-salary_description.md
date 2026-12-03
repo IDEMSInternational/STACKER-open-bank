@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the value of a salary after a number of years when it rises by a fixed percentage each year, using the nth term of a geometric sequence and rounding to the nearest pound.
-Kind of task: calculate
-What the course has taught: geometric sequences; nth term formula u_n = a r^(n-1); common ratio from a percentage increase; rounding to the nearest whole number
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-23-(Geom-seq-calculate-salary).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the salary after n years, rounded to the nearest pound, entered as a number
-RANDOMIZATION (negotiable): - start: 10000*(1+rand(10))
-- rate1: one of 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1
-- nn: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(finsal)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the nth term of a geometric sequence to find a salary that rises by a fixed percentage each year, rounded to the nearest pound.
+DESCRIPTION: A starting salary `start` rises each year by the decimal rate `rate1`; the student types the salary after `nn` years, to the nearest pound, in one algebraic box (decimals are forbidden).
+STRUCTURE: One part: one box `ans1`, marked by one tree `prt1`.
+RANDOMIZATION: `start` is a multiple of 10000 from 10000 to 100000; `rate1` is one of 0.01 to 0.10 in steps of 0.01; `nn` is an integer from 1 to 10.
+ANSWER TESTS: `prt1` compares `ans1` with `ta1` = round(start·(1 + rate1)^(nn − 1)) by algebraic equivalence; full marks or nothing.
+FEEDBACK: No specific mistake is recognised. The worked solution forms the geometric sequence with ratio 1 + rate1 and evaluates the term u(nn). Penalty 0.1.
+KEYWORDS: geometric sequence, nth term, compound growth, percentage increase, common ratio, salary, rounding, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: geometric sequences; nth term formula u_n = a r^(n-1); common ratio from a percentage increase; rounding to the nearest whole number, geometric sequence, nth term, compound growth, salary increase, annual rate, common ratio, rounding to nearest pound, arithmetic and geometric sequences, week 8
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

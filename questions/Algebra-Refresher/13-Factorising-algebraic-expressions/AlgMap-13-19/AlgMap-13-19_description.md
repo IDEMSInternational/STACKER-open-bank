@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Factorise an expanded difference of two squares, (x - y/2)(x + y/2), by recognising the form a² - b² and writing it back as a product of two brackets.
-Kind of task: calculate
-What the course has taught: difference of two squares; expanding brackets; factorising quadratic expressions; fractional coefficients; recognising square terms
-Source: Algebra-Refresher/13-Factorising-algebraic-expressions/AlgMap-13-19.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Factorise the expanded expression x² - y²/4 into a product of two brackets.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: factored form; right answer factor(expand(ta0))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Factorise a difference of two squares with a fractional coefficient.
+DESCRIPTION: The student sees x² − y²/4 and types its factorised form into one algebraic box `ans`. One part.
+STRUCTURE: A single part marked by `prt1`, one node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer is `ta1`, Maxima's factor of the expanded expression, which takes the form (2x − y)(2x + y)/4. FacForm with variable x gives 1 to an equivalent factored answer; a question test shows (x − y/2)(x + y/2), stored as `ta0`, is also accepted. The expanded form scores 0.
+FEEDBACK: No feedback of its own beyond FacForm's automatic messages. The worked solution identifies x and y/2 as the square roots and gives (x − y/2)(x + y/2). Penalty 0.1.
+KEYWORDS: factorising, difference of two squares, fractional coefficients, two variables, algebra refresher, secondary school algebra
 
-KEYWORDS: difference of two squares; expanding brackets; factorising quadratic expressions; fractional coefficients; recognising square terms, factorise, factor, difference of two squares, expand, quadratic, algebra refresher, STACK, fractions, x squared minus y squared over four
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

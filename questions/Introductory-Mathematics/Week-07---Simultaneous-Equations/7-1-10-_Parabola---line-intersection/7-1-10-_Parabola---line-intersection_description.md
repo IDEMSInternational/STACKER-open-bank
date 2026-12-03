@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find where a parabola and a straight line meet by setting their equations equal, solving the resulting quadratic for x, and then finding the matching y-values.
-Kind of task: calculate
-What the course has taught: simultaneous equations; intersection of a quadratic and a linear function; solving quadratics by factorising; substituting x-values into a linear equation
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-1-10-(Parabola---line-intersection).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the coordinates of both points where the parabola and the line cross, as a list of two [x, y] pairs.
-RANDOMIZATION (negotiable): - a: integer -6..6, not 0
-- b: integer -6..6, not 0, a
-- p: integer -8..8, not 0, 1, -1
-- q: integer -8..8, not 0, 1, -1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer {[a,y_a], [b,y_b]}
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the two points where a parabola meets a straight line by equating them and factorising.
+DESCRIPTION: The student sees y = (expanded quadratic) and y = p x + q and enters both intersection points as a set of coordinate pairs, in the form shown by the box's template {[x1,y1], [x2,y2]}, in one algebraic box `ans1`.
+STRUCTURE: Single part, single box, one-node tree `prt1`.
+RANDOMIZATION: `a` is an integer from -6 to 6 other than 0, `b` the same but also not `a`; `p` and `q` are integers from -8 to 8 other than 0, 1, -1; the parabola is (x - a)(x - b) + p x + q, so the points are at x = a and x = b.
+ANSWER TESTS: `ans1` against the set `ta1` of the two pairs by algebraic equivalence; the order of the points does not matter.
+FEEDBACK: Right or wrong only. The worked solution equates, factorises, finds both x and the matching y values. Penalty 0.1.
+KEYWORDS: intersection of parabola and line, simultaneous equations, quadratic and linear, factorising, coordinates, introductory algebra
 
-KEYWORDS: simultaneous equations; intersection of a quadratic and a linear function; solving quadratics by factorising; substituting x-values into a linear equation, parabola and line intersection; simultaneous equations; quadratic meets linear; points of intersection; solve quadratic equals linear; STACK week 7
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

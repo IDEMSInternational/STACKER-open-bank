@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Show that a given line touches a circle by computing the discriminant of the quadratic obtained from substituting the line into the circle equation, then concluding tangency when the discriminant is zero.
-Kind of task: justify
-What the course has taught: substitution of a linear equation into a circle equation; expanding and collecting terms of a quadratic; discriminant b²−4ac and its meaning; tangent versus secant versus disjoint line-circle cases; completing the square to read off a circle's centre and radius
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-13-(Show-a-line-is-tangent-to-a-circle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Enter the discriminant of the quadratic obtained by substituting the line into the circle equation (the expected value is 0).
-(2) Choose whether the line is tangent to the circle, given the discriminant result (the expected answer is true).
-RANDOMIZATION (negotiable): - Cases: the discriminant equals zero (line touches the circle once, tangent); the discriminant is positive or negative would give the secant or no-intersection cases, which the question does not balance but the check rules out
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 0
-Part 2: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Show that a line touches a circle by substituting it into the circle's equation and finding that the resulting quadratic has zero discriminant.
+DESCRIPTION: The student is given the line y = 2x - 18 and the circle x^2 + y^2 - 8x - 4 = 0, enters the discriminant of the quadratic obtained by substitution, then states (true or false) that the line is a tangent. Two boxes: algebraic `ans1` for the discriminant, true/false `ans2`.
+STRUCTURE: Two independent parts: the discriminant (`prt1`) and the conclusion (`prt2`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Discriminant 0 (`ta1`) by algebraic equivalence; conclusion true (`ta2`).
+FEEDBACK: No answer-specific feedback. The worked solution substitutes to get 5x^2 - 80x + 320 = 0, computes 6400 - 6400 = 0 and concludes the line is a tangent. Penalty 0.1.
+KEYWORDS: tangent to a circle, discriminant, line and circle intersection, substitution, quadratic equations, coordinate geometry, introductory university mathematics, A-level
 
-KEYWORDS: substitution of a linear equation into a circle equation; expanding and collecting terms of a quadratic; discriminant b²−4ac and its meaning; tangent versus secant versus disjoint line-circle cases; completing the square to read off a circle's centre and radius, tangent line to circle; discriminant; line meets circle; substitution; quadratic discriminant zero; double root; show tangent; circle equation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

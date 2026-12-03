@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a constant multiple of x raised to a negative half-odd-integer power, by rewriting the square root as a fractional power and applying the power rule for indefinite integrals.
-Kind of task: calculate
-What the course has taught: indefinite integrals; power rule for integration; rewriting square roots as fractional powers; laws of exponents; the constant of integration
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-22-(Indef-int-1-sqrt(x)^n-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: the antiderivative of a constant times 1 over the square root of x to an odd power, with respect to x, plus a constant
-RANDOMIZATION (negotiable): - rdm: one of 3, 5, 7, 9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(pp,vv)+c
-FEEDBACK (negotiable): mistake `(rdm+1)*p`, scores 0, hint: You have mislaid the (n+1) factor: after integrating x^n, divide by n+1 (here n is the negative fractional exponent, so n+1 is not simply the exponent you started with). Check the denominator of your answer.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a constant over the square root of an odd power of x by rewriting it as a negative fractional power.
+DESCRIPTION: The student finds the indefinite integral of a / sqrt(x^k) dx, with k odd, and types the antiderivative with a constant into one algebraic box `ans1`. One part.
+STRUCTURE: A single part with one input and one PRT `prt1` of two nodes.
+RANDOMIZATION: The constant `aa` is an integer from 2 to 7; the power `rdm` is 3, 5, 7 or 9.
+ANSWER TESTS: The right answer `ta1` is the antiderivative of a x^(-k/2) plus c. Node 0 uses the Int answer test with respect to x, so any correct antiderivative with an arbitrary constant is accepted, and a missing constant gets the test's own message.
+FEEDBACK: Node 1 is meant to catch a lost (n+1) denominator, but see the problems. The worked solution rewrites the integrand as a x^(-k/2), applies the power rule and simplifies, adding +C. Penalty 0.1.
+KEYWORDS: indefinite integral, power rule for integration, fractional powers, negative exponents, square roots, rewriting integrands, constant of integration, calculus, introductory university mathematics
 
-KEYWORDS: indefinite integrals; power rule for integration; rewriting square roots as fractional powers; laws of exponents; the constant of integration, indefinite integral; power rule; square root; fractional power; reciprocal square root; antiderivative; integrate x to a power; constant of integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

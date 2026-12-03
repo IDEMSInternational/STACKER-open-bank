@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rearrange y = √(x²+4) to make x the subject, using squaring, subtracting, and square-rooting while respecting the stated assumption x > 0.
-Kind of task: calculate
-What the course has taught: rearranging formulae; inverse operations; squaring and square roots; subtracting from both sides; positive square roots and domain assumptions
-Source: Algebra-Refresher/11-Rearranging-algebraic-formulae/AlgMap-11-11.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter x as an expression in y, the value of x in terms of y after rearranging.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer sqrt(y^2-4)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Make x the subject of a formula in which x sits under a square root.
+DESCRIPTION: The student rearranges y = sqrt(x^2 + 4) for x, told that x > 0, and types x as an expression in y into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans` against `ta` = sqrt(y^2 - 4) by algebraic equivalence.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution squares both sides, subtracts 4 and takes the square root. Penalty 0.1.
+KEYWORDS: rearranging formulae, changing the subject, square roots, squaring both sides, inverse operations, algebra refresher, pre-university algebra
 
-KEYWORDS: rearranging formulae; inverse operations; squaring and square roots; subtracting from both sides; positive square roots and domain assumptions, rearrange formula, make x the subject, square root, inverse operations, algebra refresher, change of subject, x greater than zero
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

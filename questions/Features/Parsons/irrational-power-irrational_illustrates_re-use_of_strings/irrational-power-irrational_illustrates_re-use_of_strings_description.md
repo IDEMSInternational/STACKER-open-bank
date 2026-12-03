@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Arrange the shuffled steps of a proof that an irrational number raised to an irrational power can be rational, and recognise that two sub-proofs can appear in either order.
-Kind of task: construct an example
-What the course has taught: proof by cases; irrational numbers; rational and irrational powers; sqrt(2) raised to sqrt(2); closure of rational numbers under multiplication and exponentiation; ordering of proof steps
-Source: Features/Parsons/irrational-power-irrational_illustrates_re-use_of_strings.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Put the shuffled proof steps into a correct order to prove the statement; both orders of the two sub-proofs are accepted.
-RANDOMIZATION (negotiable): - proof_steps: random_permutation(proof_steps)
-- Cases: the two cases of the proof: sqrt(2)^sqrt(2) is rational, and sqrt(2)^sqrt(2) is irrational so its power to sqrt(2) gives a rational value
-ANSWER TESTS (negotiable): parsons answer box; counts as right: any equivalent form; right answer [ta, proof_steps]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Assemble a proof that an irrational number raised to an irrational power can be rational.
+DESCRIPTION: A demonstration of a Parsons proof question with cloned (re-usable) strings. The student sees the theorem `thm` and shuffled proof steps from a library sample file, and drags them into a correct proof; the proof appears to go through the two cases sqrt(2)^sqrt(2) rational or irrational.
+STRUCTURE: One part, one Parsons input (`ans1`), one PRT (`prt1`) with a single node.
+RANDOMIZATION: The order of `proof_steps` is shuffled.
+ANSWER TESTS: The student's arrangement is assessed with the proof library against every alternative of `ta`; the two sub-proofs may come in either order, so both versions earn full marks.
+FEEDBACK: A wrong arrangement scores 0 and gets the proof library's comparison display. The general feedback shows both correct versions side by side and asks the student to compare them.
+KEYWORDS: Parsons problem, proof by cases, irrational numbers, irrational power, square root of 2, proof ordering, STACK feature demo, university, introduction to proof
 
-KEYWORDS: proof by cases; irrational numbers; rational and irrational powers; sqrt(2) raised to sqrt(2); closure of rational numbers under multiplication and exponentiation; ordering of proof steps, Parsons problem, proof ordering, irrational power, irrational number, rational number, sqrt 2, proof by cases, exponent, sub-proofs, re-use of strings
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Evaluate a ratio of two factorials by cancelling the common part, where the top factorial exceeds the bottom by a small fixed amount.
-Kind of task: calculate
-What the course has taught: factorial notation; cancelling common factors in a ratio of factorials; evaluating a product of consecutive integers; equivalence of algebraic forms
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-0-4-(Evaluate-factorial-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the value of (N+k)! divided by N!, as a single number or equivalent expression.
-RANDOMIZATION (negotiable): - N: integer 15..44
-- k: integer 2..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (N+k)!/N!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate a quotient of factorials (N+k)!/N! by cancelling to a product of consecutive integers.
+DESCRIPTION: The student evaluates (N+k)!/N! with N from 15 to 44 and k from 2 to 4 and enters the number in one algebraic box.
+STRUCTURE: A single part: input `ans1` marked by `prt1`.
+RANDOMIZATION: `N` is an integer from 15 to 44; `k` from 2 to 4.
+ANSWER TESTS: `prt1` has one node: `ans1` algebraically equivalent to `ta`, the value of the quotient, scores 1, otherwise 0. The input forbids * and !, so it appears the final integer is required.
+FEEDBACK: Right or wrong only. The worked solution cancels N! to leave the product `prod` and gives its value.
+KEYWORDS: factorial, quotient of factorials, cancelling factorials, product of consecutive integers, binomial theorem, introductory university mathematics
 
-KEYWORDS: factorial notation; cancelling common factors in a ratio of factorials; evaluating a product of consecutive integers; equivalence of algebraic forms, factorial, ratio of factorials, cancel, consecutive integers, binomial theorem, week 9, evaluate, product of integers, algebraic equivalence
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

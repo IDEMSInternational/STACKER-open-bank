@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the general term of a geometric sequence from its first three terms by identifying the first term and the common ratio, then writing u_n = a r^(n-1).
-Kind of task: calculate
-What the course has taught: geometric sequence; first term; common ratio; general term formula u_n = a r^(n-1); index shift from n-1 to n; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/PT-8-7-(Given-terms-find-u_n-gp).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter a formula for the nth term u_n of the geometric sequence given its first three terms
-RANDOMIZATION (negotiable): - a: integer -9..9, not 0
-- r: integer -9..9, not 0, 1, -1, a, -a
-- Cases: a and r both nonzero integers with r not equal to 1, -1, a or -a, so the terms are distinct and the ratio is not trivial
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a*r^(n-1)
-FEEDBACK (negotiable): mistake `a*r^n`, scores 0, hint: Hint: check the first term. With u_n = a r^n, u_1 = a r, which is not the given first term a. The exponent should be n-1.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the general term u_n = a r^(n-1) of a geometric sequence from its first three terms.
+DESCRIPTION: The student sees the first three terms of a geometric sequence with integer first term and integer ratio (for example 3, -12, 48, ...) and enters a formula for u_n in terms of n in one algebraic box.
+STRUCTURE: A single part: input `ans1` marked by `prt1`.
+RANDOMIZATION: The first term `a` is a nonzero integer from -9 to 9; the ratio `r` is an integer from -9 to 9 other than 0, 1, -1, a and -a.
+ANSWER TESTS: Node 0 of `prt1` tests `ans1` for algebraic equivalence with `ta1` = a r^(n-1); any equivalent form, such as expanded or rewritten powers, scores 1. Otherwise node 1 tests against `wa1` = a r^n.
+FEEDBACK: The off-by-one answer a r^n scores 0 with a message that it gives the wrong first term. The worked solution identifies a and r and writes the formula.
+KEYWORDS: geometric sequence, general term, nth term, common ratio, first term, formula for u_n, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: geometric sequence; first term; common ratio; general term formula u_n = a r^(n-1); index shift from n-1 to n; equivalent algebraic forms, geometric sequence, general term, nth term, common ratio, first term, u_n formula, arithmetic and geometric sequences, Week 08
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

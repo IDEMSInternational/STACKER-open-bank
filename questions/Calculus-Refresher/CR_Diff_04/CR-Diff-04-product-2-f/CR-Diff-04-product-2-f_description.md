@@ -1,11 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Calculus-Refresher/CR_Diff_04/CR-Diff-04-product-2-f.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(pp1,v)*diff(pp2,v)`, scores 0; mistake `diff(pp1,v)*pp1+pp2*diff(pp2,v)`, scores 0; mistake `-diff(pp1,v)*pp2-pp1*diff(pp2,v)`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a product of two cosines with the product rule.
+DESCRIPTION: The student is asked for the derivative with respect to z of cos(z)·cos(mz), where m is a small random integer. One part, one algebraic box `ans1` taking the derivative as an expression in z.
+STRUCTURE: A single part marked by one tree, `Result`.
+RANDOMIZATION: `rdm` is drawn from the integers 2 to 6 and is the multiplier inside the second cosine. The variable `v` is fixed as z.
+ANSWER TESTS: The right answer is the derivative of `p`, -sin(z)cos(mz) - m cos(z)sin(mz); any algebraically equivalent expression gets full marks (AlgEquiv against `ans1`).
+FEEDBACK: Three mistakes score 0 with a hint: multiplying the two derivatives (told a product's derivative is not the product of derivatives, with the rule shown); the swapped form f·f' + g·g' (told the correct pattern); and the negative of the right answer (told a minus sign was probably lost in differentiating cos(mx)). A worked solution applies the product rule line by line and ends with the derivative.
+KEYWORDS: product rule, differentiation, derivative of cosine, trigonometric functions, calculus refresher, first-year university calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

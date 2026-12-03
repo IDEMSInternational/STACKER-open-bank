@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Recognise the elementary matrix that performs a row operation (adding a multiple of one row to another) when it multiplies a matrix from the left.
-Kind of task: construct an example
-What the course has taught: elementary row operations; elementary matrices; premultiplication by a matrix acts on rows; identity matrix; matrix entries indexed by row and column
-Source: Topics/LinearAlgebra/Matrix-Calculations/Matrices_3.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the 3 by 3 elementary matrix that adds na times row rowa to row rowb when premultiplying, starting from the identity with one off-diagonal entry set.
-RANDOMIZATION (negotiable): - na: integer 1..9
-- chooseset: rowset[rand(6)+1]
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer matrix([1,0,0],[0,1,0],[0,0,1])
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the 3×3 elementary matrix that adds a multiple of one row to another.
+DESCRIPTION: The student enters the elementary matrix E that, premultiplying a matrix, adds a given multiple of row a to row b (matrix box `ans1`).
+STRUCTURE: One part, one response tree (`Result`).
+RANDOMIZATION: The multiplier is an integer from 1 to 9 and the pair of rows is one of the six ordered pairs of distinct rows.
+ANSWER TESTS: Full marks when the matrix equals the identity with the multiplier in row b, column a.
+FEEDBACK: No specific feedback for wrong answers. The general feedback states which entry of the identity is changed.
+KEYWORDS: elementary matrix, elementary row operation, row addition, premultiplication, identity matrix, linear algebra, first-year university
 
-KEYWORDS: elementary row operations; elementary matrices; premultiplication by a matrix acts on rows; identity matrix; matrix entries indexed by row and column, elementary matrix; row operation; add multiple of row; premultiply; identity matrix; 3 by 3; row addition; linear algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

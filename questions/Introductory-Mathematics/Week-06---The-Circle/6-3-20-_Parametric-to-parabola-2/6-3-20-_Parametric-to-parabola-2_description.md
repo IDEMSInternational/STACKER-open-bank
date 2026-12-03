@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Rewrite a parametric curve x = t(t+2a), y = t+b as a parabola x = (y+A)^2 + B by eliminating t and completing the square, then read off A and B.
-Kind of task: calculate
-What the course has taught: parametric equations; eliminating a parameter; substitution; completing the square; expanding quadratics; matching a parabola in the form x = (y+A)^2 + B
-Source: Introductory-Mathematics/Week-06---The-Circle/6-3-20-(Parametric-to-parabola-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the constant A in x = (y+A)^2 + B, given as an expression in the parameters.
-(2) the constant B in x = (y+A)^2 + B, given as an expression in the parameters.
-RANDOMIZATION (negotiable): - b: integer -10..10, not a, 0
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer -(b-a)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer b*(b-2*a) - (b-a)^2
-FEEDBACK (negotiable): Part 1: mistake `b*(b-2*a) - (b-a)^2`, scores 0.5, hint: Hint: that is the constant B, not A. A is the value that appears inside the bracket after completing the square: the coefficient of y is -2(b-a), so halve it and change the sign.
-Part 2: mistake `b*(b-2*a) - (b-a)^2`, scores 0.5, hint: Hint: this is the right constant term for B only after you subtract (b-a)^2 from the constant term of the expanded expression. Check that you have included the -(b-a)^2 correction from completing the square.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Eliminate the parameter from x = t(t + 2a), y = t + b and complete the square to write the curve as x = (y + A)^2 + B.
+DESCRIPTION: The student sees x = t(t + 2a) and y = t + b with numbers and gives the constants A in `ans1` and B in `ans2`, both algebraic boxes.
+STRUCTURE: One part with two boxes marked by one tree, `prt1`; the two values are scored independently.
+RANDOMIZATION: a is an integer from -10 to 10; b an integer from -10 to 10, not a and not 0.
+ANSWER TESTS: `prt1` node 1 checks ans1 is algebraically equivalent to a - b (`ta1`), worth 0.5; node 2 checks ans2 is equivalent to b(b - 2a) - (b - a)^2 (`ta2`), which simplifies to -a^2, adding 0.5.
+FEEDBACK: A wrong A gets a message that A is incorrect; a wrong B the same for B. The worked solution puts t = y - b into x, expands and completes the square to read off A and B. Penalty 0.1.
+KEYWORDS: parametric equations, eliminating the parameter, completing the square, parabola, sideways parabola, substitution, quadratic, introductory university mathematics, foundation year
 
-KEYWORDS: parametric equations; eliminating a parameter; substitution; completing the square; expanding quadratics; matching a parabola in the form x = (y+A)^2 + B, parametric, parabola, eliminate parameter, complete the square, conic, sideways parabola, circle week 6
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

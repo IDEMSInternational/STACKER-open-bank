@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Expand a power of a binomial, (x+y) raised to a whole number between 2 and 4, into a full polynomial.
-Kind of task: calculate
-What the course has taught: binomial expansion of (x+y)^n for small n; Pascal's triangle coefficients; collecting like terms; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-6-(Expand-brackets-simple).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Fully expand (x+y) raised to the power n, where n is 2, 3 or 4, giving a polynomial in x and y.
-RANDOMIZATION (negotiable): - nn: integer 2..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(brack)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand (x+y)^n for small n into a full polynomial.
+DESCRIPTION: The student fully expands (x+y)^n, with n 2, 3 or 4, in one algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `nn` from 2 to 4; `brack` = (x+y)^nn; `ta1` is its expansion.
+ANSWER TESTS: `ans1` against `ta1` with EqualComAss: the expanded polynomial with numeric coefficients, terms in any order; the bracket itself is marked wrong.
+FEEDBACK: No specific mistakes are recognised. The general feedback states the expansion. Penalty 0.1.
+KEYWORDS: expanding brackets, binomial expansion, (x+y)^n, Pascal's triangle, binomial theorem, algebra, introductory university mathematics
 
-KEYWORDS: binomial expansion of (x+y)^n for small n; Pascal's triangle coefficients; collecting like terms; algebraic equivalence of expressions, expand brackets, binomial expansion, (x+y)^n, Pascal's triangle, algebra, simple expansion, powers of binomials, STACK, week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

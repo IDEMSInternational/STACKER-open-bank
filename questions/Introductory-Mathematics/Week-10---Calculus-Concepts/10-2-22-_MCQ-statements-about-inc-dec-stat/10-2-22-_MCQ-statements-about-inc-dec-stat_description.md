@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Identify which given statements about increasing, decreasing or stationary behaviour of a cubic are true, by checking the sign of its derivative at each stated point.
-Kind of task: classify
-What the course has taught: derivative of a polynomial; sign of the derivative and monotonicity; stationary points; evaluating a function at a point; roots of a cubic
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-2-22-(MCQ-statements-about-inc-dec-stat).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every statement about f being increasing, decreasing or stationary at a given x-value that is true.
-RANDOMIZATION (negotiable): - pts: random_permutation(delete(0,makelist(i,i,r1-1,r3+1)))
-- mcq_raw: random_permutation(append(mcq_cor_base,mcq_wrong_base))
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether a cubic is increasing, decreasing or stationary at given points from the sign of its derivative.
+DESCRIPTION: The student sees a cubic f(x) with roots r1, 0, r3 and ticks every true statement among four of the form f is increasing/decreasing/stationary when x = value, in one checkbox input `ans1`. One part.
+STRUCTURE: A single part with one tree, `prt1`.
+RANDOMIZATION: `r1` is -3 or -2 and `r3` is 2 or 3; two true statements use random nonzero integer points between r1 - 1 and r3 + 1; the false ones are stationary at 0 and one with the wrong behaviour at a third point; the order is shuffled.
+ANSWER TESTS: `prt1` compares the ticked set with `corr1`, the two true statements; only the exact set scores 1, any other 0.
+FEEDBACK: No specific mistakes are recognised. The worked solution computes f'(x) and evaluates it at each of the four points, reading increasing, decreasing or stationary from its sign.
+KEYWORDS: increasing and decreasing functions, stationary points, sign of the derivative, cubic, multiple response, introductory calculus, first-year university
 
-KEYWORDS: derivative of a polynomial; sign of the derivative and monotonicity; stationary points; evaluating a function at a point; roots of a cubic, increasing, decreasing, stationary, derivative sign, cubic, monotonicity, select all that apply, multiple choice statements, turning points
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

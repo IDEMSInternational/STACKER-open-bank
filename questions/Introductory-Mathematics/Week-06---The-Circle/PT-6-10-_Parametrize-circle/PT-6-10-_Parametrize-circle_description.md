@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Write a parametric form x = f(t), y = g(t) for a circle of given radius and centre, using cosine and sine.
-Kind of task: construct an example
-What the course has taught: parametric equations of a circle; translating a curve by a centre offset; cos and sin identity cos²t + sin²t = 1; radius as scaling factor
-Source: Introductory-Mathematics/Week-06---The-Circle/PT-6-10-(Parametrize-circle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give x as a function of t: the centre's x-coordinate plus r times cos t; give y as a function of t: the centre's y-coordinate plus r times sin t, following from part 1 (answer boxes: ans1, ans2)
-RANDOMIZATION (negotiable): - q: integer -10..10, not p
-- r: integer 2..10, not p, q
-- Cases: centre at (p, q) with p and q different, radius r; the centre coordinates are not swapped and the radius is not squared
-ANSWER TESTS (negotiable): Box ans1: algebraic answer box; counts as right: any equivalent form; right answer x
-Box ans2: algebraic answer box; counts as right: any equivalent form; right answer y
-FEEDBACK (negotiable): box ans1: mistake `r^4`, scores 0.5, hint: Hint: the radius enters once, not squared; check whether you have written r² where the radius itself belongs.; box ans2: mistake `r^4`, scores 0.5, hint: Hint: the radius enters once, not squared; check whether you have written r² where the radius itself belongs.
-Marking: penalty 0.1; partial credit for named mistakes
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write a parametrisation x = f(t), y = g(t) of the circle with a given centre and radius.
+DESCRIPTION: The student is given the radius r and centre (p, q) and enters x = f(t) in `ans1` and y = g(t) in `ans2`, algebraic boxes, in terms of t. One part.
+STRUCTURE: A single part; the two boxes are marked together by `prt1`, a three-node tree.
+RANDOMIZATION: p is an integer from -10 to 10; q an integer from -10 to 10 other than p; r an integer from 2 to 10 different from p and q.
+ANSWER TESTS: `prt1` node 1 checks `dist` = (ans1 - p)^2 + (ans2 - q)^2 is algebraically equivalent to r^2: full marks. The model answer is p + r cos(t), q + r sin(t); any pair satisfying the circle equation identically is accepted.
+FEEDBACK: Two mistakes earn 0.5 with a message: using r^2 as the radius (`dist` equals r^4), told it parametrises the circle of radius r^2; and swapping the centre coordinates (`swap` equals r^2), told it parametrises the circle centred at (q, p). The worked solution scales the unit circle cos t, sin t by r, translates it to (p, q), and checks the result with cos^2 t + sin^2 t = 1. Penalty 0.1.
+KEYWORDS: circle, parametric equations of a circle, parametrisation, centre and radius, cosine and sine, translation, Pythagorean identity, introductory university mathematics, foundation year
 
-KEYWORDS: parametric equations of a circle; translating a curve by a centre offset; cos and sin identity cos²t + sin²t = 1; radius as scaling factor, parametrize circle, parametric representation, circle radius centre, cos sin parametrization, translate circle, centre offset, parametric equations circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

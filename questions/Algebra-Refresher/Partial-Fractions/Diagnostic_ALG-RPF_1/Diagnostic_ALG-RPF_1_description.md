@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Decompose a rational function with a linear factor x and a repeated linear factor (x+c)^2 into partial fractions with constant coefficients.
-Kind of task: calculate
-What the course has taught: partial fractions; factoring denominators with repeated linear factors; matching coefficients in polynomial identities; solving small linear systems; combining fractions to check a decomposition
-Source: Algebra-Refresher/Partial-Fractions/Diagnostic_ALG-RPF_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the rational function f(x) as a sum of partial fractions, with terms for x and for the repeated factor (x + c).
-RANDOMIZATION (negotiable): - mag_a: integer 2..5
-- sign_a: 2*rand(2)-1
-- mag_b: integer 2..5
-- sign_b: 2*rand(2)-1
-- mag_c: integer 2..5
-- sign_c: 2*rand(2)-1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: partial fractions; right answer partfrac(f,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student decomposes a rational function with denominator x(x + c)^2 into partial fractions.
+DESCRIPTION: One part. The student sees (a·x^2 + b)/(x(x + c)^2) and types A/x + B/(x + c) + C/(x + c)^2 with the constants found into one algebraic box `ans1`.
+STRUCTURE: A single part marked by one tree, `Result`.
+RANDOMIZATION: `a`, `b` and `c` are each ± an integer from 2 to 5. None of the three constants can come out zero.
+ANSWER TESTS: The key `answer` is partfrac(f, x). `Result` uses the PartFrac test with variable x, which needs an equivalent answer in partial-fraction form, for a mark of 1.
+FEEDBACK: PartFrac gives STACK's own feedback. The worked solution includes STACK's fact sheet, multiplies through, expands, matches coefficients and solves for A, then B, then C.
+KEYWORDS: partial fractions, repeated linear factor, matching coefficients, rational functions, decomposition, algebra refresher, diagnostic, first-year university
 
-KEYWORDS: partial fractions; factoring denominators with repeated linear factors; matching coefficients in polynomial identities; solving small linear systems; combining fractions to check a decomposition, partial fractions; repeated linear factor; decomposition of rational function; algebra refresher; coefficient matching; STACK diagnostic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

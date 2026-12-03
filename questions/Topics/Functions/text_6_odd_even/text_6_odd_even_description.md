@@ -1,21 +1,9 @@
-GOAL (non-negotiable): Recognise odd, even, and odd-and-even functions by testing f(x) against f(-x), and see that only the zero function is both.
-Kind of task: classify
-What the course has taught: function notation; substituting -x into an expression; odd and even symmetry (f(-x) = -f(x) and f(-x) = f(x)); simplifying algebraic expressions
-Source: Topics/Functions/text_6_odd_even.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Type an expression for an odd function, such as one whose value at -x is the negative of its value at x.
-(2) Type an expression for an even function, such as one whose value at -x equals its value at x.
-(3) Type an expression that is both odd and even.
-(4) State whether the answer to part 3 is unique, choosing true or false.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer x^3
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer x^4
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer 0
-Part 4: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.333333
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises the definitions of odd and even functions by giving examples, and sees that only the zero function is both.
+DESCRIPTION: Four parts: type any odd function `ans1`, any even function `ans2`, a function both odd and even `ans3`, then answer true or false whether the part 3 answer is unique `ans4`. Algebraic boxes for 1 to 3, a true/false menu for 4.
+STRUCTURE: Four independent parts, each with its own PRT: `odd`, `even`, `oddeven` (weighted 2), `unique`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `odd` checks f(x) + f(-x) simplifies to 0; `even` checks f(x) - f(-x) simplifies to 0; `oddeven` gives 0.5 for each of the two properties; `unique` expects true.
+FEEDBACK: A failing example is shown the non-zero value of f(x) + f(-x) or f(x) - f(-x). In part 3, an odd-only or even-only answer gets half marks with the matching message. The general feedback explains the two identities tested.
+KEYWORDS: odd function, even function, symmetry, f(-x), zero function, examples, functions, pre-calculus, first-year university
 
-KEYWORDS: function notation; substituting -x into an expression; odd and even symmetry (f(-x) = -f(x) and f(-x) = f(x)); simplifying algebraic expressions, odd function, even function, odd and even, symmetry, f(-x), zero function, STACK, functions, parity
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

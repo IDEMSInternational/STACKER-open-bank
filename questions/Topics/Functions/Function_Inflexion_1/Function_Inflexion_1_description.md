@@ -1,11 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Topics/Functions/Function_Inflexion_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - n1: integer 2..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n1
-FEEDBACK (negotiable): mistake `0`, scores 0; mistake `100`, scores 0
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises finding the point of inflexion of a cubic by setting its second derivative to zero.
+DESCRIPTION: The student sees a cubic x^3 - 3n x^2 + 6x + 3 and types the x-value of its point of inflexion in one algebraic box `ans1`. One part.
+STRUCTURE: A single part, marked by the PRT `Result`: the key, then two named wrong values.
+RANDOMIZATION: `n1` is an integer from 2 to 9 and sets the x squared coefficient, so the inflexion is at x = `n1`.
+ANSWER TESTS: `ans1` must equal `n1`; the first node uses the Diff test, which for a number acts as algebraic equivalence.
+FEEDBACK: The values 0 and 100 are recognised (score 0) with no message; they appear to be placeholder wrong answers. The worked solution shows the second derivative 6x - 6n1 and reads off x = `n1`.
+KEYWORDS: point of inflexion, inflection point, second derivative, cubic function, curvature, differentiation, calculus, A-level, first-year calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

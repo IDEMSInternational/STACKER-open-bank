@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Recall the value of gravitational acceleration near Earth's surface, written with its units.
-Kind of task: recall
-What the course has taught: gravitational acceleration; units of acceleration (m/s²); unit notation and checking units in an answer
-Source: Features/input-type-sample-questions/Units.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: state the value of the force of gravity with units, here the acceleration 9.81 m s⁻²
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): units answer box; counts as right: other: STACK's Units test; right answer 9.81*m*s^-2
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recall the acceleration due to gravity with its units, as a demonstration of the units input.
+DESCRIPTION: A demonstration of the units input. The student is asked for "the force of gravity" and types a value with units; the expected answer is 9.81 m s^-2. One box.
+STRUCTURE: One part, units input `ans1`, one PRT `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The input needs at least two decimal places (9.8 is invalid). The Units test with 3 significant figures compares with 9.81 m s^-2; wrong units, such as m/s, score 0.
+FEEDBACK: No feedback text or worked solution; penalty 0.1 on a wrong try.
+KEYWORDS: units input, scientific units, acceleration due to gravity, g = 9.81 m/s^2, SI units, physics, STACK input type demo
 
-KEYWORDS: gravitational acceleration; units of acceleration (m/s²); unit notation and checking units in an answer, gravity, gravitational acceleration, 9.81 m/s², units, STACK units input, recall, physics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

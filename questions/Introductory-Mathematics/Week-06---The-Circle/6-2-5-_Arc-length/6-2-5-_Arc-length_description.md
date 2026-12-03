@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find the length of an arc of a circle from its central angle in degrees and the radius, then round to the nearest whole number.
-Kind of task: calculate
-What the course has taught: arc length of a circle; central angle measured in degrees; radius; proportion of the full circumference; rounding to the nearest whole number
-Source: Introductory-Mathematics/Week-06---The-Circle/6-2-5-(Arc-length).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Compute the arc length from the given angle theta in degrees and radius r, rounded to the nearest whole number, entered as a single value.
-RANDOMIZATION (negotiable): - rr: integer 1..5
-- theta: integer 50..89
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round((theta*rr/180)*pi)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find an arc length from the central angle in degrees and the radius, to the nearest whole number.
+DESCRIPTION: With a diagram of arc AB subtending theta at the centre, the student is given theta in degrees and the radius and types the arc length rounded to the nearest whole number in one box.
+STRUCTURE: One part, one box (`ans1`), marked by `prt1`.
+RANDOMIZATION: `rr` is an integer from 1 to 5 and `theta` from 50 to 89 degrees; the answer is round(theta*rr*pi/180).
+ANSWER TESTS: `ans1` against the rounded arc length by algebraic equivalence.
+FEEDBACK: No named mistakes. The worked solution states the arc-length formula and the rounded value.
+KEYWORDS: arc length, circle, sector, central angle, degrees, radius, rounding, mensuration, secondary school, introductory mathematics
 
-KEYWORDS: arc length of a circle; central angle measured in degrees; radius; proportion of the full circumference; rounding to the nearest whole number, arc length, circle, sector, central angle, radius, degrees, circumference, STACK, rounding
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

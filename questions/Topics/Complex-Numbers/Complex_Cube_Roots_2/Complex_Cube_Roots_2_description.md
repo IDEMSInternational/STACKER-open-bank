@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the modulus and all three arguments of the cube roots of a given complex number, expressed as multiples of pi within [-pi, pi].
-Kind of task: calculate
-What the course has taught: polar form of complex numbers; modulus and argument; de Moivre's theorem for roots; cube roots of complex numbers; principal argument range
-Source: Topics/Complex-Numbers/Complex_Cube_Roots_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the modulus and argument of each of the three cube roots of z as rows of a matrix, with arguments as multiples of pi in [-pi, pi].
-RANDOMIZATION (negotiable): - ns: 1-2*rand(2)
-- fr: one of Pi/6, Pi/3, Pi/4, Pi/2, 3*Pi/4, 2*Pi/3
-- absz: integer 2..9
-ANSWER TESTS (negotiable): matrix answer box; counts as right: any equivalent form; right answer matrix([solm,sola1],[solm,sola2],[solm,sola3])
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the modulus and the arguments of all three cube roots of a complex number.
+DESCRIPTION: The student is given z in Cartesian form and fills a 3 by 2 matrix box `ans1`, one row per cube root, with the modulus in the first column and the argument, as a multiple of pi in [-pi, pi], in the second.
+STRUCTURE: One part, one input, one PRT `Result`.
+RANDOMIZATION: `absz` is an integer from 2 to 9; `fr` is one of pi/6, pi/3, pi/4, pi/2, 3pi/4, 2pi/3 and `ns` a random sign, giving `argz`. All three root arguments then fall inside [-pi, pi].
+ANSWER TESTS: The rows of the student's matrix are turned into a set (`studentset`), so their order does not matter, and compared with `sol2` by algebraic equivalence: 1 or 0.
+FEEDBACK: No node feedback. The worked solution gives the cube root of the modulus and the arguments (argz + 2k pi)/3.
+KEYWORDS: complex numbers, cube roots, roots of complex numbers, de Moivre's theorem, modulus, argument, polar form, matrix input
 
-KEYWORDS: polar form of complex numbers; modulus and argument; de Moivre's theorem for roots; cube roots of complex numbers; principal argument range, complex numbers, cube roots, modulus, argument, polar form, de Moivre, roots of unity, principal argument, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

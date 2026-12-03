@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise an exponential curve of the form c·aˣ + d from its asymptote and a couple of labelled points, then find its equation.
-Kind of task: calculate
-What the course has taught: exponential functions; horizontal asymptote; y-intercept; solving simultaneous equations for constants; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/PT-4-9-(Find-exponential-from-graph).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: write the equation of the exponential curve shown, given it passes through (1, 4) and (2, 10); enter as an algebraic expression in x.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 3^x+1
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student finds the equation of a shifted exponential curve from its graph and two labelled points.
+DESCRIPTION: One part. A picture shows an exponential curve with asymptote y = 1; the points (1, 4) and (2, 10) lie on it. The student enters y = ... in one algebraic box (`ans1`); the answer is 3^x + 1.
+STRUCTURE: A single box marked by `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` compares with `ta1` = 3^x + 1 using the default test (algebraic equivalence); any equivalent form scores 1.
+FEEDBACK: No feedback for wrong answers. The worked solution reads the intercept 2 and asymptote y = 1 from the graph, then solves c a = 3 and c a^2 = 9 to get c = 1, a = 3.
+KEYWORDS: exponential function, graph of an exponential, horizontal asymptote, vertical shift, finding an equation from a graph, simultaneous equations, introductory university mathematics
 
-KEYWORDS: exponential functions; horizontal asymptote; y-intercept; solving simultaneous equations for constants; equivalent algebraic forms, exponential equation from graph, find exponential function, horizontal asymptote, y-intercept, curve through two points, exponential growth, STACK week 4
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

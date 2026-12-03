@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Decide whether a circle equation given in unexpanded form is a genuine circle by dividing through by the leading coefficient and checking that g² + f² − c is strictly positive.
-Kind of task: calculate
-What the course has taught: equation of a circle in general form; completing the square; centre and radius; dividing an equation by a constant; sign test on g² + f² − c; boolean decision from a computed quantity
-Source: Introductory-Mathematics/Week-06---The-Circle/6-1-25-(Is-not-expanded-equation-a-circle-rational-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Compute the quantity g² + f² − c for the normalised equation, entered as an algebraic expression.
-(2) State whether the equation represents a circle, choosing true or false based on the sign of that quantity.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- gg: integer 1..5
-- ff: integer 1..5
-- cc: integer 1..30
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer (gg/aa)^2+(ff/aa)^2 -cc/aa
-Part 2: boolean answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide whether a circle-like equation with leading coefficient a represents a circle, by dividing through and testing g^2 + f^2 - c.
+DESCRIPTION: The student sees an equation whose squared terms carry a coefficient a, enters g^2 + f^2 - c for the equation divided by a, and answers true or false to whether it is a circle. Two boxes: algebraic `ans1`, true/false `ans2`.
+STRUCTURE: Two independent parts: `prt1` for the quantity and a quiet `prt2` for the decision.
+RANDOMIZATION: `aa`, `gg` and `ff` are integers from 1 to 5 and `cc` from 1 to 30; g = gg/aa, f = ff/aa, c = cc/aa after division; `ta2` is true when the quantity is positive.
+ANSWER TESTS: Quantity `ta1` by algebraic equivalence; decision `ta2`.
+FEEDBACK: No answer-specific feedback. The worked solution divides by `aa`, gives g, f and c and decides. Penalty 0.1.
+KEYWORDS: equation of a circle, general form of a circle, dividing by the leading coefficient, fractions, condition for a real circle, coordinate geometry, introductory university mathematics
 
-KEYWORDS: equation of a circle in general form; completing the square; centre and radius; dividing an equation by a constant; sign test on g² + f² − c; boolean decision from a computed quantity, circle equation; general form; not expanded; g squared plus f squared minus c; radius squared test; is it a circle; coefficient of x squared; boolean decision; Week 06 circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

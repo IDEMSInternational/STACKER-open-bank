@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a fraction with a constant numerator and an exponential denominator by first splitting it into a sum of simpler terms, then applying linearity of differentiation.
-Kind of task: calculate
-What the course has taught: linearity of differentiation; splitting a fraction into separate terms; derivative of exponential functions e^(kx); derivative of a constant times a function; algebraic simplification of exponentials
-Source: Calculus-Refresher/CR_Diff_02/CR-Diff-02-linearity-4-e.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the derivative with respect to x of the expanded form of the expression.
-RANDOMIZATION (negotiable): - rdm1: -2-rand(6)
-- rdm2: -2-rand(5)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(q,v)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Split a fraction with an exponential denominator into separate exponentials and differentiate them by linearity.
+DESCRIPTION: The student is shown (1 - e^(ax))/e^(bx) and asked to expand it and differentiate with respect to x; one part, one algebraic box `ans1`.
+STRUCTURE: One part with one input, marked by the PRT `Result` with a single node.
+RANDOMIZATION: `rdm1` (a) is an integer from -7 to -2 and `rdm2` (b) from -6 to -2; the variable is always x. When a = b one of the expanded terms is a constant.
+ANSWER TESTS: The Diff answer test (with respect to `v`) against diff(q,v), where `q` is the expanded fraction; any equivalent form scores 1.
+FEEDBACK: No mistake is recognised; a wrong answer scores 0 with no hint. The worked solution writes the fraction as e^(-bx) - e^((a-b)x) and differentiates each term. Penalty 0.1.
+KEYWORDS: linearity of differentiation, exponential function, derivative of e^(kx), laws of indices, splitting a fraction, calculus refresher
 
-KEYWORDS: linearity of differentiation; splitting a fraction into separate terms; derivative of exponential functions e^(kx); derivative of a constant times a function; algebraic simplification of exponentials, linearity, differentiation, derivative, exponential, expand fraction, sum rule, e^(kx), quotient split, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

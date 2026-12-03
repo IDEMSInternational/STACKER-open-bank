@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a power of v whose exponent is a random negative fraction, using the power rule.
-Kind of task: calculate
-What the course has taught: power rule for derivatives; negative and fractional exponents; differentiating with a constant exponent; reducing the exponent by one
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-1-j.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate the given power of v with respect to v, entering the derivative as an expression
-RANDOMIZATION (negotiable): - rdm: -1/(2+rand(7))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm`, scores 0, hint: You have lost a coefficient. Multiply by the exponent: the derivative of v^n is n·v^(n-1), so the answer must keep the factor n, which is the random negative fraction shown in the question, rather than dividing by it.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate x to a negative unit-fraction power, shown as the reciprocal of a root, with the power rule.
+DESCRIPTION: A one-part calculus refresher exercise. The student sees `p` = x^(-1/n) as Maxima displays it, a reciprocal of a power of x, with n from 2 to 8, and types the derivative with respect to x into one algebraic box `R`; the expected answer is (-1/n)x^(-1/n - 1).
+STRUCTURE: One part, one input `R`, one PRT `Result`.
+RANDOMIZATION: `rdm` = -1/(2+rand(7)), so -1/2 to -1/8; `v` is fixed as x.
+ANSWER TESTS: `Result` node 0 tests algebraic equivalence with diff(`p`,`v`) (no test name is shown, so the default); any equivalent form scores 1.
+FEEDBACK: Node 1 catches x^(`rdm`-1) with the coefficient lost (score 0) and reminds the student of the factor n. The worked solution first rewrites the function as x^n, then applies the power rule. Penalty 0.1.
+KEYWORDS: differentiation, power rule, negative exponent, fractional exponent, reciprocal of a root, calculus refresher, first-year university calculus
 
-KEYWORDS: power rule for derivatives; negative and fractional exponents; differentiating with a constant exponent; reducing the exponent by one, derivative, power rule, differentiate v^n, negative fractional exponent, d/dv, basic derivatives, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

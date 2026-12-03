@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rearrange a linear equation with x on both sides to make x the subject, by collecting the x-terms on one side and dividing through by their combined coefficient.
-Kind of task: calculate
-What the course has taught: rearranging formulae; collecting like terms; factorising out a common variable; dividing both sides by a coefficient; equivalent algebraic expressions; negative coefficients and sign handling
-Source: Algebra-Refresher/11-Rearranging-algebraic-formulae/AlgMap-11-3.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter x as an expression in a, b, c, d, given a - bx = c + dx; any equivalent form is accepted.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (a-c)/(d+b)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Make x the subject of a linear formula with x on both sides.
+DESCRIPTION: The student rearranges a - bx = c + dx for x and types x as an expression in a, b, c, d into one algebraic box. One part.
+STRUCTURE: One part, one input `ans`, one tree `prt1` with a single node.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans` against `ta` = (a - c)/(d + b) by algebraic equivalence, so sign-flipped forms such as (c - a)/(-b - d) are accepted.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. The worked solution gathers the x terms on one side, factorises and divides by b + d. Penalty 0.1.
+KEYWORDS: rearranging formulae, changing the subject, collecting like terms, factorising the subject, algebra refresher, pre-university algebra
 
-KEYWORDS: rearranging formulae; collecting like terms; factorising out a common variable; dividing both sides by a coefficient; equivalent algebraic expressions; negative coefficients and sign handling, rearranging formulae, make x the subject, linear equation, collect like terms, isolate x, algebra refresher, equivalent expressions, sign errors
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

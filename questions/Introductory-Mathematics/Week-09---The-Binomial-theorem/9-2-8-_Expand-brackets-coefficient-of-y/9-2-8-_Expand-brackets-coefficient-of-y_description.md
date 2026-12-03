@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Expanding a binomial (x + a y) raised to a power, using the binomial theorem, and reading off the coefficient of a chosen term.
-Kind of task: calculate
-What the course has taught: binomial theorem; Pascal's triangle and binomial coefficients; expanding brackets; collecting like terms in two variables; coefficients of powers of y.
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-2-8-(Expand-brackets-coefficient-of-y).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: fully expand the bracket (x + a·y)^n, with n and a randomised, giving the whole polynomial in x and y.
-RANDOMIZATION (negotiable): - nn: integer 2..8
-- aa: integer 1..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(brack)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand (x + ay)^n into a full polynomial in x and y.
+DESCRIPTION: The student fully expands a bracket such as (x + 3y)^5, "using the previous results", in one algebraic box `ans1`.
+STRUCTURE: One part, one tree `prt1`.
+RANDOMIZATION: `nn` from 2 to 8 and `aa` from 1 to 7; `brack` = (x + aa y)^nn; `ta1` is its expansion.
+ANSWER TESTS: `ans1` against `ta1` with EqualComAss: the expanded polynomial with each coefficient worked out to a single number, terms in any order.
+FEEDBACK: No specific mistakes are recognised. The general feedback states the expansion. Penalty 0.1.
+KEYWORDS: expanding brackets, binomial expansion, (x+ay)^n, Pascal's triangle, binomial theorem, two variables, introductory university mathematics
 
-KEYWORDS: binomial theorem; Pascal's triangle and binomial coefficients; expanding brackets; collecting like terms in two variables; coefficients of powers of y., binomial theorem, expand brackets, binomial expansion, Pascal's triangle, coefficient of y, two variables, expansion of (x+ay)^n, week 9 introductory mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

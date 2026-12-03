@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find definite integrals of a piecewise graph (a triangle, then a rectangle plus a triangle) by reading areas from the graph.
-Kind of task: calculate
-What the course has taught: definite integral as signed area; area of triangles and rectangles; splitting an area into pieces; reading a graph
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-7-(Use-area-interpretation-to-find-definite-integral).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the integral of f from 0 to a, where the graph is a triangle with base a and height y; find its area.
-(2) the integral of f from a to c, where the graph is a rectangle from a to b plus a triangle from b to c; find the total area.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ax*yval/2
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer (bx-ax)*yval+(cx-bx)*yval/2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate definite integrals of a piecewise-linear function by reading the areas of triangles and rectangles from its graph.
+DESCRIPTION: The student sees a JSXGraph plot on a grid of a trapezium-shaped graph: rising from the origin to height yval at x = ax, level to x = bx, falling to zero at x = cx. Two algebraic boxes: `ans1` for the integral from 0 to ax (a triangle) and `ans2` for the integral from ax to cx (a rectangle plus a triangle).
+STRUCTURE: Two independent parts, each with its own PRT (`prt1`, `prt2`) and feedback shown beside the box.
+RANDOMIZATION: ax, bx, cx are three distinct integers from 1 to 6 in increasing order; yval is an integer from 2 to 4.
+ANSWER TESTS: AlgEquiv: `ans1` against ax times yval over 2; `ans2` against (bx - ax) yval + (cx - bx) yval / 2. Floats are forbidden.
+FEEDBACK: Right or wrong only. The worked solution splits each region into a triangle and a rectangle and adds their areas. Penalty 0.1.
+KEYWORDS: definite integral, area interpretation, area under a graph, piecewise linear function, triangle, rectangle, reading a graph, JSXGraph, first-year calculus, introductory university mathematics
 
-KEYWORDS: definite integral as signed area; area of triangles and rectangles; splitting an area into pieces; reading a graph, definite integral, area interpretation, area under graph, piecewise linear, triangle, rectangle, geometric integral, JSXGraph
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

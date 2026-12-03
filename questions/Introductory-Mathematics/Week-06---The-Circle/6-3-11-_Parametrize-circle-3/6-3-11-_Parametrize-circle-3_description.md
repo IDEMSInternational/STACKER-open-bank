@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Write a parametric form x = f(t), y = g(t) for a circle of given centre and radius, using cos and sin of a single variable.
-Kind of task: construct an example
-What the course has taught: parametric equations of a circle; centre and radius; the identity cos²t + sin²t = 1; translating a circle by its centre
-Source: Introductory-Mathematics/Week-06---The-Circle/6-3-11-(Parametrize-circle-3).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: give x as a function of t, using the centre's x-coordinate plus radius times cos t; give y as a function of t, using the centre's y-coordinate plus radius times sin t, once x is known (answer boxes: ans1, ans2)
-RANDOMIZATION (negotiable): - r: integer 2..10, not p, q
-ANSWER TESTS (negotiable): Box ans1: algebraic answer box; counts as right: any equivalent form; right answer x
-Box ans2: algebraic answer box; counts as right: any equivalent form; right answer y
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write a parametric representation of a circle with given centre and radius using cosine and sine.
+DESCRIPTION: Given a circle's radius and centre, the student types x = f(t) and y = g(t) as expressions in t in two boxes.
+STRUCTURE: One marked part with two boxes (`ans1`, `ans2`), marked together by `prt1`.
+RANDOMIZATION: `p` and `q` are integers from -10 to 10; `r` is an integer from 2 to 10 different from p and q.
+ANSWER TESTS: `dist` = (ans1 - p)^2 + (ans2 - q)^2 against r^2 by algebraic equivalence; any pair that stays on the circle counts.
+FEEDBACK: No named mistakes; full marks or none. The worked solution verifies the model answer with cos^2 t + sin^2 t = 1.
+KEYWORDS: parametric equations, parametrisation of a circle, circle centre and radius, cosine and sine, Pythagorean identity, coordinate geometry, introductory mathematics, university foundation year
 
-KEYWORDS: parametric equations of a circle; centre and radius; the identity cos²t + sin²t = 1; translating a circle by its centre, parametric circle; parametrize circle; circle centre radius parametric; cos sin parametrisation; circle parametric equations; week 6 circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

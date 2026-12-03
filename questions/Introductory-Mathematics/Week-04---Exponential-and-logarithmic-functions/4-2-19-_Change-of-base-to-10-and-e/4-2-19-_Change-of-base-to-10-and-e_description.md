@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Re-express a logarithm with base between 20 and 24 as a quotient of base-10 or base-e logarithms, then evaluate it numerically to 4 decimal places.
-Kind of task: calculate
-What the course has taught: change of base formula for logarithms; natural and common logarithms on a calculator; rounding to a stated number of decimal places
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-19-(Change-of-base-to-10-and-e).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) write log of the argument over log of the base, both to base 10 (lg).
-(2) write log of the argument over log of the base, both to base e (ln).
-(3) use a calculator to evaluate the original logarithm and round up to 4 decimal places.
-RANDOMIZATION (negotiable): - aa: integer 20..24
-- bb: integer 2..7
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: exactly as written, up to order; right answer lg(bb)/lg(aa)
-Part 2: algebraic answer box; counts as right: exactly as written, up to order; right answer ln(bb)/ln(aa)
-Part 3: numerical answer box; counts as right: rounded to 4 decimal places; right answer dispdp(ta3,4)
-FEEDBACK (negotiable): Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rewrite a logarithm with an unusual base as a quotient of base-10 and of natural logarithms, then evaluate it to 4 decimal places on a calculator.
+DESCRIPTION: For log base a of b, the student enters it as a quotient of lg values, then as a quotient of ln values, then its decimal value to exactly 4 decimal places. Three boxes: two algebraic, one numerical.
+STRUCTURE: Three parts, `ans1` with `prt1`, `ans2` with `prt2`, `ans3` with `prt3`; the decimal can be found from either quotient, but each is marked on its own.
+RANDOMIZATION: Base `aa` from 20 to 24, argument `bb` from 2 to 7.
+ANSWER TESTS: Parts 1 and 2 use EqualComAss with `ta1` = lg(bb)/lg(aa) and `ta2` = ln(bb)/ln(aa) (simplification off), so the quotient must be written in that form; + and basic algebra keywords are forbidden. Part 3 uses NumDecPlaces with 4 places against `ta3`, and the input requires exactly 4 decimal places.
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution states the change-of-base formula, applies it with base 10 and base e, and gives the decimal value.
+KEYWORDS: change of base, logarithm, common logarithm, lg, natural logarithm, ln, calculator, decimal places, rounding, introductory mathematics, first-year university
 
-KEYWORDS: change of base formula for logarithms; natural and common logarithms on a calculator; rounding to a stated number of decimal places, change of base; logarithm; log base 10; natural log; lg; ln; calculator; decimal places; STACK; exponential and logarithmic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

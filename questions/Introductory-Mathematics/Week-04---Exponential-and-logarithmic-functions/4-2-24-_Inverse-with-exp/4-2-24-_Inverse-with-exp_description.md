@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Invert a function of the form a·eˣ divided by (1 + b·eˣ) by solving for x after isolating eˣ, then taking a logarithm, and write the inverse in terms of x.
-Kind of task: calculate
-What the course has taught: inverse functions; natural logarithm and exponential laws; rearranging an equation to isolate a variable; swapping x and y for the inverse; equivalence of logarithmic expressions
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-2-24-(Inverse-with-exp).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter f⁻¹(x) as an expression in x, equivalent to the logarithm of x over (a − b·x).
-RANDOMIZATION (negotiable): - a: integer 2..6
-- b: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer ln(x/(a-b*x))
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the inverse of a function a e^x/(1 + b e^x) by isolating e^x and taking a logarithm.
+DESCRIPTION: The student enters the inverse function of x in one algebraic box; the answer is ln(x/(a - bx)). One part.
+STRUCTURE: One part, one input `ans1`, one PRT `prt1` with three nodes.
+RANDOMIZATION: `a` and `b` integers from 2 to 6; `c` is fixed at 1.
+ANSWER TESTS: Node 0 compares `ans1` with `ta1` by algebraic equivalence. If that fails, node 1 compares exp of both, and node 2 checks that the difference of the logs contracts to 0; either success gives 1 mark. These extra nodes accept equivalent log forms such as `altta1` or ln(x) - ln(a - bx).
+FEEDBACK: No mistakes are recognised and there is no PRT feedback text. The worked solution rearranges for e^x, takes logs and swaps x and y.
+KEYWORDS: inverse function, exponential function, natural logarithm, rearranging, solving for x, swapping x and y, logistic-type function, introductory mathematics, first-year university
 
-KEYWORDS: inverse functions; natural logarithm and exponential laws; rearranging an equation to isolate a variable; swapping x and y for the inverse; equivalence of logarithmic expressions, inverse function, inverse of exponential, logarithm, ln, solve for x, exponential rational function, algebraic equivalence, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

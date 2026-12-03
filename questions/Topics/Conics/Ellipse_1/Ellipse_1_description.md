@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Given the two foci and the semi-major axis of an ellipse, find the centre and the two semi-axes that give its standard shifted equation.
-Kind of task: calculate
-What the course has taught: ellipse standard form; centre as midpoint of foci; focal distance c; eccentricity; relation a squared equals b squared plus c squared; shifted (translated) conics
-Source: Topics/Conics/Ellipse_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: list [x_c, y_c, a, b] giving the centre and the two semi-axes of the ellipse
-RANDOMIZATION (negotiable): - xc: integer 1..7
-- yc: -(rand(7)+1)
-- a: integer 2..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [xc,yc,a,b]
-FEEDBACK (negotiable): mistake `correctanswer[1]`, scores 0, hint: Check the x-coordinate of the centre: it is the midpoint of the two foci, so recompute the average of their x-values.; mistake `correctanswer[2]`, scores 0, hint: Check the y-coordinate of the centre: it is the midpoint of the two foci, so recompute the average of their y-values.; mistake `correctanswer[3]`, scores 0, hint: Check the value of a: it is the semi-axis along the direction of the major axis, and it must be the smaller of the two semi-axes if the foci lie on the horizontal line.; mistake `correctanswer[4]`, scores 0, hint: Check the value of b: it is the semi-axis perpendicular to the foci line, found from b squared equals a squared minus c squared (or the reverse, depending on which axis holds the foci).
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the centre and semi-axes of an ellipse from its foci and semi-major axis.
+DESCRIPTION: The student is given the two foci and the length of the semi-major axis of a shifted ellipse and enters the list [x_c, y_c, a, b] (centre and the semi-axes along x and y) in one algebraic box `ans1`.
+STRUCTURE: One part, one input, one PRT (`Result`, worth 2) that checks the list, then each entry in turn.
+RANDOMIZATION: The centre has `xc` from 1 to 7 and `yc` from -1 to -7; `a` and `b` are integers 2 to 7, with b raised by one if equal to a. The foci lie on the horizontal or vertical line through the centre, whichever axis is longer.
+ANSWER TESTS: Full marks if `ans1` is algebraically equivalent to [xc, yc, a, b].
+FEEDBACK: A wrong answer is checked entry by entry and the first wrong entry is named (x of the centre, y of the centre, a or b), with 0 marks. The worked solution takes the centre as the midpoint of the foci and finds the other semi-axis from the eccentricity.
+KEYWORDS: ellipse, foci, semi-major axis, semi-minor axis, centre, eccentricity, standard form, conic sections, first-year university, upper secondary
 
-KEYWORDS: ellipse standard form; centre as midpoint of foci; focal distance c; eccentricity; relation a squared equals b squared plus c squared; shifted (translated) conics, ellipse, foci, semi-major axis, centre, midpoint, eccentricity, standard form, shifted ellipse, semi-minor axis, conic
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

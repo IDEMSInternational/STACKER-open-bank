@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Decompose a rational function with two distinct linear denominator factors into a sum of partial fractions with constant numerators.
-Kind of task: calculate
-What the course has taught: Rational functions; factorising a quadratic denominator into linear factors; partial fraction decomposition; solving for constants by substitution or equating coefficients; checking an algebraic equivalence.
-Source: Algebra-Refresher/Partial-Fractions/Diagnostic_ALG-SPF_1.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Write the given rational expression as a sum of two partial fractions with constant numerators over the two linear factors.
-RANDOMIZATION (negotiable): - mag_Aval: integer 1..9
-- sign_Aval: 2*rand(2)-1
-- mag_Bval: integer 1..9
-- sign_Bval: 2*rand(2)-1
-- c: 2*rand(2)-1
-- mag_d: integer 2..9
-- sign_d: 2*rand(2)-1
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: partial fractions; right answer partfrac(f,x)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student splits a fraction with two distinct linear factors in the denominator into partial fractions.
+DESCRIPTION: One part. The student sees (a·x + b)/((x + c)(x + d)) and types A/(x + c) + B/(x + d) with the integer constants into one algebraic box `Sanswer`.
+STRUCTURE: A single part marked by one tree, `Result`.
+RANDOMIZATION: The constants are drawn first: `Aval` and `Bval` are each ± an integer from 1 to 9, `c` is ±1 and `d` is ± an integer from 2 to 9. The numerator is built from them, so the constants are always nonzero integers.
+ANSWER TESTS: The key `answer` is partfrac(f, x). `Result` uses the PartFrac test with variable x, for a mark of 1.
+FEEDBACK: PartFrac gives STACK's own feedback. The worked solution includes the fact sheet, multiplies through and finds A and B by substituting x = −c and x = −d.
+KEYWORDS: partial fractions, distinct linear factors, cover-up substitution, rational functions, decomposition, algebra refresher, diagnostic, secondary school, first-year university
 
-KEYWORDS: Rational functions; factorising a quadratic denominator into linear factors; partial fraction decomposition; solving for constants by substitution or equating coefficients; checking an algebraic equivalence., partial fractions, partial fraction decomposition, rational function, linear factors, algebra refresher, distinct linear factors, equivalence check
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

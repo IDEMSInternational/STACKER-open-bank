@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Recognise that a value making one linear factor of a factored quartic zero is a zero of the whole polynomial, and state it by inspection.
-Kind of task: recall
-What the course has taught: zeros of a polynomial; factored form of a polynomial; the factor theorem (P(a)=0 when x−a is a factor); evaluating a polynomial at a point; equivalent algebraic expressions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-0-14-(Identifying-zero-of-quartic).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give one zero of the factored quartic, entered as an algebraic expression (any equivalent form accepted).
-RANDOMIZATION (negotiable): - aa: one of -3, -2, -1, 1, 2, 3
-- bb: one of -3, -2, -1, 1, 2, 3
-- cc: one of -3, -2, -1, 1, 2, 3
-- dd: integer 0..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer -1*aa
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a zero of a quartic by inspection, by trying small integer values.
+DESCRIPTION: The student sees an expanded monic quartic with four integer roots and types any one zero into an algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`prt1`) that accepts any of the four roots.
+RANDOMIZATION: `aa`, `bb`, `cc` are each drawn from -3, -2, -1, 1, 2, 3; `dd` is an integer 0 to 4, so 0 or a negative root such as -4 can occur. The quartic is (x+aa)(x+bb)(x+cc)(x+dd) shown expanded.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1`, `ta2`, `ta3`, `ta4` in turn by AlgEquiv; any match gives full marks.
+FEEDBACK: No message for a wrong answer; it scores 0, penalty 0.1. The worked solution recalls the definition of a zero and lists the four roots.
+KEYWORDS: zeros of a polynomial, roots, quartic, factor theorem, finding a root by inspection, algebra, introductory university mathematics
 
-KEYWORDS: zeros of a polynomial; factored form of a polynomial; the factor theorem (P(a)=0 when x−a is a factor); evaluating a polynomial at a point; equivalent algebraic expressions, zero of polynomial, root, factored quartic, by inspection, factor theorem, product of linear factors, identify zero, polynomial functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

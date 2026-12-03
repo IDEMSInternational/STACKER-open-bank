@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Find an indefinite integral of a rational function by splitting it into partial fractions: a linear factor term plus a squared linear factor term.
-Kind of task: calculate
-What the course has taught: partial fraction decomposition; repeated linear factors; integrating powers of a linear function (logarithm and reciprocal-power antiderivatives); constant of integration
-Source: Calculus-Refresher/CR_Int_15/CR-Int-15-partialfrac-3-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Integrate the rational function in v (given as a sum of a simple fraction and a squared-denominator fraction) with respect to v, adding the constant of integration.
-RANDOMIZATION (negotiable): - rdm1: -3-rand(4)
-- rdm2: integer 3..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a rational function whose denominator is the square of a linear factor, by partial fractions over that factor and its square.
+DESCRIPTION: The student sees one rational function in x of the form (ax + b)/(x - k)^2, built from a/(x-k) + a/(x-k)^2, and is asked for its indefinite integral by partial fractions. One part with one algebraic box, `ans1`, for the antiderivative with the constant c.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm1` -3 to -6 (the factor x+`rdm1`), `rdm2` 3 to 6 (used as both numerators).
+ANSWER TESTS: `Result` uses the Int test in `v` against int(p,v)+c: any correct antiderivative with a constant of integration; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution sets up A/(x-k) + B/(x-k)^2, clears the denominator, finds A and B, and integrates to a logarithm and a reciprocal term.
+KEYWORDS: partial fractions, repeated linear factor, integration of rational functions, logarithmic integral, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: partial fraction decomposition; repeated linear factors; integrating powers of a linear function (logarithm and reciprocal-power antiderivatives); constant of integration, partial fractions; integration; rational function; repeated linear factor; logarithm integral; indefinite integral; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

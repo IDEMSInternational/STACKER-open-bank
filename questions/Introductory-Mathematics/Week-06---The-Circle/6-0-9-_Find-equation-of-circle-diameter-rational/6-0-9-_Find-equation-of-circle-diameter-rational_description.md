@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the equation of a circle from its centre and a diameter given as a rational-valued length, and write it in centre-radius form.
-Kind of task: calculate
-What the course has taught: equation of a circle in centre-radius form; radius as half the diameter; squaring a rational number; algebraic equivalence of equations
-Source: Introductory-Mathematics/Week-06---The-Circle/6-0-9-(Find-equation-of-circle-diameter-rational).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter the equation of the circle in centre-radius form, using the centre and the radius found from the diameter.
-RANDOMIZATION (negotiable): - xx: (1+rand(10))/(1+rand(10))
-- yy: (1+ rand(10))/(1+rand(10))
-- rr: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (x - xx)^2 + (y - yy)^2 = rr^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find a circle's centre-radius equation from its centre and diameter, halving the diameter.
+DESCRIPTION: The student is given a centre with fractional coordinates and an even integer diameter and enters the circle's equation in centre-radius form. One part, one algebraic box `ans1` taking an equation.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `xx` and `yy` are quotients of two integers from 1 to 10; `rr` is an integer from 1 to 5 and the diameter `dd` = 2 `rr`.
+ANSWER TESTS: Right answer `ta1` = (x - xx)^2 + (y - yy)^2 = rr^2 with the square evaluated; checked by EqualComAss.
+FEEDBACK: No answer-specific feedback. The worked solution halves the diameter, then substitutes into the formula. Penalty 0.1.
+KEYWORDS: equation of a circle, diameter and radius, centre-radius form, rational centre, coordinate geometry, introductory university mathematics
 
-KEYWORDS: equation of a circle in centre-radius form; radius as half the diameter; squaring a rational number; algebraic equivalence of equations, circle equation, centre radius form, diameter to radius, rational centre, STACK, introductory mathematics, week 06, completing the circle equation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

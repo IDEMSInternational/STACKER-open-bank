@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate a fraction whose numerator is the derivative of its denominator (a linear function of x), by recognising the substitution u = the linear expression.
-Kind of task: calculate
-What the course has taught: integration by substitution; differentiating linear functions; logarithmic integrals of the form 1/u; indefinite integrals and the constant of integration
-Source: Calculus-Refresher/CR_Int_14/CR-Int-14-substitution-5-c.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: find the indefinite integral of the given fraction with respect to x, adding the constant c
-RANDOMIZATION (negotiable): - rdm1: integer 2..8
-- rdm2: integer 3..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(p,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate a/(ax + b), a fraction whose numerator is the derivative of its linear denominator.
+DESCRIPTION: The student finds the integral of a/(ax + b) with respect to x and enters an antiderivative plus a constant in one algebraic box `ans1`; floats and the word int are forbidden.
+STRUCTURE: One part: one input `ans1`, one single-node PRT `Result`.
+RANDOMIZATION: a (`rdm1`) is an integer 2..8; b (`rdm2`) an integer 3..10.
+ANSWER TESTS: The Int answer test compares `ans1` with `ta1` = int(p,v)+c with respect to x: log(ax + b) plus any constant earns full marks.
+FEEDBACK: No authored feedback beyond the Int test's own messages. Penalty 0.1. The worked solution substitutes u = ax + b, reduces to the integral of 1/u and substitutes back.
+KEYWORDS: integration by substitution, logarithmic integral, f'(x)/f(x), linear denominator, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: integration by substitution; differentiating linear functions; logarithmic integrals of the form 1/u; indefinite integrals and the constant of integration, integration by substitution; indefinite integral; logarithm integral; fraction with derivative of denominator; linear substitution; constant of integration; calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

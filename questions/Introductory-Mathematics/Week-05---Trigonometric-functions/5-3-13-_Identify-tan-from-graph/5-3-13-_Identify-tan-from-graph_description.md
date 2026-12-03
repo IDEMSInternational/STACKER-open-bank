@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Recognise the equation of a tangent graph from its period and the position of its vertical asymptotes, then express it as a horizontally shifted tangent function.
-Kind of task: interpret
-What the course has taught: Tangent function and its period; vertical asymptotes of tan x; horizontal translation of trigonometric graphs; equivalent algebraic forms of expressions.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-3-13-(Identify-tan-from-graph).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation y in terms of tan, typed as an algebraic expression; equivalent forms are accepted.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer tan(x - 30)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Recognise a horizontally shifted tangent graph from its period and asymptotes and write its equation.
+DESCRIPTION: A picture shows a tangent graph in degrees; the student types its equation y = ... in terms of tangent in one algebraic box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: The answer `ta1` is tan(x − 30), checked by algebraic equivalence.
+FEEDBACK: No specific mistakes are recognised; a wrong answer scores 0. Penalty 0.1. The worked solution compares the asymptotes with those of tan x and finds a 30° shift to the right.
+KEYWORDS: graphs of trigonometric functions, tangent graph, vertical asymptotes, period, phase shift, horizontal translation, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: Tangent function and its period; vertical asymptotes of tan x; horizontal translation of trigonometric graphs; equivalent algebraic forms of expressions., tangent graph, identify tan function, period 180 degrees, vertical asymptotes, horizontal translation, phase shift, trigonometry graph equation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

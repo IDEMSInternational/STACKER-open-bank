@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Turn two word statements about total cable lengths into two linear equations in two unknowns, one for each buyer.
-Kind of task: construct an example
-What the course has taught: forming linear equations from word problems; coefficients as counts; simultaneous equations in two unknowns; equivalence of equations (rearranged forms)
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-0-4-(Encoding-info-in-simultaneous-equations-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) write the equation for Alice's purchase: short cables times x plus long cables times y equals her total length.
-(2) write the equation for Bob's purchase in the same way, using his counts and his total length.
-RANDOMIZATION (negotiable): - ww1: integer 1..5
-- ww2: integer 1..5
-- ss1: integer 1..5
-- ss2: integer 1..5
-- tt1: integer 30..39
-- tt2: integer 20..29
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer ww1*x+ss1*y = tt1
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ww2*x+ss2*y=tt2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Translate a word problem about cable lengths into two linear equations in two unknowns.
+DESCRIPTION: Two buyers take given numbers of short and long cables with given total lengths; the student writes one equation per buyer in two algebraic boxes (`ans1`, `ans2`); nothing is solved.
+STRUCTURE: Two parts with their own trees (`prt1`, `prt2`); the equations may be entered in either order.
+RANDOMIZATION: `ww1`, `ww2`, `ss1`, `ss2` are integers from 1 to 5, `tt1` from 30 to 39, `tt2` from 20 to 29.
+ANSWER TESTS: Each box gets 1 if it matches `ta1` or `ta2` up to renaming of variables (substitution equivalence).
+FEEDBACK: Right or wrong only. The worked solution names x for the short cable and y for the long cable and states both equations. Penalty 0.1.
+KEYWORDS: simultaneous equations, forming equations, word problem, cable lengths, linear equations, two unknowns, introductory algebra
 
-KEYWORDS: forming linear equations from word problems; coefficients as counts; simultaneous equations in two unknowns; equivalence of equations (rearranged forms), simultaneous equations, encoding information, word problem, linear equations, cable lengths, short and long cable, two unknowns, translate words into equations
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

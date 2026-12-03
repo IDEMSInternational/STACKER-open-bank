@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Recognise that a constant rate of change, read as the gradient of a distance-time line, gives the speed of a moving object.
-Kind of task: calculate
-What the course has taught: gradient of a straight line; rate of change; speed as rate of change of distance with respect to time; reading values from a table
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-0-2-(Constant-rate-of-change).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) the gradient of the straight line through the table's points, from two rows of distance and time.
-(2) the speed of the jogger, interpreted as the gradient found in part 1, in metres per second.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer 30
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer 30
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Read a constant rate of change from a distance-time table as the gradient of a line and interpret it as speed.
+DESCRIPTION: A table gives distance every 30 seconds over two minutes, from 0 to 360 metres in equal steps of 90. Two algebraic boxes: `ans1` for the gradient m of the line, `ans2` for the speed in metres per second. One part with two boxes.
+STRUCTURE: Both inputs are marked by one PRT `prt1`: node 0 checks `ans1` (0.5), then node 1 checks `ans2` (adds 0.5) whatever node 0 found.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: Both boxes are compared with `ta` = 30 by algebraic equivalence.
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution computes m as (180-90)/30 and says the speed equals the gradient.
+KEYWORDS: gradient, rate of change, constant rate of change, speed, distance-time graph, reading a table, straight line, calculus concepts, introductory university mathematics
 
-KEYWORDS: gradient of a straight line; rate of change; speed as rate of change of distance with respect to time; reading values from a table, gradient, constant rate of change, speed, distance-time graph, jogger, linear table, metres per second
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

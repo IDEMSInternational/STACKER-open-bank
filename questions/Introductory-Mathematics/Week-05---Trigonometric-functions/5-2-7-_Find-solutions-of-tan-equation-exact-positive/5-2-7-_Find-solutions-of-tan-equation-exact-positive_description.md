@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Solve a tangent equation with a shifted angle, finding every solution in the open range 0 to 360 degrees, and give them as an exact list.
-Kind of task: calculate
-What the course has taught: tangent function and its period of 180 degrees; reference (first-quadrant) angles from exact values of tan; sign of tan by quadrant; shifting the angle inside the function; solving for x and listing solutions in a given interval.
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-2-7-(Find-solutions-of-tan-equation-exact-positive).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give all solutions for x in the form of a list, using the shifted angle so the solutions lie in 0 to 360 degrees.
-RANDOMIZATION (negotiable): - aa: integer 1..20
-- ang: one of 0, 1/sqrt(3), 1, sqrt(3)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer [x=soln1+aa,x=soln2+aa]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve tan(x − c) = k for a standard exact value k, finding both solutions between 0° and 360°.
+DESCRIPTION: The student is shown an equation tan(x − c) = k with c a whole number of degrees and k an exact value, and types all solutions in (0°, 360°) as a list such as [x=40, x=220] in one box.
+STRUCTURE: One part, one box `ans1`, one tree `prt1`.
+RANDOMIZATION: The shift `aa` is an integer from 1 to 20; `ang` is drawn from 0, 1/√3, 1 and √3 (reference angles 0, 30, 45 and 60 degrees).
+ANSWER TESTS: The answer `ta1` is [x = soln1 + aa, x = soln2 + aa] with `soln2` = 180 + `soln1`; both lists are turned into sets and compared by algebraic equivalence, so order does not matter.
+FEEDBACK: No specific mistakes are recognised; a wrong list, including the unshifted solutions, scores 0. Penalty 0.1. The worked solution solves for x − c and then adds the shift.
+KEYWORDS: trigonometric equations, solving tan x = k, tangent, period 180 degrees, exact values, shifted angle, quadrants, 0 to 360 degrees, trigonometry, introductory mathematics, secondary school
 
-KEYWORDS: tangent function and its period of 180 degrees; reference (first-quadrant) angles from exact values of tan; sign of tan by quadrant; shifting the angle inside the function; solving for x and listing solutions in a given interval., tangent equation, tan solutions, solve tan in range, 0 to 360 degrees, exact values, first and third quadrants, trigonometry, shifted angle, STACK trigonometry
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

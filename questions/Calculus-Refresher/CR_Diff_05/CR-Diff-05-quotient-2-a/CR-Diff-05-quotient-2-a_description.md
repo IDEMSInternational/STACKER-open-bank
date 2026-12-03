@@ -1,11 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Calculus-Refresher/CR_Diff_05/CR-Diff-05-quotient-2-a.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - rdm: integer 1..4
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer factor(diff(p,v))
-FEEDBACK (negotiable): mistake `diff(pp1,v)/diff(pp2,v)`, scores 0; mistake `(diff(pp1,v)*pp2-pp1*diff(pp2,v))/(pp1^2)`, scores 0; mistake `(diff(pp1,v)*pp2-pp1*diff(pp2,v))/(pp2)`, scores 0; mistake `(diff(pp1,v)*pp2+pp1*diff(pp2,v))/(pp2^2)`, scores 0
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate a sine divided by a linear term with the quotient rule.
+DESCRIPTION: The student finds the derivative of sin(kx)/(kx) with respect to x. One part, one algebraic box `ans1` for the derivative.
+STRUCTURE: A single part marked by the tree `Result`.
+RANDOMIZATION: `rdm` is drawn from the integers 1 to 4 and is the k in both numerator and denominator.
+ANSWER TESTS: The right answer is (kx cos(kx) - sin(kx))/(k x^2) in any form; the Diff test with respect to `v` accepts any equivalent expression.
+FEEDBACK: Four quotient-rule slips score 0 with the rule restated: dividing the derivatives, dividing by the numerator squared, dividing by the denominator only once, and a plus in the numerator. A worked solution applies the rule, stopping at the unsimplified quotient.
+KEYWORDS: quotient rule, differentiation, derivative of sine, trigonometric functions, sinc function, calculus refresher, first-year university calculus
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

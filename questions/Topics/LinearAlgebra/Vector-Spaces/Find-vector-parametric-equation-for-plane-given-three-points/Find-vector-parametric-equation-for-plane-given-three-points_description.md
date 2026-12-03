@@ -1,13 +1,9 @@
-GOAL (non-negotiable): Find a vector parametric equation of the plane through three given points, by taking one point as the base and two difference vectors as direction vectors.
-Kind of task: calculate
-What the course has taught: position vectors; direction vectors; vector parametric equation of a plane; cross product; linear combinations; points lying on a plane
-Source: Topics/LinearAlgebra/Vector-Spaces/Find-vector-parametric-equation-for-plane-given-three-points.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Enter a vector parametric equation r = r0 + t d1 + s d2 for the plane through the three given points.
-RANDOMIZATION (negotiable): - p1: transpose(rand_selection([-4,-3,-2,-1,0,1,2,3,4],3))
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: has the property: check_form; right answer un_vec_convert(p1) + t*un_vec_convert(p2 - p1) + s*un_vec_convert(p3 - p1)
-FEEDBACK (negotiable): Marking: penalty 0.1
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student practises writing a vector parametric equation of the plane through three given points.
+DESCRIPTION: The student sees three points in R3 and enters r = r0 + t d1 + s d2 in an algebraic input `ans1`, using c(...) for vectors and any two parameter names.
+STRUCTURE: One part, one PRT `prt1` with four nodes: form, fixed point on the plane, first direction in the plane, second direction in the plane.
+RANDOMIZATION: The first point has three distinct coordinates from -4 to 4; the other two are scaled cross products of it with (1,0,0) and (0,1,1), which keeps the three points non-collinear.
+ANSWER TESTS: Using the vectorgeometry contrib library: the answer must be a linear combination with exactly two direction vectors; the constant vector must lie on the plane and each direction vector must lie in the plane's direction space.
+FEEDBACK: Each node reports what it found (how the answer was read, whether the point and each direction lie in the plane). Penalty 0.1, but none for an answer in the wrong form. No worked solution.
+KEYWORDS: vector parametric equation, plane through three points, direction vectors, position vector, vector geometry, linear algebra, first-year university
 
-KEYWORDS: position vectors; direction vectors; vector parametric equation of a plane; cross product; linear combinations; points lying on a plane, vector parametric equation, plane, three points, direction vectors, cross product, linear algebra, vector spaces, r = a + t d + s e
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Evaluate the discriminant of a quadratic equation with given coefficients, then use its sign to decide how many real roots the equation has.
-Kind of task: calculate
-What the course has taught: discriminant b^2-4ac; sign of the discriminant; number of real roots of a quadratic; quadratic equations and their graphs
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/1-0-7-(Discriminant-Negative).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Compute the value of the discriminant for the given quadratic, entered as a single number.
-(2) Choose how many real roots the equation has, from three options: no real roots, a repeated root, or two distinct real roots.
-RANDOMIZATION (negotiable): - bb: integer 0..9
-- aa: integer 0..9
-- cc: integer 5..14
-- Cases: the discriminant is negative, so the quadratic has no real roots (the graph does not meet the x-axis)
-ANSWER TESTS (negotiable): Part 1: numerical answer box; counts as right: any equivalent form; right answer disc
-Part 2: checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: The student computes the discriminant of a quadratic and decides from its sign how many real roots it has (intended: a negative discriminant, no real roots).
+DESCRIPTION: The student sees `aa` x^2 + `bb` x + `cc` = 0. Box `ans1` (numerical, products and powers forbidden) takes the discriminant; checkbox `ans2` offers no real roots, a repeated root, two distinct real roots. Two parts.
+STRUCTURE: Two parts with separate trees `prt1` and `prt2`, marked independently.
+RANDOMIZATION: `aa` and `bb` are integers 0 to 9, `cc` an integer 5 to 14; `disc` = `bb`^2 - 4 `aa` `cc`. Unused variables `a`, `b`, `c` are also drawn (2 to 6 and signed 1 to 8). Nothing forces the discriminant to be negative or `aa` to be nonzero.
+ANSWER TESTS: `prt1`: `ans1` equal to `disc` by algebraic equivalence. `prt2`: ticked list equal to `cor2`. Each 1 mark, penalty 0.1.
+FEEDBACK: No specific mistakes; `prt2` is quiet. The worked solution is meant to substitute into b^2 - 4ac, but it uses the unrelated `a`, `b`, `c`.
+KEYWORDS: discriminant, quadratic equation, no real roots, negative discriminant, number of roots, b^2 - 4ac, quadratic functions, introductory university mathematics
 
-KEYWORDS: discriminant b^2-4ac; sign of the discriminant; number of real roots of a quadratic; quadratic equations and their graphs, discriminant; quadratic equation; number of roots; no real roots; negative discriminant; b squared minus 4ac; quadratic functions; week 01
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

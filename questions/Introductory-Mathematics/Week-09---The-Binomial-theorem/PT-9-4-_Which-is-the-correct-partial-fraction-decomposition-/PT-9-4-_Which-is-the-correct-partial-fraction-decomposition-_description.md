@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Pick out which listed templates match the right structure for splitting a rational expression that has one plain linear factor and one squared linear factor, without solving for any constants.
-Kind of task: classify
-What the course has taught: partial fractions; repeated linear factors; simple linear factors; form of the decomposition (no solving for constants); rational functions; degree of numerator versus denominator
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/PT-9-4-(Which-is-the-correct-partial-fraction-decomposition-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Tick every option whose structure matches the decomposition of the given rational function; the constants are not asked for.
-RANDOMIZATION (negotiable): - b: integer 1..5, not 0, a
-- c: rand_selection(delete(0,makelist(i,i,-7,7)),4)
-- reordering: random_permutation([1,2,3,4])
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Choose the correct form of the partial fraction decomposition of a rational function whose denominator has one simple and one repeated linear factor.
+DESCRIPTION: A checkbox question. The student sees a proper rational function with denominator (x-a)(x-b)^2 and four lettered candidate forms with unknown constants A, B, C (one uses Cx+D), and ticks the correct one(s) in `ans1`. The constants are not asked for. One part.
+STRUCTURE: One part; `prt1` with three nodes.
+RANDOMIZATION: `a` is an integer from 1 to 5; `b` from 1 to 5 but not `a`; `c` is four distinct non-zero integers from -7 to 7, the first two forming the numerator of `pfrac1`; `reordering` shuffles the four options.
+ANSWER TESTS: Exactly one option is true: A/(x-a) + B/(x-b) + C/(x-b)^2. Node 0 compares the set of ticked options with the set of correct ones; equal gives 1. Otherwise node 1 checks whether the ticks are a subset of the correct ones (adds 0.5), then node 2 counts wrongly ticked options.
+FEEDBACK: Ticking a wrong option shows which options were wrongly selected, score 0, penalty 0.1. A proper subset of the correct options would get 0.5 and a list of the missed ones. The worked solution gives the single term for the simple factor and the two terms for the repeated factor.
+KEYWORDS: partial fractions, partial fraction decomposition, repeated linear factor, simple linear factor, rational functions, multiple choice, checkbox, algebra, introductory university mathematics
 
-KEYWORDS: partial fractions; repeated linear factors; simple linear factors; form of the decomposition (no solving for constants); rational functions; degree of numerator versus denominator, partial fractions, splitting rational expressions, repeated linear factor, simple linear factor, decomposition template, rational function, checkbox, multiple choice, algebra
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,18 +1,9 @@
-GOAL (non-negotiable): Find the x-intercepts of a quadratic given in expanded form, then decide from the sign of its leading coefficient whether its graph opens upwards or downwards.
-Kind of task: calculate
-What the course has taught: expanding a product of linear factors; solving a quadratic equation by factorising; x-intercepts as roots; concavity from the sign of the x² coefficient
-Source: Introductory-Mathematics/Week-01---Quadratic-functions-and-their-graphs/PT-1-8-(Find-x-intercepts-concave-upwards).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) List the x-coordinates where the expanded quadratic crosses the x-axis, entered as a comma-separated list, or "none" if there are none.
-(2) Choose whether the parabola is concave upwards or concave downwards, from a dropdown.
-RANDOMIZATION (negotiable): - aa: integer 1..10
-- bb: integer 1..10
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer solve(quad)
-Part 2: dropdown answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the x-intercepts of a quadratic given in expanded form, and say whether its graph is concave up or down.
+DESCRIPTION: The student is given y = x^2 + ... (the expansion of (x+aa)(x-bb)) and enters (1) the x-intercepts as a list of equations, or `none` (`ans1`), and (2) concave upwards or downwards from a dropdown (`ans2`).
+STRUCTURE: Two independent parts, each with its own PRT (`prt1`, `prt2`).
+RANDOMIZATION: `aa` and `bb` are integers in 1..10, so the roots are -aa and bb (always distinct). The leading coefficient is always 1, so the second answer is always concave upwards.
+ANSWER TESTS: `prt1` compares setify of `ans1` with setify of `ta1` = solve(quad), so the order is free; `prt2` checks the dropdown choice `a` (concave upwards).
+FEEDBACK: No targeted feedback. The worked solution factorises, gives the roots, and links the positive x^2 coefficient to concave upwards.
+KEYWORDS: x-intercepts, roots of a quadratic, factorising, concave up, concave down, leading coefficient, parabola, quadratic functions, introductory university mathematics
 
-KEYWORDS: expanding a product of linear factors; solving a quadratic equation by factorising; x-intercepts as roots; concavity from the sign of the x² coefficient, x-intercepts, roots of quadratic, zeros, concave upwards, concave downwards, parabola opens up, leading coefficient, expanded quadratic, factorised form, Week 01 quadratic functions
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

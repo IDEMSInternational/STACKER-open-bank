@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise which of four given sequences could be arithmetic by checking whether successive differences stay constant, including sequences whose terms involve logarithms, fractions, powers of -1 or a constant Pi offset.
-Kind of task: classify
-What the course has taught: arithmetic sequences; common difference; successive differences of terms; laws of logarithms; simplifying fractions and powers of -1
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-5-(Which-are-arith-seqs-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: tick every sequence from the list that could be arithmetic (checkbox, several may be correct)
-RANDOMIZATION (negotiable): - wrongopts: rand_selection([1,2,3,4],2)
-- unlab: random_permutation(mcq)
-- Cases: two of the four sequences have constant differences and two do not, so the balanced case is two correct and two incorrect choices
-ANSWER TESTS (negotiable): checkbox answer box; counts as right: the right option
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Decide which of several listed sequences could be arithmetic by checking whether successive differences are constant.
+DESCRIPTION: Four sequences, each shown by its first four terms, labelled (a) to (d); the student ticks every one that could be arithmetic in a checkbox input. The sequences involve π plus multiples of an integer, logarithms, fractions, and integers or powers of −1.
+STRUCTURE: One checkbox part: box `ans1`, tree `prt1`.
+RANDOMIZATION: Each of four families (π, logarithm, fraction, sign) has an arithmetic version and a non-arithmetic version; two families chosen at random show the non-arithmetic version, and the order is shuffled. Constants inside each family are drawn from small integer ranges.
+ANSWER TESTS: `prt1` compares the set of ticked options with the set of correct ones (`corr1`); exactly the two arithmetic sequences must be ticked for full marks, anything else scores 0.
+FEEDBACK: No feedback per option. The worked solution explains comparing successive differences and warns that the logarithm sequence needs the log laws, e.g. ln(p·q^i) = ln p + i·ln q.
+KEYWORDS: arithmetic sequence, common difference, successive differences, identifying arithmetic progressions, logarithm laws, checkbox, multiple response, arithmetic and geometric sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; common difference; successive differences of terms; laws of logarithms; simplifying fractions and powers of -1, arithmetic sequence, common difference, which sequences are arithmetic, checkbox, logarithm sequence, identify arithmetic progression, multiple select
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

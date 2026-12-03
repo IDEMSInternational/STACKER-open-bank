@@ -1,24 +1,9 @@
-GOAL (non-negotiable): Evaluate sine and cosine of standard angles (multiples of 30 degrees) on a calculator in degree mode.
-Kind of task: calculate
-What the course has taught: sine and cosine as functions of an angle; degree measure; using a scientific calculator in degree mode; exact values at 30, 60, 90 degrees and their multiples
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/PT-5-1-(Sine-using-calculator).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) evaluate the sine of a multiple of 30 degrees, entered as a numeric value
-(2) evaluate the sine of a second multiple of 30 degrees, entered as a numeric value
-(3) evaluate the cosine of a multiple of 30 degrees, entered as a numeric value
-(4) evaluate the cosine of another multiple of 30 degrees, entered as a numeric value
-RANDOMIZATION (negotiable): - a1: 30*(1+rand(5))
-- a2: 30*(1+rand(5))
-- a3: 30*(1+rand(5))
-- a4: 30*(1+rand(5))
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer sin(a1*pi/180)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer sin(a2*pi/180)
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer cos(a3*pi/180)
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer cos(a4*pi/180)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Evaluate sine and cosine of multiples of 30 degrees.
+DESCRIPTION: Four items: two sines and two cosines of angles in degrees, each typed into its own algebraic box; floats are refused.
+STRUCTURE: Four independent parts, one box and one tree each.
+RANDOMIZATION: Each of the four angles is drawn independently from 30, 60, 90, 120, 150 degrees.
+ANSWER TESTS: `ans1` to `ans4` against the exact sine or cosine values by algebraic equivalence; full marks or nothing per part.
+FEEDBACK: No specific feedback. The worked solution only says to use a calculator.
+KEYWORDS: sine, cosine, exact values, special angles, degrees, calculator, introductory mathematics
 
-KEYWORDS: sine and cosine as functions of an angle; degree measure; using a scientific calculator in degree mode; exact values at 30, 60, 90 degrees and their multiples, sine, cosine, trigonometry, calculator, degrees, standard angles, evaluate trig function, week 5
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

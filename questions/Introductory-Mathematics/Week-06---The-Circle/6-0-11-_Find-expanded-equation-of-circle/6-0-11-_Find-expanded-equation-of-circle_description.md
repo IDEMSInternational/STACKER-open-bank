@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Expand the equation of a circle from its centre and radius into the form x² + y² + Dx + Ey + F = 0.
-Kind of task: calculate
-What the course has taught: equation of a circle; completing the square and expanding brackets; rearranging to zero on one side
-Source: Introductory-Mathematics/Week-06---The-Circle/6-0-11-(Find-expanded-equation-of-circle).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the equation of the circle in expanded form, with zero on the right-hand side.
-RANDOMIZATION (negotiable): - xx: integer 1..10
-- yy: integer 1..10
-- rr: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(eqn)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the equation of a circle from its centre and radius and expand it into the form x^2 + y^2 + Dx + Ey + F = 0.
+DESCRIPTION: The student is given an integer centre (a, b) and integer radius r and must enter the circle's equation in expanded form. One part, one algebraic box `ans1` taking an equation.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `xx`, `yy` and `rr` are each integers from 1 to 10, with no condition.
+ANSWER TESTS: Right answer `ta1` = the expansion of (x - a)^2 + (y - b)^2 - r^2 = 0, with the constant terms combined into one number. The single node uses EqualComAss, so the equation must match term by term up to order, with zero on the right.
+FEEDBACK: No answer-specific feedback. The worked solution recalls (x - a)^2 + (y - b)^2 = r^2, substitutes, then expands and moves everything to the left. Penalty 0.1.
+KEYWORDS: equation of a circle, expanded form, general form of a circle, centre and radius, expanding brackets, coordinate geometry, introductory university mathematics, A-level
 
-KEYWORDS: equation of a circle; completing the square and expanding brackets; rearranging to zero on one side, circle equation, expanded form, centre and radius, expand brackets, circle x squared plus y squared, STACK introductory mathematics, week 6
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

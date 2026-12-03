@@ -1,17 +1,9 @@
-GOAL (non-negotiable): Find the coefficient of a given power of x in the expansion of a binomial (a + bx) raised to a whole-number power, using the general term formula.
-Kind of task: calculate
-What the course has taught: binomial theorem; general (r+1)th term; binomial coefficients nCr; powers and index laws; coefficient of a term in a polynomial expansion
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/PT-9-9-(General-term-of-binomial-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the coefficient of x^r in the expansion of (a+bx)^n as a single expression, with the binomial coefficient, powers of a and b.
-RANDOMIZATION (negotiable): - aa: integer 1..5
-- bb: integer 1..5
-- nn: integer 2..13
-- rr: integer 1..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer binomial(nn, rr)*aa^(nn-rr)*bb^rr
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the coefficient of a given power of x in (a + bx)^n using the general term of the binomial expansion.
+DESCRIPTION: The student sees a binomial (aa + bb x) raised to the power nn and is asked for the coefficient of x^rr, entered as a number in one algebraic box `ans1`. One part.
+STRUCTURE: One part, PRT `prt1` with one node.
+RANDOMIZATION: `aa` and `bb` are integers from 1 to 5, `nn` from 2 to 13, `rr` from 1 to 6; nothing keeps `rr` at most `nn`.
+ANSWER TESTS: `ans1` algebraically equivalent to `ta1` = binomial(nn, rr) times aa^(nn-rr) times bb^rr.
+FEEDBACK: No particular mistake is recognised; penalty 0.1. The worked solution states the (r+1)th term formula, applies it and gives the value.
+KEYWORDS: binomial theorem, binomial expansion, general term, coefficient of x^r, binomial coefficients, nCr, introductory university mathematics
 
-KEYWORDS: binomial theorem; general (r+1)th term; binomial coefficients nCr; powers and index laws; coefficient of a term in a polynomial expansion, binomial expansion, general term, coefficient of x, binomial theorem, nCr, Pascal, (a+bx)^n, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

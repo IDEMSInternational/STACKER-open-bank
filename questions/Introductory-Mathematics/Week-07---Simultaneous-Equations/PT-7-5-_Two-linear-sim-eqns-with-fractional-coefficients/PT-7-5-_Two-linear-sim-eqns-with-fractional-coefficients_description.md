@@ -1,22 +1,9 @@
-GOAL (non-negotiable): Solve a pair of linear simultaneous equations whose coefficients are fractions, and give the solution as a list of x and y values.
-Kind of task: calculate
-What the course has taught: Linear simultaneous equations in two unknowns; eliminating a variable by substitution or elimination; handling fractional coefficients; writing a solution as x=..., y=...
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/PT-7-5-(Two-linear-sim-eqns-with-fractional-coefficients).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Solve both equations for x and y together and enter the pair as a list such as [x=..., y=...].
-RANDOMIZATION (negotiable): - a1: integer 1..10
-- a2: integer 1..10
-- a3: integer 1..10
-- b1: integer 1..10
-- b2: integer 1..10
-- b3: integer 1..10
-- c1: integer 1..5
-- c2: integer 1..5
-- c3: integer 1..5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer solve([eqn1,eqn2],[x,y])[1]
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Solve two linear simultaneous equations whose coefficients are fractions.
+DESCRIPTION: The student sees (a1/c1) x + (a2/c2) y = a3 and (b1/c3) x - (b2/c3) y = b3 and enters the solution as [x=..., y=...] in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1` with a single node.
+RANDOMIZATION: `a1` to `b3` are integers from 1 to 10, the denominators `c1` to `c3` from 1 to 5. The determinant is never zero, so there is always one solution. Some draws give whole-number coefficients.
+ANSWER TESTS: The set of equations from `ans1` against the set from `ta1`, algebraic equivalence; any order, decimals forbidden, must be a list.
+FEEDBACK: No mistakes are recognised. The worked solution describes substitution in general and states the answer.
+KEYWORDS: simultaneous equations, linear equations in two unknowns, fractional coefficients, substitution, elimination, introductory algebra, Introductory Mathematics week 7
 
-KEYWORDS: Linear simultaneous equations in two unknowns; eliminating a variable by substitution or elimination; handling fractional coefficients; writing a solution as x=..., y=..., simultaneous equations, two unknowns, linear, fractional coefficients, substitution, elimination, solve for x and y, algebraic answer, introductory algebra, week 7
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

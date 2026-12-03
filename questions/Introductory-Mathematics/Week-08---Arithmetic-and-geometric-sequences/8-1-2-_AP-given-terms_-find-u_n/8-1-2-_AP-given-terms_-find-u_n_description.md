@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Given the first three terms of an arithmetic sequence, find a formula for its general term u_n.
-Kind of task: calculate
-What the course has taught: arithmetic sequences; common difference; first term; general term formula u_n = a + (n-1)d
-Source: Introductory-Mathematics/Week-08---Arithmetic-and-geometric-sequences/8-1-2-(AP-given-terms,-find-u_n).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter a formula for the nth term u_n in terms of n, using the first term and the common difference.
-RANDOMIZATION (negotiable): - a: integer -5..5, not 0
-- r: integer -5..5, not 0, 1, -1, a, -a
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer a+(n-1)*r
-FEEDBACK (negotiable): mistake `a*r^n`, scores 0, hint: Hint: that form is geometric, with a constant ratio. Here the terms rise by a constant difference, so use a + (n-1)r.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the general term of an arithmetic sequence from its first three terms.
+DESCRIPTION: The first three terms are shown and the student types a formula for u_n in n in one algebraic box `ans1`.
+STRUCTURE: One part, one box, one tree `prt1`.
+RANDOMIZATION: First term `a` from -5 to 5 without 0; common difference `r` from -5 to 5 avoiding 0, 1, -1, a and -a.
+ANSWER TESTS: Equivalent to a+(n-1)r; expanded forms are accepted.
+FEEDBACK: Only the geometric form a r^n is recognised, scoring 0 with a note about the first term. The worked solution reads off the first term and the difference.
+KEYWORDS: arithmetic sequence, general term, nth term, common difference, first term, sequences, introductory university mathematics
 
-KEYWORDS: arithmetic sequences; common difference; first term; general term formula u_n = a + (n-1)d, arithmetic sequence; general term; nth term; common difference; first term; find formula; u_n; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

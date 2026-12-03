@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Expand a binomial (a − bx) raised to the power 4 or 5 by applying the binomial theorem, with the coefficients and powers of x all written out.
-Kind of task: calculate
-What the course has taught: binomial theorem; binomial coefficients (Pascal's triangle or nCr); powers of a sum; expanding and collecting like terms; signs when the second term is negative
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-3-4-(Expand-binomial---(2-3x)^4-type).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Expand the binomial (a + bx)^n fully as a polynomial in x, with the power of the bracket being 4 or 5 and the second term negative.
-RANDOMIZATION (negotiable): - nn: one of 4, 5
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer expand(pp)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Expand a binomial with a negative x term, (a-bx)^4 or (a-bx)^5, using the binomial theorem.
+DESCRIPTION: The student sees (a-bx)^n and types the fully expanded polynomial in x into `ans1`.
+STRUCTURE: One part, one input, one tree `prt1`.
+RANDOMIZATION: The pair a, b is one of seven fixed pairs of small integers ([2,5], [3,2], [3,4] and so on); the power `nn` is 4 or 5.
+ANSWER TESTS: Node 0: EqualComAss against `ta`, the expanded polynomial, so any order of terms is accepted but the brackets must be expanded; full marks. Node 1: algebraic equivalence, to recognise an equivalent but unexpanded answer.
+FEEDBACK: Node 1 tells the student their answer is equivalent but not in the required form (0 marks). Penalty 0.1. The worked solution states the binomial theorem, names the values to use, and shows the final expansion.
+KEYWORDS: binomial theorem, binomial expansion, expanding brackets, binomial coefficients, Pascal's triangle, powers of a binomial, introductory university mathematics, first year
 
-KEYWORDS: binomial theorem; binomial coefficients (Pascal's triangle or nCr); powers of a sum; expanding and collecting like terms; signs when the second term is negative, binomial theorem, binomial expansion, expand, binomial coefficients, Pascal's triangle, power of a binomial, negative term, fourth power, fifth power, introductory mathematics, week 9
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

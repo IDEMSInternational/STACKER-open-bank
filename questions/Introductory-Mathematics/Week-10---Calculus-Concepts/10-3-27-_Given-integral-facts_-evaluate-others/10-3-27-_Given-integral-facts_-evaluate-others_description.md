@@ -1,23 +1,9 @@
-GOAL (non-negotiable): Recognise which integrals of f and g can be found from given integral values using linearity and shift rules, and which cannot be determined.
-Kind of task: classify
-What the course has taught: definite integral, linearity of the integral (sum and constant multiple), integral of a constant, substitution by shifting the variable, limits of integration
-Source: Introductory-Mathematics/Week-10---Calculus-Concepts/10-3-27-(Given-integral-facts,-evaluate-others).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Evaluate the integral of f plus n times g over a to b, using the given values A and B.
-(2) Evaluate the integral of g minus m over a to b, using the given value B and the constant integral of m.
-(3) Decide whether the integral of the product f times g can be found from the given facts; enter none if not.
-(4) Evaluate the integral of f(x minus 1) from a+1 to b+1, by noting the shifted integrand covers the same values as f on a to b.
-(5) Decide whether the integral of f(x plus 1) from a+1 to b+1 can be found; it needs values of f beyond the given interval, so enter none.
-RANDOMIZATION (negotiable): - B: integer 5..15, not A
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: any equivalent form; right answer A+n*B
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer B-m*(b-a)
-Part 3: algebraic answer box; counts as right: any equivalent form; right answer none
-Part 4: algebraic answer box; counts as right: any equivalent form; right answer A
-Part 5: algebraic answer box; counts as right: any equivalent form; right answer none
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Use the sum, constant-multiple and constant properties of definite integrals, and a shift of the variable, to evaluate integrals from given values, and recognise when the information is not enough.
+DESCRIPTION: Given the integrals of f and of g over [a, b], the student considers five integrals: (a) f plus n g, (b) g minus a constant m, (c) the product f g, (d) f(x - 1) over the shifted interval, (e) f(x + 1) over the same shifted interval. For each, the student types the value, or the word none if it cannot be found, into an algebraic box `ans1` to `ans5`. Five parts.
+STRUCTURE: Five independent parts, each with its own input and PRT (`prt1` to `prt5`), all using the same given data.
+RANDOMIZATION: `a` from 0 to 3; `b` from `a`+1 to 5; `A` from 5 to 10; `B` from 5 to 15, not equal to `A`; `n` from 2 to 4; `m` from 1 to 5.
+ANSWER TESTS: (a) A + nB; (b) B - m(b - a); (c) none; (d) A, since shifting the integrand and the limits together leaves the integral unchanged; (e) none, since it needs f beyond [a, b]. Each is AlgEquiv against its answer.
+FEEDBACK: Right or wrong per part, no tailored hints. The worked solution goes through each part naming the property used, and explains the shift argument for (d) and why (e) cannot be found. Penalty 0.1.
+KEYWORDS: properties of definite integrals, linearity, integral of a sum, constant multiple rule, integral of a constant, substitution by shifting, insufficient information, calculus, introductory university mathematics
 
-KEYWORDS: definite integral, linearity of the integral (sum and constant multiple), integral of a constant, substitution by shifting the variable, limits of integration, definite integral, linearity, constant multiple, sum of integrals, shifted integrand, integral of product, which can be evaluated, given integral facts
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

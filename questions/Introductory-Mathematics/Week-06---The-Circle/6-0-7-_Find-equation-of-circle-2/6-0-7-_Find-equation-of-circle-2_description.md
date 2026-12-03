@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Write the equation of a circle in centre-radius form, given its centre and radius as whole numbers.
-Kind of task: recall
-What the course has taught: equation of a circle; centre-radius form; squaring the radius; reading the centre and radius from a description
-Source: Introductory-Mathematics/Week-06---The-Circle/6-0-7-(Find-equation-of-circle-2).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter the circle's equation with the centre's coordinates substituted into the bracketed terms and the squared radius on the right.
-RANDOMIZATION (negotiable): - xx: integer 1..10
-- yy: integer 1..10
-- rr: integer 1..10
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer (x - xx)^2 + (y - yy)^2 = rr^2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Write the centre-radius equation of a circle from a given integer centre and radius.
+DESCRIPTION: The student is given an integer centre and radius and enters the circle's equation in centre-radius form. One part, one algebraic box `ans1` taking an equation.
+STRUCTURE: A single part with one input and one PRT `prt1`.
+RANDOMIZATION: `xx`, `yy` and `rr` are integers from 1 to 10.
+ANSWER TESTS: Right answer `ta1` = (x - xx)^2 + (y - yy)^2 = rr^2 with the square evaluated; checked by EqualComAss, so the form must match up to order.
+FEEDBACK: No answer-specific feedback. The worked solution recalls the formula and substitutes. Penalty 0.1.
+KEYWORDS: equation of a circle, centre-radius form, standard form of a circle, centre and radius, coordinate geometry, introductory university mathematics, secondary school
 
-KEYWORDS: equation of a circle; centre-radius form; squaring the radius; reading the centre and radius from a description, equation of circle; centre radius form; circle centre and radius; find equation of circle; introductory mathematics; week 06 circle
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

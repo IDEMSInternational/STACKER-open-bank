@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Integrate the square of tan(kt) by rewriting tan² as sec² minus 1, then applying the standard integral of sec².
-Kind of task: calculate
-What the course has taught: indefinite integration; trigonometric identities (tan²x = sec²x − 1); derivative of tan; chain rule for tan(kt); the constant of integration
-Source: Calculus-Refresher/CR_Int_16/CR-Int-16-trigonometric-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of (tan(kt))² with respect to t, typed as an algebraic expression plus a constant c.
-RANDOMIZATION (negotiable): - rdm: integer 2..6
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer int(q,v)+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate tan^2(kt) by rewriting it as sec^2(kt) - 1.
+DESCRIPTION: The student sees the integral of tan^2(kt) with respect to t, with a hint to use an identity and that the derivative of tan is sec^2, and enters its antiderivative with the constant c. One part with one algebraic box, `ans1`.
+STRUCTURE: A single part marked by one PRT, `Result`, with one node.
+RANDOMIZATION: `rdm` 2 to 6, the multiple k.
+ANSWER TESTS: `Result` uses the Int test in `v` against int(q,v)+c, that is tan(kt)/k - t + c: any correct antiderivative with a constant; one without the constant scores 0. Score 1 or 0, penalty 0.1.
+FEEDBACK: No feedback for specific mistakes. The worked solution quotes tan^2(A) = sec^2(A) - 1, splits the integral in two and gives the result.
+KEYWORDS: integration using trigonometric identities, tangent squared, secant squared, Pythagorean identity, indefinite integral, constant of integration, calculus refresher, first-year university calculus
 
-KEYWORDS: indefinite integration; trigonometric identities (tan²x = sec²x − 1); derivative of tan; chain rule for tan(kt); the constant of integration, integration, tan squared, sec squared, trigonometric identity, indefinite integral, tangent, secant, constant of integration, calculus refresher
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

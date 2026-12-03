@@ -1,11 +1,9 @@
-GOAL (non-negotiable): (none)
-Source: Topics/Calculus/Derivatives/Diff_Product_2.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part
-RANDOMIZATION (negotiable): - n1: integer 1..9
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer dfp
-FEEDBACK (negotiable): mistake `dfp1`, scores 0; mistake `diff(pp1,v)*pp1+pp2*diff(pp2,v)`, scores 0
-Marking: penalty 0
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate sin x / (n1 + cos x) using the product rule.
+DESCRIPTION: The student finds dy/dx for y = sin(x)/(n1 + cos(x)) and enters it in one algebraic box `ans1` (diff forbidden). One part.
+STRUCTURE: One part, one PRT `Result` with three nodes.
+RANDOMIZATION: `n1` from 1 to 9.
+ANSWER TESTS: The Diff test against `correctanswer`; right scores 1.
+FEEDBACK: Two recognised mistakes, each 0 with a message: answering cos(x), the derivative of the numerator alone, and the f f' + g g' slip. Penalty 0. Worked solution: f = sin x, g = 1/(cos x + n1), the product rule.
+KEYWORDS: product rule, quotient rule, differentiation, trigonometric functions, calculus, upper secondary, first-year university
+
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

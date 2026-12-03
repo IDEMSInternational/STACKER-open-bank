@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Rationalise the denominator of a fraction whose denominator is a sum involving a square root, by multiplying by its radical conjugate, and simplify the result.
-Kind of task: calculate
-What the course has taught: surds; rationalising the denominator; radical conjugates; difference of two squares; simplifying fractions with square roots; equivalent algebraic forms
-Source: Introductory-Mathematics/Week-04---Exponential-and-logarithmic-functions/4-0-5-(Simplifying-surds-rationalise-denominator).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Simplify 1/(√3 + 1) by rationalising the denominator, entering √2 as sqrt(2); any equivalent form is accepted.
-RANDOMIZATION (negotiable): (none)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer (sqrt(3)-1)/2
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Rationalising a denominator that contains a surd by multiplying by its conjugate.
+DESCRIPTION: The student simplifies 1/(√3 + 1) by rationalising the denominator and types the result into one algebraic box (`ans1`); the expected answer is (√3 - 1)/2.
+STRUCTURE: One part, one PRT (`prt1`).
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = (sqrt(3)-1)/2 by algebraic equivalence. Full marks or none.
+FEEDBACK: No feedback for particular mistakes. The worked solution multiplies by `conj` = √3 - 1 over itself to reach the answer.
+KEYWORDS: rationalising the denominator, surds, radical conjugate, difference of two squares, square roots, simplifying fractions, algebra, introductory university mathematics, pre-calculus
 
-KEYWORDS: surds; rationalising the denominator; radical conjugates; difference of two squares; simplifying fractions with square roots; equivalent algebraic forms, rationalise denominator; rationalizing surds; radical conjugate; surd simplification; sqrt(3); difference of squares; fraction with root in denominator; introductory mathematics
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

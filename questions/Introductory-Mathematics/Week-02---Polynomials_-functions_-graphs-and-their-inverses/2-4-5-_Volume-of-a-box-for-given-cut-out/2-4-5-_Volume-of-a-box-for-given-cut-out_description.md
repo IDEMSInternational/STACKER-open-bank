@@ -1,19 +1,9 @@
-GOAL (non-negotiable): Form the volume of an open-top box from a rectangular sheet with equal corner squares cut out, then evaluate that volume for a given cut size.
-Kind of task: construct an example
-What the course has taught: polynomial expansion; volume of a cuboid; substituting a value into a polynomial; algebraic equivalence of expressions
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/2-4-5-(Volume-of-a-box-for-given-cut-out).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Write the volume of the open box as an equation in x, using the length, depth and height left after the corner cuts.
-(2) Substitute the given cut size into the volume polynomial and give the resulting volume.
-RANDOMIZATION (negotiable): - aa: integer 20..29
-- bb: integer 10..19
-- cc: integer 1..8
-ANSWER TESTS (negotiable): Part 1: algebraic answer box; counts as right: exactly as written, up to order; right answer expand((aa-2*x)*(bb-2*x)*x)
-Part 2: algebraic answer box; counts as right: any equivalent form; right answer ev(ta1,x=cc)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Model the volume of an open-top box made by cutting equal squares from the corners of a rectangular sheet, then evaluate that volume for one cut size.
+DESCRIPTION: The student is given a sheet of `aa` by `bb` centimetres with a square of side x cut from each corner. In the first box (`ans1`, algebraic) they give the volume as an expression in x; in the second (`ans2`, algebraic) they give the volume when the cut is `cc`. Two parts, each with its own feedback.
+STRUCTURE: Two parts in sequence: part 2 substitutes the given cut into the formula from part 1, but each part is marked on its own (`prt1`, `prt2`), so an error in part 1 does not carry into part 2.
+RANDOMIZATION: `aa` is an integer from 20 to 29, `bb` from 10 to 19, `cc` from 1 to 8; no condition links them.
+ANSWER TESTS: Part 1: `prt1` compares with EqualComAss against the expanded cubic `ta1` = expand((aa-2x)(bb-2x)x), so only that expanded polynomial, up to the order of terms, is accepted. Part 2: `prt2` uses algebraic equivalence against the number `ta2`, the cubic evaluated at x = `cc`.
+FEEDBACK: No mistake is recognised; a wrong answer scores 0 with no hint. The worked solution names the length, depth and height left after the cuts, writes V as their product and its expansion, then substitutes the given cut. Penalty 0.1.
+KEYWORDS: volume of a box, open box, cut corners, modelling with polynomials, cubic polynomial, expanding brackets, substitution, introductory university mathematics, functions and polynomials
 
-KEYWORDS: polynomial expansion; volume of a cuboid; substituting a value into a polynomial; algebraic equivalence of expressions, open box, volume, cut corners, square corners, polynomial volume, substitution, paper folding, cuboid volume, week 2 polynomials
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

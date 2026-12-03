@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Find the third side of a triangle from two sides and the included angle, using the cosine rule, then round to the nearest whole unit.
-Kind of task: calculate
-What the course has taught: cosine rule; included angle; squaring and square roots; rounding to the nearest integer; degree-based cosine on a calculator
-Source: Introductory-Mathematics/Week-05---Trigonometric-functions/5-1-17-(Cosine-rule-find-length).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the length BC, from sides AB and AC and the angle A between them, rounded to the nearest centimetre.
-RANDOMIZATION (negotiable): - aa: integer 40..54
-- AB: integer 10..19
-- AC: integer 10..14
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer round(BC)
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Find the third side of a triangle from two sides and the included angle with the cosine rule.
+DESCRIPTION: With a triangle figure, AB, AC and angle A are given; the student finds BC to the nearest centimetre. One algebraic box (an integer).
+STRUCTURE: One part: input `ans1`, PRT `prt1` with a single node.
+RANDOMIZATION: `aa` is an integer from 40 to 54, `AB` from 10 to 19, `AC` from 10 to 14.
+ANSWER TESTS: Algebraic equivalence with `ta1`, the rounded square root of AB^2 + AC^2 - 2 AB AC cos A; full mark or 0.
+FEEDBACK: No specific mistakes recognised. The worked solution states the three forms of the cosine rule, substitutes and gives the rounded length. Penalty 0.1.
+KEYWORDS: cosine rule, law of cosines, two sides and included angle, side length, solving triangles, rounding, introductory university mathematics, first-year trigonometry
 
-KEYWORDS: cosine rule; included angle; squaring and square roots; rounding to the nearest integer; degree-based cosine on a calculator, cosine rule; find third side; two sides and included angle; triangle side length; trigonometry; round to nearest centimetre; STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

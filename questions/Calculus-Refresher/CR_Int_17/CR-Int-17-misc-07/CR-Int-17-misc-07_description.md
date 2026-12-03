@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Integrate by parts a product of x and an exponential whose exponent is linear in x, with random coefficients, and state the antiderivative up to a constant.
-Kind of task: calculate
-What the course has taught: integration by parts; antiderivatives of exponential functions with linear exponent; the arbitrary constant of integration; algebraic equivalence of expressions
-Source: Calculus-Refresher/CR_Int_17/CR-Int-17-misc-07.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Find the indefinite integral of x times e raised to a linear function of x, entered as an algebraic expression plus a constant.
-RANDOMIZATION (negotiable): - rdm1: integer 2..5
-- rdm2: integer 1..7
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: up to an added constant; right answer ta+c
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Integrate x times an exponential with a linear exponent by parts.
+DESCRIPTION: The student finds the integral of x e^(k x + m) with respect to x, k and m random integers, and types the antiderivative with a constant into one algebraic box (`ans1`).
+STRUCTURE: One part, one input, one PRT (`Result`) with a single node.
+RANDOMIZATION: `rdm1` (k) is an integer from 2 to 5 and `rdm2` (m) an integer from 1 to 7.
+ANSWER TESTS: Int test with respect to `v` against `ta`+c, where `ta` is the CAS antiderivative (x/k - 1/k^2) e^(k x + m); any constant is accepted, a missing constant is marked wrong.
+FEEDBACK: No answer-specific feedback beyond the Int test's messages. The worked solution sets u = x and dv = the exponential, shows du and the integrated dv, and applies the parts formula step by step.
+KEYWORDS: integration by parts, indefinite integral, exponential function, x times e^(ax+b), antiderivative, constant of integration, calculus refresher, first-year university
 
-KEYWORDS: integration by parts; antiderivatives of exponential functions with linear exponent; the arbitrary constant of integration; algebraic equivalence of expressions, integration by parts, indefinite integral, exponential function, product of x and exp, antiderivative, arbitrary constant, calculus refresher, miscellaneous integration
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

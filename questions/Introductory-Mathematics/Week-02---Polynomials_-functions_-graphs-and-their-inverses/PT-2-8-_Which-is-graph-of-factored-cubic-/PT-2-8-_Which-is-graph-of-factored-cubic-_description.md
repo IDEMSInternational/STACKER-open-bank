@@ -1,20 +1,9 @@
-GOAL (non-negotiable): Recognise which sketch matches a factored cubic or similar polynomial by reading its roots, repeated roots and the sign of the leading coefficient, then find the x-value where the curve touches or crosses at the special point.
-Kind of task: classify
-What the course has taught: factored polynomials; roots and their multiplicity; sign of the leading coefficient and end behaviour; repeated roots and turning points; reading graphs of polynomials
-Source: Introductory-Mathematics/Week-02---Polynomials,-functions,-graphs-and-their-inverses/PT-2-8-(Which-is-graph-of-factored-cubic-).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Numbered parts:
-(1) Choose the graph (A to H) that matches the given polynomial.
-(2) State the value of alpha, the x-coordinate marked on the sketch.
-RANDOMIZATION (negotiable): - r2: one of -1, 1
-- reordering: random_permutation([1,2,3,4,5,6,7,8])
-- Cases: the root repeated (double root touching the axis, triple root giving a point of inflection) against a simple root crossing the axis; positive versus negative leading coefficient
-ANSWER TESTS (negotiable): Part 1: dropdown answer box; counts as right: the right option
-Part 2: numerical answer box; counts as right: any equivalent form; right answer alphas[qform]
-FEEDBACK (negotiable): Part 2: mistake `-ta2`, scores 0, hint: Check the sign: alpha is the root itself, read from the factor (x minus alpha), so the value keeps its sign from the bracket.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Match a factored cubic to its graph from its roots, their multiplicity and the sign of the leading coefficient, then read off a marked root.
+DESCRIPTION: The student sees a factored cubic and eight sketches labelled A to H, picks the matching graph from a dropdown (`ans1`), then gives the value of the point marked alpha on the sketch in a numerical box (`ans2`). Two parts.
+STRUCTURE: Two parts with separate PRTs: graph choice (`prt1`) and alpha (`prt2`); the second relies on the student having identified the right shape.
+RANDOMIZATION: `r1` is -3 or -2, `r2` is -1 or 1, `r3` is 2 or 3, `c1` from 1 to 3; one of eight forms (three distinct roots, a double root, a triple root, one real root with an irreducible quadratic, each with either sign) is chosen; the eight images are shuffled among the letters.
+ANSWER TESTS: Part 1: the dropdown letter must equal `corr1`, the letter under which the chosen form's image is shown. Part 2: algebraic equivalence with `ta2`, the root behind the marked behaviour.
+FEEDBACK: In part 2 the value with the wrong sign is recognised and scores 0 with a note on which factor gives alpha. The worked solution names the two candidate graphs from the root structure and picks one by the sign of the x^3 coefficient. Penalty 0.1.
+KEYWORDS: graphs of polynomials, cubic graphs, roots and multiplicity, repeated roots, point of inflection, leading coefficient, curve sketching, introductory university mathematics
 
-KEYWORDS: factored polynomials; roots and their multiplicity; sign of the leading coefficient and end behaviour; repeated roots and turning points; reading graphs of polynomials, factored cubic, polynomial graph, repeated root, double root, triple root, point of inflection, leading coefficient, match the graph, sketch, roots
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

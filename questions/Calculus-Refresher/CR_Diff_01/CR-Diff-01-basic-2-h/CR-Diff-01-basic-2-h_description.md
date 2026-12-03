@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Differentiate a tangent of a scaled variable, tan(m·v), with respect to v, using the chain rule to produce m·sec²(m·v).
-Kind of task: calculate
-What the course has taught: chain rule; derivative of tan(x) as sec²(x); differentiating a constant multiple inside a trigonometric function; secant and cosine relationship
-Source: Calculus-Refresher/CR_Diff_01/CR-Diff-01-basic-2-h.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: differentiate tan of a constant times v with respect to v, entering the derivative as an algebraic expression
-RANDOMIZATION (negotiable): - rdm: 1/(rand(5)+2)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer diff(p,v)
-FEEDBACK (negotiable): mistake `diff(p,v)/rdm`, scores 0, hint: Hint: you have divided by the scaling factor when you should have multiplied by it; recall that the chain rule brings the inner coefficient out as a multiplier.; mistake `-diff(p,v)`, scores 0, hint: Hint: the derivative of tan is positive secant squared; check the sign, since no negative factor appears in the function.; mistake `rdm*cos(v)`, scores 0, hint: Hint: the derivative of tan is secant squared, not cosine; the scaling factor is correct but the trigonometric function is wrong, and the argument should stay inside the secant.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Differentiate tan(z/n) with the chain rule, giving (1/n)sec^2(z/n).
+DESCRIPTION: A one-part calculus refresher exercise. The student sees tan(z/n), n from 2 to 6, and types the derivative with respect to z into one algebraic box `ans1`; the expected answer is (1/n)sec^2(z/n) or an equivalent.
+STRUCTURE: One part, one input `ans1`, one PRT `Result` with four nodes.
+RANDOMIZATION: `rdm` = 1/(rand(5)+2), so 1/2 to 1/6; `v` is fixed as z.
+ANSWER TESTS: Node 0 uses the Diff test against diff(`p`,`v`) with variable `v`; any equivalent form scores 1.
+FEEDBACK: Score 0 with feedback for: sec^2(z/n) without the factor (node 1); the negated answer (node 2); and node 3, meant for the argument lost (k sec^2(z)). The worked solution states the rule for tan and writes the result. Penalty 0.1.
+KEYWORDS: differentiation, derivative of tangent, secant squared, chain rule, trigonometric functions, calculus refresher, first-year university calculus
 
-KEYWORDS: chain rule; derivative of tan(x) as sec²(x); differentiating a constant multiple inside a trigonometric function; secant and cosine relationship, derivative; differentiate; tangent; tan; chain rule; secant squared; sec^2; basic functions; calculus refresher; scaling factor; inner function
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

@@ -1,16 +1,9 @@
-GOAL (non-negotiable): Recognise that raising a power to a power multiplies the exponents, so (c^a)^b becomes c^(ab) with the exponent written as a single product.
-Kind of task: calculate
-What the course has taught: laws of exponents (power of a power), simplifying algebraic expressions, equivalent expressions, writing an answer in a required form
-Source: Algebra-Refresher/06-Simplifying-algebraic-expressions/AlgMap-6-5.xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: enter the single power of c equal to (c^a)^b, with the exponent written as a product of a and b.
-RANDOMIZATION (negotiable): - a: (rand(4)+1)*y
-- b: (rand(4)+1)*z
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: exactly as written, up to order; right answer c^(a*b)
-FEEDBACK (negotiable): mistake `(assume(c > 0),ta)`, scores 0, hint: Your expression is equivalent, but it is not yet in the form c^x. Write the whole thing as one power of c, with the exponent as a function of y and z.
-Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Apply the power of a power law, (c^a)^b = c^(ab), with exponents that involve letters.
+DESCRIPTION: The student sees a power of c raised to another power, with exponents such as 2y and 3z, and enters it as a single power of c in one algebraic box `ans`. One part.
+STRUCTURE: A single part with one input and `prt1`, a two-node tree with feedback variables that assume c > 0.
+RANDOMIZATION: `a` is a whole number from 1 to 4 times y and `b` is a whole number from 1 to 4 times z, drawn independently.
+ANSWER TESTS: Node 0 compares `ans` with `ta` = c^(ab) by EqualComAss for full marks. Node 1 appears to test algebraic equivalence with `ta` under the assumption c > 0, catching an answer left as a power of a power.
+FEEDBACK: An equivalent answer not written as one power of c scores 0 with a message asking for the form c^x with x a function of y and z. The general feedback states the power of a power rule and gives the result. Penalty 0.1.
+KEYWORDS: laws of indices, index laws, power of a power, exponents, multiplying exponents, simplifying algebraic expressions, algebra refresher, pre-university
 
-KEYWORDS: laws of exponents (power of a power), simplifying algebraic expressions, equivalent expressions, writing an answer in a required form, power of a power, index laws, exponents, simplify indices, (c^a)^b, multiply exponents, algebraic simplification, STACK
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

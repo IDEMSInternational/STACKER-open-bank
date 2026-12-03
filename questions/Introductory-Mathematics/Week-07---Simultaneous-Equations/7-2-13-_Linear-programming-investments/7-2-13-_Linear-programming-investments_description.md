@@ -1,14 +1,9 @@
-GOAL (non-negotiable): Maximise a linear return on a £12000 investment across three funds, subject to a cap on the risky fund and a proportional constraint between two funds, by finding the optimum at a corner point of the feasible region.
-Kind of task: calculate
-What the course has taught: linear programming; systems of linear inequalities; feasible region and corner points; solving simultaneous equations; evaluating a linear objective function
-Source: Introductory-Mathematics/Week-07---Simultaneous-Equations/7-2-13-(Linear-programming-investments).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: state the maximum total return (in £ thousands) of the investment, as a single value
-RANDOMIZATION (negotiable): - Cases: the corner points (9,3), (12,0), (10,0) and (7.5,2.5) of the feasible region, with the optimum at (7.5,2.5)
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer 965
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Modelling an investment split across three funds as a linear programme and finding the maximum return at a corner of the feasible region.
+DESCRIPTION: A word problem: £12000 split between banks A, B and C with returns 0.07, 0.08 and 0.12, at most £2000 in C, and three times as much in A as in B. The student types the maximum in one algebraic box; the expected value is 965 (the return in pounds, from £7500 in A, £2500 in B, £2000 in C). One part.
+STRUCTURE: A single part: input `ans1`, tree `prt1`.
+RANDOMIZATION: None: the values are fixed.
+ANSWER TESTS: `prt1` checks `ans1` against `ta1` = 965 by algebraic equivalence.
+FEEDBACK: No mistakes recognised. The worked solution works in thousands, writes the return as 1.44 - 0.05x - 0.04y, lists the constraints and boundary lines, gives the corners (9,3), (12,0), (10,0), (7.5,2.5) and concludes the maximum return with the split.
+KEYWORDS: linear programming, investment problem, maximise return, feasible region, corner points, constraints, optimisation word problem, introductory university mathematics, decision mathematics
 
-KEYWORDS: linear programming; systems of linear inequalities; feasible region and corner points; solving simultaneous equations; evaluating a linear objective function, linear programming, investment, maximise return, feasible region, corner points, simultaneous equations, risk cap, bank yields, optimisation
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->

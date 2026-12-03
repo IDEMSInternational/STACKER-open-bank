@@ -1,15 +1,9 @@
-GOAL (non-negotiable): Count the number of ordered k-letter words that can be formed from n distinct letters, without repetition, as the falling factorial n!/(n-k)!.
-Kind of task: calculate
-What the course has taught: permutations without repetition; factorial notation; the multiplication principle; falling factorials; the difference between permutations (order matters) and combinations.
-Source: Introductory-Mathematics/Week-09---The-Binomial-theorem/9-1-4-(Forming-permutations-of-words).xml (CC BY-SA 4.0)
-STRUCTURE (non-negotiable): Single part: Give the number of k-letter words formed from the n distinct letters, as n!/(n-k)! in any equivalent form.
-RANDOMIZATION (negotiable): - k: integer 3..8
-- a: integer 0..17
-ANSWER TESTS (negotiable): algebraic answer box; counts as right: any equivalent form; right answer n! / (n-k)!
-FEEDBACK (negotiable): Marking: penalty 0.1
-Solution and hints: worked solution shown after the attempt
-PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): (none)
-ADDITIONAL LANGUAGES (optional): (none)
+GOAL: Count ordered selections without repetition, k letters from n distinct letters, as n!/(n-k)!.
+DESCRIPTION: The student is asked how many different k-letter "words" can be made from a string of n consecutive distinct capital letters, entering the count in one algebraic box `ans2`.
+STRUCTURE: One part, one tree `prt1`, with feedback shown after the box.
+RANDOMIZATION: `k` is drawn from 3 to 8; `n` from k+1 to 8; `a` from 0 to 17 sets where in the alphabet the run of `n` letters starts (`letters`).
+ANSWER TESTS: `ans2` against `ta2` = n!/(n-k)! by algebraic equivalence; the number, the factorial quotient or the product are all right.
+FEEDBACK: No specific mistakes are recognised. The worked solution counts n choices for the first letter, n-1 for the second and so on, giving n!/(n-k)! as a product and as a number. Penalty 0.1.
+KEYWORDS: permutations without repetition, arrangements, falling factorial, multiplication principle, counting words from letters, factorial, combinatorics, introductory university mathematics
 
-KEYWORDS: permutations without repetition; factorial notation; the multiplication principle; falling factorials; the difference between permutations (order matters) and combinations., permutations, arrangements, words, rearranging letters, without repetition, factorial, multiplication principle, falling factorial, counting, binomial theorem week
+<!-- written from the question by Claude Opus, 2026-12-02; edit it and the build keeps your text -->
